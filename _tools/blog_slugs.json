@@ -174,5 +174,9 @@
  "google-workspace-ai-agents-mcp-cli-february-2027": {
   "es": "agentes-ia-google-workspace-mcp-cli-febrero-2027",
   "it": "agenti-ia-google-workspace-mcp-cli-febbraio-2027"
+ },
+ "deepseek-harness-session-log-plugin-uploads-secrets": {
+  "es": "deepseek-harness-plugin-registro-sesiones-secretos",
+  "it": "deepseek-harness-plugin-log-sessioni-segreti"
  }
 }
