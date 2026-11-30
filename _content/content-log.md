@@ -79,3 +79,5 @@ One line per published piece. Newest at the bottom. Format:
 2026-11-26 | linkedin | 27 Advice you needed | S12 | — | One note I'd send myself on my first day with AI.
 2026-11-27 | linkedin | 23 Decision framework | S6 | — | Build or buy? I ask three questions before anyone writes code.
 2026-11-27 | instagram | 23 Decision framework | S6 | — | Build or buy? Ask three questions first.
+2026-11-30 | linkedin | 14 Customer lesson | S3 | AI shopping agents study, 5 agents / 28 AU retail sites (Time Under Tension via Mumbrella, 30 Nov) | My client's AI couldn't give a discount. It wasn't the AI's fault.
+2026-11-30 | instagram | 14 Customer lesson | S3 | AI shopping agents study (Mumbrella, 30 Nov) | My client's AI couldn't give a discount. It wasn't the AI's fault.
