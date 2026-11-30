@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AI for PR: Newsjacking and Journalist Research in Claude</title>
+<meta name="description" content="PR consultants use Claude and the open-source Newsjack skills to spot stories to react to, draft angles, check facts and shortlist journalists. Free to start.">
+<link rel="canonical" href="https://aicoachalex.com/use-cases/ai-pr-newsjacking.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Alessandro Capezza">
+<meta property="og:site_name" content="AI Coach Alex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Find the story, the angle and the journalist before lunch">
+<meta property="og:description" content="PR consultants use Claude and the open-source Newsjack skills to spot stories to react to, draft angles, check facts and shortlist journalists. Free to start.">
+<meta property="og:url" content="https://aicoachalex.com/use-cases/ai-pr-newsjacking.html">
+<meta property="og:image" content="https://aicoachalex.com/ALEXAICOACH-SHAREv2.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Find the story, the angle and the journalist before lunch">
+<meta name="twitter:description" content="PR consultants use Claude and the open-source Newsjack skills to spot stories to react to, draft angles, check facts and shortlist journalists. Free to start.">
+<meta name="twitter:image" content="https://aicoachalex.com/ALEXAICOACH-SHAREv2.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="theme-color" content="#f8f6f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/wiw.css?v=6">
+
+
+<style id="usecase-css">
+.uc-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:start;padding:1rem 0 2.5rem}
+.uc-hero h1{font-size:clamp(2.3rem,4.6vw,3.9rem);line-height:1.02;margin:.6rem 0 1.2rem}
+.uc-hero h1 em{background:#9fe870;color:#0d0c0a;padding:0 .12em;border-radius:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.uc-card{background:#0d0c0a;color:#f8f6f1;border-radius:14px;padding:1.6rem 1.6rem 1.2rem}
+.uc-card .eyebrow{color:#9fe870}
+.uc-card ol{list-style:none;margin:.9rem 0 0;padding:0}
+.uc-card li{display:grid;grid-template-columns:4.2rem 1fr;gap:.6rem;padding:.7rem 0;border-top:1px solid rgba(248,246,241,.14);font-size:.95rem;line-height:1.45}
+.uc-card time{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.78rem;color:#9fe870;padding-top:.15rem}
+.uc-fig{margin:1.5rem 0 0}
+.uc-fig img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(13,12,10,.12)}
+.uc-fig figcaption{font-size:.85rem;color:#6f6b64;margin-top:.6rem}
+.uc-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.5rem}
+.uc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.5rem}
+.uc-box{border:1.5px solid #0d0c0a;border-radius:12px;padding:1.3rem 1.3rem 1.1rem;background:#f8f6f1}
+.uc-box h3{font-family:'Fraunces',serif;font-size:1.2rem;line-height:1.2;margin:.4rem 0 .5rem}
+.uc-box p{font-size:.97rem;line-height:1.55;color:#4a4740;margin:0}
+.uc-box .eyebrow{font-size:.7rem}
+.uc-steps{counter-reset:s;list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.8rem}
+.uc-steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:.8rem;align-items:start;font-size:1.02rem;line-height:1.55}
+.uc-steps li::before{content:counter(s,decimal-leading-zero);font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.8rem;background:#9fe870;border-radius:6px;padding:.25rem 0;text-align:center}
+.uc-lesson time{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#163300}
+.uc-stat{background:#9fe870;border-color:#9fe870}
+.uc-stat.dark{background:#0d0c0a;border-color:#0d0c0a;color:#f8f6f1}
+.uc-stat.dark p{color:#c9c5bd}
+.uc-stat b{display:block;font-family:'Fraunces',serif;font-size:2.3rem;font-weight:900;line-height:1;letter-spacing:-.03em}
+.uc-stat.dark b{color:#9fe870}
+.uc-bump{border-left:5px solid #9fe870;padding:.2rem 0 .2rem 1.1rem;margin:1rem 0}
+.uc-bump p{margin:0;font-size:1.02rem;line-height:1.6}
+.uc-read{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.88em;background:rgba(13,12,10,.06);padding:.05em .3em;border-radius:4px}
+.uc-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.uc-more a{display:block;border:1.5px solid #0d0c0a;border-radius:12px;padding:1rem 1.1rem;text-decoration:none;color:#0d0c0a;background:#f8f6f1}
+.uc-more a b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;margin:.3rem 0}
+.uc-more a span{font-size:.92rem;color:#4a4740}
+.uc-more a:hover{background:#9fe870}
+@media (max-width:820px){.uc-more{grid-template-columns:1fr}}
+@media (max-width:1000px){.uc-hero{grid-template-columns:1fr;gap:1.5rem}.uc-grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.uc-grid3,.uc-grid4{grid-template-columns:1fr}.uc-stat b{font-size:2rem}}
+.uc-card li b{color:#9fe870;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.78rem;font-weight:400;padding-top:.15rem}
+.uc-total{display:flex;justify-content:space-between;border-top:1px solid rgba(248,246,241,.4);padding-top:.8rem;margin-top:.2rem;font-weight:600}
+.uc-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.uc-more a{display:block;border:1.5px solid #0d0c0a;border-radius:12px;padding:1rem 1.1rem;text-decoration:none;color:#0d0c0a;background:#f8f6f1}
+.uc-more a b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;margin:.3rem 0}
+.uc-more a span{font-size:.92rem;color:#4a4740}
+.uc-more a:hover{background:#9fe870}
+@media (max-width:820px){.uc-more{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://aicoachalex.com/#alessandro",
+   "name": "Alessandro Capezza",
+   "alternateName": "AI Coach Alex",
+   "jobTitle": "AI Coach",
+   "url": "https://aicoachalex.com/",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Barcelona",
+    "addressCountry": "ES"
+   },
+   "sameAs": [
+    "https://www.instagram.com/alexislimitless/",
+    "https://www.youtube.com/@alexislimitless",
+    "https://www.linkedin.com/in/alessandrocapezza/",
+    "https://x.com/alexNomads"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html",
+   "url": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html",
+   "name": "AI for PR consultants: newsjacking and journalist research with Claude and Newsjack",
+   "description": "PR consultants use Claude and the open-source Newsjack skills to spot stories to react to, draft angles, check facts and shortlist journalists. Free to start.",
+   "inLanguage": "en",
+   "dateModified": "2026-11-30",
+   "breadcrumb": {
+    "@id": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html#service"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html#service",
+   "name": "AI coaching for PR consultants: newsjacking and journalist research",
+   "serviceType": "AI coaching",
+   "description": "One-to-one coaching to set up Claude with the open-source Newsjack PR skills: a daily scan for stories a client can respond to, angles and headlines, fact-checks, pitch critique, journalist shortlists and coverage tracking. The consultant approves everything before it reaches a journalist.",
+   "provider": {
+    "@id": "https://aicoachalex.com/#alessandro"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "PR consultants, boutique agencies and in-house communications leads"
+   },
+   "areaServed": "Worldwide",
+   "availableLanguage": [
+    "en",
+    "es",
+    "it"
+   ],
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://alessandrocapezza.youcanbook.me/"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "AI diagnostic (50 minutes, 1:1)",
+    "price": "49",
+    "priceCurrency": "EUR",
+    "url": "https://alessandrocapezza.youcanbook.me/",
+    "availability": "https://schema.org/InStock"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://aicoachalex.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI newsjacking for PR",
+     "item": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aicoachalex.com/use-cases/ai-pr-newsjacking.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is newsjacking?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Newsjacking means reacting to a story that is already in the news with your client's expert comment, data or angle, fast enough that journalists still need it. It usually works on the day the story breaks, not the week after."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Newsjack free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Newsjack skills and command-line tool are open source under the MIT licence, so the code costs nothing. You need a Claude plan to run them. Live news search and journalist enrichment come from Medialyst, which has a free account to start; heavier use may need a paid plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace Roxhill, Muck Rack or Cision?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not on day one. Your media database stays the reference for contacts. Newsjack adds the thinking layer on top: which story to react to, which angle, which journalist actually covers it now. Test its journalist data against your market before you cancel anything."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will journalists get AI spam?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Everything stays a draft. You choose the story, edit the pitch and send it from your own email. Crisis statements stop at a legal-counsel check."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it GDPR-safe to build journalist lists with AI?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Journalists' work contact details are personal data. Keep lists to work contacts relevant to their beat, record why you contact them, and honour opt-outs. That applies to any media list, AI or not."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Claude plan do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Claude Pro is enough to start in the Claude app. Scheduled monitoring, saved monitoring profiles and press-clip PDFs need a local agent such as Claude Code."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. In the Claude app you install it as a plugin from a repository in a few clicks. The local setup needs one terminal command, which we do together in the first lesson."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work in my language?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The drafting works in any language Claude writes well, including Spanish and Italian. Check how well the live news index covers your country's outlets before relying on it."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T93CHX6Z');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2696345404134131');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18591414066"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18591414066');
+</script>
+<!-- End Google Ads tag -->
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
+/></noscript>
+<div class="sn" id="siteNav" role="navigation" aria-label="Menu">
+  <div class="sn-in">
+    <a class="sn-logo" href="/" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
+    <div class="sn-links">
+      <a href="/#method">Method</a>
+      <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
+      <a href="/blog/">Blog</a>
+      <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Courses <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
+      <a href="/who-i-work-with/">Who I Work With</a>
+      <a href="/ai-lessons-for-kids/">AI for Kids</a>
+      <a href="/about.html">About</a>
+    </div>
+    <div class="sn-right">
+      <div class="sn-lang"><a href="/use-cases/ai-pr-newsjacking.html" class="on" hreflang="en">EN</a></div>
+      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Risk Quiz</a>
+      <a class="sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book Diagnostic</a>
+      <button class="sn-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="sn-mob">
+    <a href="/#method">Method</a>
+    <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
+    <a href="/blog/">Blog</a>
+    <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+    <a class="sn-mob-sub" href="/courses.html">Courses →</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
+    <a href="/who-i-work-with/">Who I Work With</a>
+    <a href="/ai-lessons-for-kids/">AI for Kids</a>
+    <a href="/about.html">About</a>
+    <div class="sn-lang"><a href="/use-cases/ai-pr-newsjacking.html" class="on" hreflang="en">EN</a></div>
+    <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book Diagnostic</a>
+  </div>
+</div>
+
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">AI newsjacking for PR</li></ol></nav>
+  <header class="uc-hero">
+    <div>
+      <div class="eyebrow">Use case · AI for PR consultants</div>
+      <h1 class="display">Find the story, the angle and the journalist <em>before lunch</em></h1>
+      <div class="ws-meta"><span class="win"><small>Built on</small>Open-source skills</span><span class="chip">PR &amp; comms</span><span class="chip">Claude</span><span class="chip">Newsjack · MIT</span></div>
+      <p class="answer"><b>In short</b><a href="https://github.com/elvisun/newsjack?utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=use-case" target="_blank" rel="noopener">Newsjack</a> is a free, open-source set of PR skills that plugs into Claude. It scans the news for stories your client has standing to comment on, checks each story is fresh, suggests angles and headlines, critiques the pitch and shortlists the journalists who cover the topic now. You stay the editor: nothing reaches a journalist without your approval. To start, it costs nothing on top of a Claude plan.</p>
+      <div class="hub-ctas"><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="usecase-pr-newsjacking-hero-book">Book a diagnostic — 49€</a><a class="btn btn-line" href="#how">See how it works ↓</a></div>
+    </div>
+    <aside class="uc-card" aria-label="A PR morning with AI">
+      <span class="eyebrow">A PR morning, rebuilt</span>
+      <ol>
+        <li><time>08:30</time><span>Claude scans the news for your clients' beats and flags the stories worth a response.</span></li>
+        <li><time>09:00</time><span>For the best one: three angles, a headline, a fact-check.</span></li>
+        <li><time>09:30</time><span>A journalist shortlist: who covers this now and what they wrote last.</span></li>
+        <li><time>10:00</time><span>You edit the pitch and send it from your own inbox.</span></li>
+      </ol>
+    </aside>
+  </header>
+</div>
+
+<section class="section wrap" aria-labelledby="h-problem">
+  <h2 class="display" id="h-problem">The problem: newsjacking is a full-time job nobody has time for</h2>
+  <p class="lead">The brief I hear from boutique PR consultants is the same: the assistant who did the morning news scan and the journalist research has left, and the founder now does it at night, after client work.</p>
+  <div class="uc-grid3">
+    <div class="uc-box"><span class="eyebrow">Speed</span><h3>News moves in hours</h3><p>A reactive comment is useful on the day the story breaks. By the time you've read the papers and briefed the client, the window is often closed.</p></div>
+    <div class="uc-box"><span class="eyebrow">Research</span><h3>Databases age fast</h3><p>A media database tells you who covered a topic once. Finding who covers it this month, and what they wrote last, still takes hours of reading.</p></div>
+    <div class="uc-box"><span class="eyebrow">Quality</span><h3>Generic AI pitches get deleted</h3><p>A chat window with no context writes the same pitch as everyone else. Journalists spot it in one line.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" id="how" aria-labelledby="h-how">
+  <h2 class="display" id="h-how">How it works: four lanes, one editor</h2>
+  <p class="lead">Newsjack splits PR work into four lanes. Each lane is a skill you call by name, like <code>/fact-check</code>, or just ask for in plain words.</p>
+  <div class="uc-grid4">
+    <div class="uc-box"><span class="eyebrow">Detect</span><h3>Find stories you can answer</h3><p>A monitoring profile holds each client's beats, competitors, spokespeople and proof points. The detector finds fresh stories, checks they're new and sorts them into pitch, watch or escalate.</p></div>
+    <div class="uc-box"><span class="eyebrow">Act</span><h3>Angle, pitch, check</h3><p>Angles and headlines, a pitch critique, fact-checks, journalist fit checks, outlet ranking and a media list. Voice extraction keeps drafts sounding like you.</p></div>
+    <div class="uc-box"><span class="eyebrow">Strategize</span><h3>Plan the hooks</h3><p>A six-month PR calendar of dates worth hooking into, and a cold read on whether a story is actually newsworthy before you spend a morning on it.</p></div>
+    <div class="uc-box"><span class="eyebrow">AI visibility</span><h3>Show up in AI answers</h3><p>Designs a panel of realistic buyer questions to test whether AI assistants mention your client, with no invented "visibility score".</p></div>
+  </div>
+  <ol class="uc-steps">
+    <li><span><strong>Install once.</strong> In the Claude app it's a plugin added from the <code>elvisun/newsjack</code> repository. On a laptop with Claude Code, one install command.</span></li>
+    <li><span><strong>Write each client's standing.</strong> Beats, competitors, spokespeople, data you can share. This is what stops generic pitches.</span></li>
+    <li><span><strong>Connect live news.</strong> A free <a href="https://medialyst.ai/?utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=use-case" target="_blank" rel="noopener">Medialyst</a> account adds live news search and journalist enrichment.</span></li>
+    <li><span><strong>Run the morning scan.</strong> Scan, triage, pick one story, draft. On a local agent it can run on a schedule and post to Slack.</span></li>
+    <li><span><strong>Track the coverage.</strong> A Google Alerts-style tracker with an AI filter, and PDF press clips for the client report.</span></li>
+  </ol>
+</section>
+
+<section class="section wrap" aria-labelledby="h-path">
+  <h2 class="display" id="h-path">The 4-lesson path</h2>
+  <p class="lead">Four 50-minute lessons on your own clients. No code.</p>
+  <div class="uc-grid4">
+    <div class="uc-box uc-lesson"><time>Lesson 1</time><h3>Install and one client</h3><p>Plugin installed, news connected, one client's standing written. First scan run live in the lesson.</p></div>
+    <div class="uc-box uc-lesson"><time>Lesson 2</time><h3>The morning routine</h3><p>Scan, triage, pick. We set the rules for what counts as "pitch now" for each client.</p></div>
+    <div class="uc-box uc-lesson"><time>Lesson 3</time><h3>Pitches in your voice</h3><p>Voice extraction from your best past pitches, critique, fact-check, and a journalist shortlist checked against your database.</p></div>
+    <div class="uc-box uc-lesson"><time>Lesson 4</time><h3>Autopilot and reporting</h3><p>Scheduled scans, coverage tracking and press clips for the monthly client report.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-numbers">
+  <h2 class="display" id="h-numbers">The numbers</h2>
+  <p class="lead">Published terms as of November 2026. You need a Claude plan; Pro is enough to start.</p>
+  <div class="uc-grid4">
+    <div class="uc-box uc-stat"><b>€0</b><p>for the Newsjack code: open source, MIT licence</p></div>
+    <div class="uc-box uc-stat dark"><b>Free</b><p>Medialyst account to start, for live news and journalist data</p></div>
+    <div class="uc-box uc-stat"><b>4 × 50 min</b><p>lessons to set it up on your own clients</p></div>
+    <div class="uc-box uc-stat dark"><b>1 approval</b><p>yours, before anything reaches a journalist</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-get">
+  <div class="twocol">
+    <div>
+      <h2 class="display" id="h-get" style="font-size:clamp(1.8rem,3vw,2.4rem)">What you get every morning</h2>
+      <ul class="gets">
+        <li>The 3 stories each client can credibly respond to today</li>
+        <li>A freshness check, so you don't pitch a recycled story</li>
+        <li>Angles and a headline for the strongest one</li>
+        <li>A shortlist of journalists who cover it now, with their latest piece</li>
+        <li>A pitch draft in your voice, critiqued before you see it</li>
+        <li>Stories to watch, and anything that needs escalating to the client</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="display" style="font-size:clamp(1.8rem,3vw,2.4rem)">What to watch out for</h2>
+      <div class="uc-bump"><p><strong>Journalist data is personal data.</strong> Keep lists to work contacts on their beat and honour opt-outs.</p></div>
+      <div class="uc-bump"><p><strong>Test coverage in your market.</strong> Check the live news index against your country's outlets before you drop a paid database.</p></div>
+      <div class="uc-bump"><p><strong>Some features need a laptop agent.</strong> Scheduled monitoring and press clips don't run inside the Claude chat app.</p></div>
+      <div class="uc-bump"><p><strong>The local install updates itself.</strong> On client machines, turn auto-update off and update on purpose.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-more">
+  <h2 class="display" id="h-more" style="font-size:clamp(1.8rem,3vw,2.4rem)">More use cases</h2>
+  <div class="uc-more" style="grid-template-columns:repeat(2,1fr)"><a href="/use-cases/ai-competitor-market-watch.html"><small class="eyebrow">Real engagement</small><b>AI competitor market watch</b><span>Your competitors' week in one Monday report. About $0.20 a week.</span></a><a href="/use-cases/ai-seo-geo-toolkit.html"><small class="eyebrow">Use case · SEO & GEO</small><b>Pay-per-use SEO and AI visibility</b><span>Keyword, ranking and AI-search data inside Claude, for a few dollars a month.</span></a></div>
+</section>
+
+<section class="faq wrap" id="faq"><h2 class="display">Questions about AI for PR and newsjacking</h2><details><summary>What is newsjacking?</summary><p>Newsjacking means reacting to a story that is already in the news with your client&#x27;s expert comment, data or angle, fast enough that journalists still need it. It usually works on the day the story breaks, not the week after.</p></details><details><summary>Is Newsjack free?</summary><p>The Newsjack skills and command-line tool are open source under the MIT licence, so the code costs nothing. You need a Claude plan to run them. Live news search and journalist enrichment come from Medialyst, which has a free account to start; heavier use may need a paid plan.</p></details><details><summary>Does it replace Roxhill, Muck Rack or Cision?</summary><p>Not on day one. Your media database stays the reference for contacts. Newsjack adds the thinking layer on top: which story to react to, which angle, which journalist actually covers it now. Test its journalist data against your market before you cancel anything.</p></details><details><summary>Will journalists get AI spam?</summary><p>No. Everything stays a draft. You choose the story, edit the pitch and send it from your own email. Crisis statements stop at a legal-counsel check.</p></details><details><summary>Is it GDPR-safe to build journalist lists with AI?</summary><p>Journalists&#x27; work contact details are personal data. Keep lists to work contacts relevant to their beat, record why you contact them, and honour opt-outs. That applies to any media list, AI or not.</p></details><details><summary>Which Claude plan do I need?</summary><p>Claude Pro is enough to start in the Claude app. Scheduled monitoring, saved monitoring profiles and press-clip PDFs need a local agent such as Claude Code.</p></details><details><summary>Do I need to code?</summary><p>No. In the Claude app you install it as a plugin from a repository in a few clicks. The local setup needs one terminal command, which we do together in the first lesson.</p></details><details><summary>Does it work in my language?</summary><p>The drafting works in any language Claude writes well, including Spanish and Italian. Check how well the live news index covers your country&#x27;s outlets before relying on it.</p></details></section>
+
+<div class="wrap"><section class="book" aria-label="Your next step">
+  <div><h2 class="display">Build your PR morning</h2><p style="margin:0">Start with a 50-minute diagnostic. We take one of your clients, run a news scan together and see which stories it finds and which angles it suggests, before you change anything in your workflow.</p><ul><li>1:1, online</li><li>Your clients, your beats, your outlets</li><li>A written plan after the call</li></ul></div>
+  <div><div class="price">49€<small>50 minutes</small></div><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="usecase-pr-newsjacking-end-book">Book Diagnostic →</a>
+  <p style="margin:.9rem 0 0;font-size:.9rem">Prefer Preply? <a href="https://preply.in/ALESSANDRO6EN35979626102?ts=17873109&amp;utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=use-case&amp;utm_content=ai-pr-newsjacking-preply" target="_blank" rel="noopener" data-cta="usecase-pr-newsjacking-preply">Book a lesson with me on Preply →</a></p></div>
+</section></div>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+  <div class="foot-brand"><img src="/assets/aicoachalex-mark-96.webp" alt="" width="48" height="48" loading="lazy"><div><b>Alessandro Capezza</b><span>AI Coach · Barcelona</span></div></div>
+  <nav aria-label="Footer"><a href="/who-i-work-with/">Who I work with</a><a href="/ai-lessons-for-kids/">AI for Kids</a><a href="/ai-for-business-owners.html">AI for Business Owners</a><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/openclaw-ai-agent-setup.html">OpenClaw Agent Setup</a><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/alexislimitless/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/alexNomads" target="_blank" rel="noopener">X</a></nav>
+  <p class="copy">Tool prices are as published in November 2026 and can change. Contact: aicoachalex@gmail.com</p>
+</div></footer>
+<!-- ============================================================
+  BOOKING INTERSTITIAL — paste this whole block right before </body>
+  in index.html (and any other page that has a "Book Diagnostic" link).
+
+  What it does:
+  1. Watches every link that goes to youcanbook.me
+  2. When someone clicks one, remembers it (this tab only)
+  3. When they come back to this tab later, asks "Did you book?"
+     - Yes -> just closes, no nagging again this session
+     - No  -> offers the newsletter, captures email into your Google Sheet
+  4. Doesn't show if they never left, or already answered
+
+  SETUP: replace YOUR_FORM_ID and YOUR_ENTRY_ID below with the values
+  from your Google Form's pre-filled link.
+============================================================ -->
+<style>
+  #aicoach-interstitial-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 15, 13, 0.55);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  #aicoach-interstitial-card {
+    background: #F7F4EF;
+    color: #0F0F0D;
+    max-width: 420px;
+    width: 100%;
+    border-radius: 14px;
+    padding: 32px 28px;
+    font-family: 'Inter', -apple-system, sans-serif;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    position: relative;
+  }
+  #aicoach-interstitial-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #888;
+    line-height: 1;
+  }
+  #aicoach-interstitial-card h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 22px;
+    margin: 0 0 14px 0;
+  }
+  #aicoach-interstitial-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #3a3a38;
+    margin: 0 0 20px 0;
+  }
+  .aicoach-btn-row {
+    display: flex;
+    gap: 10px;
+  }
+  .aicoach-btn {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+  }
+  .aicoach-btn-yes {
+    background: #0F0F0D;
+    color: #99E46B;
+  }
+  .aicoach-btn-no {
+    background: transparent;
+    color: #0F0F0D;
+    border: 1px solid #0F0F0D;
+  }
+  #aicoach-email-panel {
+    display: none;
+    margin-top: 18px;
+  }
+  #aicoach-email-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  #aicoach-email-submit {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+    background: #172D07;
+    color: #99E46B;
+  }
+  #aicoach-thankyou-msg {
+    display: none;
+    font-size: 15px;
+    color: #172D07;
+    font-weight: 600;
+  }
+  .aicoach-optional-label {
+    font-size: 12px;
+    color: #666;
+    margin: 14px 0 8px;
+    font-weight: 600;
+  }
+  #aicoach-name-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  .aicoach-radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #3a3a38;
+    margin-bottom: 8px;
+    cursor: pointer;
+  }
+  .aicoach-radio-row input[type="radio"] {
+    margin: 0;
+    flex-shrink: 0;
+  }
+  #aicoach-situation-other-input {
+    width: calc(100% - 26px);
+    margin-left: 26px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    display: none;
+  }
+</style>
+
+<div id="aicoach-interstitial-overlay">
+  <div id="aicoach-interstitial-card">
+    <button id="aicoach-interstitial-close" aria-label="Close">&times;</button>
+
+    <div id="aicoach-question-panel">
+      <h3>Did you book your call?</h3>
+      <p>Just checking in — want to make sure you got taken care of.</p>
+      <div class="aicoach-btn-row">
+        <button class="aicoach-btn aicoach-btn-yes" id="aicoach-btn-yes">Yes, all booked</button>
+        <button class="aicoach-btn aicoach-btn-no" id="aicoach-btn-no">Not yet</button>
+      </div>
+    </div>
+
+    <div id="aicoach-email-panel">
+      <h3>Still thinking it over?</h3>
+      <p>Take your time. In the meantime, get weekly AI Superpowers — practical AI tips for your career, once a week, no fluff.</p>
+      <input type="email" id="aicoach-email-input" placeholder="you@email.com" />
+      <input type="text" id="aicoach-name-input" placeholder="Your name (optional)" />
+      <div class="aicoach-optional-label">Your current situation (optional)</div>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am working for a company"> I am working for a company</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am an entrepreneur"> I am an entrepreneur</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am studying / I am looking for employment"> I am studying / I am looking for employment</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="__other_option__" id="aicoach-situation-other-radio"> Other:</label>
+      <input type="text" id="aicoach-situation-other-input" placeholder="Please specify" />
+      <button id="aicoach-email-submit">Send me the tips</button>
+    </div>
+
+    <div id="aicoach-thankyou-msg">You're in! 🎯</div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var FORM_ID = '1FAIpQLSfH0CszjE1gNCxj6CSMX4WQsIQpt6AoHvbGvXo2LheBm6HNoQ';
+  var ENTRY_ID = '1582122762'; // Email field on the "AI SUPERPOWERS" form
+  var NAME_ENTRY_ID = '731407510';
+  var SITUATION_ENTRY_ID = '881740245';
+
+  var CLICK_KEY = 'aicoach_clicked_book_at';
+  var ANSWERED_KEY = 'aicoach_booking_answered';
+  var MIN_AWAY_MS = 4000; // ignore accidental instant-return clicks
+
+  function $(id) { return document.getElementById(id); }
+
+  // 1. Watch every link to youcanbook.me
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href*="youcanbook.me"]');
+    if (link) {
+      sessionStorage.setItem(CLICK_KEY, Date.now().toString());
+      sessionStorage.removeItem(ANSWERED_KEY);
+    }
+  });
+
+  // 2. When the tab becomes visible again, decide whether to ask
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState !== 'visible') return;
+
+    var clickedAt = sessionStorage.getItem(CLICK_KEY);
+    var alreadyAnswered = sessionStorage.getItem(ANSWERED_KEY);
+    if (!clickedAt || alreadyAnswered) return;
+
+    var elapsed = Date.now() - parseInt(clickedAt, 10);
+    if (elapsed < MIN_AWAY_MS) return;
+
+    $('aicoach-interstitial-overlay').style.display = 'flex';
+  });
+
+  function closeModal() {
+    $('aicoach-interstitial-overlay').style.display = 'none';
+  }
+
+  $('aicoach-interstitial-close').addEventListener('click', function() {
+    closeModal();
+  });
+
+  $('aicoach-btn-yes').addEventListener('click', function() {
+    sessionStorage.setItem(ANSWERED_KEY, 'yes');
+    // Optional: fire a non-PII GA4 signal that a booking was self-reported
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'self_reported_booking_yes' });
+    closeModal();
+  });
+
+  $('aicoach-btn-no').addEventListener('click', function() {
+    $('aicoach-question-panel').style.display = 'none';
+    $('aicoach-email-panel').style.display = 'block';
+  });
+
+  document.querySelectorAll('input[name="aicoach-situation"]').forEach(function(radio) {
+    radio.addEventListener('change', function() {
+      $('aicoach-situation-other-input').style.display =
+        (radio.value === '__other_option__' && radio.checked) ? 'block' : 'none';
+    });
+  });
+
+  $('aicoach-email-submit').addEventListener('click', function() {
+    var email = $('aicoach-email-input').value.trim();
+    var isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!isValid) {
+      $('aicoach-email-input').style.borderColor = '#c0392b';
+      return;
+    }
+
+    var formUrl = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
+    var params = ['entry.' + ENTRY_ID + '=' + encodeURIComponent(email)];
+
+    var name = $('aicoach-name-input').value.trim();
+    if (name) {
+      params.push('entry.' + NAME_ENTRY_ID + '=' + encodeURIComponent(name));
+    }
+
+    var situationRadio = document.querySelector('input[name="aicoach-situation"]:checked');
+    if (situationRadio) {
+      params.push('entry.' + SITUATION_ENTRY_ID + '=' + encodeURIComponent(situationRadio.value));
+      if (situationRadio.value === '__other_option__') {
+        var otherText = $('aicoach-situation-other-input').value.trim();
+        if (otherText) {
+          params.push('entry.' + SITUATION_ENTRY_ID + '.other_option_response=' + encodeURIComponent(otherText));
+        }
+      }
+    }
+
+    var body = params.join('&');
+
+    fetch(formUrl, {
+      method: 'POST',
+      mode: 'no-cors', // Google Forms doesn't return CORS headers; this is expected and fine
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: body
+    }).catch(function() { /* no-cors means we can't read the response anyway */ });
+
+    // Non-PII GA4 signal — do NOT push the raw email into dataLayer
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'newsletter_signup' });
+
+    sessionStorage.setItem(ANSWERED_KEY, 'no_email_captured');
+    $('aicoach-email-panel').style.display = 'none';
+    $('aicoach-thankyou-msg').style.display = 'block';
+    setTimeout(closeModal, 2200);
+  });
+})();
+</script>
+
+
+<script id="site-nav-js">
+(function(){var n=document.getElementById('siteNav');if(!n)return;
+var b=n.querySelector('.sn-burger'),dd=n.querySelector('.sn-dd'),t=n.querySelector('.sn-dd-t');
+function closeDD(){if(dd){dd.classList.remove('open');t.setAttribute('aria-expanded','false');}}
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('sn-open');b.setAttribute('aria-expanded',o?'true':'false');});
+if(t)t.addEventListener('click',function(e){if(window.matchMedia('(hover:hover)').matches||dd.classList.contains('open'))return;e.preventDefault();e.stopPropagation();dd.classList.add('open');t.setAttribute('aria-expanded','true');});
+document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
+var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+
+</body>
+</html>

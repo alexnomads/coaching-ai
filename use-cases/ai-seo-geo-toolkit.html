@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Pay-Per-Use SEO and AI Visibility in Claude (OpenSEO)</title>
+<meta name="description" content="Keyword research, rank tracking, backlinks and AI visibility inside Claude with open-source OpenSEO. Pay per request: a month for one site can cost under $10.">
+<link rel="canonical" href="https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Alessandro Capezza">
+<meta property="og:site_name" content="AI Coach Alex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="SEO and AI-search data for cents, not a monthly suite">
+<meta property="og:description" content="Keyword research, rank tracking, backlinks and AI visibility inside Claude with open-source OpenSEO. Pay per request: a month for one site can cost under $10.">
+<meta property="og:url" content="https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html">
+<meta property="og:image" content="https://aicoachalex.com/ALEXAICOACH-SHAREv2.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEO and AI-search data for cents, not a monthly suite">
+<meta name="twitter:description" content="Keyword research, rank tracking, backlinks and AI visibility inside Claude with open-source OpenSEO. Pay per request: a month for one site can cost under $10.">
+<meta name="twitter:image" content="https://aicoachalex.com/ALEXAICOACH-SHAREv2.png">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="theme-color" content="#f8f6f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/wiw.css?v=6">
+
+
+<style id="usecase-css">
+.uc-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:start;padding:1rem 0 2.5rem}
+.uc-hero h1{font-size:clamp(2.3rem,4.6vw,3.9rem);line-height:1.02;margin:.6rem 0 1.2rem}
+.uc-hero h1 em{background:#9fe870;color:#0d0c0a;padding:0 .12em;border-radius:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.uc-card{background:#0d0c0a;color:#f8f6f1;border-radius:14px;padding:1.6rem 1.6rem 1.2rem}
+.uc-card .eyebrow{color:#9fe870}
+.uc-card ol{list-style:none;margin:.9rem 0 0;padding:0}
+.uc-card li{display:grid;grid-template-columns:4.2rem 1fr;gap:.6rem;padding:.7rem 0;border-top:1px solid rgba(248,246,241,.14);font-size:.95rem;line-height:1.45}
+.uc-card time{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.78rem;color:#9fe870;padding-top:.15rem}
+.uc-fig{margin:1.5rem 0 0}
+.uc-fig img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(13,12,10,.12)}
+.uc-fig figcaption{font-size:.85rem;color:#6f6b64;margin-top:.6rem}
+.uc-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.5rem}
+.uc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.5rem}
+.uc-box{border:1.5px solid #0d0c0a;border-radius:12px;padding:1.3rem 1.3rem 1.1rem;background:#f8f6f1}
+.uc-box h3{font-family:'Fraunces',serif;font-size:1.2rem;line-height:1.2;margin:.4rem 0 .5rem}
+.uc-box p{font-size:.97rem;line-height:1.55;color:#4a4740;margin:0}
+.uc-box .eyebrow{font-size:.7rem}
+.uc-steps{counter-reset:s;list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.8rem}
+.uc-steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:.8rem;align-items:start;font-size:1.02rem;line-height:1.55}
+.uc-steps li::before{content:counter(s,decimal-leading-zero);font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.8rem;background:#9fe870;border-radius:6px;padding:.25rem 0;text-align:center}
+.uc-lesson time{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#163300}
+.uc-stat{background:#9fe870;border-color:#9fe870}
+.uc-stat.dark{background:#0d0c0a;border-color:#0d0c0a;color:#f8f6f1}
+.uc-stat.dark p{color:#c9c5bd}
+.uc-stat b{display:block;font-family:'Fraunces',serif;font-size:2.3rem;font-weight:900;line-height:1;letter-spacing:-.03em}
+.uc-stat.dark b{color:#9fe870}
+.uc-bump{border-left:5px solid #9fe870;padding:.2rem 0 .2rem 1.1rem;margin:1rem 0}
+.uc-bump p{margin:0;font-size:1.02rem;line-height:1.6}
+.uc-read{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.88em;background:rgba(13,12,10,.06);padding:.05em .3em;border-radius:4px}
+.uc-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.uc-more a{display:block;border:1.5px solid #0d0c0a;border-radius:12px;padding:1rem 1.1rem;text-decoration:none;color:#0d0c0a;background:#f8f6f1}
+.uc-more a b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;margin:.3rem 0}
+.uc-more a span{font-size:.92rem;color:#4a4740}
+.uc-more a:hover{background:#9fe870}
+@media (max-width:820px){.uc-more{grid-template-columns:1fr}}
+@media (max-width:1000px){.uc-hero{grid-template-columns:1fr;gap:1.5rem}.uc-grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.uc-grid3,.uc-grid4{grid-template-columns:1fr}.uc-stat b{font-size:2rem}}
+.uc-card li b{color:#9fe870;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.78rem;font-weight:400;padding-top:.15rem}
+.uc-total{display:flex;justify-content:space-between;border-top:1px solid rgba(248,246,241,.4);padding-top:.8rem;margin-top:.2rem;font-weight:600}
+.uc-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.uc-more a{display:block;border:1.5px solid #0d0c0a;border-radius:12px;padding:1rem 1.1rem;text-decoration:none;color:#0d0c0a;background:#f8f6f1}
+.uc-more a b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;margin:.3rem 0}
+.uc-more a span{font-size:.92rem;color:#4a4740}
+.uc-more a:hover{background:#9fe870}
+@media (max-width:820px){.uc-more{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://aicoachalex.com/#alessandro",
+   "name": "Alessandro Capezza",
+   "alternateName": "AI Coach Alex",
+   "jobTitle": "AI Coach",
+   "url": "https://aicoachalex.com/",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Barcelona",
+    "addressCountry": "ES"
+   },
+   "sameAs": [
+    "https://www.instagram.com/alexislimitless/",
+    "https://www.youtube.com/@alexislimitless",
+    "https://www.linkedin.com/in/alessandrocapezza/",
+    "https://x.com/alexNomads"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html",
+   "url": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html",
+   "name": "Pay-per-use SEO and AI visibility in Claude with OpenSEO",
+   "description": "Keyword research, rank tracking, backlinks and AI visibility inside Claude with open-source OpenSEO. Pay per request: a month for one site can cost under $10.",
+   "inLanguage": "en",
+   "dateModified": "2026-11-30",
+   "breadcrumb": {
+    "@id": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html#service"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html#service",
+   "name": "AI coaching: pay-per-use SEO and AI-search visibility with Claude and OpenSEO",
+   "serviceType": "AI coaching",
+   "description": "One-to-one coaching to set up OpenSEO, an open-source alternative to SEO suites, connect it to Claude and run keyword research, rank tracking, competitor and backlink checks, site audits and AI-visibility tracking on a pay-per-request budget.",
+   "provider": {
+    "@id": "https://aicoachalex.com/#alessandro"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Small business owners, founders and marketers"
+   },
+   "areaServed": "Worldwide",
+   "availableLanguage": [
+    "en",
+    "es",
+    "it"
+   ],
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://alessandrocapezza.youcanbook.me/"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "AI diagnostic (50 minutes, 1:1)",
+    "price": "49",
+    "priceCurrency": "EUR",
+    "url": "https://alessandrocapezza.youcanbook.me/",
+    "availability": "https://schema.org/InStock"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://aicoachalex.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Pay-per-use SEO and AI visibility",
+     "item": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aicoachalex.com/use-cases/ai-seo-geo-toolkit.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is OpenSEO really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The software is open source under the MIT licence. The SEO data is not free: it comes from DataForSEO and you pay per request. Hosted, plans start at $10 a month including $10 of data. Self-hosted, you pay DataForSEO directly, with a $50 minimum top-up that doesn't expire."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is it different from Ahrefs or Semrush?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Same kind of data — keywords, rankings, competitors, backlinks, audits — but you pay per request instead of a monthly suite, and Claude can query it directly. The numbers come from a different provider, so volumes won't match Ahrefs exactly: compare trends, not absolutes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the free Ahrefs plan enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Free tools like Ahrefs Webmaster Tools and Google Search Console show your own site well. They don't tell you which keywords your competitors win, or whether AI assistants mention you. That's the gap this fills."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it track whether AI assistants recommend me?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. OpenSEO checks a set of prompts on AI platforms for about $0.002 per prompt check. The hard part is picking realistic prompts your buyers actually ask, which we design together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does a month cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For one small site, about $6 at published hosted prices: 40 keyword searches, 50 keywords tracked weekly, 5 competitor backlink checks and 100 AI-visibility checks a week. That fits inside the $10 hosted plan."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for the hosted version. Self-hosting on your own server takes a few terminal commands, which we can do together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it for my clients?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The MIT licence allows commercial use. The clean setup is one data account per client, so each client sees and pays for their own usage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work for Spanish or Italian markets?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Keyword data is pulled by country and language, so you can research each market separately. Claude then writes the content plan in the language you need."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T93CHX6Z');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2696345404134131');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18591414066"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18591414066');
+</script>
+<!-- End Google Ads tag -->
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
+/></noscript>
+<div class="sn" id="siteNav" role="navigation" aria-label="Menu">
+  <div class="sn-in">
+    <a class="sn-logo" href="/" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
+    <div class="sn-links">
+      <a href="/#method">Method</a>
+      <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
+      <a href="/blog/">Blog</a>
+      <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Courses <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
+      <a href="/who-i-work-with/">Who I Work With</a>
+      <a href="/ai-lessons-for-kids/">AI for Kids</a>
+      <a href="/about.html">About</a>
+    </div>
+    <div class="sn-right">
+      <div class="sn-lang"><a href="/use-cases/ai-seo-geo-toolkit.html" class="on" hreflang="en">EN</a></div>
+      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Risk Quiz</a>
+      <a class="sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book Diagnostic</a>
+      <button class="sn-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="sn-mob">
+    <a href="/#method">Method</a>
+    <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
+    <a href="/blog/">Blog</a>
+    <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+    <a class="sn-mob-sub" href="/courses.html">Courses →</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
+    <a href="/who-i-work-with/">Who I Work With</a>
+    <a href="/ai-lessons-for-kids/">AI for Kids</a>
+    <a href="/about.html">About</a>
+    <div class="sn-lang"><a href="/use-cases/ai-seo-geo-toolkit.html" class="on" hreflang="en">EN</a></div>
+    <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book Diagnostic</a>
+  </div>
+</div>
+
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Pay-per-use SEO and AI visibility</li></ol></nav>
+  <header class="uc-hero">
+    <div>
+      <div class="eyebrow">Use case · SEO &amp; AI-search visibility</div>
+      <h1 class="display">SEO and AI-search data for <em>cents</em>, not a monthly suite</h1>
+      <div class="ws-meta"><span class="win"><small>Built on</small>Open-source toolkit</span><span class="chip">SEO</span><span class="chip">GEO / AEO</span><span class="chip">OpenSEO · MIT</span></div>
+      <p class="answer"><b>In short</b><a href="https://github.com/every-app/open-seo?utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=use-case" target="_blank" rel="noopener">OpenSEO</a> is a free, open-source alternative to SEO suites like Semrush and Ahrefs. It covers keyword research, rank tracking, competitor and backlink data, site audits and AI visibility, and it connects to Claude so you can ask for the data in plain words. You pay only for the data you pull: about 5 cents per keyword search and a fifth of a cent per AI-visibility check, at November 2026 hosted prices.</p>
+      <div class="hub-ctas"><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="usecase-seo-geo-hero-book">Book a diagnostic — 49€</a><a class="btn btn-line" href="#how">See how it works ↓</a></div>
+    </div>
+    <aside class="uc-card" aria-label="A month of SEO data for one site">
+      <span class="eyebrow">One site, one month</span>
+      <ol>
+        <li><b>$2.00</b><span>40 keyword searches for new content ideas</span></li>
+        <li><b>$3.00</b><span>50 keywords tracked every week</span></li>
+        <li><b>$0.40</b><span>5 competitor backlink overviews</span></li>
+        <li><b>$0.80</b><span>100 AI-search prompts checked every week</span></li>
+      </ol>
+      <div class="uc-total"><span>About</span><span>$6.20</span></div>
+      <p style="font-size:.8rem;color:#c9c5bd;margin:.6rem 0 0">Estimate from OpenSEO's published hosted prices, Nov 2026, 28% markup included.</p>
+    </aside>
+  </header>
+</div>
+
+<section class="section wrap" aria-labelledby="h-problem">
+  <h2 class="display" id="h-problem">The problem: free tools stop at your own site</h2>
+  <p class="lead">Most small businesses sit between two bad options: free tools that only show their own site, or a suite priced for agencies, used twice a month.</p>
+  <div class="uc-grid3">
+    <div class="uc-box"><span class="eyebrow">Free tools</span><h3>You see yourself, not them</h3><p>Search Console and free webmaster tools show your rankings and errors. They don't show which keywords your competitors win.</p></div>
+    <div class="uc-box"><span class="eyebrow">Suites</span><h3>A subscription for occasional use</h3><p>Full SEO suites charge every month, whether you run two searches or two thousand.</p></div>
+    <div class="uc-box"><span class="eyebrow">AI search</span><h3>A new blind spot</h3><p>More buyers ask ChatGPT or Claude for a recommendation. Few small businesses know whether they're the answer.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" id="how" aria-labelledby="h-how">
+  <h2 class="display" id="h-how">How it works: your SEO data, inside Claude</h2>
+  <p class="lead">OpenSEO holds the data. Claude asks the questions and writes the plan. You decide what to publish.</p>
+  <ol class="uc-steps">
+    <li><span><strong>Pick how to run it.</strong> Hosted at openseo.so ($10 a month, includes $10 of data), or on your own server with Docker, paying <a href="https://dataforseo.com/?utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=use-case" target="_blank" rel="noopener">DataForSEO</a> directly.</span></li>
+    <li><span><strong>Connect it to Claude.</strong> OpenSEO ships an MCP server, so Claude can query it: "which keywords does this competitor rank for that we don't?"</span></li>
+    <li><span><strong>Map the gaps.</strong> Keyword research on you and two or three competitors, grouped into topics, then turned into a content plan.</span></li>
+    <li><span><strong>Track what moves.</strong> A weekly rank check on the keywords that matter, plus a site audit for broken pages and missing tags.</span></li>
+    <li><span><strong>Check AI search.</strong> A fixed panel of the questions your buyers actually ask, checked on AI platforms every week. Same prompts each time, so the trend means something.</span></li>
+  </ol>
+  <div class="uc-grid3">
+    <div class="uc-box"><span class="eyebrow">For</span><h3>Small business websites</h3><p>Local services, clinics, consultants: find the searches you're missing and write the pages that answer them.</p></div>
+    <div class="uc-box"><span class="eyebrow">For</span><h3>Software and apps</h3><p>A niche SaaS or a subscription app: rank for the problem your product solves, not just your brand name.</p></div>
+    <div class="uc-box"><span class="eyebrow">For</span><h3>Content brands in several languages</h3><p>A channel with a big audience in one language: research each market separately and plan content per language.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-path">
+  <h2 class="display" id="h-path">The 4-lesson path</h2>
+  <p class="lead">Four 50-minute lessons on your own site and competitors.</p>
+  <div class="uc-grid4">
+    <div class="uc-box uc-lesson"><time>Lesson 1</time><h3>Set up and cap the budget</h3><p>Hosted or self-hosted, connected to Claude, with a monthly spending limit agreed before any search runs.</p></div>
+    <div class="uc-box uc-lesson"><time>Lesson 2</time><h3>The keyword gap</h3><p>You against two or three competitors, grouped into topics and ranked by what you can realistically win.</p></div>
+    <div class="uc-box uc-lesson"><time>Lesson 3</time><h3>The AI-search panel</h3><p>The 20–100 questions your buyers ask AI assistants, written from real customer language and checked live.</p></div>
+    <div class="uc-box uc-lesson"><time>Lesson 4</time><h3>The Monday report</h3><p>A scheduled Claude task: ranking moves, AI mentions and next week's three content priorities.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-numbers">
+  <h2 class="display" id="h-numbers">The numbers</h2>
+  <p class="lead">OpenSEO's published hosted prices, November 2026. Self-hosting is slightly cheaper per request.</p>
+  <div class="uc-grid4">
+    <div class="uc-box uc-stat"><b>≈ $0.05</b><p>per keyword search at typical result limits</p></div>
+    <div class="uc-box uc-stat dark"><b>≤ 1.5¢</b><p>per keyword rank check</p></div>
+    <div class="uc-box uc-stat"><b>≈ $0.002</b><p>per AI-visibility check, one prompt on one AI platform</p></div>
+    <div class="uc-box uc-stat dark"><b>$10/mo</b><p>hosted plan, includes $10 of data. Free trial: $0.50 of credit</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-get">
+  <div class="twocol">
+    <div>
+      <h2 class="display" id="h-get" style="font-size:clamp(1.8rem,3vw,2.4rem)">What you get every Monday</h2>
+      <ul class="gets">
+        <li>Keywords that moved up or down, and why it matters</li>
+        <li>New competitor pages that rank for your topics</li>
+        <li>Which AI-search prompts mention you, and which mention a competitor</li>
+        <li>Site errors found by the audit, in plain words</li>
+        <li>Three content priorities for the week</li>
+        <li>The week's data cost, against your cap</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="display" style="font-size:clamp(1.8rem,3vw,2.4rem)">What to watch out for</h2>
+      <div class="uc-bump"><p><strong>Numbers won't match other tools.</strong> Search volumes differ between providers. Watch the trend, not the absolute number.</p></div>
+      <div class="uc-bump"><p><strong>Costs grow with curiosity.</strong> Set a monthly cap before you start, and track keywords weekly, not daily.</p></div>
+      <div class="uc-bump"><p><strong>Self-hosting is yours to maintain.</strong> On a fresh install the first visitor becomes admin, so create your account right away or keep it behind a private network.</p></div>
+      <div class="uc-bump"><p><strong>Data doesn't write pages.</strong> Claude drafts, a person edits. Thin AI pages rarely rank, in Google or in AI answers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-more">
+  <h2 class="display" id="h-more" style="font-size:clamp(1.8rem,3vw,2.4rem)">More use cases</h2>
+  <div class="uc-more" style="grid-template-columns:repeat(2,1fr)"><a href="/use-cases/ai-competitor-market-watch.html"><small class="eyebrow">Real engagement</small><b>AI competitor market watch</b><span>Your competitors' week in one Monday report. About $0.20 a week.</span></a><a href="/use-cases/ai-pr-newsjacking.html"><small class="eyebrow">Use case · PR</small><b>AI newsjacking for PR</b><span>The right story, angle and journalist before lunch, with open-source skills in Claude.</span></a></div>
+</section>
+
+<section class="faq wrap" id="faq"><h2 class="display">Questions about pay-per-use SEO and AI visibility</h2><details><summary>Is OpenSEO really free?</summary><p>The software is open source under the MIT licence. The SEO data is not free: it comes from DataForSEO and you pay per request. Hosted, plans start at $10 a month including $10 of data. Self-hosted, you pay DataForSEO directly, with a $50 minimum top-up that doesn&#x27;t expire.</p></details><details><summary>How is it different from Ahrefs or Semrush?</summary><p>Same kind of data — keywords, rankings, competitors, backlinks, audits — but you pay per request instead of a monthly suite, and Claude can query it directly. The numbers come from a different provider, so volumes won&#x27;t match Ahrefs exactly: compare trends, not absolutes.</p></details><details><summary>Is the free Ahrefs plan enough?</summary><p>Free tools like Ahrefs Webmaster Tools and Google Search Console show your own site well. They don&#x27;t tell you which keywords your competitors win, or whether AI assistants mention you. That&#x27;s the gap this fills.</p></details><details><summary>Can it track whether AI assistants recommend me?</summary><p>Yes. OpenSEO checks a set of prompts on AI platforms for about $0.002 per prompt check. The hard part is picking realistic prompts your buyers actually ask, which we design together.</p></details><details><summary>How much does a month cost?</summary><p>For one small site, about $6 at published hosted prices: 40 keyword searches, 50 keywords tracked weekly, 5 competitor backlink checks and 100 AI-visibility checks a week. That fits inside the $10 hosted plan.</p></details><details><summary>Do I need to code?</summary><p>Not for the hosted version. Self-hosting on your own server takes a few terminal commands, which we can do together.</p></details><details><summary>Can I use it for my clients?</summary><p>The MIT licence allows commercial use. The clean setup is one data account per client, so each client sees and pays for their own usage.</p></details><details><summary>Does it work for Spanish or Italian markets?</summary><p>Keyword data is pulled by country and language, so you can research each market separately. Claude then writes the content plan in the language you need.</p></details></section>
+
+<div class="wrap"><section class="book" aria-label="Your next step">
+  <div><h2 class="display">Get your SEO and AI-search baseline</h2><p style="margin:0">Start with a 50-minute diagnostic. We pull your first keyword gaps against two competitors and check a handful of AI-search prompts live, so you see the data before you spend anything on it.</p><ul><li>1:1, online</li><li>Your site, your competitors, your markets</li><li>A written plan after the call</li></ul></div>
+  <div><div class="price">49€<small>50 minutes</small></div><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="usecase-seo-geo-toolkit-end-book">Book Diagnostic →</a>
+  <p style="margin:.9rem 0 0;font-size:.9rem">Prefer Preply? <a href="https://preply.in/ALESSANDRO6EN35979626102?ts=17873109&amp;utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=use-case&amp;utm_content=ai-seo-geo-toolkit-preply" target="_blank" rel="noopener" data-cta="usecase-seo-geo-toolkit-preply">Book a lesson with me on Preply →</a></p></div>
+</section></div>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+  <div class="foot-brand"><img src="/assets/aicoachalex-mark-96.webp" alt="" width="48" height="48" loading="lazy"><div><b>Alessandro Capezza</b><span>AI Coach · Barcelona</span></div></div>
+  <nav aria-label="Footer"><a href="/who-i-work-with/">Who I work with</a><a href="/ai-lessons-for-kids/">AI for Kids</a><a href="/ai-for-business-owners.html">AI for Business Owners</a><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/openclaw-ai-agent-setup.html">OpenClaw Agent Setup</a><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/alexislimitless/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/alexNomads" target="_blank" rel="noopener">X</a></nav>
+  <p class="copy">Tool prices are as published in November 2026 and can change. Contact: aicoachalex@gmail.com</p>
+</div></footer>
+<!-- ============================================================
+  BOOKING INTERSTITIAL — paste this whole block right before </body>
+  in index.html (and any other page that has a "Book Diagnostic" link).
+
+  What it does:
+  1. Watches every link that goes to youcanbook.me
+  2. When someone clicks one, remembers it (this tab only)
+  3. When they come back to this tab later, asks "Did you book?"
+     - Yes -> just closes, no nagging again this session
+     - No  -> offers the newsletter, captures email into your Google Sheet
+  4. Doesn't show if they never left, or already answered
+
+  SETUP: replace YOUR_FORM_ID and YOUR_ENTRY_ID below with the values
+  from your Google Form's pre-filled link.
+============================================================ -->
+<style>
+  #aicoach-interstitial-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 15, 13, 0.55);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  #aicoach-interstitial-card {
+    background: #F7F4EF;
+    color: #0F0F0D;
+    max-width: 420px;
+    width: 100%;
+    border-radius: 14px;
+    padding: 32px 28px;
+    font-family: 'Inter', -apple-system, sans-serif;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    position: relative;
+  }
+  #aicoach-interstitial-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #888;
+    line-height: 1;
+  }
+  #aicoach-interstitial-card h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 22px;
+    margin: 0 0 14px 0;
+  }
+  #aicoach-interstitial-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #3a3a38;
+    margin: 0 0 20px 0;
+  }
+  .aicoach-btn-row {
+    display: flex;
+    gap: 10px;
+  }
+  .aicoach-btn {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+  }
+  .aicoach-btn-yes {
+    background: #0F0F0D;
+    color: #99E46B;
+  }
+  .aicoach-btn-no {
+    background: transparent;
+    color: #0F0F0D;
+    border: 1px solid #0F0F0D;
+  }
+  #aicoach-email-panel {
+    display: none;
+    margin-top: 18px;
+  }
+  #aicoach-email-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  #aicoach-email-submit {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+    background: #172D07;
+    color: #99E46B;
+  }
+  #aicoach-thankyou-msg {
+    display: none;
+    font-size: 15px;
+    color: #172D07;
+    font-weight: 600;
+  }
+  .aicoach-optional-label {
+    font-size: 12px;
+    color: #666;
+    margin: 14px 0 8px;
+    font-weight: 600;
+  }
+  #aicoach-name-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  .aicoach-radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #3a3a38;
+    margin-bottom: 8px;
+    cursor: pointer;
+  }
+  .aicoach-radio-row input[type="radio"] {
+    margin: 0;
+    flex-shrink: 0;
+  }
+  #aicoach-situation-other-input {
+    width: calc(100% - 26px);
+    margin-left: 26px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    display: none;
+  }
+</style>
+
+<div id="aicoach-interstitial-overlay">
+  <div id="aicoach-interstitial-card">
+    <button id="aicoach-interstitial-close" aria-label="Close">&times;</button>
+
+    <div id="aicoach-question-panel">
+      <h3>Did you book your call?</h3>
+      <p>Just checking in — want to make sure you got taken care of.</p>
+      <div class="aicoach-btn-row">
+        <button class="aicoach-btn aicoach-btn-yes" id="aicoach-btn-yes">Yes, all booked</button>
+        <button class="aicoach-btn aicoach-btn-no" id="aicoach-btn-no">Not yet</button>
+      </div>
+    </div>
+
+    <div id="aicoach-email-panel">
+      <h3>Still thinking it over?</h3>
+      <p>Take your time. In the meantime, get weekly AI Superpowers — practical AI tips for your career, once a week, no fluff.</p>
+      <input type="email" id="aicoach-email-input" placeholder="you@email.com" />
+      <input type="text" id="aicoach-name-input" placeholder="Your name (optional)" />
+      <div class="aicoach-optional-label">Your current situation (optional)</div>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am working for a company"> I am working for a company</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am an entrepreneur"> I am an entrepreneur</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am studying / I am looking for employment"> I am studying / I am looking for employment</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="__other_option__" id="aicoach-situation-other-radio"> Other:</label>
+      <input type="text" id="aicoach-situation-other-input" placeholder="Please specify" />
+      <button id="aicoach-email-submit">Send me the tips</button>
+    </div>
+
+    <div id="aicoach-thankyou-msg">You're in! 🎯</div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var FORM_ID = '1FAIpQLSfH0CszjE1gNCxj6CSMX4WQsIQpt6AoHvbGvXo2LheBm6HNoQ';
+  var ENTRY_ID = '1582122762'; // Email field on the "AI SUPERPOWERS" form
+  var NAME_ENTRY_ID = '731407510';
+  var SITUATION_ENTRY_ID = '881740245';
+
+  var CLICK_KEY = 'aicoach_clicked_book_at';
+  var ANSWERED_KEY = 'aicoach_booking_answered';
+  var MIN_AWAY_MS = 4000; // ignore accidental instant-return clicks
+
+  function $(id) { return document.getElementById(id); }
+
+  // 1. Watch every link to youcanbook.me
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href*="youcanbook.me"]');
+    if (link) {
+      sessionStorage.setItem(CLICK_KEY, Date.now().toString());
+      sessionStorage.removeItem(ANSWERED_KEY);
+    }
+  });
+
+  // 2. When the tab becomes visible again, decide whether to ask
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState !== 'visible') return;
+
+    var clickedAt = sessionStorage.getItem(CLICK_KEY);
+    var alreadyAnswered = sessionStorage.getItem(ANSWERED_KEY);
+    if (!clickedAt || alreadyAnswered) return;
+
+    var elapsed = Date.now() - parseInt(clickedAt, 10);
+    if (elapsed < MIN_AWAY_MS) return;
+
+    $('aicoach-interstitial-overlay').style.display = 'flex';
+  });
+
+  function closeModal() {
+    $('aicoach-interstitial-overlay').style.display = 'none';
+  }
+
+  $('aicoach-interstitial-close').addEventListener('click', function() {
+    closeModal();
+  });
+
+  $('aicoach-btn-yes').addEventListener('click', function() {
+    sessionStorage.setItem(ANSWERED_KEY, 'yes');
+    // Optional: fire a non-PII GA4 signal that a booking was self-reported
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'self_reported_booking_yes' });
+    closeModal();
+  });
+
+  $('aicoach-btn-no').addEventListener('click', function() {
+    $('aicoach-question-panel').style.display = 'none';
+    $('aicoach-email-panel').style.display = 'block';
+  });
+
+  document.querySelectorAll('input[name="aicoach-situation"]').forEach(function(radio) {
+    radio.addEventListener('change', function() {
+      $('aicoach-situation-other-input').style.display =
+        (radio.value === '__other_option__' && radio.checked) ? 'block' : 'none';
+    });
+  });
+
+  $('aicoach-email-submit').addEventListener('click', function() {
+    var email = $('aicoach-email-input').value.trim();
+    var isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!isValid) {
+      $('aicoach-email-input').style.borderColor = '#c0392b';
+      return;
+    }
+
+    var formUrl = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
+    var params = ['entry.' + ENTRY_ID + '=' + encodeURIComponent(email)];
+
+    var name = $('aicoach-name-input').value.trim();
+    if (name) {
+      params.push('entry.' + NAME_ENTRY_ID + '=' + encodeURIComponent(name));
+    }
+
+    var situationRadio = document.querySelector('input[name="aicoach-situation"]:checked');
+    if (situationRadio) {
+      params.push('entry.' + SITUATION_ENTRY_ID + '=' + encodeURIComponent(situationRadio.value));
+      if (situationRadio.value === '__other_option__') {
+        var otherText = $('aicoach-situation-other-input').value.trim();
+        if (otherText) {
+          params.push('entry.' + SITUATION_ENTRY_ID + '.other_option_response=' + encodeURIComponent(otherText));
+        }
+      }
+    }
+
+    var body = params.join('&');
+
+    fetch(formUrl, {
+      method: 'POST',
+      mode: 'no-cors', // Google Forms doesn't return CORS headers; this is expected and fine
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: body
+    }).catch(function() { /* no-cors means we can't read the response anyway */ });
+
+    // Non-PII GA4 signal — do NOT push the raw email into dataLayer
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'newsletter_signup' });
+
+    sessionStorage.setItem(ANSWERED_KEY, 'no_email_captured');
+    $('aicoach-email-panel').style.display = 'none';
+    $('aicoach-thankyou-msg').style.display = 'block';
+    setTimeout(closeModal, 2200);
+  });
+})();
+</script>
+
+
+<script id="site-nav-js">
+(function(){var n=document.getElementById('siteNav');if(!n)return;
+var b=n.querySelector('.sn-burger'),dd=n.querySelector('.sn-dd'),t=n.querySelector('.sn-dd-t');
+function closeDD(){if(dd){dd.classList.remove('open');t.setAttribute('aria-expanded','false');}}
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('sn-open');b.setAttribute('aria-expanded',o?'true':'false');});
+if(t)t.addEventListener('click',function(e){if(window.matchMedia('(hover:hover)').matches||dd.classList.contains('open'))return;e.preventDefault();e.stopPropagation();dd.classList.add('open');t.setAttribute('aria-expanded','true');});
+document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
+var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+
+</body>
+</html>

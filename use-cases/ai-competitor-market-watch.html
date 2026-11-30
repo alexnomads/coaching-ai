@@ -60,6 +60,12 @@
 .uc-bump p{margin:0;font-size:1.02rem;line-height:1.6}
 .uc-read{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
 code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.88em;background:rgba(13,12,10,.06);padding:.05em .3em;border-radius:4px}
+.uc-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.uc-more a{display:block;border:1.5px solid #0d0c0a;border-radius:12px;padding:1rem 1.1rem;text-decoration:none;color:#0d0c0a;background:#f8f6f1}
+.uc-more a b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;margin:.3rem 0}
+.uc-more a span{font-size:.92rem;color:#4a4740}
+.uc-more a:hover{background:#9fe870}
+@media (max-width:820px){.uc-more{grid-template-columns:1fr}}
 @media (max-width:1000px){.uc-hero{grid-template-columns:1fr;gap:1.5rem}.uc-grid4{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.uc-grid3,.uc-grid4{grid-template-columns:1fr}.uc-stat b{font-size:2rem}}
 </style>
@@ -408,6 +414,11 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   <div class="uc-bump"><p><strong>An X row arrived with "Visitor" in the reliability column.</strong> Fix: the column became a dropdown that only accepts ✅ or ⚠️.</p></div>
   <p class="lead" style="margin-top:1rem">The lesson: one AI tool rarely does everything. Give each tool the job it's best at, give them one shared notebook, and let one of them write the final answer.</p>
   <div class="uc-read"><a class="btn btn-line" href="/blog/ai-competitor-monitoring-claude-grok-apify.html">Read the full story →</a><a class="btn btn-line" href="/blog/vigilancia-competidores-ia.es.html" hreflang="es">En español</a><a class="btn btn-line" href="/blog/monitoraggio-concorrenti-ia.it.html" hreflang="it">In italiano</a></div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-more">
+  <h2 class="display" id="h-more" style="font-size:clamp(1.8rem,3vw,2.4rem)">More use cases</h2>
+  <div class="uc-more" style="grid-template-columns:repeat(2,1fr)"><a href="/use-cases/ai-pr-newsjacking.html"><small class="eyebrow">Use case · PR</small><b>AI newsjacking for PR</b><span>The right story, angle and journalist before lunch, with open-source skills in Claude.</span></a><a href="/use-cases/ai-seo-geo-toolkit.html"><small class="eyebrow">Use case · SEO & GEO</small><b>Pay-per-use SEO and AI visibility</b><span>Keyword, ranking and AI-search data inside Claude, for a few dollars a month.</span></a></div>
 </section>
 
 <section class="faq wrap" id="faq"><h2 class="display">Questions about AI competitor monitoring</h2><details><summary>What is AI competitor monitoring?</summary><p>AI competitor monitoring means AI tools collect what your competitors publish (press, LinkedIn, X) into one place every week, tag each item as confirmed or to verify, and write you a short report. You read it; you don&#x27;t run it.</p></details><details><summary>How much does an automated market watch cost?</summary><p>In this engagement the only extra cost is LinkedIn data through Apify: about $0.20 a week (around $0.002 per post), capped at $0.50 a week and $5 a month. Claude and Grok run on paid plans the client already had, and Google Sheets is free.</p></details><details><summary>Can AI read my competitors&#x27; LinkedIn posts?</summary><p>Most AI chat tools can&#x27;t read LinkedIn posts directly. Claude can use the Apify connector, which collects public posts from company pages without a LinkedIn login. We only watch official company pages and posts that mention them, at low volume.</p></details><details><summary>Is it allowed under LinkedIn and X terms?</summary><p>Both platforms restrict automated collection, and their terms change. This setup only reads public posts, never logs in to anyone&#x27;s account, never posts or messages, and keeps volumes low. Check the current terms for your own use, and ask your lawyer if your business depends on it.</p></details><details><summary>What about data privacy?</summary><p>Only public information about competitor companies is collected. The shared sheet lives in your own Google account, and the report goes only to you. Nothing about your own company or clients needs to be shared with the tools.</p></details><details><summary>Which tools do I need?</summary><p>Claude (writing, checking, merging and the weekly schedule), Grok (reading X), Apify (reaching public LinkedIn posts) and one Google Sheet. If you already pay for Claude and Grok, the rest is a few cents a week.</p></details><details><summary>Do I need to know how to code?</summary><p>No. Everything is built with written instructions, a spreadsheet, connectors and scheduled tasks. This one was built in four 50-minute lessons with a CEO, not a developer.</p></details><details><summary>Can the report be in my language?</summary><p>Yes. The client&#x27;s report is written in his own language, whatever language the sources are in.</p></details></section>
