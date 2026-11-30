@@ -194,6 +194,22 @@ def b_facade():
     return o
 
 
+def b_site():
+    """Building contractor: a small commercial block on site, with a SITE sign, hard hat, skip and pallet."""
+    o = plot()
+    o += box(1.2, 1.2, .35, 4.4, 3.6, 3.2, STONE)
+    o += box(1.1, 1.1, 3.55, 4.6, 3.8, .3, WARM)
+    o += sign_y(1.5, 4.9, 2.5, 3.8, .8, "SITE", size=9)
+    o += winY(1.6, 4.8, 1.0, 2, w=1.1, h=1.0, glow=GLASS)
+    o += poly([(4.6, 4.8, .35), (5.3, 4.8, .35), (5.3, 4.8, 1.9), (4.6, 4.8, 1.9)], INK)
+    o += icon_x(5.5, 4.0, 2.7, "hat", .9)
+    o += winX(5.6, 1.6, 1.0, 1, w=1.4, h=1.1, glow=GLASS)
+    # skip and pallet
+    o += box(1.2, 5.4, .35, 1.8, 1.2, .8, WARM) + box(1.3, 5.5, .95, 1.6, 1.0, .2, INK)
+    o += box(4.4, 5.5, .35, 1.4, 1.0, .5, SAND) + box(4.5, 5.6, .85, 1.2, .8, .4, LIME)
+    return o
+
+
 def b_bar():
     o = plot()
     o += box(1, 1.2, .35, 5, 4.2, 3.3, DEEP)
@@ -429,7 +445,7 @@ def b_lighthouse():
 
 
 BUILDERS = {
-    "stage": b_stage, "trades": b_trades, "facade": b_facade, "bar": b_bar, "tower": b_tower,
+    "stage": b_stage, "trades": b_trades, "site": b_site, "facade": b_facade, "bar": b_bar, "tower": b_tower,
     "crane": b_crane, "clinic": b_clinic, "bank": b_bank, "studio": b_studio, "cottage": b_cottage,
     "kiosk": b_kiosk, "agency": b_agency, "station": b_station,
     "lab": b_lab, "market": b_market, "court": b_court, "clocktower": b_clocktower, "lighthouse": b_lighthouse,

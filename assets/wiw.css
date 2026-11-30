@@ -414,3 +414,9 @@ body.kids{--ink2:#2b2a3a;--pink:#ff6fb0;--yellow:#ffd23f;--sky:#3fc1ec;--purple:
 @media (max-width:620px){.kcards{grid-template-columns:1fr}.island-map .tag{font-size:9px}.spot span{font-size:11px}}
 .spot.below span{top:auto;bottom:0;transform:translate(-50%,115%)}
 .spot.below:hover span,.spot.below:focus-visible span{transform:translate(-50%,125%) scale(1.08)}
+.chip.cp{background:#eef7e6;border-color:#c9e5b3;color:var(--deep,#163300);margin:0 0 10px;align-self:flex-start}
+.cbanner{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:center;background:var(--ink);color:var(--cream,#f8f6f1);text-decoration:none;font-size:14px;padding:10px 16px;border-radius:12px;margin-bottom:10px;text-align:center}
+.cbanner b{color:var(--lime)}
+.cbanner:hover{background:var(--deep,#163300)}
+.cpline{margin:26px 0 4px;font-size:15.5px}
+.cpline a{font-weight:600}

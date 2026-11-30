@@ -8,11 +8,12 @@ WINS = {
     "05": ("goal", {"en": "Call prep: 45 → 5 min", "es": "Preparar llamadas: de 45 a 5 min", "it": "Preparare le call: da 45 a 5 min"}),
     "06": ("first", {"en": "3 target roles, priced", "es": "3 roles objetivo con salario real", "it": "3 ruoli target con stipendi reali"}),
     "07": ("first", {"en": "Hidden overdue payment found", "es": "Pago vencido oculto encontrado", "it": "Pagamento scaduto nascosto trovato"}),
-    "08": ("first", {"en": "Company AI workspace live", "es": "Espacio de IA de empresa activo", "it": "Workspace AI aziendale attivo"}),
+    "08": ("first", {"en": "Near-miss reporting off paper", "es": "Espacio de IA de empresa activo", "it": "Workspace AI aziendale attivo"}),
     "09": ("first", {"en": "2 AI assistants in lesson 1", "es": "2 asistentes de IA en la 1.ª clase", "it": "2 assistenti AI alla 1ª lezione"}),
     "10": ("first", {"en": "Lead & listing sync fixed", "es": "Leads e inmuebles sincronizados", "it": "Lead e immobili sincronizzati"}),
     "11": ("first", {"en": "Patient-safe AI plan", "es": "Plan de IA seguro para pacientes", "it": "Piano AI sicuro per i pazienti"}),
     "12": ("first", {"en": "Off no-code, on its own stack", "es": "Fuera del no-code, en su propio stack", "it": "Fuori dal no-code, su stack proprio"}),
+    "14": ("first", {"en": "4-shortcut office assistant"}),
     "13": ("first", {"en": "Audit tool MVP scoped", "es": "MVP de auditoría definido", "it": "MVP di revisione definito"}),
 }
 WIN_LABEL = {

@@ -100,7 +100,7 @@ P.append(dict(
 P.append(dict(
     num="03", slug="in-house-marketing-teams", district="market-square", building="studio",
     persona="The In-House Marketing <em>Lead</em>", persona_plain="The In-House Marketing Lead",
-    sector="Corporate marketing & creative production", country="Italy", status="Result",
+    sector="Corporate marketing · natural paving manufacturer", country="Italy", status="Result",
     h1="AI video production for in-house marketing teams",
     title="AI Video for In-House Marketing Teams: A Real Production Pipeline",
     desc="How an in-house marketing lead built a consistent AI video pipeline for a campaign: character and location sheets, camera spec, live deliverable.",
@@ -109,6 +109,7 @@ P.append(dict(
     story=[
         "You own marketing output for your company, and that now means video. You tried AI video tools and hit the problem fast: characters and locations drift between shots, and nothing looks good enough to carry the brand.",
         "<strong>The fix isn't a better tool. It's the discipline real production uses</strong>: lock character and location consistency first, then shoot from a cinematography plan instead of one-off prompts.",
+        "The company makes natural paving, and the video ran at a construction and landscape symposium where the brand was main sponsor.",
     ],
     result="Full production pipeline built: consistency system, cinematography spec and a live deliverable used in a company campaign at a major industry event.",
     day=[
@@ -315,7 +316,7 @@ P.append(dict(
         "Your company was bought into by a larger group, and with it came corporate reporting: monthly board packs, near-miss records, toolbox talks, site reports. You tried to fix one near-miss form with AI and lost eleven hours and two hundred prompts.",
         "<strong>The issue wasn't effort. It was starting every chat from zero.</strong> A workspace that already knows your company, your templates and your safety rules turns each report into a short review instead of a fight.",
     ],
-    result="A company AI workspace is set up with instructions and toolbox talk material; board report and email-thread summaries are running. Next: the monthly health & safety workbook into a board-ready summary.",
+    result="Near-miss and incident reports now come from a phone form that matches the paper report: photos, sign-off initials, dates. 10–12 site workers use it. A Thursday reminder goes to anyone who hasn't done their safety tasks, and every report lands in one register on the company intranet that feeds the monthly board pack.",
     day=[
         ("07:00", "Three sites, three sets of problems, one of you.", "Site walk voice notes become a written report and an action list in Excel."),
         ("10:00", "A near miss needs recording properly.", "The near-miss form fills from your notes, in the company format."),
@@ -334,8 +335,9 @@ P.append(dict(
         "Voice note to site report plus Excel action summary",
         "Near-miss and toolbox talk records in your format",
         "A monthly board report you edit instead of write",
+        "A phone form your site teams actually fill in",
     ],
-    tools=["ChatGPT Projects", "Microsoft 365", "Excel", "Outlook"],
+    tools=["ChatGPT Projects", "Airtable", "SharePoint", "Microsoft 365"],
     faq=[
         ("Can AI write construction health and safety reports?", "It can draft them from your notes in your company format. A competent person still reviews and signs. The time saved is in the typing and formatting."),
         ("Why did AI fail when I tried it before?", "Usually because every chat started from zero. A project with your templates, rules and examples saved once gives the AI the context a new colleague would need."),
@@ -346,7 +348,7 @@ P.append(dict(
 P.append(dict(
     num="09", slug="ceo-assistant", district="business-district", building="tower",
     persona="The <em>CEO</em>", persona_plain="The CEO",
-    sector="Executive leadership", country="Africa", status="In progress",
+    sector="Executive leadership · real estate development", country="Africa", status="In progress",
     h1="An AI assistant for CEOs",
     title="AI Assistant for CEOs: Sales Reports, Slides and a Daily Briefing",
     desc="How a CEO of a 60-person company in Africa uses AI as a chief-of-staff: slide outlines from hand-drawn sketches, sales reports and a competitor watch.",
@@ -356,7 +358,8 @@ P.append(dict(
         "You run a company of around sixty people with a sales team that moves every day. Presentations eat your evenings. The sales numbers you get tell you what happened, not who is performing or which products move.",
         "<strong>You don't need to learn to code. You need AI as a central tool in how you lead.</strong> Two assistants, set up once, carry the company context so every request starts from what you already know.",
     ],
-    result="In the first lesson the CEO built two assistants: a Slide Assistant that turns hand-drawn slide sketches into slide outlines, and a CEO Assistant loaded with the company brief, sales report and brochure. Next: a daily per-agent sales report and a regional competitor watch.",
+    result="In the first lesson the CEO built two assistants: a Slide Assistant that turns hand-drawn slide sketches into slide outlines, and a CEO Assistant loaded with the company brief, sales report and brochure. Since then: a weekly competitor watch on seven regional developers runs on its own, with a report and PDF every Monday at 07:00. Next: a daily per-agent sales report.",
+    result_link=("/use-cases/ai-competitor-market-watch.html", "See the competitor watch use case →"),
     day=[
         ("07:00", "Yesterday's sales: a total, not a story.", "A briefing: who sold, what sold, what to ask the team."),
         ("09:00", "A board presentation tonight. Blank slides.", "You sketch the slides on paper. The assistant turns the photo into an outline."),
@@ -548,4 +551,45 @@ P.append(dict(
     ],
 ))
 
-ORDER = ["01", "07", "08", "12", "09", "02", "11", "13", "03", "04", "05", "10", "06"]
+P.append(dict(
+    num="14", slug="building-contractors", district="old-town", building="site",
+    persona="The Building <em>Contractor</em>", persona_plain="The Building Contractor",
+    sector="Commercial building contracting", country="United Kingdom", status="In progress",
+    h1="AI for building contractors: office admin from the site",
+    title="AI for Building Contractors: CIS, VAT and Office Admin",
+    desc="How a UK building contractor moves receipts, VAT, CIS, emails and reports off the kitchen table with an AI office assistant. A day in the life and how to start.",
+    roles=["Contractor", "Site manager", "Business owner"],
+    answer="A contractor who's on site all day can hand most office admin to an AI assistant that knows the company: receipts, VAT, subcontractor tax (CIS), emails and reports. Built one block at a time, it moves the evening paperwork off the kitchen table.",
+    story=[
+        "You're on site from 6am to 5pm and call yourself a dinosaur with computers. Admin happens at night: about 53 hours a month of receipts, VAT, CIS returns, emails and reports.",
+        "<strong>You don't need to learn a new system. You need the admin handed over in small blocks, one at a time.</strong> The assistant is built in your own tools, and every step goes click by click so you can run it yourself.",
+    ],
+    result="In the first session we built an office assistant with four shortcuts: RECEIPT, CIS, REPORT and EMAIL. Roadmap, one block at a time: receipts and VAT, CIS tracker, email, wages, site reports, weekly overview.",
+    day=[
+        ("06:00", "You leave for site knowing the paperwork is piling up behind you.", "The admin has a home: one assistant that knows your company, with four shortcuts."),
+        ("11:00", "A receipt goes into your pocket and stays there.", "RECEIPT takes it in, ready for the VAT records."),
+        ("14:00", "A subcontractor payment needs its tax paperwork.", "CIS keeps the subcontractor records in one place."),
+        ("17:00", "You finish on site and start the second job: emails and reports.", "EMAIL and REPORT draft them. You read, fix and send."),
+        ("21:00", "The kitchen table is covered in receipts.", "The evening is yours. The paperwork is built up as you go."),
+    ],
+    signals=[
+        "I'm on site all day and the admin happens at night",
+        "I'm a dinosaur with computers",
+        "Receipts, VAT and CIS pile up every month",
+        "I don't want new software to learn. I want the admin done",
+    ],
+    outcomes=[
+        "An office assistant that knows your company",
+        "Four shortcuts for the jobs you repeat: RECEIPT, CIS, REPORT and EMAIL",
+        "A roadmap of admin to hand over, one block at a time",
+        "A plan to move the evening paperwork off the kitchen table",
+    ],
+    tools=["ChatGPT Projects", "Xero", "Dext"],
+    faq=[
+        ("Can AI handle CIS and VAT admin for a contractor?", "It can sort receipts and prepare VAT and CIS records inside an assistant that knows your company. Your accountant and accounting software stay the source of truth."),
+        ("I'm not technical. Can I still do this?", "Yes. This engagement started with a contractor who calls himself a dinosaur with computers. The work goes click by click, one block at a time, so you can run it yourself."),
+    ],
+    next=["07", "08", "01"],
+))
+
+ORDER = ["01", "07", "08", "12", "14", "09", "02", "11", "13", "03", "04", "05", "10", "06"]

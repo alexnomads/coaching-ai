@@ -22,7 +22,10 @@ SITE = "https://aicoachalex.com"
 BOOK = "https://alessandrocapezza.youcanbook.me/"
 SHARE = SITE + "/ALEXAICOACH-SHAREv2.png"
 TODAY = "2026-10-19"
-CSS_V = "6"
+RELEASE = "2026-11-30"  # EN pages changed in the construction release
+CHANGED_EN = {"hub", "02", "03", "07", "08", "09", "10", "14"}
+CONSTRUCTION = {"02", "03", "07", "08", "09", "10", "14"}  # workshops with a construction or property angle (EN only)
+CSS_V = "7"
 LANGS = ["en", "es", "it"]
 ORDER = EN.ORDER
 BBOX = json.load(open(os.path.join(TOOLS, "bboxes.json")))
@@ -43,7 +46,10 @@ def personas(lang):
     for p in EN.P:
         q = dict(p)
         if lang != "en":
-            q.update((wiw_es if lang == "es" else wiw_it).T[p["num"]])
+            T = (wiw_es if lang == "es" else wiw_it).T
+            if p["num"] not in T:  # EN-only workshops (14) are not shown in ES/IT yet
+                continue
+            q.update(T[p["num"]])
         kind, wins = WINS[p["num"]]
         q["win"], q["win_label"] = wins[lang], WIN_LABEL[kind][lang]
         out[p["num"]] = q
@@ -61,6 +67,7 @@ def districts(lang):
 
 
 DATA = {l: personas(l) for l in LANGS}
+ORDERS = {l: [n for n in ORDER if n in DATA[l]] for l in LANGS}
 DIST = {l: districts(l) for l in LANGS}
 
 
@@ -75,6 +82,8 @@ def path(lang, p=None):
 def alternates(num=None):
     out = []
     for l in LANGS:
+        if num and num not in DATA[l]:
+            continue
         out.append((l, url(l, DATA[l][num]) if num else url(l)))
     out.append(("x-default", url("en", DATA["en"][num]) if num else url("en")))
     return out
@@ -113,7 +122,8 @@ KIDS_LINK = {"en": ("/ai-lessons-for-kids/", "AI for Kids"), "es": ("/es/clases-
 
 
 def lang_switch(lang, alts):
-    hrefs = {l: h.replace(SITE, "") for l, h in alts if l in LANGS}
+    hrefs = {l: UI[l]["base"] for l in LANGS}
+    hrefs.update({l: h.replace(SITE, "") for l, h in alts if l in LANGS})
     parts = []
     for l in LANGS:
         on = ' class="on"' if l == lang else ""
@@ -187,6 +197,12 @@ def first_published(canonical):
     rel = canonical.replace(SITE + "/", "")
     rel = rel + "index.html" if rel.endswith("/") or rel == "" else rel
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:  # a page that already exists keeps the datePublished it has
+        old = re.search(r'"datePublished": "(\d{4}-\d\d-\d\d)"', open(os.path.join(root, rel), encoding="utf-8").read())
+        if old:
+            return old.group(1)
+    except OSError:
+        pass
     out = subprocess.run(["git", "log", "--diff-filter=A", "--follow", "--format=%cs", "--", rel],
                          cwd=root, capture_output=True, text=True).stdout.split()
     return out[-1] if out else TODAY
@@ -255,13 +271,13 @@ def page(lang, title, desc, canonical, alts, schema, body, extra_js=""):
 
 
 def faq_html(items, heading):
-    d = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in items)
+    d = "".join(f"<details><summary>{esc(it[0])}</summary><p>{esc(it[1])}" + (f' <a href="{it[2][0]}">{esc(it[2][1])}</a>' if len(it) > 2 else "") + "</p></details>" for it in items)
     return f'<section class="faq wrap" id="faq"><h2 class="display">{esc(heading)}</h2>{d}</section>'
 
 
 def faq_schema(items, page_url):
     return {"@type": "FAQPage", "@id": page_url + "#faq",
-            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in items]}
+            "mainEntity": [{"@type": "Question", "name": it[0], "acceptedAnswer": {"@type": "Answer", "text": it[1]}} for it in items]}
 
 
 def mini(p):
@@ -269,12 +285,13 @@ def mini(p):
 
 
 def shop_card(lang, p):
+    chip = '\n  <span class="chip cp">Construction &amp; property</span>' if lang == "en" and p["num"] in CONSTRUCTION else ""
     return f"""<a class="shop" href="{path(lang, p)}">
   <div class="art">{mini(p)}</div>
   {win_badge(p)}
   <span class="num">{p['num']}</span>
   <h3>{p['persona']}</h3>
-  <p class="sec">{esc(p['sector'])} · {esc(p['country'])}</p>
+  <p class="sec">{esc(p['sector'])} · {esc(p['country'])}</p>{chip}
   <span class="see">{esc(UI[lang]['visit'])}</span>
 </a>"""
 
@@ -283,7 +300,7 @@ def shop_card(lang, p):
 POS = {"01": (0, 0), "07": (2.1, 0), "08": (0, 2.1), "12": (2.1, 2.1),
        "09": (4.3, 0), "02": (6.4, 0), "11": (4.3, 2.1), "13": (6.4, 2.1),
        "03": (0, 4.3), "04": (2.1, 4.3), "05": (0, 6.4), "10": (2.1, 6.4),
-       "hq": (4.4, 4.4), "06": (6.4, 5.4)}
+       "hq": (4.4, 4.4), "06": (6.4, 5.4), "14": (4.3, 6.4)}
 CELL, CX, CY, SCALE = 70, 520, 215, .84
 W_SYM, H_SYM = 240 * SCALE, 300 * SCALE
 LO, HI, R0, R1 = -1.2, 7.9, 3.15, 3.95
@@ -349,7 +366,8 @@ def city_svg(lang, symbols):
     o.append('<g class="traffic">' + "".join(traffic) + "</g>")
     # buildings and street trees, back to front
     tops = {}
-    items = list(POS.items()) + [(f"t{i}", t) for i, t in enumerate(TREES)]
+    trees = [t for t in TREES if not ("14" in D and t == (4.3, 6.9))]  # keep the new building clear
+    items = [(k, v) for k, v in POS.items() if k == "hq" or k in D] + [(f"t{i}", t) for i, t in enumerate(trees)]
     for key, (gx, gy) in sorted(items, key=lambda kv: kv[1][0] + kv[1][1]):
         if key.startswith("t"):
             X, Y = gs(gx, gy)
@@ -441,10 +459,12 @@ def build_hub(lang):
     kinds = sorted({p["building"] for p in D.values()}) + ["hq"]
     symbols = "".join(B.symbol(k) for k in kinds)
     feat = D["07"]
+    banner = ('<a class="cbanner" href="/AI-for-construction-companies.html" data-cta="wiw-construction-banner">'
+              '<span>Construction or property firm?</span> <b>7 workshops, one page →</b></a>') if lang == "en" else ""
     dnav = "".join(f'<li><a href="#{d["id"]}">{esc(DS[d["id"]][0])} <span>{esc(DS[d["id"]][1])}</span></a></li>' for d in EN.DISTRICTS)
     secs = ""
     for d in EN.DISTRICTS:
-        ps = [D[n] for n in ORDER if D[n]["district"] == d["id"]]
+        ps = [D[n] for n in ORDERS[lang] if D[n]["district"] == d["id"]]
         name, tag, blurb = DS[d["id"]]
         extra, ncls = "", ""
         if len(ps) == 1:
@@ -466,7 +486,7 @@ def build_hub(lang):
       <ul class="district-nav">{dnav}</ul>
       <div class="hub-ctas"><a class="btn btn-dark" href="{BOOK}" target="_blank" rel="noopener">{esc(U['book'])}</a><a class="btn btn-line" href="{U['owners_href']}">{esc(U['owners'])}</a></div>
     </div>
-    <div class="city">{city_svg(lang, symbols)}<p class="city-hint">{esc(U['city_hint'])}</p></div>
+    <div class="city">{banner}{city_svg(lang, symbols)}<p class="city-hint">{esc(U['city_hint'])}</p></div>
   </div>
   <a class="featured" href="{path(lang, feat)}">
     {mini(feat)}
@@ -484,9 +504,9 @@ def build_hub(lang):
         PERSON,
         {"@type": "CollectionPage", "@id": hub_url, "url": hub_url, "name": U["hub_name"], "description": U["hub_desc"],
          "inLanguage": lang, "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#alessandro"}, "dateModified": TODAY,
-         "mainEntity": {"@type": "ItemList", "numberOfItems": len(ORDER), "itemListElement": [
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(ORDERS[lang]), "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "url": url(lang, D[n]), "name": f'{D[n]["persona_plain"]}: {D[n]["h1"]}'}
-             for i, n in enumerate(ORDER)]}},
+             for i, n in enumerate(ORDERS[lang])]}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": U["home_name"], "item": SITE + U["home"]},
             {"@type": "ListItem", "position": 2, "name": U["hub_name"], "item": hub_url}]},
@@ -498,10 +518,12 @@ def build_hub(lang):
 def build_workshop(lang, p):
     D, U, DS = DATA[lang], UI[lang], DIST[lang]
     dname = DS[p["district"]][0]
-    nb = [D[n] for n in ORDER if D[n]["district"] == p["district"] and n != p["num"]]
+    nb = [D[n] for n in ORDERS[lang] if D[n]["district"] == p["district"] and n != p["num"]]
     if len(nb) < 3:
-        nb += [D[n] for n in ORDER if D[n]["district"] != p["district"] and D[n] not in nb][: 3 - len(nb)]
+        nb += [D[n] for n in ORDERS[lang] if D[n]["district"] != p["district"] and D[n] not in nb][: 3 - len(nb)]
     nb = nb[:3]
+    if p.get("next"):
+        nb = [D[n] for n in p["next"]]
     symbols = "".join(B.symbol(k) for k in sorted({p["building"]} | {n["building"] for n in nb}))
     page_url = url(lang, p)
     day = "".join(f'<li><time>{t}</time><p class="before">{esc(b)}</p><p class="after">{esc(a)}</p></li>' for t, b, a in p["day"])
@@ -510,6 +532,9 @@ def build_workshop(lang, p):
     gets = "".join(f"<li>{esc(s)}</li>" for s in p["outcomes"])
     tools = "".join(f'<span class="chip">{esc(t)}</span>' for t in p["tools"])
     lis = "".join(f"<li>{esc(x)}</li>" for x in U["next_li"])
+    rlink = f'<p><a href="{p["result_link"][0]}">{esc(p["result_link"][1])}</a></p>' if p.get("result_link") else ""
+    cpline = ('<div class="wrap"><p class="cpline">Work in construction or property? <a href="/AI-for-construction-companies.html" data-cta="wiw-construction-backlink">'
+              'See how five firms use AI on site →</a></p></div>\n\n') if lang == "en" and p["num"] in CONSTRUCTION else ""
     body = f"""<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{symbols}</defs></svg>
 <main>
 <div class="wrap">
@@ -537,7 +562,7 @@ def build_workshop(lang, p):
 <section class="section wrap" aria-labelledby="h-story">
   <div class="story">
     <div><h2 class="display" id="h-story">{esc(U['story_h'])}</h2>{story}</div>
-    <aside class="outcome" aria-label="{esc(p['win_label'])}"><span class="eyebrow">{esc(p['win_label'])}</span><strong class="big">{esc(p['win'])}</strong><p>{esc(p['result'])}</p><span class="country">{esc(U['based'])}: {esc(p['country'])}</span></aside>
+    <aside class="outcome" aria-label="{esc(p['win_label'])}"><span class="eyebrow">{esc(p['win_label'])}</span><strong class="big">{esc(p['win'])}</strong><p>{esc(p['result'])}</p>{rlink}<span class="country">{esc(U['based'])}: {esc(p['country'])}</span></aside>
   </div>
 </section>
 
@@ -549,7 +574,7 @@ def build_workshop(lang, p):
   <div class="tools"><b>{esc(U['tools'])}</b>{tools}</div>
 </section>
 
-<div class="wrap"><section class="book" aria-label="{esc(U['next_h'])}">
+{cpline}<div class="wrap"><section class="book" aria-label="{esc(U['next_h'])}">
   <div><h2 class="display">{esc(U['next_h'])}</h2><p style="margin:0">{esc(U['next_p'])}</p><ul>{lis}</ul></div>
   <div><div class="price">49€<small>{esc(U['minutes'])}</small></div><a class="btn btn-dark" href="{BOOK}" target="_blank" rel="noopener">{esc(U['book_btn'])}</a></div>
 </section></div>
@@ -587,12 +612,18 @@ def write(rel, content):
 
 
 def main():
+    global TODAY
+    old = TODAY
     write("/assets/wiw.css", read("_navcss.css") + "\n" + read("_page.css"))
     for lang in LANGS:
+        TODAY = RELEASE if lang == "en" else old
+        if lang == "en" and "hub" not in CHANGED_EN:
+            TODAY = old
         write(UI[lang]["base"] + "index.html", build_hub(lang))
         for p in DATA[lang].values():
+            TODAY = RELEASE if lang == "en" and p["num"] in CHANGED_EN else old
             write(path(lang, p) + "index.html", build_workshop(lang, p))
-    print("built", len(LANGS), "languages x (hub +", len(ORDER), "workshops)")
+    print("built", len(LANGS), "languages;", {l: len(ORDERS[l]) for l in LANGS}, "workshops")
 
 
 if __name__ == "__main__":
