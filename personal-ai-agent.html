@@ -78,7 +78,9 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   .btn-out-light:hover{background:var(--cream);color:var(--ink);}
   .btn-sm{padding:9px 15px;font-size:13px;}
 
-  .hero{padding:76px 0 56px;}
+  .hero{padding:76px 0 56px;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;}
+  .hero-art{display:block;width:100%;height:auto;border-radius:16px;border:1px solid rgba(13,12,10,.12)}
+  @media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px}.hero-art{max-width:520px}}
   .eyebrow{font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--rule);display:inline-block;padding:6px 12px;border-radius:2px;margin-bottom:26px;}
   h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,6vw,58px);line-height:1.08;letter-spacing:-.025em;margin:0 0 24px;max-width:17ch;}
   h1 em{font-style:italic;font-weight:500;color:#5FA83A;}
@@ -277,9 +279,13 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 <meta property="og:title" content="Your Own AI — AI Coach Alex">
 <meta property="og:description" content="Your own AI, for your own life. Remembers your family, drafts your week, keeps track of the boring stuff — in the messaging app you already use. No terminal, no software to install, no jargon.">
 <meta property="og:url" content="https://aicoachalex.com/personal-ai-agent.html">
-<meta property="og:image" content="https://aicoachalex.com/ALEXAICOACH-SHAREv2.png">
+<meta property="og:image" content="https://aicoachalex.com/assets/personal-ai-agent-og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Your own AI, for your own life: a lighthouse shining over a sea of calendars. AI Coach Alex">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Your Own AI", "description": "Your own AI, for your own life. Remembers your family, drafts your week, keeps track of the boring stuff — in the messaging app you already use. No terminal, no software to install, no jargon.", "url": "https://aicoachalex.com/personal-ai-agent.html", "provider": {"@type": "Person", "@id": "https://aicoachalex.com/#alessandro", "name": "Alessandro Capezza", "url": "https://aicoachalex.com/about.html", "sameAs": ["https://www.linkedin.com/in/alessandrocapezza/", "https://www.instagram.com/alexislimitless/", "https://www.youtube.com/@alexislimitless"]}, "inLanguage": "en", "image": "https://aicoachalex.com/ALEXAICOACH-SHAREv2.png"}</script>
+<meta name="twitter:image" content="https://aicoachalex.com/assets/personal-ai-agent-og-1200x630.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Your Own AI", "description": "Your own AI, for your own life. Remembers your family, drafts your week, keeps track of the boring stuff — in the messaging app you already use. No terminal, no software to install, no jargon.", "url": "https://aicoachalex.com/personal-ai-agent.html", "provider": {"@type": "Person", "@id": "https://aicoachalex.com/#alessandro", "name": "Alessandro Capezza", "url": "https://aicoachalex.com/about.html", "sameAs": ["https://www.linkedin.com/in/alessandrocapezza/", "https://www.instagram.com/alexislimitless/", "https://www.youtube.com/@alexislimitless"]}, "inLanguage": "en", "image": "https://aicoachalex.com/assets/personal-ai-agent-og-1200x630.jpg"}</script>
 </head>
 <body>
 
@@ -322,6 +328,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <header class="hero wrap">
+  <div class="hero-text">
   <div class="eyebrow">Your Own AI · for busy adults, not power users</div>
   <h1>Your own AI — for your own <em>life.</em></h1>
   <p>Remembers your family, plans your week, keeps track of the boring stuff — in the messaging app you already use, with a name and personality you pick. Nothing to install. No terminal. No jargon.</p>
@@ -330,6 +337,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="btn btn-out" href="#brief">See what it sends you</a>
   </div>
   <p class="hero-note">45 minutes on a call, and it's yours. I handle everything on the technical side — you just tell it what you want it to help with.</p>
+  </div>
+  <img class="hero-art" src="/assets/personal-ai-agent-hero.webp" width="840" height="840" alt="Illustration: a green lighthouse shining a lime beam above a sea of calendar pages" fetchpriority="high">
 </header>
 
 <div class="ticker" aria-hidden="true">
