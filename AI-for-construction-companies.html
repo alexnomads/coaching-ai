@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AI for Construction Companies: Safety Reports, Admin and Permits</title>
+<meta name="description" content="Real engagements with UK contractors, a permit team, a developer and a paving maker: safety reports from the phone, admin off the kitchen table, permit checks.">
+<link rel="canonical" href="https://aicoachalex.com/AI-for-construction-companies.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Alessandro Capezza">
+<meta property="og:site_name" content="AI Coach Alex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="I help construction companies put AI to work, on site and in the office">
+<meta property="og:description" content="Real engagements with UK contractors, a permit team, a developer and a paving maker: safety reports from the phone, admin off the kitchen table, permit checks.">
+<meta property="og:url" content="https://aicoachalex.com/AI-for-construction-companies.html">
+<meta property="og:image" content="https://aicoachalex.com/assets/ai-for-construction/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A green tower crane lifts an approved checklist out of a pile of paper clipboards">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I help construction companies put AI to work, on site and in the office">
+<meta name="twitter:description" content="Real engagements with UK contractors, a permit team, a developer and a paving maker: safety reports from the phone, admin off the kitchen table, permit checks.">
+<meta name="twitter:image" content="https://aicoachalex.com/assets/ai-for-construction/og-1200x630.jpg">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="theme-color" content="#f8f6f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/wiw.css?v=6">
+
+<style id="usecase-css">
+.uc-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:3rem;align-items:start;padding:1rem 0 2.5rem}
+.uc-hero h1{font-size:clamp(2.3rem,4.6vw,3.9rem);line-height:1.02;margin:.6rem 0 1.2rem}
+.uc-hero h1 em{background:#9fe870;color:#0d0c0a;padding:0 .12em;border-radius:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.uc-card{background:#0d0c0a;color:#f8f6f1;border-radius:14px;padding:1.6rem 1.6rem 1.2rem}
+.uc-card .eyebrow{color:#9fe870}
+.uc-card ol{list-style:none;margin:.9rem 0 0;padding:0}
+.uc-card li{display:grid;grid-template-columns:4.2rem 1fr;gap:.6rem;padding:.7rem 0;border-top:1px solid rgba(248,246,241,.14);font-size:.95rem;line-height:1.45}
+.uc-card time{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.78rem;color:#9fe870;padding-top:.15rem}
+.uc-fig{margin:1.5rem 0 0}
+.uc-fig img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(13,12,10,.12)}
+.uc-fig figcaption{font-size:.85rem;color:#6f6b64;margin-top:.6rem}
+.uc-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.5rem}
+.uc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.5rem}
+.uc-box{border:1.5px solid #0d0c0a;border-radius:12px;padding:1.3rem 1.3rem 1.1rem;background:#f8f6f1}
+.uc-box h3{font-family:'Fraunces',serif;font-size:1.2rem;line-height:1.2;margin:.4rem 0 .5rem}
+.uc-box p{font-size:.97rem;line-height:1.55;color:#4a4740;margin:0}
+.uc-box .eyebrow{font-size:.7rem}
+.uc-steps{counter-reset:s;list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.8rem}
+.uc-steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:.8rem;align-items:start;font-size:1.02rem;line-height:1.55}
+.uc-steps li::before{content:counter(s,decimal-leading-zero);font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.8rem;background:#9fe870;border-radius:6px;padding:.25rem 0;text-align:center}
+.uc-lesson time{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#163300}
+.uc-stat{background:#9fe870;border-color:#9fe870}
+.uc-stat.dark{background:#0d0c0a;border-color:#0d0c0a;color:#f8f6f1}
+.uc-stat.dark p{color:#c9c5bd}
+.uc-stat b{display:block;font-family:'Fraunces',serif;font-size:2.3rem;font-weight:900;line-height:1;letter-spacing:-.03em}
+.uc-stat.dark b{color:#9fe870}
+.uc-bump{border-left:5px solid #9fe870;padding:.2rem 0 .2rem 1.1rem;margin:1rem 0}
+.uc-bump p{margin:0;font-size:1.02rem;line-height:1.6}
+.uc-read{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.88em;background:rgba(13,12,10,.06);padding:.05em .3em;border-radius:4px}
+.uc-more{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.uc-more a{display:block;border:1.5px solid #0d0c0a;border-radius:12px;padding:1rem 1.1rem;text-decoration:none;color:#0d0c0a;background:#f8f6f1}
+.uc-more a b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;margin:.3rem 0}
+.uc-more a span{font-size:.92rem;color:#4a4740}
+.uc-more a:hover{background:#9fe870}
+@media (max-width:820px){.uc-more{grid-template-columns:1fr}}
+@media (max-width:1000px){.uc-hero{grid-template-columns:1fr;gap:1.5rem}.uc-grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.uc-grid3,.uc-grid4{grid-template-columns:1fr}.uc-stat b{font-size:2rem}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://aicoachalex.com/#alessandro",
+   "name": "Alessandro Capezza",
+   "alternateName": "AI Coach Alex",
+   "jobTitle": "AI Coach",
+   "url": "https://aicoachalex.com/",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Barcelona",
+    "addressCountry": "ES"
+   },
+   "sameAs": [
+    "https://www.instagram.com/alexislimitless/",
+    "https://www.youtube.com/@alexislimitless",
+    "https://www.linkedin.com/in/alessandrocapezza/",
+    "https://x.com/alexNomads"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://aicoachalex.com/AI-for-construction-companies.html",
+   "url": "https://aicoachalex.com/AI-for-construction-companies.html",
+   "name": "AI for Construction Companies: Safety Reports, Admin and Permits",
+   "description": "Real engagements with UK contractors, a permit team, a developer and a paving maker: safety reports from the phone, admin off the kitchen table, permit checks.",
+   "inLanguage": "en",
+   "dateModified": "2026-11-30",
+   "primaryImageOfPage": "https://aicoachalex.com/assets/ai-for-construction/og-1200x630.jpg",
+   "breadcrumb": {
+    "@id": "https://aicoachalex.com/AI-for-construction-companies.html#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://aicoachalex.com/AI-for-construction-companies.html#service"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".answer"
+    ]
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://aicoachalex.com/AI-for-construction-companies.html#service",
+   "name": "AI coaching for construction companies",
+   "serviceType": "AI coaching",
+   "description": "One-to-one AI coaching and builds for construction firms: phone-based health and safety reporting, AI office assistants for contractor admin (receipts, VAT, CIS), permit-to-work compliance checks and automated competitor watches.",
+   "provider": {
+    "@id": "https://aicoachalex.com/#alessandro"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Construction contractors, developers and building-materials companies"
+   },
+   "areaServed": "Worldwide",
+   "availableLanguage": [
+    "en",
+    "es",
+    "it"
+   ],
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://alessandrocapezza.youcanbook.me/"
+   },
+   "offers": {
+    "@type": "Offer",
+    "name": "AI diagnostic (50 minutes, 1:1)",
+    "price": "49",
+    "priceCurrency": "EUR",
+    "url": "https://alessandrocapezza.youcanbook.me/",
+    "availability": "https://schema.org/InStock"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aicoachalex.com/AI-for-construction-companies.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://aicoachalex.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Courses",
+     "item": "https://aicoachalex.com/courses.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI for construction companies",
+     "item": "https://aicoachalex.com/AI-for-construction-companies.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aicoachalex.com/AI-for-construction-companies.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can AI write construction health and safety reports?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can draft them from your notes and forms in your company format. A competent person still reviews and signs. The time saved is in the typing, chasing and formatting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI handle CIS and VAT admin for a contractor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can sort receipts, prepare VAT and CIS records and draft the reports from them, inside an assistant that knows your company. Your accountant and your accounting software stay the source of truth."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is AI safe for permit-to-work checks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, when it is built as a checker with narrow rules and every output is reviewed by the qualified person before it counts. The AI flags what's missing; a person approves."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do my site teams need to learn new software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Site workers fill a short form on their phone. The AI work happens behind it, in the office."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to be good with computers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Several of these clients described themselves as not technical. We go step by step until you can run it alone."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T93CHX6Z');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2696345404134131');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18591414066"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18591414066');
+</script>
+<!-- End Google Ads tag -->
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
+/></noscript>
+<div class="sn" id="siteNav" role="navigation" aria-label="Menu">
+  <div class="sn-in">
+    <a class="sn-logo" href="/" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
+    <div class="sn-links">
+      <a href="/#method">Method</a>
+      <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
+      <a href="/blog/">Blog</a>
+      <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Courses <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a><a href="/use-cases/ai-pr-newsjacking.html">How To Use AI For PR Newsjacking</a><a href="/use-cases/ai-seo-geo-toolkit.html">How To Track SEO &amp; AI Search For Cents</a><a href="/AI-for-construction-companies.html">AI for Construction Companies</a></div></div>
+      <a href="/who-i-work-with/">Who I Work With</a>
+      <a href="/ai-lessons-for-kids/">AI for Kids</a>
+      <a href="/about.html">About</a>
+    </div>
+    <div class="sn-right">
+      <div class="sn-lang"><a href="/AI-for-construction-companies.html" class="on" hreflang="en">EN</a></div>
+      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Risk Quiz</a>
+      <a class="sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book Diagnostic</a>
+      <button class="sn-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="sn-mob">
+    <a href="/#method">Method</a>
+    <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
+    <a href="/blog/">Blog</a>
+    <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+    <a class="sn-mob-sub" href="/courses.html">Courses →</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a><a class="sn-mob-course" href="/use-cases/ai-pr-newsjacking.html">How To Use AI For PR Newsjacking</a><a class="sn-mob-course" href="/use-cases/ai-seo-geo-toolkit.html">How To Track SEO &amp; AI Search For Cents</a><a class="sn-mob-course" href="/AI-for-construction-companies.html">AI for Construction Companies</a>
+    <a href="/who-i-work-with/">Who I Work With</a>
+    <a href="/ai-lessons-for-kids/">AI for Kids</a>
+    <a href="/about.html">About</a>
+    <div class="sn-lang"><a href="/AI-for-construction-companies.html" class="on" hreflang="en">EN</a></div>
+    <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book Diagnostic</a>
+  </div>
+</div>
+
+<main>
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/courses.html">Courses</a></li><li aria-current="page">AI for construction companies</li></ol></nav>
+  <header class="uc-hero">
+    <div>
+      <div class="eyebrow">Construction × AI · Real engagements</div>
+      <h1 class="display">I help construction companies put AI to work, <em>on site</em> and in the office</h1>
+      <div class="ws-meta"><span class="win"><small>Real engagements</small>5 firms, 4 countries</span><span class="chip">Contractors</span><span class="chip">Infrastructure</span><span class="chip">Property</span></div>
+      <p class="answer"><b>In short</b>I've worked with UK facade and building contractors, a permit-to-work team on infrastructure projects, a real estate developer in Africa and an Italian paving manufacturer. Each one now runs AI that its own team uses every week: safety reports filed from the phone, admin off the kitchen table, permits checked against the rules, competitors tracked on autopilot.</p>
+      <div class="hub-ctas"><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="construction-hero-book">Book a diagnostic — 49€</a><a class="btn btn-line" href="#clients">See the five firms ↓</a></div>
+    </div>
+    <figure class="uc-fig" style="margin:0">
+      <img src="/assets/ai-for-construction/crane-approved.webp" srcset="/assets/ai-for-construction/crane-approved-640.webp 640w, /assets/ai-for-construction/crane-approved.webp 1024w" sizes="(max-width:1000px) 100vw, 40vw" width="1024" height="1024" alt="A green tower crane lifts an approved checklist out of a pile of paper clipboards while a site worker files a report on a phone">
+      <figcaption>From the pile of clipboards to one approved report, filed from the site.</figcaption>
+    </figure>
+  </header>
+</div>
+
+<section class="section wrap" aria-labelledby="h-numbers">
+  <h2 class="display" id="h-numbers">Real numbers from real sites</h2>
+  <div class="uc-grid4">
+    <div class="uc-box uc-stat"><b>10–12</b><p>site workers filing safety reports from their phones instead of paper</p></div>
+    <div class="uc-box uc-stat dark"><b>≈ 53 h</b><p>a month of contractor admin now moving to an AI office assistant</p></div>
+    <div class="uc-box uc-stat"><b>7</b><p>verification categories every permit is checked against, with FAIL or WARNING</p></div>
+    <div class="uc-box uc-stat dark"><b>Mon 07:00</b><p>an automated competitor report for a property developer, every week</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-story">
+  <h2 class="display" id="h-story">It started with one near-miss form</h2>
+  <p class="lead">My first construction client came to me after a lost weekend. He runs operations and health &amp; safety for a UK facade contractor. After a larger builder bought half the company, he suddenly owed a new board a monthly report. He had spent 11 hours and more than 200 prompts trying to get AI to fix one near-miss form. It still didn't work.</p>
+  <div class="uc-bump"><p><strong>The problem was never the AI. It was paper.</strong> Crews filled in forms by hand, emailed photos of them, and he typed each one into a register at night.</p></div>
+  <p class="lead">So we started on the site, not in the office. A phone form that matches his paper incident report line by line, with photos, sign-off initials and dates. Ten to twelve workers now report from the scaffold. Every Thursday a reminder goes to anyone who hasn't done their safety tasks. Everything lands in one register on the company intranet that feeds the monthly board pack.</p>
+  <p class="lead">Then he referred a builder friend who called himself "a dinosaur with computers". On site from 6am to 5pm, he was spending about 53 hours a month on admin at night: receipts, VAT, subcontractor tax, reports. In our first session we built him an office assistant with four shortcuts: <code>RECEIPT</code>, <code>CIS</code>, <code>REPORT</code>, <code>EMAIL</code>. We are taking his roadmap one block at a time: receipts and VAT, then the CIS tracker, email, wages, site reports and a weekly overview.</p>
+</section>
+
+<section class="section wrap" id="clients" aria-labelledby="h-clients">
+  <h2 class="display" id="h-clients">Five firms, one pattern</h2>
+  <p class="lead">The same thing showed up far from the UK: the work lives on paper, in PDFs or in someone's evenings, and AI only helps once it starts where the work happens.</p>
+  <div class="uc-grid3">
+    <div class="uc-box"><span class="eyebrow">Facade contractor · United Kingdom</span><h3>Safety reporting off paper</h3><p>Phone form with photos for 10–12 site workers, Thursday reminders, one register feeding the monthly board pack. <a href="/who-i-work-with/construction-companies/">See the workshop →</a></p></div>
+    <div class="uc-box"><span class="eyebrow">Building contractor · United Kingdom</span><h3>Admin off the kitchen table</h3><p>About 53 hours a month of receipts, VAT, CIS and reports moving onto an AI office assistant with four shortcuts and a six-step roadmap.</p></div>
+    <div class="uc-box"><span class="eyebrow">Permits · International projects</span><h3>Permits checked against the rules</h3><p>A compliance checker reviews each permit across 7 categories and returns FAIL or WARNING with what to fix before resubmission. <a href="/who-i-work-with/engineering-infrastructure/">See the workshop →</a></p></div>
+    <div class="uc-box"><span class="eyebrow">Real estate developer · Africa</span><h3>Competitors on autopilot</h3><p>Seven regional developers tracked across X, LinkedIn and the press. A sheet fills every Sunday, a report and PDF arrive every Monday at 07:00. <a href="/use-cases/ai-competitor-market-watch.html">See the use case →</a></p></div>
+    <div class="uc-box"><span class="eyebrow">Paving manufacturer · Italy</span><h3>One person, all of marketing</h3><p>An AI video for a Milan Triennale symposium where the brand was main sponsor, and an export market watch proposed with Spain as the pilot. <a href="/who-i-work-with/in-house-marketing-teams/">See the workshop →</a></p></div>
+    <div class="uc-box uc-stat dark"><span class="eyebrow" style="color:#9fe870">What they share</span><h3 style="color:#f8f6f1">No code, one owner</h3><p>None of these clients write code. Each one runs the system themselves, from a phone or a shared sheet.</p></div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="h-get">
+  <div class="twocol">
+    <div>
+      <h2 class="display" id="h-get" style="font-size:clamp(1.8rem,3vw,2.4rem)">What we can build for your firm</h2>
+      <ul class="gets">
+        <li>Near-miss, incident and toolbox talk records filed from the phone, in your company format</li>
+        <li>Site walk voice notes turned into a written report and an action list</li>
+        <li>A monthly board or H&amp;S pack you edit instead of write</li>
+        <li>Receipts, VAT and CIS admin handled by an AI office assistant</li>
+        <li>Permit and document checks with a clear FAIL or WARNING and what to fix</li>
+        <li>A weekly watch on competitors, tenders and your market</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="display" style="font-size:clamp(1.8rem,3vw,2.4rem)">How we work</h2>
+      <ol class="uc-steps">
+        <li><span><strong>A 50-minute diagnostic.</strong> We map where the paperwork piles up and pick the first thing to build.</span></li>
+        <li><span><strong>Build it in your tools.</strong> ChatGPT, Claude, Microsoft 365, Airtable, Xero: whatever your team already uses.</span></li>
+        <li><span><strong>Step by step, click by click.</strong> The goal is that you run it alone, not that someone runs it for you.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="faq wrap" id="faq"><h2 class="display">Questions from construction firms</h2><details><summary>Can AI write construction health and safety reports?</summary><p>It can draft them from your notes and forms in your company format. A competent person still reviews and signs. The time saved is in the typing, chasing and formatting.</p></details><details><summary>Can AI handle CIS and VAT admin for a contractor?</summary><p>It can sort receipts, prepare VAT and CIS records and draft the reports from them, inside an assistant that knows your company. Your accountant and your accounting software stay the source of truth.</p></details><details><summary>Is AI safe for permit-to-work checks?</summary><p>Yes, when it is built as a checker with narrow rules and every output is reviewed by the qualified person before it counts. The AI flags what's missing; a person approves.</p></details><details><summary>Do my site teams need to learn new software?</summary><p>No. Site workers fill a short form on their phone. The AI work happens behind it, in the office.</p></details><details><summary>Do I need to be good with computers?</summary><p>No. Several of these clients described themselves as not technical. We go step by step until you can run it alone.</p></details></section>
+
+<div class="wrap"><section class="book" aria-label="Your next step">
+  <div><h2 class="display">Bring AI onto your sites</h2><p style="margin:0">Start with a 50-minute diagnostic on your own firm. We find where reports, admin or permits eat your time and decide what to build first.</p><ul><li>1:1, online</li><li>Your forms, your tools, your sites</li><li>A written plan after the call</li></ul></div>
+  <div><div class="price">49€<small>50 minutes</small></div><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="construction-end-book">Book Diagnostic →</a>
+  <p style="margin:.9rem 0 0;font-size:.9rem">Prefer Preply? <a href="https://preply.in/ALESSANDRO6EN35979626102?ts=17873109&amp;utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=landing&amp;utm_content=ai-for-construction-companies-preply" target="_blank" rel="noopener" data-cta="construction-preply">Book a lesson with me on Preply →</a></p></div>
+</section></div>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <div class="foot-brand"><img src="/assets/aicoachalex-mark-96.webp" alt="" width="48" height="48" loading="lazy"><div><b>Alessandro Capezza</b><span>AI Coach · Barcelona</span></div></div>
+  <nav aria-label="Footer"><a href="/who-i-work-with/">Who I work with</a><a href="/ai-lessons-for-kids/">AI for Kids</a><a href="/ai-for-business-owners.html">AI for Business Owners</a><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/openclaw-ai-agent-setup.html">OpenClaw Agent Setup</a><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/alexislimitless/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/alexNomads" target="_blank" rel="noopener">X</a></nav>
+  <p class="copy">Every story here comes from a real coaching engagement. Names, companies and places are removed. Contact: aicoachalex@gmail.com</p>
+</div></footer>
+<!-- ============================================================
+  BOOKING INTERSTITIAL — paste this whole block right before </body>
+  in index.html (and any other page that has a "Book Diagnostic" link).
+
+  What it does:
+  1. Watches every link that goes to youcanbook.me
+  2. When someone clicks one, remembers it (this tab only)
+  3. When they come back to this tab later, asks "Did you book?"
+     - Yes -> just closes, no nagging again this session
+     - No  -> offers the newsletter, captures email into your Google Sheet
+  4. Doesn't show if they never left, or already answered
+
+  SETUP: replace YOUR_FORM_ID and YOUR_ENTRY_ID below with the values
+  from your Google Form's pre-filled link.
+============================================================ -->
+<style>
+  #aicoach-interstitial-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 15, 13, 0.55);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  #aicoach-interstitial-card {
+    background: #F7F4EF;
+    color: #0F0F0D;
+    max-width: 420px;
+    width: 100%;
+    border-radius: 14px;
+    padding: 32px 28px;
+    font-family: 'Inter', -apple-system, sans-serif;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    position: relative;
+  }
+  #aicoach-interstitial-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #888;
+    line-height: 1;
+  }
+  #aicoach-interstitial-card h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 22px;
+    margin: 0 0 14px 0;
+  }
+  #aicoach-interstitial-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #3a3a38;
+    margin: 0 0 20px 0;
+  }
+  .aicoach-btn-row {
+    display: flex;
+    gap: 10px;
+  }
+  .aicoach-btn {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+  }
+  .aicoach-btn-yes {
+    background: #0F0F0D;
+    color: #99E46B;
+  }
+  .aicoach-btn-no {
+    background: transparent;
+    color: #0F0F0D;
+    border: 1px solid #0F0F0D;
+  }
+  #aicoach-email-panel {
+    display: none;
+    margin-top: 18px;
+  }
+  #aicoach-email-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  #aicoach-email-submit {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+    background: #172D07;
+    color: #99E46B;
+  }
+  #aicoach-thankyou-msg {
+    display: none;
+    font-size: 15px;
+    color: #172D07;
+    font-weight: 600;
+  }
+  .aicoach-optional-label {
+    font-size: 12px;
+    color: #666;
+    margin: 14px 0 8px;
+    font-weight: 600;
+  }
+  #aicoach-name-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+  }
+  .aicoach-radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #3a3a38;
+    margin-bottom: 8px;
+    cursor: pointer;
+  }
+  .aicoach-radio-row input[type="radio"] {
+    margin: 0;
+    flex-shrink: 0;
+  }
+  #aicoach-situation-other-input {
+    width: calc(100% - 26px);
+    margin-left: 26px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    display: none;
+  }
+</style>
+
+<div id="aicoach-interstitial-overlay">
+  <div id="aicoach-interstitial-card">
+    <button id="aicoach-interstitial-close" aria-label="Close">&times;</button>
+
+    <div id="aicoach-question-panel">
+      <h3>Did you book your call?</h3>
+      <p>Just checking in — want to make sure you got taken care of.</p>
+      <div class="aicoach-btn-row">
+        <button class="aicoach-btn aicoach-btn-yes" id="aicoach-btn-yes">Yes, all booked</button>
+        <button class="aicoach-btn aicoach-btn-no" id="aicoach-btn-no">Not yet</button>
+      </div>
+    </div>
+
+    <div id="aicoach-email-panel">
+      <h3>Still thinking it over?</h3>
+      <p>Take your time. In the meantime, get weekly AI Superpowers — practical AI tips for your career, once a week, no fluff.</p>
+      <input type="email" id="aicoach-email-input" placeholder="you@email.com" />
+      <input type="text" id="aicoach-name-input" placeholder="Your name (optional)" />
+      <div class="aicoach-optional-label">Your current situation (optional)</div>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am working for a company"> I am working for a company</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am an entrepreneur"> I am an entrepreneur</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am studying / I am looking for employment"> I am studying / I am looking for employment</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="__other_option__" id="aicoach-situation-other-radio"> Other:</label>
+      <input type="text" id="aicoach-situation-other-input" placeholder="Please specify" />
+      <button id="aicoach-email-submit">Send me the tips</button>
+    </div>
+
+    <div id="aicoach-thankyou-msg">You're in! 🎯</div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var FORM_ID = '1FAIpQLSfH0CszjE1gNCxj6CSMX4WQsIQpt6AoHvbGvXo2LheBm6HNoQ';
+  var ENTRY_ID = '1582122762'; // Email field on the "AI SUPERPOWERS" form
+  var NAME_ENTRY_ID = '731407510';
+  var SITUATION_ENTRY_ID = '881740245';
+
+  var CLICK_KEY = 'aicoach_clicked_book_at';
+  var ANSWERED_KEY = 'aicoach_booking_answered';
+  var MIN_AWAY_MS = 4000; // ignore accidental instant-return clicks
+
+  function $(id) { return document.getElementById(id); }
+
+  // 1. Watch every link to youcanbook.me
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href*="youcanbook.me"]');
+    if (link) {
+      sessionStorage.setItem(CLICK_KEY, Date.now().toString());
+      sessionStorage.removeItem(ANSWERED_KEY);
+    }
+  });
+
+  // 2. When the tab becomes visible again, decide whether to ask
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState !== 'visible') return;
+
+    var clickedAt = sessionStorage.getItem(CLICK_KEY);
+    var alreadyAnswered = sessionStorage.getItem(ANSWERED_KEY);
+    if (!clickedAt || alreadyAnswered) return;
+
+    var elapsed = Date.now() - parseInt(clickedAt, 10);
+    if (elapsed < MIN_AWAY_MS) return;
+
+    $('aicoach-interstitial-overlay').style.display = 'flex';
+  });
+
+  function closeModal() {
+    $('aicoach-interstitial-overlay').style.display = 'none';
+  }
+
+  $('aicoach-interstitial-close').addEventListener('click', function() {
+    closeModal();
+  });
+
+  $('aicoach-btn-yes').addEventListener('click', function() {
+    sessionStorage.setItem(ANSWERED_KEY, 'yes');
+    // Optional: fire a non-PII GA4 signal that a booking was self-reported
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'self_reported_booking_yes' });
+    closeModal();
+  });
+
+  $('aicoach-btn-no').addEventListener('click', function() {
+    $('aicoach-question-panel').style.display = 'none';
+    $('aicoach-email-panel').style.display = 'block';
+  });
+
+  document.querySelectorAll('input[name="aicoach-situation"]').forEach(function(radio) {
+    radio.addEventListener('change', function() {
+      $('aicoach-situation-other-input').style.display =
+        (radio.value === '__other_option__' && radio.checked) ? 'block' : 'none';
+    });
+  });
+
+  $('aicoach-email-submit').addEventListener('click', function() {
+    var email = $('aicoach-email-input').value.trim();
+    var isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!isValid) {
+      $('aicoach-email-input').style.borderColor = '#c0392b';
+      return;
+    }
+
+    var formUrl = 'https://docs.google.com/forms/d/e/' + FORM_ID + '/formResponse';
+    var params = ['entry.' + ENTRY_ID + '=' + encodeURIComponent(email)];
+
+    var name = $('aicoach-name-input').value.trim();
+    if (name) {
+      params.push('entry.' + NAME_ENTRY_ID + '=' + encodeURIComponent(name));
+    }
+
+    var situationRadio = document.querySelector('input[name="aicoach-situation"]:checked');
+    if (situationRadio) {
+      params.push('entry.' + SITUATION_ENTRY_ID + '=' + encodeURIComponent(situationRadio.value));
+      if (situationRadio.value === '__other_option__') {
+        var otherText = $('aicoach-situation-other-input').value.trim();
+        if (otherText) {
+          params.push('entry.' + SITUATION_ENTRY_ID + '.other_option_response=' + encodeURIComponent(otherText));
+        }
+      }
+    }
+
+    var body = params.join('&');
+
+    fetch(formUrl, {
+      method: 'POST',
+      mode: 'no-cors', // Google Forms doesn't return CORS headers; this is expected and fine
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: body
+    }).catch(function() { /* no-cors means we can't read the response anyway */ });
+
+    // Non-PII GA4 signal — do NOT push the raw email into dataLayer
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'newsletter_signup' });
+
+    sessionStorage.setItem(ANSWERED_KEY, 'no_email_captured');
+    $('aicoach-email-panel').style.display = 'none';
+    $('aicoach-thankyou-msg').style.display = 'block';
+    setTimeout(closeModal, 2200);
+  });
+})();
+</script>
+
+
+<script id="site-nav-js">
+(function(){var n=document.getElementById('siteNav');if(!n)return;
+var b=n.querySelector('.sn-burger'),dd=n.querySelector('.sn-dd'),t=n.querySelector('.sn-dd-t');
+function closeDD(){if(dd){dd.classList.remove('open');t.setAttribute('aria-expanded','false');}}
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('sn-open');b.setAttribute('aria-expanded',o?'true':'false');});
+if(t)t.addEventListener('click',function(e){if(window.matchMedia('(hover:hover)').matches||dd.classList.contains('open'))return;e.preventDefault();e.stopPropagation();dd.classList.add('open');t.setAttribute('aria-expanded','true');});
+document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
+var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+
+</body>
+</html>
