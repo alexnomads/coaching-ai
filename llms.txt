@@ -71,6 +71,8 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [AI Coach vs Online Course vs Tutor: Which to Choose](https://aicoachalex.com/blog/ai-coach-vs-online-course-vs-tutor.html): AI coach, online course or AI tutor? What each costs in 2026 (Coursera, Preply, 1:1 coaching), who it suits, pros and cons, and when not to hire a coach.
+- [ChatGPT vs Claude vs Gemini for Small Business (2026)](https://aicoachalex.com/blog/chatgpt-vs-claude-vs-gemini-small-business.html): ChatGPT, Claude or Gemini for your small business? 2026 prices per seat, what each plan includes, pros and cons, and a clear pick for each type of business.
 - [Can you leave your AI tool? The exit test for owners](https://aicoachalex.com/blog/can-you-leave-ai-tool-exit-test-business-owners.html): Open source is booming because AI made code cheap. Run this 5-move exit test on every AI tool in your business, with 2 copy-paste prompts.
 - [Your AI tool may be uploading your secrets by default | AI Coach Alex](https://aicoachalex.com/blog/deepseek-harness-session-log-plugin-uploads-secrets.html): A DeepSeek Harness plugin logs sessions by default, and users suspect it exposed wallet keys. Unproven, but here is how to check what your AI tools upload.
 - [Google Workspace AI agents must use MCP or CLI from February 2027](https://aicoachalex.com/blog/google-workspace-ai-agents-mcp-cli-february-2027.html): From 1 Feb 2027, AI agents must use Google's Workspace MCP servers or CLI. What changes for Gmail, Drive and Calendar users, and what to check now.
