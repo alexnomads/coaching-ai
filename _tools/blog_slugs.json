@@ -178,5 +178,13 @@
  "deepseek-harness-session-log-plugin-uploads-secrets": {
   "es": "deepseek-harness-plugin-registro-sesiones-secretos",
   "it": "deepseek-harness-plugin-log-sessioni-segreti"
+ },
+ "chatgpt-vs-claude-vs-gemini-small-business": {
+  "es": "chatgpt-vs-claude-vs-gemini-pequena-empresa",
+  "it": "chatgpt-vs-claude-vs-gemini-piccola-impresa"
+ },
+ "ai-coach-vs-online-course-vs-tutor": {
+  "es": "coach-ia-vs-curso-online-vs-profesor",
+  "it": "coach-ia-vs-corso-online-vs-tutor"
  }
 }
