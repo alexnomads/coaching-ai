@@ -71,6 +71,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Can you leave your AI tool? The exit test for owners](https://aicoachalex.com/blog/can-you-leave-ai-tool-exit-test-business-owners.html): Open source is booming because AI made code cheap. Run this 5-move exit test on every AI tool in your business, with 2 copy-paste prompts.
 - [Your AI tool may be uploading your secrets by default | AI Coach Alex](https://aicoachalex.com/blog/deepseek-harness-session-log-plugin-uploads-secrets.html): A DeepSeek Harness plugin logs sessions by default, and users suspect it exposed wallet keys. Unproven, but here is how to check what your AI tools upload.
 - [Google Workspace AI agents must use MCP or CLI from February 2027](https://aicoachalex.com/blog/google-workspace-ai-agents-mcp-cli-february-2027.html): From 1 Feb 2027, AI agents must use Google's Workspace MCP servers or CLI. What changes for Gmail, Drive and Calendar users, and what to check now.
 - [How to Get Your Business Found in ChatGPT & AI Search](https://aicoachalex.com/blog/get-your-business-found-in-chatgpt-claude-gemini-perplexity.html): Seven practical steps to get your business found in ChatGPT, Claude, Gemini and Perplexity: claim your profile, fix your facts, check every month.
