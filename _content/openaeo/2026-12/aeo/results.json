@@ -1,0 +1,817 @@
+{
+  "brand": "AI Coach Alex",
+  "summary": {
+    "answers": 12,
+    "brand_named": "0/12",
+    "own_site_cited": "0/12",
+    "named_first": "0/12",
+    "by_engine": {
+      "claude": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      }
+    },
+    "by_type": {
+      "untagged": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      }
+    },
+    "by_words": {
+      "untagged": {
+        "named": "0/12",
+        "own_site_cited": "0/12",
+        "recommended": "0/12"
+      }
+    },
+    "times_named_per_brand": {
+      "Rocky.ai": 2,
+      "BetterUp": 2,
+      "MentorCruise": 2,
+      "Beatriz Martin (Malt)": 1,
+      "Silvia Bardani": 1,
+      "Sintra": 1,
+      "OpenAI Academy": 1,
+      "Preply": 1
+    },
+    "top_cited_third_party_domains": [
+      [
+        "growthmentor.com",
+        2
+      ],
+      [
+        "lilachbullock.com",
+        2
+      ],
+      [
+        "openai.com",
+        2
+      ],
+      [
+        "blog.google",
+        2
+      ],
+      [
+        "kanerika.com",
+        2
+      ],
+      [
+        "aisuperior.com",
+        1
+      ],
+      [
+        "bsm.upf.edu",
+        1
+      ],
+      [
+        "clutch.co",
+        1
+      ],
+      [
+        "malt.fr",
+        1
+      ],
+      [
+        "noomii.com",
+        1
+      ],
+      [
+        "toptal.com",
+        1
+      ],
+      [
+        "twine.net",
+        1
+      ],
+      [
+        "producthunt.com",
+        1
+      ],
+      [
+        "rankmyai.com",
+        1
+      ],
+      [
+        "slashdot.org",
+        1
+      ]
+    ],
+    "answers_naming_no_tracked_brand": [
+      "claude/p04",
+      "claude/p06",
+      "claude/p07",
+      "claude/p08",
+      "claude/p10",
+      "claude/p12"
+    ],
+    "recommended_names_matching_no_tracked_brand": {},
+    "recommended_lists_filled": "12/12",
+    "brand_recommended": "0/12",
+    "brand_mentioned_not_recommended": "0/12",
+    "brand_recommended_first": "0/12",
+    "brand_positions_when_recommended": [],
+    "share_of_voice": {
+      "Beatriz Martin (Malt)": "20.0%",
+      "Silvia Bardani": "20.0%",
+      "OpenAI Academy": "20.0%",
+      "Preply": "20.0%",
+      "MentorCruise": "20.0%"
+    },
+    "recommended_no_vendor": [
+      "claude/p02",
+      "claude/p04",
+      "claude/p06",
+      "claude/p07",
+      "claude/p08",
+      "claude/p10",
+      "claude/p11",
+      "claude/p12"
+    ],
+    "skipped_files": []
+  },
+  "answers": [
+    {
+      "engine": "claude",
+      "id": "b01",
+      "prompt": "",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "Preply"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "europelanguagejobs.com",
+        "joinleland.com",
+        "medium.com",
+        "preply.com",
+        "sessionize.com"
+      ],
+      "cited_urls": [
+        "https://medium.com/@Alexnomads",
+        "https://medium.com/@Alexnomads/chatgpt-and-openai-under-fire-the-ethics-and-risks-of-ai-e370fe1c8fe4",
+        "https://medium.com/@Alexnomads/the-future-of-onchain-agents-why-base-is-leading-the-charge-32cb4a3a4f4e",
+        "https://medium.com/thedarkside/top-10-technology-trends-for-2020-2024-31007a546e14",
+        "https://preply.com/en/tutor/7763657",
+        "https://sessionize.com/alexnomads/",
+        "https://www.europelanguagejobs.com/blog/interview-alessandro-capezza-remote-team-leader",
+        "https://www.joinleland.com/coach/alessandro-bahgat/ai-services"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b02",
+      "prompt": "",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "Alex Genadinik"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "alexterekhov-com.pages.dev",
+        "axios.com",
+        "contra.com",
+        "fiverr.com",
+        "joinleland.com",
+        "problemio.com",
+        "upwork.com"
+      ],
+      "cited_urls": [
+        "https://alexterekhov-com.pages.dev/",
+        "https://contra.com/s/OBWXZ3mb-ai-coaching",
+        "https://www.axios.com/sponsored/ai-tools-give-answers-alex-is-here-to-personally-coach-leaders",
+        "https://www.fiverr.com/alexcote7",
+        "https://www.joinleland.com/coach/alex-r/ai-for-finance",
+        "https://www.problemio.com/business/ai-coaching.php",
+        "https://www.upwork.com/services/product/consulting-hr-ai-training-enablement-for-teams-and-ceos-2053824330559451074"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [
+        "- The page I found is on problemio.com, not aicoachalex.com.",
+        "- The page I found is on problemio.com, not aicoachalex.com."
+      ],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b03",
+      "prompt": "",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "BetterUp"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "elearningindustry.com",
+        "g2.com",
+        "rpstrength.com",
+        "stork.ai",
+        "sustaingluttony-course-review.pages.dev",
+        "trainingbeta.samcart.com"
+      ],
+      "cited_urls": [
+        "https://elearningindustry.com/directory/elearning-software/betterup/pricing",
+        "https://rpstrength.com/products/coach-alex-harrison-v2",
+        "https://sustaingluttony-course-review.pages.dev/",
+        "https://trainingbeta.samcart.com/products/initial-package",
+        "https://www.g2.com/products/triple-session/software_advice_form_fill/new",
+        "https://www.stork.ai/en/ai-coach"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b04",
+      "prompt": "",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "alex.admiredleadership.com",
+        "axios.com",
+        "fiverr.com",
+        "learning-companions.roche.com"
+      ],
+      "cited_urls": [
+        "https://alex.admiredleadership.com/learnmore",
+        "https://learning-companions.roche.com/",
+        "https://www.axios.com/sponsored/ai-tools-give-answers-alex-is-here-to-personally-coach-leaders",
+        "https://www.fiverr.com/alexcote7"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "b05",
+      "prompt": "",
+      "type": "branded",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [
+        "au.trustpilot.com",
+        "ca.trustpilot.com",
+        "de.trustpilot.com",
+        "makreview.beehiiv.com",
+        "pages.dev",
+        "sustaingluttony-course-review.pages.dev",
+        "trustpilot.com"
+      ],
+      "cited_urls": [
+        "https://au.trustpilot.com/review/swingtradinglab.co?page=2",
+        "https://ca.trustpilot.com/review/novux.ai",
+        "https://de.trustpilot.com/review/alextilinca.com?page=2",
+        "https://makreview.beehiiv.com/p/ai-coach-elite-bundle-review",
+        "https://sustaingluttony-course-review.pages.dev/",
+        "https://www.trustpilot.com/review/alexallman.life",
+        "https://www.trustpilot.com/review/www.alexbert.info"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": null,
+      "label": null
+    },
+    {
+      "engine": "claude",
+      "id": "p01",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Beatriz Martin (Malt)",
+        "Silvia Bardani"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "aisuperior.com",
+        "bsm.upf.edu",
+        "clutch.co",
+        "malt.com",
+        "malt.es",
+        "malt.fr",
+        "noomii.com",
+        "toptal.com",
+        "twine.net"
+      ],
+      "cited_urls": [
+        "https://aisuperior.com/ai-consulting-companies-in-barcelona/",
+        "https://clutch.co/es/corporate-training/leadership-executive-coaching",
+        "https://www.bsm.upf.edu/en/ai-business-transformation-institute",
+        "https://www.malt.com/profile/beatrizmartin",
+        "https://www.malt.com/profile/elenahernandocanovas",
+        "https://www.malt.es/profile/silviabardani",
+        "https://www.malt.fr/profile/marialejandragarciacorretjer",
+        "https://www.noomii.com/executive-coach-barcelona-catalonia",
+        "https://www.toptal.com/management-consultants/resume/alberto-abadia",
+        "https://www.toptal.com/management-consultants/resume/fabrizio-gramuglio",
+        "https://www.twine.net/icava"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Beatriz Martin (Malt)",
+        "Silvia Bardani"
+      ],
+      "recommended_as_matched": [
+        "Beatriz Martin (Malt)",
+        "Silvia Bardani"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p02",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Sintra",
+        "Rocky.ai",
+        "BetterUp"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "growthmentor.com",
+        "lilachbullock.com",
+        "producthunt.com",
+        "rankmyai.com",
+        "sintra.ai",
+        "slashdot.org",
+        "us.fitgap.com"
+      ],
+      "cited_urls": [
+        "https://sintra.ai/blog/10-best-ai-business-coach-agents",
+        "https://slashdot.org/software/ai-coaching/f-small-business/",
+        "https://us.fitgap.com/search/ai-coaching-tools/small-business",
+        "https://www.growthmentor.com/blog/ai-business-coach",
+        "https://www.lilachbullock.com/best-ai-coaches-for-entrepreneurs/",
+        "https://www.producthunt.com/products/ai-business-coach/reviews",
+        "https://www.rankmyai.com/rankings/top-ai-business-coaching-tools"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p03",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "MentorCruise",
+        "OpenAI Academy"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "academy.openai.com",
+        "aicatalyst.stanford.edu",
+        "help.openai.com",
+        "innovationtraining.org",
+        "mentorcruise.com",
+        "openai.com",
+        "the-intelligence-academy.com"
+      ],
+      "cited_urls": [
+        "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/use-cases-for-managers",
+        "https://aicatalyst.stanford.edu/tracks/openai-foundations",
+        "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "https://mentorcruise.com/training/chatgpt",
+        "https://openai.com/academy/chatgpt-for-work/",
+        "https://openai.com/index/academy-courses-applying-ai-at-work",
+        "https://www.innovationtraining.org/?p=7442",
+        "https://www.the-intelligence-academy.com/en-gb/formations/chatgpt-course"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "OpenAI Academy"
+      ],
+      "recommended_as_matched": [
+        "OpenAI Academy"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p04",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "bcg.com",
+        "coachhub.com",
+        "drphilippahardman.substack.com",
+        "elearningindustry.com",
+        "gallup.com",
+        "gov.uk",
+        "joinleland.com",
+        "td.org"
+      ],
+      "cited_urls": [
+        "https://drphilippahardman.substack.com/p/beyond-the-lms-how-ai-coaching-is",
+        "https://elearningindustry.com/why-completing-training-fails-to-change-employee-behavior",
+        "https://www.bcg.com/ja-jp/publications/2024/five-must-haves-for-ai-upskilling",
+        "https://www.coachhub.com/blog/the-ai-training-gap",
+        "https://www.gallup.com/workplace/237743/best-learning-blends-online-instructor-led-courses.aspx",
+        "https://www.gov.uk/government/publications/skills-for-ai-what-works-for-ai-upskilling-in-the-uk/employer-guide-what-works-for-ai-upskilling-in-the-uk--2",
+        "https://www.joinleland.com/library/a/ai-upskilling-firms-and-programs",
+        "https://www.td.org/atd-blog/the-training-effectiveness-gap"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p05",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Preply"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "axios.com",
+        "beconfident.app",
+        "business.busuu.com",
+        "gauravtiwari.org",
+        "lingoace.com",
+        "praktika.ai",
+        "preply.com",
+        "promova.com",
+        "speak.com",
+        "talaera.com",
+        "univext.com"
+      ],
+      "cited_urls": [
+        "https://beconfident.app/en-us/cms/pt-br/usar-ia-melhorar-ingles-business",
+        "https://business.busuu.com/resources/busuu-for-business-vs-preply-business",
+        "https://gauravtiwari.org/best-apps-to-learn-a-language/",
+        "https://praktika.ai/blog/ai-english-tutors-2025-better-fluency-for-less",
+        "https://preply.com/en/blog/best-language-learning-apps/",
+        "https://preply.com/en/business/teams/engineering-tech-language-training",
+        "https://preply.com/en/classes/english/business/professionals",
+        "https://promova.com/blog/best-ai-tutors",
+        "https://speak.com/b2b",
+        "https://univext.com/en/blog/290/best-preply-alternatives-2026",
+        "https://www.axios.com/sponsored/preply-is-building-the-worlds-best-ai-for-language-learning-powered-by-real-tutors",
+        "https://www.lingoace.com/sg/guides/compare/amazingtalker-preply/",
+        "https://www.talaera.com/?p=8739"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Preply"
+      ],
+      "recommended_as_matched": [
+        "Preply"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p06",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blog.google",
+        "bookipi.com",
+        "capsulecrm.com",
+        "dreamhost.com",
+        "grow.google",
+        "paychex.com",
+        "sba.gov",
+        "sbdc.uh.edu",
+        "uschamber.com"
+      ],
+      "cited_urls": [
+        "https://blog.google/company-news/outreach-and-initiatives/google-org/google-ai-training-funding-small-businesses/",
+        "https://bookipi.com/business/ai-business-integration/",
+        "https://capsulecrm.com/blog/how-to-get-started-with-ai-a-beginner-s-guide-for-small-businesses/",
+        "https://grow.google/ai-for-small-businesses",
+        "https://www.dreamhost.com/blog/how-to-use-ai/",
+        "https://www.paychex.com/articles/startup/ai-for-small-businesses",
+        "https://www.sba.gov/event/80042",
+        "https://www.sbdc.uh.edu/images/sbdc/documents/2025/AI-QuickStart-Guide-August-2025.pdf",
+        "https://www.uschamber.com/co/start/strategy/ai-training-guide-small-business",
+        "https://www.uschamber.com/small-business/u-s-chamber-of-commerce-and-u-s-chamber-foundation-launch-free-ai-training-courses-for-small-businesses-nationwide"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p07",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "dev.to",
+        "fiverr.com",
+        "kanerika.com",
+        "lilachbullock.com",
+        "mccargoconsulting.pages.dev",
+        "robcressy.com",
+        "ryandoser.com",
+        "thrive-website-6lp.pages.dev",
+        "unio.digital"
+      ],
+      "cited_urls": [
+        "https://dev.to/erik_anderson_c41dbafd423/ai-consulting-for-small-business-what-it-costs-and-when-to-skip-it-2iba",
+        "https://dev.to/jahanzaibai/ai-automation-consultant-pricing-every-model-explained-with-real-2026-numbers-and-a-decision-365i",
+        "https://fiverr.com/resources/guides/costs/ai-expert",
+        "https://kanerika.com/blogs/ai-consulting-for-small-businesses",
+        "https://mccargoconsulting.pages.dev/blog/ai-training-vs-ai-consulting/",
+        "https://robcressy.com/blog/ai-coach-vs-ai-consultant",
+        "https://ryandoser.com/ai-consultant-cost/",
+        "https://ryandoser.com/ai-consultant-vs-ai-coach/",
+        "https://thrive-website-6lp.pages.dev/pages/blog/how-much-does-ai-consulting-cost",
+        "https://unio.digital/blog/ai-consulting-small-business",
+        "https://www.lilachbullock.com/ai-business-coach/",
+        "https://www.lilachbullock.com/personal-ai-trainer-for-business-owners/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p08",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "academy.openai.com",
+        "anthropic.com",
+        "claude.com",
+        "kanerika.com",
+        "openai.com",
+        "support.claude.com"
+      ],
+      "cited_urls": [
+        "https://academy.openai.com/home/resources/four-gpt-templates-for-small-businesses-2026-03-05",
+        "https://academy.openai.com/public/resources/custom-gpts",
+        "https://claude.com/en/partners",
+        "https://claude.com/marketplace/service-partners",
+        "https://claude.com/partners/services",
+        "https://kanerika.com/blogs/claude-partner-network-tier-requirements-partner-benefits-and-buyer-guidance/",
+        "https://openai.com/en-US/index/introducing-company-knowledge/",
+        "https://support.claude.com/en/articles/9517075-claude-projects",
+        "https://www.anthropic.com/news/claude-partner-network",
+        "https://www.anthropic.com/news/services-track-partner-hub"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p09",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "MentorCruise"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "cyberclick.es",
+        "findskill.ai",
+        "holded.com",
+        "infoautonomos.com",
+        "javadex.es",
+        "lamoncloa.gob.es",
+        "mentorcruise.com",
+        "upliora.es"
+      ],
+      "cited_urls": [
+        "https://findskill.ai/es/ia-para-emprendedores/",
+        "https://lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/Paginas/2024/kit-consulting-pymes-y-empresas.aspx",
+        "https://mentorcruise.com/es/coach/ai/",
+        "https://www.cyberclick.es/numerical-blog/kit-consulting-guia-completa-para-digitalizar-tu-negocio-con-exito",
+        "https://www.holded.com/es/blog/kit-digital",
+        "https://www.infoautonomos.com/blog/herramientas-inteligencia-artificial-autonomos-pymes",
+        "https://www.infoautonomos.com/blog/kit-consulting-pymes/",
+        "https://www.javadex.es/blog/ia-pymes-espana-guia-practica-herramientas-adopcion-2026",
+        "https://www.upliora.es/blog/mejores-consultores-ia-freelance-empresas-espana-ranking-2026",
+        "https://www.upliora.es/blog/mejores-herramientas-ia-pymes-espana-2026"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "MentorCruise"
+      ],
+      "recommended_as_matched": [
+        "MentorCruise"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p10",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "agendadigitale.eu",
+        "pmi.it",
+        "rivlig.camcom.gov.it",
+        "tomshw.it"
+      ],
+      "cited_urls": [
+        "https://rivlig.camcom.gov.it/sites/default/files/contenuto_redazione/PID/Evento%20IA%20Dintec-Microsoft/Descrizione%20percorso%20formativo%20AI%20per%20PMI.pdf",
+        "https://www.agendadigitale.eu/cultura-digitale/formazione-ai-nelle-pmi-i-fondi-ci-sono-ma-restano-inutilizzati/",
+        "https://www.agendadigitale.eu/intelligenza-artificiale-ai/soluzioni/ia-nelle-pmi-perche-litalia-puo-e-deve-accelerare/",
+        "https://www.agendadigitale.eu/people-and-change/come-i-fondi-interprofessionali-spingono-la-formazione-sullai-nelle-pmi/",
+        "https://www.pmi.it/?p=503285",
+        "https://www.pmi.it/tecnologia/prodotti-e-servizi-ict/492301/sme-ai-accelerator-formazione-ia-pmi.html",
+        "https://www.tomshw.it/business/pmi-italiane-ai-modo-sbagliato-limenta-blackship",
+        "https://www.tomshw.it/business/sull-ai-le-pmi-italiane-devono-decidere-quanto-in-fretta-reagire"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p11",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Rocky.ai",
+        "BetterUp"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "bode.it.com",
+        "capterra.com",
+        "careervillage.org",
+        "easygenerator.com",
+        "growthmentor.com",
+        "risely.me",
+        "toolradar.com",
+        "trainerfu.com",
+        "triplesession.com"
+      ],
+      "cited_urls": [
+        "https://bode.it.com/ai-life-coach-vs-human-therapist-cost",
+        "https://risely.me/compare/ai-coaching-vs-human-coaching/",
+        "https://risely.me/pricing/",
+        "https://toolradar.com/tools/therapy-chats-ai-coaching/pricing.md",
+        "https://triplesession.com/pricing",
+        "https://www.capterra.com/p/10047022/MyPro-AI-Coach/",
+        "https://www.capterra.com/p/240739/PitchMonster/pricing/",
+        "https://www.careervillage.org/articles/ai-or-human-career-coach",
+        "https://www.easygenerator.com/en/blog/e-learning/ai-coaching-vs-human-coaching/",
+        "https://www.growthmentor.com/blog/ai-business-coach",
+        "https://www.risely.me/compare/pricing-guide/",
+        "https://www.trainerfu.com/blog/ai-personal-trainer-vs-human-trainer-the-honest-2026-comparison/"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "claude",
+      "id": "p12",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "blog.google",
+        "developers.google.com",
+        "developers.openai.com",
+        "entrepreneur.com",
+        "fastcompany.com",
+        "searchenginejournal.com",
+        "semrush.com",
+        "seroundtable.com",
+        "sidehustlenation.com",
+        "techradar.com"
+      ],
+      "cited_urls": [
+        "https://blog.google/products-and-platforms/products/search/new-opportunities-control-and-insights-for-website-owners/",
+        "https://developers.google.com/search/docs/appearance/ai-features",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.openai.com/api/docs/bots",
+        "https://searchenginejournal.com/most-major-news-publishers-block-ai-training-retrieval-bots/564605",
+        "https://www.entrepreneur.com/building-a-business/marketing/5-signals-that-influence-claude-and-chatgpt-recommendations-in-2026",
+        "https://www.fastcompany.com/91401830/geo-new-seo-everything-you-need-to-know",
+        "https://www.searchenginejournal.com/new-business-chatgpt-visibility-nofluff-spa/",
+        "https://www.semrush.com/blog/google-ai-search-optimization-guide/",
+        "https://www.seroundtable.com/openai-chatgpt-crawler-oai-searchbot-update-40558.html",
+        "https://www.sidehustlenation.com/get-chatgpt-to-recommend-your-business/",
+        "https://www.techradar.com/pro/software-services/how-to-get-your-business-recommended-by-chatgpt-and-ai-search"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    }
+  ]
+}

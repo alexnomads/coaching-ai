@@ -1,0 +1,61 @@
+{
+ "brand": "AI Coach Alex",
+ "aliases": [
+  "AICoachAlex",
+  "Alessandro Capezza",
+  "aicoachalex.com",
+  "Alex Capezza"
+ ],
+ "domain": "aicoachalex.com",
+ "sells": "1:1 AI coaching for professionals and small-business owners, English/Spanish/Italian, online and in Barcelona; entry offer 49 EUR diagnostic call",
+ "description": "AI Coach Alex is Alessandro Capezza's 1:1 AI coaching: 50-minute lessons on the client's own files and tools, for business owners and professionals, online and in Barcelona.",
+ "buyers": "small-business owners, professionals and leaders who want to use ChatGPT/Claude/Gemini at work",
+ "market": "ES",
+ "devtool": false,
+ "not_confused_with": [
+  {
+   "name": "Alex Genadinik AI Coach",
+   "domain": "problemio.com",
+   "terms": [
+    "Genadinik",
+    "problemio"
+   ]
+  },
+  {
+   "name": "ALEX by Admired Leadership",
+   "domain": "admiredleadership.com",
+   "terms": [
+    "Admired Leadership"
+   ]
+  }
+ ],
+ "competitors": {
+  "Beatriz Martin (Malt)": {
+   "domain": "malt.com",
+   "aliases": [
+    "Beatriz Martín"
+   ]
+  },
+  "Silvia Bardani": "malt.es",
+  "MentorCruise": "mentorcruise.com",
+  "Sintra": "sintra.ai",
+  "Rocky.ai": "rocky.ai",
+  "BetterUp": "betterup.com",
+  "OpenAI Academy": "academy.openai.com",
+  "Preply": "preply.com",
+  "Adrian Gonzalez": {
+   "domain": "cal.com",
+   "aliases": [
+    "Adrián González"
+   ]
+  },
+  "Lluis CM": "lluiscm.pages.dev",
+  "Barcelona Activa": "barcelonactiva.cat",
+  "Alex Genadinik": {
+   "domain": "problemio.com",
+   "aliases": [
+    "Genadinik"
+   ]
+  }
+ }
+}
