@@ -197,6 +197,14 @@ def _toks(s):
     return [t for t in re.findall(r"[a-zà-ÿ0-9]+", s.lower()) if t not in STOP]
 
 
+def query_lang(q):
+    if re.search(r"[¿¡ñáéíóú]|\b(qué|que es|cómo|como|para|negocio|con|una|el|los)\b", q):
+        return "es"
+    if re.search(r"[àèìòù]|\b(cos'è|come|per|della|piccol\w+|agenti|attivit\w+)\b", q):
+        return "it"
+    return "en"
+
+
 def map_queries(qrows, pages):
     """Site-wide Queries tab only: attach each query to the page whose title/H1/H2 matches it best."""
     fields = {}
@@ -210,7 +218,10 @@ def map_queries(qrows, pages):
         if len(qt) < 2:
             continue
         best, bs = None, 0
+        qlang = query_lang(q)
         for rel, (t, h1, h2, lg) in fields.items():
+            if lg != qlang:
+                continue   # a site-wide query has no language tag: map it only to pages in the query's own language
             if rel.endswith("index.html") and rel.count("/") <= 1 and not rel.startswith("blog/"):
                 pass
             s = sum((1.0 if w in h1 else 0.8 if w in t else 0.5 if w in h2 else 0) for w in qt) / len(qt)
@@ -323,7 +334,7 @@ def suggest(args):
         rel = r["page_rel"]
         if rel not in pages or SKIP_QUERY.search(r["query"]):
             continue
-        if r["impressions"] < MIN_IMPR or not (1 <= r["position"] <= MAX_POS):
+        if r["impressions"] < args.min_impressions or not (1 <= r["position"] <= args.max_position):
             continue
         if not args.allow_hubs and (rel == "index.html" or rel.endswith("/index.html") and rel.count("/") == 1 or Path(rel).name.startswith("index")):
             continue
@@ -459,6 +470,8 @@ def main():
     ap.add_argument("--bigquery", help="project.dataset (not wired yet)")
     ap.add_argument("--max-per-page", type=int, default=4)
     ap.add_argument("--limit", type=int, default=40)
+    ap.add_argument("--min-impressions", type=int, default=MIN_IMPR)
+    ap.add_argument("--max-position", type=float, default=MAX_POS)
     ap.add_argument("--allow-hubs", action="store_true", help="also allow home / blog index pages as targets")
     ap.add_argument("--out", default="_content/internal-links")
     ap.add_argument("--apply")
