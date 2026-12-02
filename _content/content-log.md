@@ -83,3 +83,5 @@ One line per published piece. Newest at the bottom. Format:
 2026-11-30 | instagram | 14 Customer lesson | S3 | AI shopping agents study (Mumbrella, 30 Nov) | My client's AI couldn't give a discount. It wasn't the AI's fault.
 2026-12-01 | linkedin | 17 Buyer checklist | S11 | Rocket vibe-coding platform shutting down 31 Dec, users told to download code (TechCrunch, 29 Nov) | An AI app builder is closing. Its users have until 31 December.
 2026-12-01 | blog-weekly | 34 Buying criteria + 11 Belief you reject | S1 | Greg Isenberg ep. Open Source + AI is Creating Millionaires (guest Elie, 30 Nov 2026) + Rocket shutdown 31 Dec (TechCrunch, 29 Nov) | Before you build on an AI tool, ask one question: can you leave?
+2026-12-02 | linkedin | 15 Before & after | S2 | — | His report went from 5 minutes to 1. That wasn't the win.
+2026-12-02 | instagram | 15 Before & after | S2 | — | His report went from 5 minutes to 1. That wasn't the win.
