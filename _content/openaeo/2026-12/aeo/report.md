@@ -4,6 +4,22 @@
 
 This is one engine, one sample, one day. ChatGPT, Gemini and Perplexity were **not measured**: they need the paste pack (`../paste-pack.md`).
 
+## Update, Gemini (collected by hand, 8 discovery prompts: p01-p05, p08-p10)
+| Metric | Claude (12) | Gemini (8) |
+|---|---|---|
+| Brand named | 0 | **1** (p01) |
+| Recommended | 0 | **1** (p01) |
+| Site cited | 0 | not measurable: the paste has link labels, no URLs |
+
+- **p01 "best AI coach in Barcelona": Gemini names AI Coach Alex first**, ahead of Xavi Creus (founder/C-suite advisory), Ulises S. Aguila Ledezma (Malt; AI Collective Barcelona), Williams Infinity and AI Barcelona. Its description of you is accurate: 1:1, English/Spanish/Italian, ChatGPT/Claude/Gemini on your own files and workflows, no coding. **No wrong facts about you.**
+- **Not named in the other 7 prompts.** Who won instead: p02 iTrepreneur, GlowCoach, GhostCoach, Wave.ai, Rocky.ai; p03 MentorCruise, GrowthMentor, BotPool, FindMyGuru, Armada Training; p05 Preply tutors Anton L., Majid H., Sean M., Euan R., Sneha C. (4.8-4.9 stars, $18-25), plus Wyzant, Codementor, MentorCruise, Superprof; p09 (ES) Coach IA Pro (Patrik Rouault), Juanjo Carin, IA en Accion, Javadex, CoachHub AIMY, EOI, Kit Consulting; p10 (IT) Ambra Piscopo, Tready, CRMpartners, AI Time, CoachHub AIMY; p04 and p08 name no coach.
+- **Why Barcelona worked in Gemini and not in Claude:** Gemini leans on Google's index and the site's own wording ("Barcelona", "1:1", languages, tools). The Barcelona phrasing in ai-info.html, llms.txt and the home page matches the question. The same page does not yet exist for ES or IT buyers, and not for "small-business owners" (p02) or "learn ChatGPT 1:1" (p03).
+- **Preply (p05):** Gemini lists named Preply AI tutors with 4.8-4.9 stars; your profile (3 lessons) is not among them. Reviews and lesson count are the lever.
+- Gemini also gave p04 twice (the second saved as `answers-s2/gemini/p04.md`). The "Yes" replies you typed to its follow-up questions were removed. Not yet run for Gemini: p06, p07, p11, p12 and the five branded prompts.
+
+### What is still open
+ChatGPT (17), Perplexity (17), Gemini (p06, p07, p11, p12, b01-b05). See `../paste-pack.md`.
+
 ## Assumptions
 - Brand: AI Coach Alex (Alessandro Capezza), aicoachalex.com. Sells: 1:1 AI coaching for professionals and small-business owners, EN/ES/IT, online and in Barcelona; entry offer 49 EUR diagnostic. Market: ES.
 - Engine: "Claude (agent + web search)", each prompt run with `claude -p` from an empty temp folder (no CLAUDE.md or memory on this machine), WebSearch/WebFetch allowed. Close to, not the same as, claude.ai.

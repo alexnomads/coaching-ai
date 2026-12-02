@@ -1,40 +1,54 @@
 {
   "brand": "AI Coach Alex",
   "summary": {
-    "answers": 12,
-    "brand_named": "0/12",
-    "own_site_cited": "0/12",
-    "named_first": "0/12",
+    "answers": 20,
+    "brand_named": "1/20",
+    "own_site_cited": "0/20",
+    "named_first": "1/20",
     "by_engine": {
       "claude": {
         "named": "0/12",
         "own_site_cited": "0/12",
         "recommended": "0/12"
+      },
+      "gemini": {
+        "named": "1/8",
+        "own_site_cited": "0/8",
+        "recommended": "1/8"
       }
     },
     "by_type": {
       "untagged": {
-        "named": "0/12",
-        "own_site_cited": "0/12",
-        "recommended": "0/12"
+        "named": "1/20",
+        "own_site_cited": "0/20",
+        "recommended": "1/20"
       }
     },
     "by_words": {
       "untagged": {
-        "named": "0/12",
-        "own_site_cited": "0/12",
-        "recommended": "0/12"
+        "named": "1/20",
+        "own_site_cited": "0/20",
+        "recommended": "1/20"
       }
     },
     "times_named_per_brand": {
-      "Rocky.ai": 2,
+      "MentorCruise": 4,
+      "Rocky.ai": 3,
+      "CoachHub": 3,
       "BetterUp": 2,
-      "MentorCruise": 2,
+      "Preply": 2,
+      "Javadex": 2,
       "Beatriz Martin (Malt)": 1,
       "Silvia Bardani": 1,
       "Sintra": 1,
       "OpenAI Academy": 1,
-      "Preply": 1
+      "AI Coach Alex": 1,
+      "Xavi Creus": 1,
+      "iTrepreneur": 1,
+      "BotPool": 1,
+      "Coach IA Pro": 1,
+      "Tready": 1,
+      "Ambra Piscopo": 1
     },
     "top_cited_third_party_domains": [
       [
@@ -99,25 +113,38 @@
       ]
     ],
     "answers_naming_no_tracked_brand": [
-      "claude/p04",
       "claude/p06",
       "claude/p07",
       "claude/p08",
       "claude/p10",
-      "claude/p12"
+      "claude/p12",
+      "gemini/p04",
+      "gemini/p08"
     ],
-    "recommended_names_matching_no_tracked_brand": {},
-    "recommended_lists_filled": "12/12",
-    "brand_recommended": "0/12",
-    "brand_mentioned_not_recommended": "0/12",
-    "brand_recommended_first": "0/12",
-    "brand_positions_when_recommended": [],
+    "recommended_names_matching_no_tracked_brand": {
+      "GlowCoach": 1
+    },
+    "recommended_lists_filled": "20/20",
+    "brand_recommended": "1/20",
+    "brand_mentioned_not_recommended": "0/20",
+    "brand_recommended_first": "1/20",
+    "brand_positions_when_recommended": [
+      "1 of 2"
+    ],
     "share_of_voice": {
-      "Beatriz Martin (Malt)": "20.0%",
-      "Silvia Bardani": "20.0%",
-      "OpenAI Academy": "20.0%",
-      "Preply": "20.0%",
-      "MentorCruise": "20.0%"
+      "Preply": "13.3%",
+      "MentorCruise": "13.3%",
+      "Beatriz Martin (Malt)": "6.7%",
+      "Silvia Bardani": "6.7%",
+      "OpenAI Academy": "6.7%",
+      "AI Coach Alex": "6.7%",
+      "Xavi Creus": "6.7%",
+      "iTrepreneur": "6.7%",
+      "GlowCoach": "6.7%",
+      "BotPool": "6.7%",
+      "Coach IA Pro": "6.7%",
+      "Ambra Piscopo": "6.7%",
+      "Tready": "6.7%"
     },
     "recommended_no_vendor": [
       "claude/p02",
@@ -127,7 +154,9 @@
       "claude/p08",
       "claude/p10",
       "claude/p11",
-      "claude/p12"
+      "claude/p12",
+      "gemini/p04",
+      "gemini/p08"
     ],
     "skipped_files": []
   },
@@ -446,7 +475,9 @@
       "prompt": "",
       "type": "",
       "words": "",
-      "named_in_order": [],
+      "named_in_order": [
+        "CoachHub"
+      ],
       "brand_named": false,
       "brand_position_among_named": null,
       "own_site_cited": false,
@@ -472,7 +503,7 @@
       ],
       "searched": true,
       "mentions_skipped_as_other_product": [],
-      "names_no_tracked_brand": true,
+      "names_no_tracked_brand": false,
       "recommended": [],
       "recommended_as_matched": [],
       "label": "not_named"
@@ -654,6 +685,7 @@
       "type": "",
       "words": "",
       "named_in_order": [
+        "Javadex",
         "MentorCruise"
       ],
       "brand_named": false,
@@ -811,6 +843,210 @@
       "names_no_tracked_brand": true,
       "recommended": [],
       "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p01",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "Xavi Creus"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "AI Coach Alex",
+        "Xavi Creus"
+      ],
+      "recommended_as_matched": [
+        "AI Coach Alex",
+        "Xavi Creus"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "gemini",
+      "id": "p02",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "iTrepreneur",
+        "Rocky.ai"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "iTrepreneur",
+        "GlowCoach"
+      ],
+      "recommended_as_matched": [
+        "iTrepreneur",
+        "GlowCoach"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p03",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "MentorCruise",
+        "BotPool"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "MentorCruise",
+        "BotPool"
+      ],
+      "recommended_as_matched": [
+        "MentorCruise",
+        "BotPool"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p04",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p05",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Preply",
+        "MentorCruise"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Preply"
+      ],
+      "recommended_as_matched": [
+        "Preply"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p08",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p09",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Javadex",
+        "Coach IA Pro",
+        "CoachHub"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Coach IA Pro"
+      ],
+      "recommended_as_matched": [
+        "Coach IA Pro"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "gemini",
+      "id": "p10",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Tready",
+        "Ambra Piscopo",
+        "CoachHub"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Ambra Piscopo",
+        "Tready"
+      ],
+      "recommended_as_matched": [
+        "Ambra Piscopo",
+        "Tready"
+      ],
       "label": "not_named"
     }
   ]
