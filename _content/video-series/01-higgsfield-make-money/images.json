@@ -1,19 +1,148 @@
-{"out": "assets/blog/video-01-higgsfield", "fonts": "/tmp/fontpkg/node_modules",
- "logos": {"higgsfield": "assets/blog/logos/higgsfield.webp"},
+{
+ "out": "assets/blog/video-01-higgsfield",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "higgsfield": "assets/blog/logos/higgsfield.webp"
+ },
  "langs": {
-  "en": {"label": "AI Video", "title": "How to use Higgsfield to", "em": "make money with AI videos.",
-         "chips": [["4 ways", "to earn"], ["30 days", "from zero to first client"], ["$15/mo", "paid plans from"], ["1 skill", "direction, not buttons"]],
-         "logos": ["higgsfield"],
-         "list_title": "4 ways to make money", "list_em": "with Higgsfield.",
-         "items": [["One-person video agency", "Fixed monthly packages of short videos for local businesses"], ["Ad variations", "New hooks, faces and languages for brands that already advertise"], ["Micro-drama series", "Short daily episodes that build an audience, then brand deals"], ["Avatar-led channels", "One reusable presenter, a video every day, for you or a client"]]},
-  "es": {"label": "AI Video", "title": "Cómo usar Higgsfield para", "em": "ganar dinero con vídeos de IA.",
-         "chips": [["4 formas", "de ganar dinero"], ["30 días", "de cero al primer cliente"], ["15 $/mes", "planes de pago desde"], ["1 habilidad", "dirigir, no pulsar botones"]],
-         "logos": ["higgsfield"],
-         "list_title": "4 formas de ganar dinero", "list_em": "con Higgsfield.",
-         "items": [["Agencia de vídeo unipersonal", "Paquetes mensuales de vídeos cortos para negocios locales"], ["Variaciones de anuncios", "Nuevos ganchos, caras e idiomas para marcas que ya anuncian"], ["Series de microdrama", "Episodios cortos diarios que crean audiencia y luego acuerdos con marcas"], ["Canales con avatar", "Un presentador reutilizable, un vídeo al día, para ti o un cliente"]]},
-  "it": {"label": "AI Video", "title": "Come usare Higgsfield per", "em": "guadagnare con i video IA.",
-         "chips": [["4 modi", "per guadagnare"], ["30 giorni", "da zero al primo cliente"], ["15 $/mese", "piani a pagamento da"], ["1 abilità", "la regia, non i pulsanti"]],
-         "logos": ["higgsfield"],
-         "list_title": "4 modi per guadagnare", "list_em": "con Higgsfield.",
-         "items": [["Agenzia video individuale", "Pacchetti mensili di video brevi per attività locali"], ["Varianti di annunci", "Nuovi hook, volti e lingue per brand che già fanno pubblicità"], ["Serie micro-drama", "Episodi brevi ogni giorno per creare un pubblico, poi accordi con i brand"], ["Canali con avatar", "Un presentatore riutilizzabile, un video al giorno, per te o per un cliente"]]}
- }}
+  "en": {
+   "label": "AI Video",
+   "title": "How to use Higgsfield to",
+   "em": "make money with AI videos.",
+   "chips": [
+    [
+     "4 ways",
+     "to earn"
+    ],
+    [
+     "30 days",
+     "from zero to first client"
+    ],
+    [
+     "$15/mo",
+     "paid plans from"
+    ],
+    [
+     "1 skill",
+     "direction, not buttons"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "list_title": "4 ways to make money",
+   "list_em": "with Higgsfield.",
+   "items": [
+    [
+     "One-person video agency",
+     "Fixed monthly packages of short videos for local businesses"
+    ],
+    [
+     "Ad variations",
+     "New hooks, faces and languages for brands that already advertise"
+    ],
+    [
+     "Micro-drama series",
+     "Short daily episodes that build an audience, then brand deals"
+    ],
+    [
+     "Avatar-led channels",
+     "One reusable presenter, a video every day, for you or a client"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Video",
+   "title": "Cómo usar Higgsfield para",
+   "em": "ganar dinero con vídeos de IA.",
+   "chips": [
+    [
+     "4 formas",
+     "de ganar dinero"
+    ],
+    [
+     "30 días",
+     "de cero al primer cliente"
+    ],
+    [
+     "15 $/mes",
+     "planes de pago desde"
+    ],
+    [
+     "1 habilidad",
+     "dirigir, no pulsar botones"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "list_title": "4 formas de ganar dinero",
+   "list_em": "con Higgsfield.",
+   "items": [
+    [
+     "Agencia de vídeo unipersonal",
+     "Paquetes mensuales de vídeos cortos para negocios locales"
+    ],
+    [
+     "Variaciones de anuncios",
+     "Nuevos ganchos, caras e idiomas para marcas que ya anuncian"
+    ],
+    [
+     "Series de microdrama",
+     "Episodios cortos diarios que crean audiencia y luego acuerdos con marcas"
+    ],
+    [
+     "Canales con avatar",
+     "Un presentador reutilizable, un vídeo al día, para ti o un cliente"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Video",
+   "title": "Come usare Higgsfield per",
+   "em": "guadagnare con i video IA.",
+   "chips": [
+    [
+     "4 modi",
+     "per guadagnare"
+    ],
+    [
+     "30 giorni",
+     "da zero al primo cliente"
+    ],
+    [
+     "15 $/mese",
+     "piani a pagamento da"
+    ],
+    [
+     "1 abilità",
+     "la regia, non i pulsanti"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "list_title": "4 modi per guadagnare",
+   "list_em": "con Higgsfield.",
+   "items": [
+    [
+     "Agenzia video individuale",
+     "Pacchetti mensili di video brevi per attività locali"
+    ],
+    [
+     "Varianti di annunci",
+     "Nuovi hook, volti e lingue per brand che già fanno pubblicità"
+    ],
+    [
+     "Serie micro-drama",
+     "Episodi brevi ogni giorno per creare un pubblico, poi accordi con i brand"
+    ],
+    [
+     "Canali con avatar",
+     "Un presentatore riutilizzabile, un video al giorno, per te o per un cliente"
+    ]
+   ]
+  }
+ },
+ "photo": "_content/video-series/01-higgsfield-make-money/photo.jpg"
+}

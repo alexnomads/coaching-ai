@@ -1,9 +1,12 @@
 NUM = "05"; DIR = "05-ai-avatar-from-photo"; TAG = "AI Avatar"; IMG = "video-05-avatar-photo"
-LOGOS = ["googlegemini", "higgsfield"]; BADGES = ["HeyGen"]
+LOGOS = ["googlegemini", "heygen", "higgsfield"]; BADGES = []
 _S = ('Higgsfield, <a href="https://higgsfield.ai/blog/keep-ai-character-consistent" target="_blank" rel="noopener">"Soul ID Explained"</a> (October 2026): {a}. Google Gemini Help, <a href="https://support.google.com/gemini/answer/16126339" target="_blank" rel="noopener">"Create videos with Gemini Apps"</a>: {b}. Google, <a href="https://support.google.com/flow/answer/16526234" target="_blank" rel="noopener">"Manage your Google Flow credits"</a>: {c}. {d}')
 SRC = {"en": _S.format(a="photo count and resolution for a trained avatar", b="photo-to-video in Gemini and the rule on photos you have the right to use", c="free daily credits", d="The four methods, the photo checklist and the prompts are from my own coaching work."),
        "es": _S.format(a="número de fotos y resolución para un avatar entrenado", b="de foto a vídeo en Gemini y la norma sobre fotos que tienes derecho a usar", c="créditos diarios gratuitos", d="Los cuatro métodos, la lista de comprobación y los prompts salen de mi trabajo como coach."),
        "it": _S.format(a="numero di foto e risoluzione per un avatar addestrato", b="da foto a video in Gemini e la regola sulle foto che hai il diritto di usare", c="crediti giornalieri gratuiti", d="I quattro metodi, la checklist delle foto e i prompt vengono dal mio lavoro di coaching.")}
+
+PHOTO = "_content/video-series/05-ai-avatar-from-photo/photo.jpg"
+PHOTO_CREDIT = ("David Garbrah", "https://unsplash.com/photos/v0pE353fpoU")
 
 L = {
 "en": dict(

@@ -5,6 +5,9 @@ SRC = {"en": _S.format(a="50 free credits a day for non-subscribers", b="HeyGen 
        "es": _S.format(a="50 créditos gratis al día sin suscripción", b="plan gratuito de HeyGen", c="plan gratuito sin uso comercial", d="Los tres tipos de vídeo con IA, el flujo de 6 pasos y la elección de herramientas salen de mi trabajo con alumnos y clientes."),
        "it": _S.format(a="50 crediti gratuiti al giorno senza abbonamento", b="piano gratuito di HeyGen", c="piano gratuito senza uso commerciale", d="I tre tipi di video IA, il flusso in 6 passi e la scelta degli strumenti vengono dal mio lavoro con studenti e clienti.")}
 
+PHOTO = "_content/video-series/06-create-video-using-ai/photo.jpg"
+PHOTO_CREDIT = ("Jakob Owens", "https://unsplash.com/photos/CiUR8zISX60")
+
 L = {
 "en": dict(
  slug="how-to-create-video-using-ai",

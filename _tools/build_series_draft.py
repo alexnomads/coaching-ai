@@ -26,7 +26,8 @@ VENICE = "https://venice.ai/chat?ref=05rQoP"
 BOOK = "https://alessandrocapezza.youcanbook.me/"
 LOGO_FILES = {"higgsfield": "assets/blog/logos/higgsfield.webp", "venice": "assets/blog/logos/venice.webp",
               "googlegemini": "assets/blog/logos/googlegemini.svg", "tiktok": "assets/blog/logos/tiktok.svg",
-              "instagram": "assets/blog/logos/instagram.svg", "whatsapp": "assets/blog/logos/whatsapp.svg"}
+              "instagram": "assets/blog/logos/instagram.svg", "whatsapp": "assets/blog/logos/whatsapp.svg",
+              "runway": "assets/blog/logos/runway.webp", "heygen": "assets/blog/logos/heygen.webp", "kling": "assets/blog/logos/kling.webp"}
 T = {
  "en": dict(back="← Back to Blog", min="min read", by="By", short="Short answer", faq="FAQ", src="Sources:",
             h_label="Try Higgsfield", h_text="Start on the free plan to learn the studios, then upgrade when you need commercial rights or more credits.", h_btn="Open Higgsfield →",
@@ -79,6 +80,16 @@ def block(b, lang, ctx):
     raise ValueError(k)
 
 
+def credit(ctx, lang):
+    c = ctx.get("credit")
+    if not c: return ""
+    import ast, re as _re
+    m = _re.match(r' (\{.*?\}): (.*)', c)
+    d = ast.literal_eval(m.group(1)); rest = m.group(2)
+    on = {"en": "on Unsplash", "es": "en Unsplash", "it": "su Unsplash"}[lang]
+    return f" {d[lang]}: " + rest.replace("on Unsplash", on)
+
+
 def article(lang, L, ctx):
     t = T[lang]
     body = "".join(block(b, lang, dict(ctx, L=L)) for b in L["body"])
@@ -123,7 +134,7 @@ def article(lang, L, ctx):
       <a href="/ai-video-course-booking.html" class="cta-secondary" data-cta="video-{ctx['num']}-{lang}-end-course">{t['end_2']}</a>
     </div>
 
-    <p class="sources"><strong>{t['src']}</strong> {L['sources']}</p>
+    <p class="sources"><strong>{t['src']}</strong> {L['sources']}{credit(ctx, lang)}</p>
 
     <div class="related" data-series="ai-video"></div>
 
@@ -142,6 +153,9 @@ def main(spec_path):
     out = SERIES / S["DIR"]
     out.mkdir(parents=True, exist_ok=True)
     ctx = {"num": S["NUM"], "tag": S["TAG"], "img": S["IMG"]}
+    if S.get("PHOTO_CREDIT"):
+        name, url = S["PHOTO_CREDIT"]
+        ctx["credit"] = f' {{"en": "Header photo", "es": "Foto de cabecera", "it": "Foto di copertina"}}: <a href="{url}" target="_blank" rel="noopener">{name}</a> on Unsplash.'
     langs = {}
     for lang, L in S["L"].items():
         suf = "" if lang == "en" else f".{lang}"
@@ -161,6 +175,8 @@ def main(spec_path):
                        "badges": S.get("BADGES", []), "list_title": L["list_title"], "list_em": L["list_em"], "items": L["items"]}
     imgs = {"out": f"assets/blog/{S['IMG']}", "fonts": "/tmp/fontpkg/node_modules",
             "logos": {k: LOGO_FILES[k] for k in S.get("LOGOS", [])}, "langs": langs}
+    if S.get("PHOTO"): imgs["photo"] = S["PHOTO"]
+    if S.get("VISUAL_HTML"): imgs["visual_html"] = S["VISUAL_HTML"]
     (out / "images.json").write_text(json.dumps(imgs, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, str(ROOT / "_tools/render_video_series_images.py"), str(out / "images.json")], check=True)
     q = json.loads((SERIES / "queue.json").read_text())

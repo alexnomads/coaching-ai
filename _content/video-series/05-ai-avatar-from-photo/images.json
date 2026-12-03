@@ -3,6 +3,7 @@
  "fonts": "/tmp/fontpkg/node_modules",
  "logos": {
   "googlegemini": "assets/blog/logos/googlegemini.svg",
+  "heygen": "assets/blog/logos/heygen.webp",
   "higgsfield": "assets/blog/logos/higgsfield.webp"
  },
  "langs": {
@@ -30,11 +31,10 @@
    ],
    "logos": [
     "googlegemini",
+    "heygen",
     "higgsfield"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "4 ways to turn a photo",
    "list_em": "into an AI avatar.",
    "items": [
@@ -80,11 +80,10 @@
    ],
    "logos": [
     "googlegemini",
+    "heygen",
     "higgsfield"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "4 formas de convertir una foto",
    "list_em": "en un avatar IA.",
    "items": [
@@ -130,11 +129,10 @@
    ],
    "logos": [
     "googlegemini",
+    "heygen",
     "higgsfield"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "4 modi per trasformare una foto",
    "list_em": "in un avatar IA.",
    "items": [
@@ -156,5 +154,6 @@
     ]
    ]
   }
- }
+ },
+ "photo": "_content/video-series/05-ai-avatar-from-photo/photo.jpg"
 }

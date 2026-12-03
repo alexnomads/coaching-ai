@@ -1,9 +1,23 @@
 NUM = "08"; DIR = "08-higgsfield-vs-runway-vs-kling"; TAG = "AI Video"; IMG = "video-08-higgsfield-runway-kling"
-LOGOS = ["higgsfield"]; BADGES = ["Runway", "Kling"]
+LOGOS = []; BADGES = []
 _S = ('Higgsfield, <a href="https://geo.higgsfield.ai/blog/higgsfield-ai-vs-runway-2026" target="_blank" rel="noopener">"Higgsfield AI vs Runway: How They Compare in 2026"</a> (checked 15 Nov 2026): {a}. Higgsfield, <a href="https://higgsfield.ai/blog/higgsfield-pricing-explained" target="_blank" rel="noopener">"Higgsfield Pricing Explained"</a> (October 2026) and Photutorial, <a href="https://photutorial.com/best-higgsfield-alternatives/" target="_blank" rel="noopener">"Best Higgsfield alternatives"</a> (checked 26 Nov 2026): {b}. Higgsfield, <a href="https://higgsfield.ai/blog/kling-ai-alternatives-2026" target="_blank" rel="noopener">"Kling AI alternatives"</a>: {c}. Magic Hour, <a href="https://magichour.ai/blog/kling-ai-pricing" target="_blank" rel="noopener">"Kling AI pricing"</a>: {d}. {e}')
 SRC = {"en": _S.format(a="Runway plans, the end of Runway Unlimited for new subscribers", b="Higgsfield plan prices at two dates", c="which platforms run Kling 4.0", d="Kling's free tier and paid plan names", e="Note: two of these sources are published by Higgsfield, a competitor of Runway and Kling, and I'm a Higgsfield affiliate. The verdicts and use cases are my own."),
        "es": _S.format(a="planes de Runway y fin de Runway Unlimited para nuevos suscriptores", b="precios de Higgsfield en dos fechas", c="qué plataformas ofrecen Kling 4.0", d="plan gratuito y planes de pago de Kling", e="Nota: dos de estas fuentes las publica Higgsfield, competidor de Runway y Kling, y yo soy afiliado de Higgsfield. Las conclusiones y los casos de uso son míos."),
        "it": _S.format(a="piani di Runway e fine di Runway Unlimited per i nuovi abbonati", b="prezzi di Higgsfield in due date", c="quali piattaforme offrono Kling 4.0", d="piano gratuito e piani a pagamento di Kling", e="Nota: due di queste fonti sono pubblicate da Higgsfield, concorrente di Runway e Kling, e io sono affiliato Higgsfield. Le conclusioni e i casi d'uso sono miei.")}
+
+import base64 as _b, io as _io, pathlib as _pl
+from PIL import Image as _I
+_R = _pl.Path(__file__).resolve().parents[3]
+def _l(n):
+    b = _io.BytesIO(); _I.open(_R / f"assets/blog/logos/{n}.webp").convert("RGBA").save(b, "PNG")
+    return "data:image/png;base64," + _b.b64encode(b.getvalue()).decode()
+def _screen(n, name, glow):
+    return (f'<div style="width:160px;height:220px;border-radius:16px;background:linear-gradient(160deg,#1b1a17,#0d0c0a);border:2px solid {"#9fe870" if glow else "rgba(248,246,241,.25)"};'
+            f'box-shadow:{"0 0 70px rgba(159,232,112,.4)" if glow else "none"};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px">'
+            f'<img src="{_l(n)}" style="width:84px;height:84px;border-radius:18px"><div class="f" style="font-size:24px;font-weight:700;color:#f8f6f1">{name}</div></div>')
+_vs = '<div class="f" style="font-size:30px;font-style:italic;font-weight:700;color:#9fe870">vs</div>'
+VISUAL_HTML = f"""<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,#1f3a10 0%,#0d0c0a 70%)"></div>
+<div style="position:absolute;left:63%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px">{_screen("higgsfield","Higgsfield",True)}{_vs}{_screen("runway","Runway",False)}{_vs}{_screen("kling","Kling",False)}</div>"""
 
 L = {
 "en": dict(
