@@ -85,3 +85,4 @@ One line per published piece. Newest at the bottom. Format:
 2026-12-01 | blog-weekly | 34 Buying criteria + 11 Belief you reject | S1 | Greg Isenberg ep. Open Source + AI is Creating Millionaires (guest Elie, 30 Nov 2026) + Rocket shutdown 31 Dec (TechCrunch, 29 Nov) | Before you build on an AI tool, ask one question: can you leave?
 2026-12-02 | linkedin | 15 Before & after | S2 | — | His report went from 5 minutes to 1. That wasn't the win.
 2026-12-02 | instagram | 15 Before & after | S2 | — | His report went from 5 minutes to 1. That wasn't the win.
+2026-12-03 | linkedin | 30 Best-fit customers | S7 | Amazon Ergo open-weight model for agents (TechCrunch, 1 Dec) | A lead engineer at a bank didn't ask me for a certificate.
