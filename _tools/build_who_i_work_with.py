@@ -178,7 +178,7 @@ def nav(lang, alts):
 </div>"""
     t = NAV_TPL[lang].replace('class="sn sn-dark"', 'class="sn"').replace("/assets/aicoachalex-mark.png", "/assets/aicoachalex-mark-96.webp")
     t = t.replace(f'href="{UI[lang]["old_page"]}" class="sn-cur"', f'href="{UI[lang]["base"]}" class="sn-cur"')
-    t = re.sub(r'(<a href="%s" class="sn-cur">[^<]+</a>)' % re.escape(UI[lang]["base"]), lambda m: m.group(1) + f'\n      <a href="{KIDS_LINK[lang][0]}">{KIDS_LINK[lang][1]}</a>\n      <a href="/about.html">{ABOUT_LINK[lang]}</a>', t)
+    t = re.sub(r'(<a href="%s" class="sn-cur">[^<]+</a>)' % re.escape(UI[lang]["base"]), lambda m: m.group(1) + f'\n      <a href="{KIDS_LINK[lang][0]}">{KIDS_LINK[lang][1]}</a>\n      <a href="/about.{lang}.html">{ABOUT_LINK[lang]}</a>', t)
     t = re.sub(r'<div class="sn-lang">.*?</div>', lambda m: sw, t, flags=re.S)
     return t
 
