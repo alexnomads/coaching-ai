@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-create-video-using-gemini-google-flow",
+ "title": "Cómo crear vídeo con Gemini y Google Flow",
+ "og_title": "Cómo crear vídeo con Gemini y Google Flow",
+ "description": "Crea vídeo con IA en Gemini y Google Flow: clips rápidos en Gemini, proyectos en Flow con Veo 3.1, 50 créditos gratis al día y un flujo paso a paso.",
+ "tag": "AI Video",
+ "read_min": 7,
+ "excerpt": "La app de Gemini para clips rápidos, Google Flow para proyectos. Cómo crear vídeo con Veo 3.1, qué cubren los 50 créditos gratis al día y un flujo para planos coherentes.",
+ "keywords": "cómo crear vídeo con Gemini, cómo crear vídeo con Google Flow, vídeo IA Gemini, tutorial Google Flow, Veo 3.1, créditos gratis Google Flow, generar vídeo Gemini, ingredients to video",
+ "image": "/assets/blog/video-07-gemini-flow/og-es.png",
+ "faq": [
+  [
+   "¿Puedo crear vídeos con Gemini gratis?",
+   "Google Flow da 50 créditos gratis al día a quien no tiene suscripción a Google AI para generar con Veo 3.1. En la app de Gemini, el vídeo depende de tu plan y país; si no ves la opción Vídeo, usa Flow."
+  ],
+  [
+   "¿Cuánto duran los vídeos de Gemini?",
+   "Los vídeos generados en la app de Gemini duran 8 segundos, según la ayuda de Google. Para vídeos más largos, crea varios planos en Google Flow y usa Extend y Scenebuilder."
+  ],
+  [
+   "¿Qué es Google Flow?",
+   "Google Flow es la herramienta de cine con IA de Google basada en sus modelos Veo. Añade herramientas de proyecto como Ingredients to Video, Frames to Video, Extend y Scenebuilder para crear y unir planos coherentes."
+  ],
+  [
+   "¿Cómo mantengo el mismo personaje en Google Flow?",
+   "Usa Ingredients to Video: añade tu personaje como imagen, etiquétalo en cada prompt y mantén idéntica la descripción en todos los planos. Empezar cada plano desde un fotograma también ayuda."
+  ],
+  [
+   "¿Cuánto cuesta Google Flow?",
+   "Es gratis con 50 créditos al día sin suscripción. Google AI Pro cuesta 19,99 $ al mes con 1.000 créditos y AI Ultra 249,99 $ al mes con 25.000, según la página de Flow. Los precios varían según el país."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "como-crear-video-con-gemini-google-flow"
+}

@@ -1,0 +1,159 @@
+{
+ "out": "assets/blog/video-08-higgsfield-runway-kling",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "higgsfield": "assets/blog/logos/higgsfield.webp"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Video",
+   "title": "Higgsfield vs Runway",
+   "em": "vs Kling.",
+   "chips": [
+    [
+     "3 tools",
+     "compared"
+    ],
+    [
+     "$15",
+     "Runway Standard"
+    ],
+    [
+     "$15–19",
+     "Higgsfield entry"
+    ],
+    [
+     "1 tip",
+     "pick by job, not hype"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [
+    "Runway",
+    "Kling"
+   ],
+   "list_title": "Which one",
+   "list_em": "should you pick?",
+   "items": [
+    [
+     "Higgsfield",
+     "Ads, avatars, short dramas: many models and ready-made studios"
+    ],
+    [
+     "Runway",
+     "Editing control: camera, frames, a pro editing environment"
+    ],
+    [
+     "Kling",
+     "Realistic motion at a low entry price, also inside other platforms"
+    ],
+    [
+     "Not sure yet?",
+     "Learn on Venice or Google Flow first, then choose"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Video",
+   "title": "Higgsfield vs Runway",
+   "em": "vs Kling.",
+   "chips": [
+    [
+     "3 herramientas",
+     "comparadas"
+    ],
+    [
+     "15 $",
+     "Runway Standard"
+    ],
+    [
+     "15–19 $",
+     "entrada Higgsfield"
+    ],
+    [
+     "1 consejo",
+     "elige por tarea, no por moda"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [
+    "Runway",
+    "Kling"
+   ],
+   "list_title": "¿Cuál",
+   "list_em": "deberías elegir?",
+   "items": [
+    [
+     "Higgsfield",
+     "Anuncios, avatares, microdramas: muchos modelos y estudios listos"
+    ],
+    [
+     "Runway",
+     "Control de edición: cámara, fotogramas, entorno profesional"
+    ],
+    [
+     "Kling",
+     "Movimiento realista a bajo precio, también dentro de otras plataformas"
+    ],
+    [
+     "¿Aún no lo sabes?",
+     "Aprende primero en Venice o Google Flow y luego elige"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Video",
+   "title": "Higgsfield vs Runway",
+   "em": "vs Kling.",
+   "chips": [
+    [
+     "3 strumenti",
+     "a confronto"
+    ],
+    [
+     "15 $",
+     "Runway Standard"
+    ],
+    [
+     "15–19 $",
+     "ingresso Higgsfield"
+    ],
+    [
+     "1 consiglio",
+     "scegli per lavoro, non per moda"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [
+    "Runway",
+    "Kling"
+   ],
+   "list_title": "Quale",
+   "list_em": "dovresti scegliere?",
+   "items": [
+    [
+     "Higgsfield",
+     "Pubblicità, avatar, micro-drama: molti modelli e studi pronti"
+    ],
+    [
+     "Runway",
+     "Controllo del montaggio: camera, fotogrammi, ambiente pro"
+    ],
+    [
+     "Kling",
+     "Movimento realistico a basso costo, anche dentro altre piattaforme"
+    ],
+    [
+     "Non sei ancora sicuro?",
+     "Impara prima su Venice o Google Flow, poi scegli"
+    ]
+   ]
+  }
+ }
+}

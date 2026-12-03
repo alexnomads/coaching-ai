@@ -3,5 +3,40 @@
   "dir": "01-higgsfield-make-money",
   "approved": true,
   "published": "2026-12-03"
+ },
+ {
+  "dir": "02-how-to-create-ai-avatar",
+  "approved": false,
+  "published": null
+ },
+ {
+  "dir": "03-ai-avatar-higgsfield",
+  "approved": false,
+  "published": null
+ },
+ {
+  "dir": "04-ai-avatar-free",
+  "approved": false,
+  "published": null
+ },
+ {
+  "dir": "05-ai-avatar-from-photo",
+  "approved": false,
+  "published": null
+ },
+ {
+  "dir": "06-create-video-using-ai",
+  "approved": false,
+  "published": null
+ },
+ {
+  "dir": "07-video-gemini-google-flow",
+  "approved": false,
+  "published": null
+ },
+ {
+  "dir": "08-higgsfield-vs-runway-vs-kling",
+  "approved": false,
+  "published": null
  }
 ]

@@ -1,0 +1,160 @@
+{
+ "out": "assets/blog/video-05-avatar-photo",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "googlegemini": "assets/blog/logos/googlegemini.svg",
+  "higgsfield": "assets/blog/logos/higgsfield.webp"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Avatar",
+   "title": "How to create an AI avatar",
+   "em": "from a photo.",
+   "chips": [
+    [
+     "1 photo",
+     "restyle or animate"
+    ],
+    [
+     "20+ photos",
+     "for a digital twin"
+    ],
+    [
+     "4 methods",
+     "from still to video"
+    ],
+    [
+     "960 px+",
+     "minimum photo width"
+    ]
+   ],
+   "logos": [
+    "googlegemini",
+    "higgsfield"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "4 ways to turn a photo",
+   "list_em": "into an AI avatar.",
+   "items": [
+    [
+     "Restyle it",
+     "ChatGPT or Gemini: 3D, illustration, studio portrait"
+    ],
+    [
+     "Make it talk",
+     "Talking-photo tools read your script with lip-sync"
+    ],
+    [
+     "Animate it",
+     "Use the photo as the first frame of a video"
+    ],
+    [
+     "Train a twin",
+     "20+ photos, then the same face everywhere"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Avatar",
+   "title": "Cómo crear un avatar con IA",
+   "em": "desde una foto.",
+   "chips": [
+    [
+     "1 foto",
+     "reestilizar o animar"
+    ],
+    [
+     "20+ fotos",
+     "para un gemelo digital"
+    ],
+    [
+     "4 métodos",
+     "de imagen fija a vídeo"
+    ],
+    [
+     "960 px+",
+     "ancho mínimo de la foto"
+    ]
+   ],
+   "logos": [
+    "googlegemini",
+    "higgsfield"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "4 formas de convertir una foto",
+   "list_em": "en un avatar IA.",
+   "items": [
+    [
+     "Reestilízala",
+     "ChatGPT o Gemini: 3D, ilustración, retrato de estudio"
+    ],
+    [
+     "Hazla hablar",
+     "Las herramientas de foto parlante leen tu guion con sincronía labial"
+    ],
+    [
+     "Anímala",
+     "Usa la foto como primer fotograma de un vídeo"
+    ],
+    [
+     "Entrena un gemelo",
+     "20+ fotos y luego la misma cara en todas partes"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Avatar",
+   "title": "Come creare un avatar IA",
+   "em": "da una foto.",
+   "chips": [
+    [
+     "1 foto",
+     "restyling o animazione"
+    ],
+    [
+     "20+ foto",
+     "per un gemello digitale"
+    ],
+    [
+     "4 metodi",
+     "dall'immagine al video"
+    ],
+    [
+     "960 px+",
+     "larghezza minima"
+    ]
+   ],
+   "logos": [
+    "googlegemini",
+    "higgsfield"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "4 modi per trasformare una foto",
+   "list_em": "in un avatar IA.",
+   "items": [
+    [
+     "Cambia stile",
+     "ChatGPT o Gemini: 3D, illustrazione, ritratto da studio"
+    ],
+    [
+     "Falla parlare",
+     "Gli strumenti di foto parlante recitano il tuo testo con il labiale"
+    ],
+    [
+     "Animala",
+     "Usa la foto come primo fotogramma di un video"
+    ],
+    [
+     "Addestra un gemello",
+     "20+ foto, poi lo stesso volto ovunque"
+    ]
+   ]
+  }
+ }
+}

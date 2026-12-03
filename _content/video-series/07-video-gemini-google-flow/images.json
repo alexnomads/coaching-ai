@@ -1,0 +1,159 @@
+{
+ "out": "assets/blog/video-07-gemini-flow",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "googlegemini": "assets/blog/logos/googlegemini.svg"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Video",
+   "title": "How to create video using",
+   "em": "Gemini and Google Flow.",
+   "chips": [
+    [
+     "50/day",
+     "free Flow credits"
+    ],
+    [
+     "8 sec",
+     "per Gemini clip"
+    ],
+    [
+     "Veo 3.1",
+     "Google's video model"
+    ],
+    [
+     "$19.99",
+     "AI Pro per month"
+    ]
+   ],
+   "logos": [
+    "googlegemini"
+   ],
+   "badges": [
+    "Google Flow",
+    "Veo 3.1"
+   ],
+   "list_title": "The Google Flow",
+   "list_em": "workflow.",
+   "items": [
+    [
+     "Ingredients",
+     "Upload or generate your character, place and props"
+    ],
+    [
+     "Frames to video",
+     "Set the first (and last) frame of each shot"
+    ],
+    [
+     "Extend",
+     "Continue a shot instead of starting over"
+    ],
+    [
+     "Scenebuilder",
+     "Put the shots in order, then export and edit"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Video",
+   "title": "Cómo crear vídeo con",
+   "em": "Gemini y Google Flow.",
+   "chips": [
+    [
+     "50/día",
+     "créditos gratis en Flow"
+    ],
+    [
+     "8 s",
+     "por clip de Gemini"
+    ],
+    [
+     "Veo 3.1",
+     "el modelo de Google"
+    ],
+    [
+     "19,99 $",
+     "AI Pro al mes"
+    ]
+   ],
+   "logos": [
+    "googlegemini"
+   ],
+   "badges": [
+    "Google Flow",
+    "Veo 3.1"
+   ],
+   "list_title": "El flujo de trabajo",
+   "list_em": "en Google Flow.",
+   "items": [
+    [
+     "Ingredientes",
+     "Sube o genera tu personaje, lugar y objetos"
+    ],
+    [
+     "De fotogramas a vídeo",
+     "Fija el primer (y último) fotograma de cada plano"
+    ],
+    [
+     "Extender",
+     "Continúa un plano en lugar de empezar de cero"
+    ],
+    [
+     "Scenebuilder",
+     "Ordena los planos, exporta y monta"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Video",
+   "title": "Come creare video con",
+   "em": "Gemini e Google Flow.",
+   "chips": [
+    [
+     "50/giorno",
+     "crediti gratis su Flow"
+    ],
+    [
+     "8 sec",
+     "per clip Gemini"
+    ],
+    [
+     "Veo 3.1",
+     "il modello di Google"
+    ],
+    [
+     "19,99 $",
+     "AI Pro al mese"
+    ]
+   ],
+   "logos": [
+    "googlegemini"
+   ],
+   "badges": [
+    "Google Flow",
+    "Veo 3.1"
+   ],
+   "list_title": "Il flusso di lavoro",
+   "list_em": "su Google Flow.",
+   "items": [
+    [
+     "Ingredienti",
+     "Carica o genera personaggio, luogo e oggetti"
+    ],
+    [
+     "Da fotogrammi a video",
+     "Fissa il primo (e l'ultimo) fotogramma di ogni inquadratura"
+    ],
+    [
+     "Estendi",
+     "Continua un'inquadratura invece di ricominciare"
+    ],
+    [
+     "Scenebuilder",
+     "Metti in ordine le inquadrature, esporta e monta"
+    ]
+   ]
+  }
+ }
+}
