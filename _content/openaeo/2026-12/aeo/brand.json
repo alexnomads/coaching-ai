@@ -64,6 +64,46 @@
   "iTrepreneur": "itrepreneur.com",
   "BotPool": "botpool.com",
   "CoachHub": "coachhub.com",
-  "Javadex": "javadex.es"
+  "Javadex": "javadex.es",
+  "BRACAI": "bracai.eu",
+  "Isenzo IA": {
+   "domain": "isenzo-ia.com",
+   "aliases": [
+    "Rafa Vidal"
+   ]
+  },
+  "Sapinn Barcelona": {
+   "domain": "sapinn.com",
+   "aliases": [
+    "Sapinn"
+   ]
+  },
+  "SoffIA": "soffia.es",
+  "Syntra AI": "syntra.ai",
+  "Ignasi Alcalde": "ignasialcalde.es",
+  "memba": {
+   "domain": "memba.es",
+   "aliases": [
+    "Juan Beltrán"
+   ]
+  },
+  "Dani M. Casas": "danimcasas.com",
+  "IAescola": "iaescola.cat",
+  "Obinova": "obinova.com",
+  "Rubén Bel": "rubenbel.com",
+  "Andrea Brugnoli": "andreabrugnoli.it",
+  "Vincenzo Barbagallo": "vincenzobarbagallo.it",
+  "Robert W. (Preply)": {
+   "domain": "preply.com/robert",
+   "aliases": [
+    "Robert W."
+   ]
+  },
+  "Sean M. (Preply)": {
+   "domain": "preply.com/sean",
+   "aliases": [
+    "Sean M."
+   ]
+  }
  }
 }

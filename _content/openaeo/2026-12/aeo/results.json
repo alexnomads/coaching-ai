@@ -1,11 +1,16 @@
 {
   "brand": "AI Coach Alex",
   "summary": {
-    "answers": 20,
-    "brand_named": "1/20",
-    "own_site_cited": "0/20",
-    "named_first": "1/20",
+    "answers": 31,
+    "brand_named": "6/31",
+    "own_site_cited": "0/31",
+    "named_first": "5/31",
     "by_engine": {
+      "chatgpt": {
+        "named": "5/11",
+        "own_site_cited": "0/11",
+        "recommended": "5/11"
+      },
       "claude": {
         "named": "0/12",
         "own_site_cited": "0/12",
@@ -19,34 +24,49 @@
     },
     "by_type": {
       "untagged": {
-        "named": "1/20",
-        "own_site_cited": "0/20",
-        "recommended": "1/20"
+        "named": "6/31",
+        "own_site_cited": "0/31",
+        "recommended": "6/31"
       }
     },
     "by_words": {
       "untagged": {
-        "named": "1/20",
-        "own_site_cited": "0/20",
-        "recommended": "1/20"
+        "named": "6/31",
+        "own_site_cited": "0/31",
+        "recommended": "6/31"
       }
     },
     "times_named_per_brand": {
+      "AI Coach Alex": 6,
+      "BRACAI": 4,
+      "Preply": 4,
       "MentorCruise": 4,
+      "Sapinn Barcelona": 3,
+      "SoffIA": 3,
+      "OpenAI Academy": 3,
       "Rocky.ai": 3,
       "CoachHub": 3,
+      "memba": 2,
+      "Isenzo IA": 2,
+      "Sean M. (Preply)": 2,
+      "Coach IA Pro": 2,
       "BetterUp": 2,
-      "Preply": 2,
       "Javadex": 2,
+      "Syntra AI": 1,
+      "Ignasi Alcalde": 1,
+      "Dani M. Casas": 1,
+      "IAescola": 1,
+      "Robert W. (Preply)": 1,
+      "Obinova": 1,
+      "Rub\u00e9n Bel": 1,
+      "Andrea Brugnoli": 1,
+      "Vincenzo Barbagallo": 1,
       "Beatriz Martin (Malt)": 1,
       "Silvia Bardani": 1,
       "Sintra": 1,
-      "OpenAI Academy": 1,
-      "AI Coach Alex": 1,
       "Xavi Creus": 1,
       "iTrepreneur": 1,
       "BotPool": 1,
-      "Coach IA Pro": 1,
       "Tready": 1,
       "Ambra Piscopo": 1
     },
@@ -70,6 +90,10 @@
       [
         "kanerika.com",
         2
+      ],
+      [
+        "yourbusiness.com",
+        1
       ],
       [
         "aisuperior.com",
@@ -106,13 +130,10 @@
       [
         "rankmyai.com",
         1
-      ],
-      [
-        "slashdot.org",
-        1
       ]
     ],
     "answers_naming_no_tracked_brand": [
+      "chatgpt/p12",
       "claude/p06",
       "claude/p07",
       "claude/p08",
@@ -124,29 +145,49 @@
     "recommended_names_matching_no_tracked_brand": {
       "GlowCoach": 1
     },
-    "recommended_lists_filled": "20/20",
-    "brand_recommended": "1/20",
-    "brand_mentioned_not_recommended": "0/20",
-    "brand_recommended_first": "1/20",
+    "recommended_lists_filled": "31/31",
+    "brand_recommended": "6/31",
+    "brand_mentioned_not_recommended": "0/31",
+    "brand_recommended_first": "6/31",
     "brand_positions_when_recommended": [
+      "1 of 5",
+      "1 of 3",
+      "1 of 3",
+      "1 of 3",
+      "1 of 4",
       "1 of 2"
     ],
     "share_of_voice": {
-      "Preply": "13.3%",
-      "MentorCruise": "13.3%",
-      "Beatriz Martin (Malt)": "6.7%",
-      "Silvia Bardani": "6.7%",
-      "OpenAI Academy": "6.7%",
-      "AI Coach Alex": "6.7%",
-      "Xavi Creus": "6.7%",
-      "iTrepreneur": "6.7%",
-      "GlowCoach": "6.7%",
-      "BotPool": "6.7%",
-      "Coach IA Pro": "6.7%",
-      "Ambra Piscopo": "6.7%",
-      "Tready": "6.7%"
+      "AI Coach Alex": "14.3%",
+      "BRACAI": "9.5%",
+      "OpenAI Academy": "7.1%",
+      "memba": "4.8%",
+      "Isenzo IA": "4.8%",
+      "Coach IA Pro": "4.8%",
+      "Preply": "4.8%",
+      "MentorCruise": "4.8%",
+      "Syntra AI": "2.4%",
+      "Ignasi Alcalde": "2.4%",
+      "Sapinn Barcelona": "2.4%",
+      "Dani M. Casas": "2.4%",
+      "IAescola": "2.4%",
+      "Robert W. (Preply)": "2.4%",
+      "Sean M. (Preply)": "2.4%",
+      "Obinova": "2.4%",
+      "Rub\u00e9n Bel": "2.4%",
+      "Andrea Brugnoli": "2.4%",
+      "Vincenzo Barbagallo": "2.4%",
+      "Beatriz Martin (Malt)": "2.4%",
+      "Silvia Bardani": "2.4%",
+      "Xavi Creus": "2.4%",
+      "iTrepreneur": "2.4%",
+      "GlowCoach": "2.4%",
+      "BotPool": "2.4%",
+      "Ambra Piscopo": "2.4%",
+      "Tready": "2.4%"
     },
     "recommended_no_vendor": [
+      "chatgpt/p12",
       "claude/p02",
       "claude/p04",
       "claude/p06",
@@ -161,6 +202,337 @@
     "skipped_files": []
   },
   "answers": [
+    {
+      "engine": "chatgpt",
+      "id": "p01",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "BRACAI",
+        "Syntra AI",
+        "Ignasi Alcalde",
+        "memba"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "AI Coach Alex",
+        "BRACAI",
+        "Syntra AI",
+        "Ignasi Alcalde",
+        "memba"
+      ],
+      "recommended_as_matched": [
+        "AI Coach Alex",
+        "BRACAI",
+        "Syntra AI",
+        "Ignasi Alcalde",
+        "memba"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p02",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Isenzo IA",
+        "BRACAI",
+        "Sapinn Barcelona",
+        "SoffIA"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Isenzo IA",
+        "BRACAI",
+        "Sapinn Barcelona"
+      ],
+      "recommended_as_matched": [
+        "Isenzo IA",
+        "BRACAI",
+        "Sapinn Barcelona"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p03",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "Dani M. Casas",
+        "IAescola",
+        "SoffIA",
+        "Sapinn Barcelona"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "AI Coach Alex",
+        "Dani M. Casas",
+        "IAescola"
+      ],
+      "recommended_as_matched": [
+        "AI Coach Alex",
+        "Dani M. Casas",
+        "IAescola"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p04",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "OpenAI Academy"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "OpenAI Academy"
+      ],
+      "recommended_as_matched": [
+        "OpenAI Academy"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p05",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Preply",
+        "AI Coach Alex",
+        "Robert W. (Preply)",
+        "Sean M. (Preply)"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 2,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "AI Coach Alex",
+        "Robert W. (Preply)",
+        "Sean M. (Preply)"
+      ],
+      "recommended_as_matched": [
+        "AI Coach Alex",
+        "Robert W. (Preply)",
+        "Sean M. (Preply)"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p06",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "OpenAI Academy"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "OpenAI Academy"
+      ],
+      "recommended_as_matched": [
+        "OpenAI Academy"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p07",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "Isenzo IA",
+        "BRACAI"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "AI Coach Alex",
+        "Isenzo IA",
+        "BRACAI"
+      ],
+      "recommended_as_matched": [
+        "AI Coach Alex",
+        "Isenzo IA",
+        "BRACAI"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p08",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Obinova",
+        "BRACAI"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Obinova",
+        "BRACAI"
+      ],
+      "recommended_as_matched": [
+        "Obinova",
+        "BRACAI"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p09",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "AI Coach Alex",
+        "Preply",
+        "Coach IA Pro",
+        "Rub\u00e9n Bel",
+        "memba",
+        "SoffIA",
+        "Sapinn Barcelona"
+      ],
+      "brand_named": true,
+      "brand_position_among_named": 1,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "AI Coach Alex",
+        "Coach IA Pro",
+        "Rub\u00e9n Bel",
+        "memba"
+      ],
+      "recommended_as_matched": [
+        "AI Coach Alex",
+        "Coach IA Pro",
+        "Rub\u00e9n Bel",
+        "memba"
+      ],
+      "label": "recommended"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p10",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [
+        "Andrea Brugnoli",
+        "Vincenzo Barbagallo"
+      ],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [],
+      "cited_urls": [],
+      "searched": false,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": false,
+      "recommended": [
+        "Andrea Brugnoli",
+        "Vincenzo Barbagallo"
+      ],
+      "recommended_as_matched": [
+        "Andrea Brugnoli",
+        "Vincenzo Barbagallo"
+      ],
+      "label": "not_named"
+    },
+    {
+      "engine": "chatgpt",
+      "id": "p12",
+      "prompt": "",
+      "type": "",
+      "words": "",
+      "named_in_order": [],
+      "brand_named": false,
+      "brand_position_among_named": null,
+      "own_site_cited": false,
+      "cited_domains": [
+        "yourbusiness.com"
+      ],
+      "cited_urls": [
+        "https://www.yourbusiness.com"
+      ],
+      "searched": true,
+      "mentions_skipped_as_other_product": [],
+      "names_no_tracked_brand": true,
+      "recommended": [],
+      "recommended_as_matched": [],
+      "label": "not_named"
+    },
     {
       "engine": "claude",
       "id": "b01",
@@ -956,6 +1328,7 @@
       "words": "",
       "named_in_order": [
         "Preply",
+        "Sean M. (Preply)",
         "MentorCruise"
       ],
       "brand_named": false,

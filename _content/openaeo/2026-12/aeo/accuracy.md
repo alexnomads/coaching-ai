@@ -11,3 +11,14 @@ Engine: Claude agent + web search, 1 sample each. Truth source: ai-info.html and
 | b05 Is it legit? | No reviews or owner found; suggests WHOIS/Trustpilot checks; lists other Alex businesses. | n/a | trustpilot pages for other brands |
 
 **No wrong price, offer or location about aicoachalex.com was stated.** The risk is that a buyer asking about "AI Coach Alex" is shown someone else's price ($3,000) or language count (80+).
+
+## ChatGPT, 3 Dec (11 discovery answers)
+All facts stated about you were correct: 49 EUR 50-minute diagnostic, English/Spanish/Italian, Barcelona and online, ChatGPT/Claude/Gemini on your own files and tasks, also on Preply.
+
+**Wrong photos, twice:**
+| Prompt | Photo shown | Whose it is | Source |
+|---|---|---|---|
+| p01 Barcelona | Man in white shirt, card captioned "Alessandro - Profe de desarrollo personal - S/195/h" | A different Alessandro: a personal-development coach on Superprof Peru (S.F.E.R.A. model, rate S/189, "not available") | superprof.pe (link carried `utm_source=chatgpt.com`) |
+| p05 Preply | Bald man in a black blazer | A speaker from a Russian-language AI masterclass page | sunfest.co.il |
+
+Why: ChatGPT looks up an image for the name it recommends. Your portrait is on about.html (alt "Alessandro Capezza, AI Coach Alex") but the Person schema has no `image`, the home page's og:image is a share card, and the file name (`alex-portrait.webp`) says nothing about you. A common first name plus "coach" matched other men's profiles. Fix: Fix list 3a in report.md. You can also mark the image with a thumbs-down in ChatGPT and say it is the wrong person.

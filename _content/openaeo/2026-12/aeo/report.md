@@ -4,6 +4,23 @@
 
 This is one engine, one sample, one day. ChatGPT, Gemini and Perplexity were **not measured**: they need the paste pack (`../paste-pack.md`).
 
+## Update 3 Dec, ChatGPT (collected by hand, 11 discovery prompts: p01-p10, p12)
+| Metric | Claude (12) | Gemini (8) | ChatGPT (11) |
+|---|---|---|---|
+| Brand named | 0 | 1 | **5** |
+| Recommended | 0 | 1 | **5**, first place every time |
+| Site cited | 0 | not measurable | not measurable (link labels only, no URLs) |
+
+- **Named and ranked first in 5:** p01 Barcelona ("Best for 1-to-1 coaching"), p03 learn ChatGPT 1:1 ("Best match for personal coaching"), p05 Preply ("Best overall match"), p07 coach vs consultant (first of three Barcelona options), p09 Spanish ("Mi primera recomendación").
+- **Not named in 6:** p02 small-business owners (Rafa Vidal / Isenzo IA first, then BRACAI, Sapinn), p04 coach vs course (no coach named), p06 not technical (no coach), p08 set up with my files (Obinova, file.cat, BRACAI, ProtForge, Unnic AI, Namastech), p10 Italian (Andrea Brugnoli, Vincenzo Barbagallo, Andrea Turrini, Andrea Pirazzini, Stefano Andrello; FormatoriAI.it directory), p12 GEO (no vendor).
+- **Facts about you are correct:** 49 EUR, 50-minute diagnostic, EN/ES/IT, Barcelona + online, ChatGPT/Claude/Gemini on your own files, also on Preply.
+- **Wrong photos (accuracy problem):** p01 showed the photo of a different "Alessandro" (a Peru-based personal-development coach on superprof.pe, rate S/189-195); p05 showed a different man from a Russian-language AI masterclass page on sunfest.co.il. See `accuracy.md`.
+- **Caveat: these ChatGPT answers are probably inflated.** p02, p03, p07 and p08 mention Barcelona although the questions do not, so the prompts were asked in one ongoing conversation (and possibly with ChatGPT memory on), not in a fresh Temporary Chat each. Earlier answers and your account history can push your name up. Re-run p02, p03, p05, p07 and p09 in fresh Temporary Chats before treating 5/11 as the baseline.
+- **Local map cards:** ChatGPT added Google-Maps-style cards (SoffIA 5.0/9 reviews, Sapinn 5.0/3, Unnic AI 5.0/5, Namastech 4.6/21, AI Campus Barcelona 4.9, Syntra AI 5.0). Your Google Business Profile, with reviews, is how you get into those cards.
+
+### All engines so far
+Discovery answers scored: 31. You were recommended in 6 (ChatGPT 5, Gemini 1, Claude 0); first place 6 times; share of voice 14% against the tracked competitors. **Italian: 0 on every engine.** Most-named competitors overall: BRACAI 4, MentorCruise 4, Sapinn 3, SoffIA 3, Rocky.ai 3, CoachHub 3, memba 2, Isenzo IA 2, Coach IA Pro 2.
+
 ## Update, Gemini (collected by hand, 8 discovery prompts: p01-p05, p08-p10)
 | Metric | Claude (12) | Gemini (8) |
 |---|---|---|
@@ -71,6 +88,18 @@ The live crawler `site_check.py` could not run: this sandbox cannot reach aicoac
 | 9 | **ChatGPT business profile** (claim and link). | p12 | **Done** (footer badge, sameAs, Business Hub post) |
 | 10 | **ai-info.html / llms.txt / schema** with prices, languages, Barcelona. | b03, b04 | **Done** (Nov 2026) |
 | 11 | **AI referral tracking in GA4** (see below). | measurement | **Not done** |
+
+
+### Fix list update, 3 Dec
+| # | Fix | Status |
+|---|---|---|
+| 3a | **Tie your face to your name.** Add `"image"` (your portrait) to the Person schema on index, about and ai-info; show the portrait on ai-info.html with a descriptive file name (e.g. `alessandro-capezza-ai-coach-alex-barcelona.webp`) and alt text; use the same photo on Preply, Superprof, LinkedIn, Medium, about.me and Google Business Profile. ChatGPT picked other men's photos because nothing strongly links this face to "Alessandro Capezza, AI Coach Alex". | Site part **not done** (needs your go-ahead); profiles: your action |
+| 3b | **sameAs links to the new profiles**: Superprof (2 listings), Medium, about.me, Google Business Profile, and the canonical Preply URL `https://preply.com/en/tutor/7763657` (the schema now uses the `preply.in` referral short link). | **Not done** (needs your go-ahead) |
+| 4 | Update old profiles (Medium, about.me). | **Done by you** (2 Dec, not verified from here) |
+| 5 | Preply profile confirmed as yours; Superprof ES listings x2; Google Business Profile with more reviews. | **Done by you** (not verified from here) |
+| 8 | **Italian.** No IT page says "coach di IA in italiano, online, per piccole imprese"; index.it.html never mentions "piccole imprese" or "Italia", and there is no about or ai-info page in Italian. Add an Italian ai-info/about page, get listed on FormatoriAI.it (cited by ChatGPT) and on Superprof Italia. | **Not done** |
+| 12 | **"Set up ChatGPT/Claude with my files" (p08)**: you lose to implementation firms. Your "Your Own AI setup call" (49 EUR) fits the question exactly; give it its own page with that wording. | **Not done** |
+| 13 | **"Best AI coach for small business owners" (p02)**: Rafa Vidal (99 EUR diagnostic + written plan, 15 years with SMEs) wins. A page answering that question in plain words, with small-business case studies, is the gap. | **Not done** |
 
 ## Measurement (what OpenAEO would add; nothing was changed)
 OpenAEO's measurement step would have you: (a) create a GA4 custom channel group "AI assistants" (Admin > Data display > Channel groups) with Source matching `chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai|openai`, placed above "Referral", in property **G-KL6X6FVDWQ**; (b) add "ChatGPT / AI assistant" to the "How did you find me?" popup (already done on /120-prompts.html); (c) mark the booking event as a key event and compare it by channel. It needs **no change to GTM-T93CHX6Z**: it is a GA4 admin setting. I did not change GA4 or GTM.

@@ -22,3 +22,11 @@ Alex Genadinik "AI Coach" (problemio.com, $3,000 8-week programme), ALEX by Admi
 
 ## YouTube and Reddit
 Not checked in this run (no results in the Claude answers; web search is limited here). Worth doing by hand: search "AI coach Barcelona" and "best AI coach for small business" on both.
+
+## ChatGPT, 3 Dec
+- **Barcelona and small business:** BRACAI (named in 4 answers: workshops, English and Spanish, ChatGPT/Claude/Gemini), Rafa Vidal / Isenzo IA (first for p02: 99 EUR diagnostic with a written plan, 15 years with SMEs, Sant Just Desvern), Sapinn Barcelona and SoffIA (Google Maps cards with 5.0 ratings), Syntra AI, Ignasi Alcalde, Juan Beltran / memba (1,700+ professionals trained).
+- **1:1 tutors:** Dani M. Casas (from 69 EUR/h, Barcelona), IAescola (80 EUR/h, 350 EUR for 5 h, Catalonia), Lidia (Superprof, 45 EUR/h, 4.9 from 6 reviews), Damian (Superprof, 30 EUR/h, 5.0 from 14 reviews), Robert W. and Sean M. (Preply).
+- **Set-up with own files (p08):** Obinova (free 30-min diagnosis), file.cat, ProtForge ($4,000), Unnic AI, Namastech.
+- **Spain:** Patrik Rouault / Coach IA Pro (Madrid, free 30-min call; also named by Gemini), Ruben Bel (60-min mentoring with a 90-day plan), memba.
+- **Italy:** Andrea Brugnoli (Verona), Vincenzo Barbagallo (from 59 EUR, UNI 11814), Andrea Turrini / Innova Process, Andrea Pirazzini, Stefano Andrello (Milan); directory **FormatoriAI.it**; source "Il Giornale delle PMI".
+- **Pattern:** the winners have a clear, priced first step on their own page (99 EUR plan, free 30-min call, 59 EUR consult) and Google Maps or marketplace reviews. You have the priced first step; reviews and local listings are the gap.
