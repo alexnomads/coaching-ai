@@ -163,6 +163,15 @@ fbq('track', 'PageView');
   .final-cta{text-align:left;padding:70px 0;}
   .final-cta h2{font-size:38px;max-width:18ch;}
   .final-lede{color:var(--text-dim);font-size:15px;max-width:52ch;margin:16px 0 30px;}
+  .guide-strip{display:block;margin-top:26px;padding:14px 18px;border:1px solid rgba(185,227,92,.35);border-radius:6px;color:var(--text);text-decoration:none;font-size:15px;line-height:1.45;}
+  .guide-strip:hover{border-color:var(--accent);color:var(--accent);}
+  .guide-kicker{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#0a0a0a;background:var(--accent);padding:3px 8px;border-radius:3px;margin-right:8px;}
+  .res-list{list-style:none;counter-reset:r;margin:8px 0 0;padding:0;border-top:1px solid var(--line);}
+  .res-list li{counter-increment:r;padding:16px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;}
+  .res-list li::before{content:counter(r,decimal-leading-zero);font-family:var(--font-display);font-style:italic;color:var(--accent);font-size:18px;min-width:30px;}
+  .res-list a{color:var(--text);text-decoration:none;font-size:17px;}
+  .res-list a:hover{color:var(--accent);}
+  .res-tag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(185,227,92,.35);padding:3px 8px;border-radius:20px;}
   .note{font-family:var(--font-mono);font-size:11px;color:var(--text-dim);margin-top:14px;}
 
   .footer{background:#0d0c0a;color:#f8f6f1;padding:3rem 1.5rem;border-top:1px solid rgba(255,255,255,0.1);}
@@ -440,6 +449,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
     <a href="#curriculum" class="btn btn-primary">See The Curriculum ↓</a>
     <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="btn btn-secondary aicoach-book-link">Book Lesson →</a>
   </div>
+  <a class="guide-strip" href="/blog/how-to-make-ai-videos-beginners.html" data-cta="hub-hero-guide"><span class="guide-kicker">Free guide</span> New to AI video? Read the beginner's guide first: tools, prompts and your first clip →</a>
 </div>
 
 <section class="gallery-section" id="gallery">
@@ -499,7 +509,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
         <div class="card-top"><span class="card-num">06</span><span class="card-tag">Direction</span></div>
         <div class="card-title">Prompt Simplification</div>
         <div class="card-desc">Replace proper nouns, brand names, and place names with plain visual descriptions the model can actually interpret — jargon it doesn't recognize is jargon it ignores.</div>
-        <div class="prompt-box">"Terra Solida paving" → "light beige permeable stone pathway"</div>
+        <div class="prompt-box">"[brand name] paving" → "light beige permeable stone pathway"</div>
       </div>
 
     </div>
@@ -630,6 +640,40 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
         <div><div class="mod-title">Assembly &amp; Delivery</div><div class="mod-desc">Editing the final cut together and delivering something a real client can approve.</div></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-label">Where to practise</div>
+    <h2>The two platforms I start <em>students</em> on.</h2>
+    <div class="sec-sub">Both give you several top video and image models under one login, so you learn the method instead of juggling subscriptions.</div>
+    <div class="compare">
+      <div class="tool-card">
+        <div class="tool-name"><img src="/assets/blog/logos/higgsfield.webp" alt="" width="28" height="28" style="vertical-align:-6px;margin-right:8px;border-radius:6px">Higgsfield</div>
+        <div class="tool-note">Production studios for ads, short dramas, AI avatars and cinematic camera moves. Where most of my client work ends up.</div>
+        <a class="btn btn-primary" style="margin-top:16px" href="https://higgsfield.ai?fpr=alessandro-8c0b05" target="_blank" rel="noopener sponsored" data-cta="hub-higgsfield-ref">Try Higgsfield →</a>
+      </div>
+      <div class="tool-card">
+        <div class="tool-name">Venice.ai</div>
+        <div class="tool-note">Several image and video models in one place, with a strong privacy focus. The cheapest way to practise the framework.</div>
+        <a class="btn btn-primary" style="margin-top:16px" href="https://venice.ai/chat?ref=05rQoP" target="_blank" rel="noopener sponsored" data-cta="hub-venice-ref">Claim $10 on Venice →</a>
+      </div>
+    </div>
+    <div class="note">Affiliate links: if you sign up through them I may earn a commission, at no extra cost to you. I only list tools I use with students.</div>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="sec-label">Learn more</div>
+    <h2>Free guides on AI video and <em>AI avatars.</em></h2>
+    <div class="sec-sub">A new guide lands here every day. Start with the beginner's guide, then pick the tool you want to learn.</div>
+    <ol class="res-list">
+      <!-- RESOURCES:START -->
+      <li><a href="/blog/how-to-make-ai-videos-beginners.html">How to make AI videos: the beginner's guide</a> <span class="res-tag">Start here</span></li>
+      <!-- RESOURCES:END -->
+    </ol>
   </div>
 </section>
 
