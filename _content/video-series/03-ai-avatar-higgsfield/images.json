@@ -1,0 +1,150 @@
+{
+ "out": "assets/blog/video-03-avatar-higgsfield",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "higgsfield": "assets/blog/logos/higgsfield.webp"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Avatar",
+   "title": "How to create an AI avatar",
+   "em": "in Higgsfield.",
+   "chips": [
+    [
+     "2 routes",
+     "your face or invented"
+    ],
+    [
+     "20+ photos",
+     "recommended"
+    ],
+    [
+     "3–5 min",
+     "training time"
+    ],
+    [
+     "~25 credits",
+     "to create a Soul ID"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [],
+   "list_title": "The Higgsfield",
+   "list_em": "avatar workflow.",
+   "items": [
+    [
+     "Create or upload",
+     "20+ photos of you, or a character from AI Influencer Studio"
+    ],
+    [
+     "Train a Soul ID",
+     "Soul → Train new character, 3 to 5 minutes"
+    ],
+    [
+     "Generate images",
+     "Same face in any outfit, place and style"
+    ],
+    [
+     "Animate",
+     "Use the image as the first frame, prompt only the motion"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Avatar",
+   "title": "Cómo crear un avatar con IA",
+   "em": "en Higgsfield.",
+   "chips": [
+    [
+     "2 caminos",
+     "tu cara o inventada"
+    ],
+    [
+     "20+ fotos",
+     "recomendadas"
+    ],
+    [
+     "3–5 min",
+     "de entrenamiento"
+    ],
+    [
+     "~25 créditos",
+     "para crear un Soul ID"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [],
+   "list_title": "El flujo de avatar",
+   "list_em": "en Higgsfield.",
+   "items": [
+    [
+     "Crea o sube",
+     "Más de 20 fotos tuyas o un personaje de AI Influencer Studio"
+    ],
+    [
+     "Entrena un Soul ID",
+     "Soul → Train new character, de 3 a 5 minutos"
+    ],
+    [
+     "Genera imágenes",
+     "La misma cara con cualquier ropa, lugar y estilo"
+    ],
+    [
+     "Anima",
+     "Usa la imagen como primer fotograma y describe solo el movimiento"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Avatar",
+   "title": "Come creare un avatar IA",
+   "em": "su Higgsfield.",
+   "chips": [
+    [
+     "2 strade",
+     "il tuo volto o inventato"
+    ],
+    [
+     "20+ foto",
+     "consigliate"
+    ],
+    [
+     "3–5 min",
+     "di addestramento"
+    ],
+    [
+     "~25 crediti",
+     "per creare un Soul ID"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [],
+   "list_title": "Il flusso avatar",
+   "list_em": "su Higgsfield.",
+   "items": [
+    [
+     "Crea o carica",
+     "Almeno 20 tue foto o un personaggio da AI Influencer Studio"
+    ],
+    [
+     "Addestra un Soul ID",
+     "Soul → Train new character, 3-5 minuti"
+    ],
+    [
+     "Genera immagini",
+     "Lo stesso volto con qualsiasi abito, luogo e stile"
+    ],
+    [
+     "Anima",
+     "Usa l'immagine come primo fotogramma, descrivi solo il movimento"
+    ]
+   ]
+  }
+ }
+}

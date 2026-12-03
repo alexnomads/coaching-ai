@@ -1,0 +1,160 @@
+{
+ "out": "assets/blog/video-02-ai-avatar",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "higgsfield": "assets/blog/logos/higgsfield.webp",
+  "venice": "assets/blog/logos/venice.webp"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Avatar",
+   "title": "How to create an",
+   "em": "AI avatar.",
+   "chips": [
+    [
+     "3 types",
+     "photo, video, twin"
+    ],
+    [
+     "5 steps",
+     "from photos to posts"
+    ],
+    [
+     "€0",
+     "to start"
+    ],
+    [
+     "20+ photos",
+     "for a real digital twin"
+    ]
+   ],
+   "logos": [
+    "higgsfield",
+    "venice"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "The path to",
+   "list_em": "your AI avatar.",
+   "items": [
+    [
+     "Choose the type",
+     "Photo, talking video or digital twin"
+    ],
+    [
+     "Collect good photos",
+     "Varied angles and light, only people who agreed"
+    ],
+    [
+     "Generate or train",
+     "ChatGPT/Gemini, HeyGen or Higgsfield Soul ID"
+    ],
+    [
+     "Add voice, then publish",
+     "Your own voice or a licensed one, labelled as AI"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Avatar",
+   "title": "Cómo crear un",
+   "em": "avatar con IA.",
+   "chips": [
+    [
+     "3 tipos",
+     "foto, vídeo, gemelo"
+    ],
+    [
+     "5 pasos",
+     "de las fotos a publicar"
+    ],
+    [
+     "0 €",
+     "para empezar"
+    ],
+    [
+     "20+ fotos",
+     "para un gemelo digital"
+    ]
+   ],
+   "logos": [
+    "higgsfield",
+    "venice"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "El camino hacia",
+   "list_em": "tu avatar con IA.",
+   "items": [
+    [
+     "Elige el tipo",
+     "Foto, vídeo que habla o gemelo digital"
+    ],
+    [
+     "Reúne buenas fotos",
+     "Ángulos y luces variados, solo personas que han aceptado"
+    ],
+    [
+     "Genera o entrena",
+     "ChatGPT/Gemini, HeyGen o Higgsfield Soul ID"
+    ],
+    [
+     "Añade voz y publica",
+     "Tu voz o una con licencia, etiquetado como IA"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Avatar",
+   "title": "Come creare un",
+   "em": "avatar con l'IA.",
+   "chips": [
+    [
+     "3 tipi",
+     "foto, video, gemello"
+    ],
+    [
+     "5 passi",
+     "dalle foto ai post"
+    ],
+    [
+     "0 €",
+     "per iniziare"
+    ],
+    [
+     "20+ foto",
+     "per un gemello digitale"
+    ]
+   ],
+   "logos": [
+    "higgsfield",
+    "venice"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "Il percorso verso",
+   "list_em": "il tuo avatar IA.",
+   "items": [
+    [
+     "Scegli il tipo",
+     "Foto, video che parla o gemello digitale"
+    ],
+    [
+     "Raccogli buone foto",
+     "Angoli e luci diversi, solo persone che hanno acconsentito"
+    ],
+    [
+     "Genera o addestra",
+     "ChatGPT/Gemini, HeyGen o Higgsfield Soul ID"
+    ],
+    [
+     "Aggiungi la voce e pubblica",
+     "La tua voce o una con licenza, etichettato come IA"
+    ]
+   ]
+  }
+ }
+}

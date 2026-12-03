@@ -3,7 +3,7 @@
 
 Usage: python3 _tools/render_video_series_images.py spec.json
 spec = {"out": "assets/blog/video-01-higgsfield", "fonts": "/path/to/node_modules (with @fontsource)",
-        "logos": {"higgsfield": "assets/blog/logos/higgsfield.webp"},
+        "logos": {...},
         "langs": {"en": {"label": "AI Video", "title": "How to use Higgsfield to", "em": "make money with AI videos.",
                          "chips": [["4 ways", "to earn"], ...], "logos": ["higgsfield"], "badges": ["Venice.ai"],
                          "list_title": "...", "list_em": "...", "items": [["One-person agency", "Fixed monthly packages for local businesses"], ...]}}}
@@ -34,7 +34,12 @@ BASE = """*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Instrumen
 def logo_row(L, logos, s):
     out = ""
     for k in L.get("logos", []):
-        out += f'<img src="{logos[k]}" style="width:{64*s}px;height:{64*s}px;border-radius:{14*s}px">'
+        if logos[k].startswith("svg:"):
+            out += (f'<span style="display:inline-flex;align-items:center;justify-content:center;width:{64*s}px;height:{64*s}px;'
+                    f'border-radius:{14*s}px;background:#f8f6f1"><img src="data:image/svg+xml;base64,{logos[k][4:]}" '
+                    f'style="width:{38*s}px;height:{38*s}px"></span>')
+        else:
+            out += f'<img src="{logos[k]}" style="width:{64*s}px;height:{64*s}px;border-radius:{14*s}px">'
     for b in L.get("badges", []):
         out += (f'<span class="f" style="display:inline-flex;align-items:center;height:{64*s}px;padding:0 {22*s}px;'
                 f'border:{2*s}px solid rgba(248,246,241,.35);border-radius:{14*s}px;font-size:{28*s}px;font-weight:700">{e(b)}</span>')
@@ -85,6 +90,10 @@ def main(spec_path):
     out.mkdir(parents=True, exist_ok=True)
     logos = {}
     for k, p in spec.get("logos", {}).items():
+        if p.endswith(".svg"):
+            svg = (ROOT / p).read_text().replace("<svg ", '<svg fill="#0d0c0a" ', 1)
+            logos[k] = "svg:" + base64.b64encode(svg.encode()).decode()
+            continue
         buf = io.BytesIO(); Image.open(ROOT / p).convert("RGBA").save(buf, "PNG")
         logos[k] = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
     css = fonts_css(spec["fonts"]) + BASE

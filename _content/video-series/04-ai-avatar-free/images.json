@@ -1,0 +1,164 @@
+{
+ "out": "assets/blog/video-04-avatar-free",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "googlegemini": "assets/blog/logos/googlegemini.svg",
+  "venice": "assets/blog/logos/venice.webp",
+  "higgsfield": "assets/blog/logos/higgsfield.webp"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Avatar",
+   "title": "How to create an AI avatar",
+   "em": "for free.",
+   "chips": [
+    [
+     "€0",
+     "photo avatar"
+    ],
+    [
+     "1 slot",
+     "free HeyGen twin"
+    ],
+    [
+     "50/day",
+     "free Flow credits"
+    ],
+    [
+     "1 rule",
+     "free ≠ commercial"
+    ]
+   ],
+   "logos": [
+    "googlegemini",
+    "venice",
+    "higgsfield"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "The free",
+   "list_em": "AI avatar stack.",
+   "items": [
+    [
+     "Photo avatar",
+     "ChatGPT or Gemini + one sharp photo of you"
+    ],
+    [
+     "Talking avatar",
+     "HeyGen free plan: one Digital Twin, a few videos a month"
+    ],
+    [
+     "Animated scenes",
+     "Google Flow: 50 free credits a day"
+    ],
+    [
+     "Edit and caption",
+     "CapCut or your phone's editor"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Avatar",
+   "title": "Cómo crear un avatar con IA",
+   "em": "gratis.",
+   "chips": [
+    [
+     "0 €",
+     "avatar de foto"
+    ],
+    [
+     "1 espacio",
+     "gemelo gratis en HeyGen"
+    ],
+    [
+     "50/día",
+     "créditos gratis en Flow"
+    ],
+    [
+     "1 regla",
+     "gratis ≠ comercial"
+    ]
+   ],
+   "logos": [
+    "googlegemini",
+    "venice",
+    "higgsfield"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "El kit gratuito",
+   "list_em": "para tu avatar IA.",
+   "items": [
+    [
+     "Avatar de foto",
+     "ChatGPT o Gemini + una foto tuya nítida"
+    ],
+    [
+     "Avatar que habla",
+     "Plan gratuito de HeyGen: un Digital Twin, algunos vídeos al mes"
+    ],
+    [
+     "Escenas animadas",
+     "Google Flow: 50 créditos gratis al día"
+    ],
+    [
+     "Editar y subtitular",
+     "CapCut o el editor de tu móvil"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Avatar",
+   "title": "Come creare un avatar IA",
+   "em": "gratis.",
+   "chips": [
+    [
+     "0 €",
+     "avatar fotografico"
+    ],
+    [
+     "1 slot",
+     "gemello gratis su HeyGen"
+    ],
+    [
+     "50/giorno",
+     "crediti gratis su Flow"
+    ],
+    [
+     "1 regola",
+     "gratis ≠ commerciale"
+    ]
+   ],
+   "logos": [
+    "googlegemini",
+    "venice",
+    "higgsfield"
+   ],
+   "badges": [
+    "HeyGen"
+   ],
+   "list_title": "Il kit gratuito",
+   "list_em": "per il tuo avatar IA.",
+   "items": [
+    [
+     "Avatar fotografico",
+     "ChatGPT o Gemini + una tua foto nitida"
+    ],
+    [
+     "Avatar che parla",
+     "Piano gratuito di HeyGen: un Digital Twin, qualche video al mese"
+    ],
+    [
+     "Scene animate",
+     "Google Flow: 50 crediti gratis al giorno"
+    ],
+    [
+     "Montaggio e sottotitoli",
+     "CapCut o l'editor del telefono"
+    ]
+   ]
+  }
+ }
+}

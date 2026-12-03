@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-create-ai-avatar-from-photo",
+ "title": "Cómo crear un avatar con IA desde una foto (4 métodos)",
+ "og_title": "Cómo crear un avatar con IA desde una foto (4 métodos)",
+ "description": "Convierte una foto en un avatar con IA: reestilízala en ChatGPT o Gemini, haz que hable, anímala en vídeo o entrena un gemelo digital. Herramientas y consejos.",
+ "tag": "AI Avatar",
+ "read_min": 6,
+ "excerpt": "¿Una foto o veinte? Cuatro formas de convertir tu foto en un avatar con IA: reestilizarla, hacerla hablar, animarla o entrenar un gemelo digital. Herramientas y prompts.",
+ "keywords": "cómo crear un avatar con IA desde una foto, avatar IA desde foto, foto a avatar IA, foto que habla IA, foto a vídeo IA, gemelo digital con fotos, Gemini foto a vídeo, Higgsfield Soul ID",
+ "image": "/assets/blog/video-05-avatar-photo/og-es.png",
+ "faq": [
+  [
+   "¿Puedo crear un avatar con IA con una sola foto?",
+   "Sí, para una imagen reestilizada, una foto que habla o un clip animado corto. Para una cara idéntica en muchas imágenes y vídeos, funciona mucho mejor un gemelo digital entrenado con 20 fotos o más."
+  ],
+  [
+   "¿Cuál es la mejor app para convertir una foto en un avatar IA?",
+   "ChatGPT o Gemini para reestilizar, HeyGen para una foto que habla, Google Flow o Higgsfield para animarla e Higgsfield Soul ID para un gemelo digital entrenado."
+  ],
+  [
+   "¿Cómo convierto una foto en un vídeo con IA?",
+   "Usa una herramienta de imagen a vídeo: añade tu foto en la app de Gemini, en Google Flow o en un modelo de vídeo de Higgsfield, y describe solo el movimiento y la cámara, no la cara."
+  ],
+  [
+   "¿Cuántas fotos necesito para un avatar IA realista?",
+   "Una para una imagen estilizada. Para un gemelo digital realista y coherente, Higgsfield recomienda 20 fotos o más, variadas y de al menos 960 píxeles de ancho."
+  ],
+  [
+   "¿Es legal hacer un avatar IA con la foto de alguien?",
+   "Solo con su consentimiento. Usar la imagen de una persona real sin permiso puede vulnerar la privacidad, el derecho a la propia imagen y las normas de las plataformas."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "como-crear-avatar-ia-desde-foto"
+}

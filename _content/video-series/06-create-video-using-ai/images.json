@@ -1,0 +1,158 @@
+{
+ "out": "assets/blog/video-06-create-video-ai",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "higgsfield": "assets/blog/logos/higgsfield.webp",
+  "venice": "assets/blog/logos/venice.webp",
+  "googlegemini": "assets/blog/logos/googlegemini.svg"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Video",
+   "title": "How to create a video",
+   "em": "using AI.",
+   "chips": [
+    [
+     "3 kinds",
+     "of AI video"
+    ],
+    [
+     "€0",
+     "to start"
+    ],
+    [
+     "6 steps",
+     "script to edit"
+    ],
+    [
+     "4–6",
+     "variants per shot"
+    ]
+   ],
+   "logos": [
+    "higgsfield",
+    "venice",
+    "googlegemini"
+   ],
+   "badges": [],
+   "list_title": "The AI video",
+   "list_em": "workflow, in short.",
+   "items": [
+    [
+     "Script and shot list",
+     "Write it first, one line per shot"
+    ],
+    [
+     "Character and location sheets",
+     "Lock faces and places before generating"
+    ],
+    [
+     "Generate 4–6 variants",
+     "Per shot, then keep the best 2–3 seconds"
+    ],
+    [
+     "Edit, caption, label",
+     "Music, captions, and an AI label if it looks real"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Video",
+   "title": "Cómo crear un vídeo",
+   "em": "con IA.",
+   "chips": [
+    [
+     "3 tipos",
+     "de vídeo con IA"
+    ],
+    [
+     "0 €",
+     "para empezar"
+    ],
+    [
+     "6 pasos",
+     "del guion al montaje"
+    ],
+    [
+     "4–6",
+     "variantes por plano"
+    ]
+   ],
+   "logos": [
+    "higgsfield",
+    "venice",
+    "googlegemini"
+   ],
+   "badges": [],
+   "list_title": "El flujo de vídeo con IA,",
+   "list_em": "en resumen.",
+   "items": [
+    [
+     "Guion y lista de planos",
+     "Escríbelo primero, una línea por plano"
+    ],
+    [
+     "Fichas de personaje y escenario",
+     "Fija caras y lugares antes de generar"
+    ],
+    [
+     "Genera 4–6 variantes",
+     "Por plano, y quédate con los mejores 2–3 segundos"
+    ],
+    [
+     "Monta, subtitula, etiqueta",
+     "Música, subtítulos y etiqueta de IA si parece real"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Video",
+   "title": "Come creare un video",
+   "em": "con l'IA.",
+   "chips": [
+    [
+     "3 tipi",
+     "di video IA"
+    ],
+    [
+     "0 €",
+     "per iniziare"
+    ],
+    [
+     "6 passi",
+     "dal testo al montaggio"
+    ],
+    [
+     "4–6",
+     "varianti per inquadratura"
+    ]
+   ],
+   "logos": [
+    "higgsfield",
+    "venice",
+    "googlegemini"
+   ],
+   "badges": [],
+   "list_title": "Il flusso del video IA,",
+   "list_em": "in breve.",
+   "items": [
+    [
+     "Testo e inquadrature",
+     "Scrivilo prima, una riga per inquadratura"
+    ],
+    [
+     "Schede personaggio e luogo",
+     "Fissa volti e luoghi prima di generare"
+    ],
+    [
+     "Genera 4–6 varianti",
+     "Per inquadratura, poi tieni i 2–3 secondi migliori"
+    ],
+    [
+     "Monta, sottotitola, etichetta",
+     "Musica, sottotitoli ed etichetta IA se sembra reale"
+    ]
+   ]
+  }
+ }
+}
