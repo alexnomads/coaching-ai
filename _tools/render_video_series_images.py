@@ -67,6 +67,35 @@ def hero(L, logos, w, h, vertical=False):
 </div>"""
 
 
+def hero_visual(L, logos, w, h, vertical, visual):
+    """Hero with a picture (photo data-URI or raw HTML illustration) next to / above the headline."""
+    if visual.startswith("data:"):
+        pic = (f'<div style="position:absolute;inset:0;background:url({visual}) center/cover no-repeat;filter:saturate(.85) contrast(1.05)"></div>'
+               '<div style="position:absolute;inset:0;background:#163300;mix-blend-mode:multiply;opacity:.28"></div>'
+               '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 30%,rgba(159,232,112,.18),rgba(159,232,112,0) 60%)"></div>')
+    else:
+        pic = f'<div style="position:absolute;inset:0">{visual}</div>'
+    tsize = 66 if not vertical else 76
+    chips = "".join(
+        f'<div style="border:1.5px solid rgba(248,246,241,.22);border-radius:10px;padding:14px 16px;background:rgba(13,12,10,.55)">'
+        f'<div class="f" style="font-size:27px;font-weight:700;letter-spacing:-.02em">{e(a)}</div>'
+        f'<div style="font-size:16px;color:#9fe870;margin-top:4px">{e(b)}</div></div>' for a, b in L["chips"][:4])
+    label = (f'<div style="display:flex;gap:16px;align-items:center"><span class="lbl" style="font-size:18px;background:#9fe870;color:#0d0c0a;padding:6px 12px">{e(L["label"])}</span>'
+             f'<span class="lbl" style="font-size:18px;color:#a9a59e">AI Coach Alex</span></div>')
+    title = (f'<h1 class="f" style="font-size:{tsize}px;font-weight:900;line-height:1.02;letter-spacing:-.035em">{e(L["title"])}<br>'
+             f'<em style="color:#9fe870;font-weight:700">{e(L["em"])}</em></h1>')
+    if not vertical:
+        return f"""<div style="width:{w}px;height:{h}px;background:#0d0c0a;color:#f8f6f1;position:relative;overflow:hidden">
+<div style="position:absolute;top:0;right:0;width:{int(w*0.58)}px;height:{h}px">{pic}<div style="position:absolute;inset:0;background:linear-gradient(90deg,#0d0c0a 0%,rgba(13,12,10,.75) 18%,rgba(13,12,10,0) 48%)"></div></div>
+<div style="position:absolute;top:56px;right:60px">{logo_row(L, logos, 0.85)}</div>
+<div style="position:absolute;left:72px;top:64px;bottom:64px;width:{int(w*0.52)}px;display:flex;flex-direction:column;justify-content:space-between">
+{label}{title}<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:620px">{chips}</div></div></div>"""
+    return f"""<div style="width:{w}px;height:{h}px;background:#0d0c0a;color:#f8f6f1;position:relative;overflow:hidden">
+<div style="position:absolute;top:0;left:0;right:0;height:{int(h*0.6)}px">{pic}<div style="position:absolute;inset:0;background:linear-gradient(0deg,#0d0c0a 0%,rgba(13,12,10,.35) 24%,rgba(13,12,10,0) 45%,rgba(13,12,10,0) 78%,rgba(13,12,10,.85) 100%)"></div></div>
+<div style="position:absolute;top:44px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center">{label}{logo_row(L, logos, 0.8)}</div>
+<div style="position:absolute;left:64px;right:64px;bottom:60px;display:flex;flex-direction:column;gap:30px">{title}<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px">{chips}</div></div></div>"""
+
+
 def ways(L, w, h, vertical=False):
     s = 1.0
     items = "".join(
@@ -110,11 +139,18 @@ def main(spec_path):
             else:
                 im.save(path, "PNG", optimize=True)
             pg.close()
+        visual = None
+        if spec.get("photo"):
+            buf = io.BytesIO(); Image.open(ROOT / spec["photo"]).convert("RGB").save(buf, "JPEG", quality=95)
+            visual = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+        elif spec.get("visual_html"):
+            visual = spec["visual_html"]
+        H = (lambda L, w, h, v=False: hero_visual(L, logos, w, h, v, visual)) if visual else (lambda L, w, h, v=False: hero(L, logos, w, h, v))
         for l, L in spec["langs"].items():
-            shot(hero(L, logos, 1600, 900), 1600, 900, out / f"hero-h-{l}.webp", "webp")
-            shot(hero(L, logos, 1080, 1350, True), 1080, 1350, out / f"hero-v-{l}.webp", "webp")
+            shot(H(L, 1600, 900), 1600, 900, out / f"hero-h-{l}.webp", "webp")
+            shot(H(L, 1080, 1350, True), 1080, 1350, out / f"hero-v-{l}.webp", "webp")
             # og: hero scaled to 1200x630
-            pg_markup = hero(L, logos, 1600, 840)
+            pg_markup = H(L, 1600, 840)
             shot(pg_markup, 1600, 840, out / f"og-{l}.tmp.png", "png")
             Image.open(out / f"og-{l}.tmp.png").resize((1200, 630), Image.LANCZOS).save(out / f"og-{l}.png", optimize=True)
             (out / f"og-{l}.tmp.png").unlink()

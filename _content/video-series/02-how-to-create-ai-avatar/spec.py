@@ -1,5 +1,6 @@
 NUM = "02"; DIR = "02-how-to-create-ai-avatar"; TAG = "AI Avatar"; IMG = "video-02-ai-avatar"
-LOGOS = ["higgsfield", "venice"]; BADGES = ["HeyGen"]
+LOGOS = ["higgsfield", "venice", "heygen"]; BADGES = []
+PHOTO = "_content/video-series/02-how-to-create-ai-avatar/photo.jpg"
 H = "https://higgsfield.ai?fpr=alessandro-8c0b05"
 SRC_EN = ('Higgsfield, <a href="https://higgsfield.ai/blog/keep-ai-character-consistent" target="_blank" rel="noopener">"Soul ID Explained"</a> and <a href="https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-create-and-use-a-soul-id-character" target="_blank" rel="noopener">"How do I create and use a Soul ID character?"</a>: training time, cost, photo count and plan requirements, as of October 2026. '
           'HeyGen, <a href="https://www.heygen.com/blog/best-free-ai-avatar-generators" target="_blank" rel="noopener">"Best Free AI Avatar Generators (2026)"</a>: what the HeyGen free plan includes. The three types of avatar, the 5 steps and the comments are from my own coaching work.')

@@ -3,6 +3,7 @@
  "fonts": "/tmp/fontpkg/node_modules",
  "logos": {
   "googlegemini": "assets/blog/logos/googlegemini.svg",
+  "heygen": "assets/blog/logos/heygen.webp",
   "venice": "assets/blog/logos/venice.webp",
   "higgsfield": "assets/blog/logos/higgsfield.webp"
  },
@@ -31,12 +32,11 @@
    ],
    "logos": [
     "googlegemini",
+    "heygen",
     "venice",
     "higgsfield"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "The free",
    "list_em": "AI avatar stack.",
    "items": [
@@ -82,12 +82,11 @@
    ],
    "logos": [
     "googlegemini",
+    "heygen",
     "venice",
     "higgsfield"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "El kit gratuito",
    "list_em": "para tu avatar IA.",
    "items": [
@@ -133,12 +132,11 @@
    ],
    "logos": [
     "googlegemini",
+    "heygen",
     "venice",
     "higgsfield"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "Il kit gratuito",
    "list_em": "per il tuo avatar IA.",
    "items": [
@@ -160,5 +158,6 @@
     ]
    ]
   }
- }
+ },
+ "photo": "_content/video-series/04-ai-avatar-free/photo.jpg"
 }

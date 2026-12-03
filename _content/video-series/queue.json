@@ -6,37 +6,37 @@
  },
  {
   "dir": "02-how-to-create-ai-avatar",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "03-ai-avatar-higgsfield",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "04-ai-avatar-free",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "05-ai-avatar-from-photo",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "06-create-video-using-ai",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "07-video-gemini-google-flow",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "08-higgsfield-vs-runway-vs-kling",
-  "approved": false,
+  "approved": true,
   "published": null
  }
 ]

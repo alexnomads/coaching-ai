@@ -5,6 +5,9 @@ SRC = {"en": _S.format(a="free daily credits, eligible Veo 3.1 models and refres
        "es": _S.format(a="créditos diarios gratis, modelos Veo 3.1 incluidos y regla de renovación", b="funciones y precios de los planes", c="pasos, norma sobre fotos y duración de los clips", e="edad mínima para Flow", d="El flujo de trabajo, los prompts y los consejos salen de mi trabajo como coach. Google cambia planes y límites a menudo; revisa las páginas citadas."),
        "it": _S.format(a="crediti giornalieri gratuiti, modelli Veo 3.1 inclusi e regola di rinnovo", b="funzioni e prezzi dei piani", c="passi, regola sulle foto e durata delle clip", e="età minima per Flow", d="Il flusso, i prompt e i consigli vengono dal mio lavoro di coaching. Google cambia spesso piani e limiti; controlla le pagine citate.")}
 
+PHOTO = "_content/video-series/07-video-gemini-google-flow/photo.jpg"
+PHOTO_CREDIT = ("Vitaly Gariev", "https://unsplash.com/photos/dSEe7SlPgHw")
+
 L = {
 "en": dict(
  slug="how-to-create-video-using-gemini-google-flow",

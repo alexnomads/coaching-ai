@@ -5,6 +5,27 @@ SRC = {"en": _S.format(facts="steps, photo requirements, training time, cost, pl
        "es": _S.format(facts="pasos, requisitos de las fotos, tiempo de entrenamiento, coste, planes y límites", mine="El orden del flujo de trabajo, el prompt y los errores salen de mi trabajo como coach.").replace(" and <a", " y <a"),
        "it": _S.format(facts="passi, requisiti delle foto, tempo di addestramento, costo, piani e limiti", mine="L'ordine del flusso di lavoro, il prompt e gli errori vengono dal mio lavoro di coaching.").replace(" and <a", " e <a")}
 
+import base64 as _b, io as _io, pathlib as _pl
+from PIL import Image as _I
+_R = _pl.Path(__file__).resolve().parents[3]
+_wall = _I.open(_R / "_content/video-series/02-how-to-create-ai-avatar/photo.jpg").convert("RGB")
+_W, _H = _wall.size
+_tiles = []
+_boxes = [(0.135,0.05),(0.255,0.05),(0.375,0.05),(0.49,0.05),(0.70,0.05),(0.135,0.42),(0.255,0.42),(0.49,0.42),(0.61,0.42),(0.255,0.77),(0.61,0.77),(0.80,0.42)]
+for _x, _y in _boxes:
+    _c = _wall.crop((int(_x*_W), int(_y*_H), int(_x*_W)+int(0.105*_W), int(_y*_H)+int(0.16*_H))).resize((150,150))
+    _buf = _io.BytesIO(); _c.save(_buf, "JPEG", quality=88)
+    _tiles.append("data:image/jpeg;base64," + _b.b64encode(_buf.getvalue()).decode())
+_logo = _io.BytesIO(); _I.open(_R / "assets/blog/logos/higgsfield.webp").convert("RGBA").save(_logo, "PNG")
+_logo = "data:image/png;base64," + _b.b64encode(_logo.getvalue()).decode()
+_grid = "".join(f'<div style="width:96px;height:96px;border-radius:10px;background:url({t}) center/cover;border:2px solid rgba(248,246,241,.25);transform:rotate({(i%3-1)*3}deg)"></div>' for i, t in enumerate(_tiles))
+VISUAL_HTML = f"""<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,#1f3a10 0%,#0d0c0a 70%)"></div>
+<div style="position:absolute;left:20%;top:50%;transform:translateY(-50%);display:grid;grid-template-columns:repeat(4,96px);gap:14px">{_grid}</div>
+<div style="position:absolute;left:70%;top:50%;transform:translate(0,-50%);display:flex;flex-direction:column;align-items:center;gap:16px">
+<div style="font-size:64px;color:#9fe870;line-height:1">→</div>
+<div style="width:160px;height:160px;border-radius:24px;background:#0d0c0a;border:3px solid #9fe870;box-shadow:0 0 60px rgba(159,232,112,.45);display:flex;align-items:center;justify-content:center"><img src="{_logo}" style="width:92px;height:92px;border-radius:18px"></div>
+<div class="lbl" style="font-size:22px;color:#9fe870">Soul ID</div></div>"""
+
 L = {
 "en": dict(
  slug="how-to-create-ai-avatar-higgsfield",

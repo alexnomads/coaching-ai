@@ -3,7 +3,8 @@
  "fonts": "/tmp/fontpkg/node_modules",
  "logos": {
   "higgsfield": "assets/blog/logos/higgsfield.webp",
-  "venice": "assets/blog/logos/venice.webp"
+  "venice": "assets/blog/logos/venice.webp",
+  "heygen": "assets/blog/logos/heygen.webp"
  },
  "langs": {
   "en": {
@@ -30,11 +31,10 @@
    ],
    "logos": [
     "higgsfield",
-    "venice"
+    "venice",
+    "heygen"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "The path to",
    "list_em": "your AI avatar.",
    "items": [
@@ -80,11 +80,10 @@
    ],
    "logos": [
     "higgsfield",
-    "venice"
+    "venice",
+    "heygen"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "El camino hacia",
    "list_em": "tu avatar con IA.",
    "items": [
@@ -130,11 +129,10 @@
    ],
    "logos": [
     "higgsfield",
-    "venice"
+    "venice",
+    "heygen"
    ],
-   "badges": [
-    "HeyGen"
-   ],
+   "badges": [],
    "list_title": "Il percorso verso",
    "list_em": "il tuo avatar IA.",
    "items": [
@@ -156,5 +154,6 @@
     ]
    ]
   }
- }
+ },
+ "photo": "_content/video-series/02-how-to-create-ai-avatar/photo.jpg"
 }

@@ -1,9 +1,12 @@
 NUM = "04"; DIR = "04-ai-avatar-free"; TAG = "AI Avatar"; IMG = "video-04-avatar-free"
-LOGOS = ["googlegemini", "venice", "higgsfield"]; BADGES = ["HeyGen"]
+LOGOS = ["googlegemini", "heygen", "venice", "higgsfield"]; BADGES = []
 _S = ('HeyGen, <a href="https://www.heygen.com/blog/best-free-ai-avatar-generators" target="_blank" rel="noopener">"Best Free AI Avatar Generators (2026)"</a>: {a}. Google, <a href="https://support.google.com/flow/answer/16526234" target="_blank" rel="noopener">"Manage your Google Flow credits"</a>: {b}. Higgsfield, <a href="https://higgsfield.ai/blog/higgsfield-pricing-explained" target="_blank" rel="noopener">"Higgsfield Pricing Explained"</a>: {c}. {d}')
 SRC = {"en": _S.format(a="HeyGen and DeepBrain free-plan limits (a competitor's own comparison, so check the live terms)", b="50 free credits a day for non-subscribers", c="free plan without commercial use", d="The free stack and the prompts are from my own coaching work."),
        "es": _S.format(a="límites de los planes gratuitos de HeyGen y DeepBrain (comparativa de un competidor, así que revisa las condiciones actuales)", b="50 créditos gratis al día sin suscripción", c="plan gratuito sin uso comercial", d="El kit gratuito y los prompts salen de mi trabajo como coach."),
        "it": _S.format(a="limiti dei piani gratuiti di HeyGen e DeepBrain (confronto fatto da un concorrente, quindi verifica le condizioni attuali)", b="50 crediti gratuiti al giorno senza abbonamento", c="piano gratuito senza uso commerciale", d="Il kit gratuito e i prompt vengono dal mio lavoro di coaching.")}
+
+PHOTO = "_content/video-series/04-ai-avatar-free/photo.jpg"
+PHOTO_CREDIT = ("Antoine Beauvillain", "https://unsplash.com/photos/zY_NaksFH1k")
 
 L = {
 "en": dict(
