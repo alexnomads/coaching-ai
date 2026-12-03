@@ -113,7 +113,11 @@ PERSON = {"@type": "Person", "@id": SITE + "/#alessandro", "name": "Alessandro C
           "alternateName": "AI Coach Alex", "jobTitle": "AI Coach", "url": SITE + "/",
           "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES"},
           "sameAs": ["https://www.instagram.com/alexislimitless/", "https://www.youtube.com/@alexislimitless",
-                     "https://www.linkedin.com/in/alessandrocapezza/", "https://x.com/alexNomads"]}
+                     "https://www.linkedin.com/in/alessandrocapezza/", "https://x.com/alexNomads",
+                     "https://www.superprof.es/asesoramiento-coaching-profesional-para-profesionales-desean-impulsar-carrera-automatizar-procesos-quedarse-atras.html",
+                     "https://www.superprof.es/clases-online-inteligencia-artificial-reemplazar-pero-alguien-use-mejor-aseguremonos.html",
+                     "https://medium.com/@Alexnomads", "https://about.me/alessandro.capezza",
+                     "https://maps.app.goo.gl/XujNNN2Rtkp3RoAt9", "https://preply.com/en/tutor/7763657"]}
 BOOKING = {"en": read("_booking_block.html"), "es": read("_booking_block_es.html"), "it": read("_booking_block_it.html")}
 NAVJS = read("_navjs_block.html")
 NAV_TPL = {"es": read("_nav_es.html"), "it": read("_nav_it.html")}
@@ -496,6 +500,7 @@ def build_hub(lang):
 </div>
 {secs}
 {faq_html(U['faq_hub'], U['faq_hub_h'])}
+<div class="wrap"><p class="rel-answers" style="max-width:70ch;margin:8px 0 28px;font-size:15px">{U['rel']}</p></div>
 <div class="wrap"><section class="final"><div><h2 class="display">{U['final_h']}</h2><p>{esc(U['final_p'])}</p></div>
 <div><a class="btn btn-lime" href="{BOOK}" target="_blank" rel="noopener">{esc(U['book'])} →</a><span class="note">{esc(U['final_note'])}</span></div></section></div>
 </main>"""
