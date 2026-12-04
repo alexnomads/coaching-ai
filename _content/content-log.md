@@ -86,3 +86,5 @@ One line per published piece. Newest at the bottom. Format:
 2026-12-02 | linkedin | 15 Before & after | S2 | — | His report went from 5 minutes to 1. That wasn't the win.
 2026-12-02 | instagram | 15 Before & after | S2 | — | His report went from 5 minutes to 1. That wasn't the win.
 2026-12-03 | linkedin | 30 Best-fit customers | S7 | Amazon Ergo open-weight model for agents (TechCrunch, 1 Dec) | A lead engineer at a bank didn't ask me for a certificate.
+2026-12-04 | linkedin | 8 Buyer mistakes | S5 | Microsoft voluntary buyouts ~60,000 staff, accept by first week of Dec (Fortune, 26 Oct) | 60,000 Microsoft employees had until this week to decide.
+2026-12-04 | instagram | 8 Buyer mistakes | S5 | Microsoft voluntary buyouts ~60,000 staff (Fortune) | 60,000 Microsoft employees had until this week to decide.
