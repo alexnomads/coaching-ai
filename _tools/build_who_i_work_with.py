@@ -599,7 +599,7 @@ def build_workshop(lang, p):
          "mainEntity": {"@id": page_url + "#service"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".answer"]}},
         {"@type": "Service", "@id": page_url + "#service", "name": p["h1"], "serviceType": U["service_type"], "description": p["answer"],
          "provider": {"@type": "Person", "name": "Alessandro Capezza", "url": SITE + "/about.html"}, "audience": {"@type": "BusinessAudience", "audienceType": f'{p["persona_plain"]} ({p["sector"]})'},
-         "areaServed": "Worldwide", "availableLanguage": ["en", "es", "it"], "availableChannel": {"@type": "ServiceChannel", "serviceUrl": BOOK},
+         "areaServed": "Worldwide", "availableChannel": {"@type": "ServiceChannel", "serviceUrl": BOOK, "availableLanguage": ["en", "es", "it"]},
          "offers": {"@type": "Offer", "name": U["offer"], "price": "49", "priceCurrency": "EUR", "url": BOOK, "availability": "https://schema.org/InStock"}},
         {"@type": "BreadcrumbList", "@id": page_url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": U["home_name"], "item": SITE + U["home"]},
