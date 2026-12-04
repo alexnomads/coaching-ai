@@ -277,6 +277,8 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 .sn .sn-mob a.sn-mob-sub{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:#8a8577;padding:16px 0 2px;border-bottom:0}
 .sn-dark .sn-mob a.sn-mob-sub{color:rgba(248,246,241,.55)!important}
 @media (max-width:1240px){.sn-links{gap:14px}}
+  .usd{font-size:.6em;font-weight:500;color:var(--muted);white-space:nowrap;font-family:Inter,system-ui,sans-serif;}
+  .pb-cost .usd{display:block;font-size:13px;margin-top:4px;}
 </style>
 <meta property="og:site_name" content="AI Coach Alex">
 <link rel="canonical" href="https://aicoachalex.com/ai-for-business-owners.it.html">
@@ -457,7 +459,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="price-block">
       <div>
         <div class="pb-name">Valutazione Strumenti IA</div>
-        <div class="pb-cost">$999</div>
+        <div class="pb-cost"><span data-eur="999">999€</span></div>
         <div class="pb-sub">Chiamata conoscitiva di 45 min · report scritto · chiamata di revisione di 30 min</div>
         <span class="guarantee">Rimborso completo se non individuiamo almeno 5 ore/settimana che puoi recuperare.</span>
       </div>
@@ -478,7 +480,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="honest">
   <div class="wrap">
     <h2>Cosa succede <em>dopo</em> il report.</h2>
-    <p class="lead">Niente è pre-venduto, e niente è incluso nei $999.</p>
+    <p class="lead">Niente è pre-venduto, e niente è incluso nei <span data-eur="999">999€</span>.</p>
     <p class="after">Nella chiamata di revisione, alcuni imprenditori vogliono implementare le raccomandazioni da soli — il report è scritto per permetterlo. Altri vogliono aiuto: sistemare un processo rotto, costruire un'automazione semplice, o una collaborazione mensile che continui a migliorare le cose dopo il report. Se sei tu, lo definiamo e lo quotiamo in quel momento, come decisione a sé stante — mai dato per scontato, mai aggiunto a questa fattura.</p>
     <p class="after" style="margin-top:14px">Non sai quale strumento di IA pagare per primo? Guarda <a href="/blog/chatgpt-vs-claude-vs-gemini-piccola-impresa.it.html" style="color:#9fe870;text-decoration:underline">ChatGPT vs Claude vs Gemini per una piccola impresa</a>.</p>
     <p class="after" style="margin-top:14px">Cerchi un aiuto continuativo? Guarda <a href="/coach-ia-per-piccole-imprese.it.html" style="color:#9fe870;text-decoration:underline">coach di IA per piccole imprese</a>, oppure <a href="/configura-chatgpt-claude-con-i-tuoi-file.it.html" style="color:#9fe870;text-decoration:underline">configura ChatGPT o Claude con i tuoi file e le tue regole</a>.</p>
@@ -514,7 +516,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="final">
   <div class="wrap">
     <h2>Una chiamata ti dice esattamente cosa <em>vale la pena</em> sistemare.</h2>
-    <p>45 minuti, $999, e rimborso se non si ripaga da solo in tempo risparmiato.</p>
+    <p>45 minuti, <span data-eur="999">999€</span>, e rimborso se non si ripaga da solo in tempo risparmiato.</p>
     <a class="btn btn-lime contact-trigger" href="#">Contattami</a>
     <a class="btn btn-out-light" href="/it/con-chi-lavoro/" style="margin-left:10px;">Vedi con chi lavoro</a>
   </div>
@@ -625,6 +627,14 @@ document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))clos
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
 })();
+</script>
+<script>
+/* Show an approximate USD amount next to euro prices for visitors in US time zones. Rate: ECB reference 1 EUR = 1.0827 USD (3 Dec 2026). */
+(function(){try{var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone)||'';
+var us=/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Indiana|Kentucky|North_Dakota|Juneau|Sitka|Metlakatla|Nome|Yakutat|Adak|Menominee)/.test(tz)||tz==='Pacific/Honolulu';
+if(!us)return;var r=1.0827;var els=document.querySelectorAll('[data-eur]');
+for(var i=0;i<els.length;i++){var v=parseFloat(els[i].getAttribute('data-eur'))*r;v=v<100?Math.round(v):Math.round(v/5)*5;
+els[i].insertAdjacentHTML('beforeend',' <span class="usd">(about $'+v.toLocaleString('en-US')+')</span>');}}catch(e){}})();
 </script>
 </body>
 </html>

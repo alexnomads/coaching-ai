@@ -277,6 +277,8 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 .sn .sn-mob a.sn-mob-sub{display:block;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:#8a8577;padding:16px 0 2px;border-bottom:0}
 .sn-dark .sn-mob a.sn-mob-sub{color:rgba(248,246,241,.55)!important}
 @media (max-width:1240px){.sn-links{gap:14px}}
+  .usd{font-size:.6em;font-weight:500;color:var(--muted);white-space:nowrap;font-family:Inter,system-ui,sans-serif;}
+  .pb-cost .usd{display:block;font-size:13px;margin-top:4px;}
 </style>
 <meta property="og:site_name" content="AI Coach Alex">
 <link rel="canonical" href="https://aicoachalex.com/ai-for-business-owners.html">
@@ -457,7 +459,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="price-block">
       <div>
         <div class="pb-name">AI Tools Assessment</div>
-        <div class="pb-cost">$999</div>
+        <div class="pb-cost"><span data-eur="999">999€</span></div>
         <div class="pb-sub">45-minute discovery call · written report · 30-minute review call</div>
         <span class="guarantee">Full refund if we don't identify at least 5 hours/week you can get back.</span>
       </div>
@@ -478,7 +480,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="honest">
   <div class="wrap">
     <h2>What happens <em>after</em> the report.</h2>
-    <p class="lead">Nothing is pre-sold, and nothing is bundled into the $999.</p>
+    <p class="lead">Nothing is pre-sold, and nothing is bundled into the <span data-eur="999">999€</span>.</p>
     <p class="after">On the review call, some owners want to implement the recommendations themselves — the report is written so you can. Others want help: fixing a broken process, building a simple automation, or a monthly partnership that keeps improving things after the report is done. If that's you, we scope it and price it then, as its own decision — never assumed, never added to this invoice.</p>
     <p class="after" style="margin-top:14px">Not sure which AI tool to pay for first? See <a href="/blog/chatgpt-vs-claude-vs-gemini-small-business.html" style="color:#9fe870;text-decoration:underline">ChatGPT vs Claude vs Gemini for a small business</a>.</p>
     <p class="after" style="margin-top:14px">Looking for ongoing help instead? See <a href="/ai-coach-for-small-business-owners.html" style="color:#9fe870;text-decoration:underline">AI coach for small business owners</a>, or <a href="/set-up-chatgpt-claude-with-your-own-files.html" style="color:#9fe870;text-decoration:underline">set up ChatGPT or Claude with your own files and rules</a>.</p>
@@ -514,7 +516,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="final">
   <div class="wrap">
     <h2>One call tells you exactly what's <em>worth</em> fixing.</h2>
-    <p>45 minutes, $999, and a refund if it doesn't pay for itself in time.</p>
+    <p>45 minutes, <span data-eur="999">999€</span>, and a refund if it doesn't pay for itself in time.</p>
     <a class="btn btn-lime contact-trigger" href="#">Get In Touch</a>
     <a class="btn btn-out-light" href="/who-i-work-with/" style="margin-left:10px;">See who I work with</a>
   </div>
@@ -625,6 +627,14 @@ document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))clos
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
 })();
+</script>
+<script>
+/* Show an approximate USD amount next to euro prices for visitors in US time zones. Rate: ECB reference 1 EUR = 1.0827 USD (3 Dec 2026). */
+(function(){try{var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone)||'';
+var us=/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Indiana|Kentucky|North_Dakota|Juneau|Sitka|Metlakatla|Nome|Yakutat|Adak|Menominee)/.test(tz)||tz==='Pacific/Honolulu';
+if(!us)return;var r=1.0827;var els=document.querySelectorAll('[data-eur]');
+for(var i=0;i<els.length;i++){var v=parseFloat(els[i].getAttribute('data-eur'))*r;v=v<100?Math.round(v):Math.round(v/5)*5;
+els[i].insertAdjacentHTML('beforeend',' <span class="usd">(about $'+v.toLocaleString('en-US')+')</span>');}}catch(e){}})();
 </script>
 </body>
 </html>
