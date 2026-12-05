@@ -20,7 +20,8 @@ Rules it enforces (each one maps to a Google Search Console "not indexed" reason
   7. Blog post images (Google Images / AI search): every /assets/blog/ image a post uses (img, source,
      og:image, twitter:image, JSON-LD image) exists, has an SEO file name that starts with the post's slug
      (see _tools/seo_image_names.py for the rule and the helper), and every <img> has alt text.
-     Applies to posts published from IMAGE_RULE_FROM onwards and to every AI Video series post.
+     Applies to every blog post except the ones listed in _tools/legacy_image_names.txt (older posts still to be
+     renamed; remove a line once its post is fixed, never add new posts to it).
 """
 import collections
 import html as htmllib
@@ -34,7 +35,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "_tools"))
 from seo_image_names import name_problem  # noqa: E402
 
-IMAGE_RULE_FROM = "2026-12-05"  # older news posts keep their original image names
+LEGACY_IMAGE_PAGES = {l.strip() for l in (ROOT / "_tools/legacy_image_names.txt").read_text().splitlines()
+                      if l.strip() and not l.startswith("#")} if (ROOT / "_tools/legacy_image_names.txt").exists() else set()
 BASE = "https://aicoachalex.com/"
 SITEMAP = ROOT / "sitemap.xml"
 
@@ -97,8 +99,7 @@ def image_problems(rel: str, html: str):
     """Rule 7: SEO file names + alt text for blog post images."""
     if not rel.startswith("blog/") or Path(rel).name.startswith("index"):
         return []
-    date = re.search(r'"datePublished":\s*"([0-9-]{10})', html)
-    if not ((date and date.group(1) >= IMAGE_RULE_FROM) or "/assets/blog/video-" in html):
+    if Path(rel).name in LEGACY_IMAGE_PAGES:
         return []
     own = re.sub(r"(\.(es|it))?\.html$", "", Path(rel).name)
     en = re.search(r'hreflang=["\']en["\'][^>]*href=["\'][^"\']*/blog/([^"\'/]+?)\.html', html) or \
@@ -119,8 +120,8 @@ def image_problems(rel: str, html: str):
     for tag in re.findall(r"<img\b[^>]*/assets/blog/[^>]*>", html):
         if "/assets/blog/logos/" in tag:
             continue
-        alt = re.search(r'alt=["\']([^"\']*)', tag)
-        if not alt or len(alt.group(1).strip()) < 5:
+        alt = re.search(r'alt=(["\'])(.*?)\1', tag)
+        if not alt or len(alt.group(2).strip()) < 5:
             out.append(f"{rel}: <img> without a descriptive alt text: {tag[:90]}")
     return out
 
