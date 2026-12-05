@@ -99,3 +99,21 @@ a missing or wrong canonical (must point to itself on https://aicoachalex.com), 
 - New hand-built page? Give it `<link rel="canonical" href="https://aicoachalex.com/<path>">`, link it from the nav or an index page, then run `python3 _tools/check_seo.py --fix` (adds it to the sitemap and refreshes every `lastmod` from git).
 - Retiring a page? Turn it into a redirect stub (meta refresh + noindex + canonical to the new URL) — the checker removes it from the sitemap on `--fix`.
 - Never copy a `<head>` from another page without changing the canonical and `og:url`.
+
+## Blog image names (SEO / AEO / GEO)
+
+Every image a blog post uses is named after the search query the post targets, so Google Images,
+Bing and AI answer engines (ChatGPT search, Perplexity, Gemini, AI Overviews) can match it:
+
+    /assets/blog/<folder>/<page-slug>[-<descriptor>].<ext>
+
+- `<page-slug>` = the post's URL slug in the page's language (`how-to-create-ai-avatar-higgsfield.webp`,
+  `como-crear-avatar-ia-higgsfield-pasos.webp`, `come-creare-avatar-ia-higgsfield-guida.png`).
+  A translation that reuses the English images may keep the English slug.
+- `<descriptor>` (optional) = lowercase words in the page's language for what the image shows (`steps`, `pasos`,
+  `passaggi`, `vertical`, `comparison-table`). Only a-z, 0-9, hyphens.
+- Never `hero.webp`, `og.png`, `also-today.webp`, `hero-h-en.webp`, `image-1.png`, dates or language codes.
+- Every `<img>` has a descriptive alt text in the page's language.
+
+Use `seo_image_name()` from `_tools/seo_image_names.py` when generating names. `check_seo.py` (rule 7) fails
+any post published from 5 Dec 2026 onwards, and every AI Video series post, that breaks the rule.

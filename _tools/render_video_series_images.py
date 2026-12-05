@@ -7,11 +7,16 @@ spec = {"out": "assets/blog/video-01-higgsfield", "fonts": "/path/to/node_module
         "langs": {"en": {"label": "AI Video", "title": "How to use Higgsfield to", "em": "make money with AI videos.",
                          "chips": [["4 ways", "to earn"], ...], "logos": ["higgsfield"], "badges": ["Venice.ai"],
                          "list_title": "...", "list_em": "...", "items": [["One-person agency", "Fixed monthly packages for local businesses"], ...]}}}
-Writes hero-h-<l>.webp (1600x900), hero-v-<l>.webp (1080x1350), ways-h/-v (if items), og-<l>.png (1200x630).
+spec["slugs"] = {"en": slug, "es": local_slug, "it": local_slug} (required): file names follow the SEO rule in
+_tools/seo_image_names.py, e.g. <slug>.webp (1600x900), <slug>-vertical.webp (1080x1350),
+<slug>-steps.webp / -steps-vertical.webp (if items), <slug>-guide.png (og, 1200x630); localized descriptors for ES/IT.
 """
 import sys, json, base64, pathlib, html, io
 from playwright.sync_api import sync_playwright
 from PIL import Image
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from seo_image_names import seo_image_name
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 e = lambda s: html.escape(s, quote=False)
@@ -146,17 +151,21 @@ def main(spec_path):
         elif spec.get("visual_html"):
             visual = spec["visual_html"]
         H = (lambda L, w, h, v=False: hero_visual(L, logos, w, h, v, visual)) if visual else (lambda L, w, h, v=False: hero(L, logos, w, h, v))
+        slugs = spec.get("slugs") or {}
         for l, L in spec["langs"].items():
-            shot(H(L, 1600, 900), 1600, 900, out / f"hero-h-{l}.webp", "webp")
-            shot(H(L, 1080, 1350, True), 1080, 1350, out / f"hero-v-{l}.webp", "webp")
+            if not slugs.get(l):
+                raise SystemExit(f'images.json needs "slugs": {{"{l}": "<page slug>"}} for SEO image names')
+            n = lambda role, ext="webp", v=False: out / seo_image_name(slugs[l], role, l, ext, vertical=v)
+            shot(H(L, 1600, 900), 1600, 900, n("hero"), "webp")
+            shot(H(L, 1080, 1350, True), 1080, 1350, n("hero", v=True), "webp")
             # og: hero scaled to 1200x630
-            pg_markup = H(L, 1600, 840)
-            shot(pg_markup, 1600, 840, out / f"og-{l}.tmp.png", "png")
-            Image.open(out / f"og-{l}.tmp.png").resize((1200, 630), Image.LANCZOS).save(out / f"og-{l}.png", optimize=True)
-            (out / f"og-{l}.tmp.png").unlink()
+            tmp = out / f"_og-{l}.tmp.png"
+            shot(H(L, 1600, 840), 1600, 840, tmp, "png")
+            Image.open(tmp).resize((1200, 630), Image.LANCZOS).save(n("og", "png"), optimize=True)
+            tmp.unlink()
             if L.get("items"):
-                shot(ways(L, 1600, 900), 1600, 900, out / f"ways-h-{l}.webp", "webp")
-                shot(ways(L, 1080, 1350, True), 1080, 1350, out / f"ways-v-{l}.webp", "webp")
+                shot(ways(L, 1600, 900), 1600, 900, n("steps"), "webp")
+                shot(ways(L, 1080, 1350, True), 1080, 1350, n("steps", v=True), "webp")
         b.close()
     print("rendered", out)
 

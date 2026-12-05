@@ -159,5 +159,10 @@
    ]
   }
  },
- "photo": "_content/video-series/04-ai-avatar-free/photo.jpg"
+ "photo": "_content/video-series/04-ai-avatar-free/photo.jpg",
+ "slugs": {
+  "en": "how-to-create-ai-avatar-for-free",
+  "es": "como-crear-avatar-ia-gratis",
+  "it": "come-creare-avatar-ia-gratis"
+ }
 }

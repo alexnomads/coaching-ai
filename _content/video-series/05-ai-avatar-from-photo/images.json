@@ -155,5 +155,10 @@
    ]
   }
  },
- "photo": "_content/video-series/05-ai-avatar-from-photo/photo.jpg"
+ "photo": "_content/video-series/05-ai-avatar-from-photo/photo.jpg",
+ "slugs": {
+  "en": "how-to-create-ai-avatar-from-photo",
+  "es": "como-crear-avatar-ia-desde-foto",
+  "it": "come-creare-avatar-ia-da-foto"
+ }
 }
