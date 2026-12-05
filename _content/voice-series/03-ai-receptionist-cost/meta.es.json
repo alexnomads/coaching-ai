@@ -1,0 +1,35 @@
+{
+ "slug": "how-much-does-an-ai-receptionist-cost",
+ "title": "¿Cuánto cuesta una recepcionista con IA? (precios 2026)",
+ "og_title": "¿Cuánto cuesta una recepcionista con IA? (precios 2026)",
+ "description": "Cuánto cuesta una recepcionista con IA en 2026: plataformas desde 0,07 $/min, apps desde 50 $ al mes, configuración, costes ocultos y un ejemplo para una pyme.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Plataformas por minuto desde 0,07 $, apps con tarifa plana desde 50 $ al mes, los costes ocultos que nadie menciona y un ejemplo de un mes de llamadas en una pyme.",
+ "keywords": "cuánto cuesta una recepcionista con IA, precio recepcionista con IA, coste contestador automático con IA, agente de voz IA precio por minuto, precios Retell AI, Goodcall, Smith.ai",
+ "image": "/assets/blog/voice-03-ai-receptionist-cost/cuanto-cuesta-una-recepcionista-con-ia-guia.png",
+ "faq": [
+  [
+   "¿Cuánto cuesta al mes una recepcionista con IA?",
+   "La mayoría de pymes paga entre unos 30 y 80 $ al mes de plataforma: céntimos por minuto en plataformas como Retell AI (desde 0,07 $ por minuto) o una cuota fija en apps como Goodcall (79 $ al mes para 100 llamantes distintos). La configuración es un coste aparte y único."
+  ],
+  [
+   "¿Cuál es la recepcionista con IA más barata?",
+   "Con poco volumen, las plataformas por minuto suelen ser las más baratas de mantener: a 0,07 $ el minuto, 450 minutos cuestan unos 31,50 $. Los créditos gratis ayudan a probar: Retell AI da 10 $ y Bland tiene un plan Start gratuito. Incluso la opción más barata necesita unos días de configuración y pruebas."
+  ],
+  [
+   "¿Es más barata una recepcionista con IA que un servicio con personas?",
+   "Normalmente sí. Los planes con personas de Smith.ai empiezan en 300 $ al mes, mientras que las apps de recepcionista con IA empiezan en 50 a 80 $ al mes y las plataformas por minuto cuestan céntimos. Los servicios con personas siguen gestionando mejor las llamadas complejas o delicadas."
+  ],
+  [
+   "¿Hay costes de configuración?",
+   "Las plataformas no suelen cobrarlos, pero configurarla lleva trabajo: escribir las instrucciones del agente, conectar tu calendario y tu número y probarla con llamadas falsas. O lo haces tú o pagas a alguien un precio único."
+  ],
+  [
+   "¿Cuánto cuesta el modelo de voz de IA?",
+   "Muy poco. Gemini 3.8 Live de Google cuesta más o menos medio céntimo por minuto escuchando y menos de dos céntimos por minuto hablando, y GPT-Live-1 de OpenAI aparece a 0,05 $ por minuto. Las plataformas añaden hosting, telefonía y su margen."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "cuanto-cuesta-una-recepcionista-con-ia"
+}

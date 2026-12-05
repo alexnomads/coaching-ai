@@ -14,11 +14,14 @@ Each run (Europe/Madrid date):
   - takes the first item with approved=true and published=null
   - fills {{DATE}} in the article header and the date in every meta, then builds EN, ES, IT with
     build_blog_post.py / build_blog_translation.py (blog page, blog index card, sitemap, llms.txt, hreflang)
-  - adds the article to the "Learn more" resource list on ai-video-course-booking.html
+  - adds the article to the "Learn more" resource list on the hub page(s) (series.json "hubs"; AI Video: ai-video-course-booking.html)
   - refreshes the "Keep reading" block of every published series article (only links to live pages)
   - marks the item published and prints the new URLs (feed them to indexnow.py)
 
-Usage: python3 _tools/publish_video_series.py [YYYY-MM-DD] [--dry-run]
+Usage: python3 _tools/publish_video_series.py [YYYY-MM-DD] [--dry-run] [--series voice-series]
+  --series picks _content/<series>/ (default video-series). An optional series.json there overrides the AI Video
+  hub/guide/course links: {"data_series": "voice-ai", "hubs": {"en": "hub.html", "es": "hub.es.html", ...},
+  "guide": {"en": [url, title], ...} or {}, "course": {"en": [url, label], ...}, "start_here": "Start here"}
 Exit 0 = published (URLs on stdout, one per line after "URLS:"), 3 = nothing to do.
 """
 import json, re, sys, html, pathlib, datetime, subprocess, tempfile
@@ -27,7 +30,6 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SERIES = ROOT / "_content/video-series"
 QUEUE = SERIES / "queue.json"
-HUB = ROOT / "ai-video-course-booking.html"
 BASE = "https://aicoachalex.com"
 MONTHS = {"en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(),
           "es": "ene feb mar abr may jun jul ago sep oct nov dic".split(),
@@ -40,6 +42,18 @@ COURSE = {"en": "AI VideoGen course: 6 one-to-one sessions",
           "es": "Curso AI VideoGen: 6 sesiones individuales",
           "it": "Corso AI VideoGen: 6 sessioni individuali"}
 KEEP = {"en": "Keep reading", "es": "Sigue leyendo", "it": "Continua a leggere"}
+CFG = {"data_series": "ai-video", "hubs": {"en": "ai-video-course-booking.html"}, "guide": GUIDE,
+       "course": {l: ("/ai-video-course-booking.html", COURSE[l]) for l in COURSE}, "start_here": "Start here"}
+
+
+def use_series(name):
+    """Point the module at _content/<name>/ and load its series.json (AI Video defaults otherwise)."""
+    global SERIES, QUEUE, CFG
+    SERIES = ROOT / "_content" / name
+    QUEUE = SERIES / "queue.json"
+    f = SERIES / "series.json"
+    if f.exists():
+        CFG = {**CFG, **json.loads(f.read_text())}
 
 
 def url_for(item_dir, lang):
@@ -48,14 +62,14 @@ def url_for(item_dir, lang):
 
 
 def related_block(lang, published_dirs, current):
-    links = [GUIDE[lang]]
+    links = [tuple(CFG["guide"][lang])] if CFG["guide"].get(lang) else []
     others = [d for d in reversed(published_dirs) if d != current][:3]
     for d in others:
         u, m = url_for(d, lang)
         links.append((u, m["og_title"]))
-    links.append(("/ai-video-course-booking.html", COURSE[lang]))
+    links.append(tuple(CFG["course"][lang]))
     a = "\n".join(f'      <a href="{u}">{html.escape(t, quote=False)} →</a>' for u, t in links)
-    return (f'<div class="related" data-series="ai-video">\n      <span class="related-label">{KEEP[lang]}</span>\n'
+    return (f'<div class="related" data-series="{CFG["data_series"]}">\n      <span class="related-label">{KEEP[lang]}</span>\n'
             f'{a}\n    </div>')
 
 
@@ -67,25 +81,32 @@ def refresh_related(published_dirs):
             if not p.exists():
                 continue
             s = p.read_text()
-            new = re.sub(r'<div class="related" data-series="ai-video">.*?</div>',
+            new = re.sub(rf'<div class="related" data-series="{CFG["data_series"]}">.*?</div>',
                          lambda _: related_block(lang, published_dirs, d), s, count=1, flags=re.S)
             if new != s:
                 p.write_text(new)
 
 
 def update_hub(published_dirs):
-    items = [f'      <li><a href="{GUIDE["en"][0]}">{GUIDE["en"][1]}</a> <span class="res-tag">Start here</span></li>']
-    for d in published_dirs:
-        u, m = url_for(d, "en")
-        items.append(f'      <li><a href="{u}">{html.escape(m.get("resource_title") or m["og_title"], quote=False)}</a>'
-                     f' <span class="res-tag">{html.escape(m["tag"])}</span></li>')
-    s = HUB.read_text()
-    block = "<!-- RESOURCES:START -->\n" + "\n".join(items) + "\n      <!-- RESOURCES:END -->"
-    s2 = re.sub(r"<!-- RESOURCES:START -->.*?<!-- RESOURCES:END -->", lambda _: block, s, flags=re.S)
-    if s2 == s and "RESOURCES:START" not in s:
-        raise SystemExit("hub page has no RESOURCES markers")
-    # keep the hub's sitemap lastmod fresh
-    HUB.write_text(s2)
+    """Refresh the RESOURCES list on every hub page (one per language the series has a hub in)."""
+    for lang, hub in CFG["hubs"].items():
+        items = []
+        if CFG["guide"].get(lang):
+            g = CFG["guide"][lang]
+            sh = CFG["start_here"][lang] if isinstance(CFG["start_here"], dict) else CFG["start_here"]
+            items.append(f'      <li><a href="{g[0]}">{html.escape(g[1], quote=False)}</a> <span class="res-tag">{sh}</span></li>')
+        for d in published_dirs:
+            u, m = url_for(d, lang)
+            title = (m.get("resource_title") if lang == "en" else None) or m["og_title"]
+            items.append(f'      <li><a href="{u}">{html.escape(title, quote=False)}</a>'
+                         f' <span class="res-tag">{html.escape(m["tag"])}</span></li>')
+        path = ROOT / hub
+        s = path.read_text()
+        block = "<!-- RESOURCES:START -->\n" + "\n".join(items) + "\n      <!-- RESOURCES:END -->"
+        s2 = re.sub(r"<!-- RESOURCES:START -->.*?<!-- RESOURCES:END -->", lambda _: block, s, flags=re.S)
+        if "RESOURCES:START" not in s:
+            raise SystemExit(f"hub page {hub} has no RESOURCES markers")
+        path.write_text(s2)
 
 
 def bump_lastmod(path_url, day):
@@ -97,6 +118,10 @@ def bump_lastmod(path_url, day):
 
 def main(argv):
     dry = "--dry-run" in argv
+    if "--series" in argv:
+        i = argv.index("--series")
+        use_series(argv[i + 1])
+        argv = argv[:i] + argv[i + 2:]
     args = [a for a in argv[1:] if not a.startswith("--")]
     day = args[0] if args else datetime.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     q = json.loads(QUEUE.read_text())
@@ -121,7 +146,7 @@ def main(argv):
         m["date"] = day
         art = (SERIES / d / f"article{suf}.html").read_text()
         art = art.replace("{{DATE}}", f"{dt.day} {MONTHS[lang][dt.month - 1]} {dt.year}")
-        art = re.sub(r'<div class="related" data-series="ai-video">.*?</div>',
+        art = re.sub(rf'<div class="related" data-series="{CFG["data_series"]}">.*?</div>',
                      lambda _: related_block(lang, published, d), art, count=1, flags=re.S)
         (tmp / f"meta{suf}.json").write_text(json.dumps(m, ensure_ascii=False))
         (tmp / f"article{suf}.html").write_text(art)
@@ -133,8 +158,9 @@ def main(argv):
     QUEUE.write_text(json.dumps(q, indent=1, ensure_ascii=False) + "\n")
     update_hub(published)
     refresh_related(published)
-    bump_lastmod("/ai-video-course-booking.html", day)
-    urls.append(BASE + "/ai-video-course-booking.html")
+    for hub in CFG["hubs"].values():
+        bump_lastmod("/" + hub, day)
+        urls.append(BASE + "/" + hub)
     print("URLS:")
     print("\n".join(urls))
     return 0

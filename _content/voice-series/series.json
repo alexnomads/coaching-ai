@@ -1,0 +1,71 @@
+{
+ "_doc": "Voice AI / AI receptionist series. Read by build_series_draft.py and publish_video_series.py --series voice-series.",
+ "cta_prefix": "voice",
+ "data_series": "voice-ai",
+ "second_url": {
+  "en": "/ai-receptionist-for-small-business.html",
+  "es": "/recepcionista-ia-para-pymes.es.html",
+  "it": "/receptionist-ai-per-piccole-imprese.it.html"
+ },
+ "hubs": {
+  "en": "ai-receptionist-for-small-business.html",
+  "es": "recepcionista-ia-para-pymes.es.html",
+  "it": "receptionist-ai-per-piccole-imprese.it.html"
+ },
+ "guide": {
+  "en": [
+   "/blog/gemini-tasks-free-ai-agent-calls-your-business.html",
+   "Google's free AI agent can now call your business. Who picks up?"
+  ],
+  "es": [
+   "/blog/gemini-tasks-agente-ia-gratis-llama-tu-negocio.es.html",
+   "Gemini Tasks gratis: el agente de IA de Google ya llama a tu negocio"
+  ],
+  "it": [
+   "/blog/gemini-tasks-agente-ia-gratis-chiama-tua-attivita.it.html",
+   "Gemini Tasks gratis: l'agente IA di Google ora chiama la tua attività"
+  ]
+ },
+ "course": {
+  "en": [
+   "/ai-receptionist-for-small-business.html",
+   "AI receptionist for your business, set up for you"
+  ],
+  "es": [
+   "/recepcionista-ia-para-pymes.es.html",
+   "Recepcionista con IA para tu negocio, configurada por mí"
+  ],
+  "it": [
+   "/receptionist-ai-per-piccole-imprese.it.html",
+   "Receptionist AI per la tua attività, configurata da me"
+  ]
+ },
+ "start_here": {
+  "en": "Start here",
+  "es": "Empieza aquí",
+  "it": "Inizia da qui"
+ },
+ "strings": {
+  "en": {
+   "cta_h": "Want an AI receptionist answering your calls?",
+   "cta_p": "I set it up for you: script, phone number, calendar and test calls, on a platform in your own account. It starts with a 45€ entry call, then from 250€ a month.",
+   "cta_b": "Book the 45€ entry call →",
+   "end_b": "Book the 45€ entry call →",
+   "end_2": "AI receptionist, done for you"
+  },
+  "es": {
+   "cta_h": "¿Quieres una recepcionista con IA atendiendo tus llamadas?",
+   "cta_p": "Te la configuro yo: guion, número, calendario y llamadas de prueba, en una plataforma a nombre de tu empresa. Empieza con una primera llamada de 45 €, después desde 250 € al mes.",
+   "cta_b": "Reservar primera llamada de 45 € →",
+   "end_b": "Reservar primera llamada de 45 € →",
+   "end_2": "Recepcionista con IA, llave en mano"
+  },
+  "it": {
+   "cta_h": "Vuoi una receptionist AI che risponda alle tue chiamate?",
+   "cta_p": "La configuro io per te: copione, numero, calendario e chiamate di prova, su una piattaforma intestata alla tua azienda. Si parte da una prima call da 45 €, poi da 250 € al mese.",
+   "cta_b": "Prenota la prima call da 45 € →",
+   "end_b": "Prenota la prima call da 45 € →",
+   "end_2": "Receptionist AI chiavi in mano"
+  }
+ }
+}

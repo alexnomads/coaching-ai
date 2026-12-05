@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Turn a compact article spec into a ready draft for the AI Video / AI Avatar series.
 
-Usage: python3 _tools/build_series_draft.py _content/video-series/<dir>/spec.py
+Usage: python3 _tools/build_series_draft.py _content/<series>/<dir>/spec.py
+  Works for every article series (video-series, voice-series, ...). Optional _content/<series>/series.json
+  overrides the AI Video defaults: {"cta_prefix": "voice", "data_series": "voice-ai",
+  "second_url": {"en": "/hub.html", ...}, "strings": {"en": {"cta_h": ..., "end_2": ...}, ...}}
 
 spec.py defines:
   NUM = "02"; DIR = "02-how-to-create-ai-avatar"; TAG = "AI Avatar"; IMG = "video-02-ai-avatar"
@@ -53,8 +56,12 @@ T = {
 }
 
 
+def tx(lang, ctx):
+    return {**T[lang], **ctx.get("strings", {}).get(lang, {})}
+
+
 def block(b, lang, ctx):
-    t, k = T[lang], b[0]
+    t, k = tx(lang, ctx), b[0]
     if k == "p": return f"    <p>{b[1]}</p>\n"
     if k == "h2": return f"    <h2>{b[1]}</h2>\n"
     if k == "h3": return f"    <h3>{b[1]}</h3>\n"
@@ -72,10 +79,10 @@ def block(b, lang, ctx):
         if len(b) > 2: txt = b[2]
         return (f'    <div class="deal">\n      <div class="deal-text">\n        <span class="deal-label">{lab}</span>\n'
                 f'        <p>{txt}</p>\n      </div>\n      <a class="deal-btn" href="{url}" target="_blank" rel="noopener sponsored" '
-                f'data-cta="video-{ctx["num"]}-{lang}-{which}-ref">{btn}</a>\n    </div>\n    <p class="disclosure">{t["disc"]}</p>\n')
+                f'data-cta="{ctx["prefix"]}-{ctx["num"]}-{lang}-{which}-ref">{btn}</a>\n    </div>\n    <p class="disclosure">{t["disc"]}</p>\n')
     if k == "cta":
         return (f'    <div class="article-cta inline">\n      <h3>{t["cta_h"]}</h3>\n      <p>{t["cta_p"]}</p>\n'
-                f'      <a href="{BOOK}" target="_blank" rel="noopener" data-cta="video-{ctx["num"]}-{lang}-early-book">{t["cta_b"]}</a>\n    </div>\n')
+                f'      <a href="{BOOK}" target="_blank" rel="noopener" data-cta="{ctx["prefix"]}-{ctx["num"]}-{lang}-early-book">{t["cta_b"]}</a>\n    </div>\n')
     if k == "figure":
         d = ctx["img"]
         return (f'    <figure class="post-figure">\n      <picture>\n        <source media="(max-width: 640px)" srcset="/assets/blog/{d}/{seo_image_name(ctx["slugs"][lang], "steps", lang, vertical=True)}" width="1080" height="1350">\n'
@@ -94,7 +101,7 @@ def credit(ctx, lang):
 
 
 def article(lang, L, ctx):
-    t = T[lang]
+    t = tx(lang, ctx)
     body = "".join(block(b, lang, dict(ctx, L=L)) for b in L["body"])
     faq = "".join(f"      <details><summary>{q}</summary><p>{a}</p></details>\n" for q, a in L["faq"])
     d = ctx["img"]
@@ -133,13 +140,13 @@ def article(lang, L, ctx):
     <div class="article-cta">
       <h3>{L['end_h']}</h3>
       <p>{L['end_p']}</p>
-      <a href="{BOOK}" target="_blank" rel="noopener" data-cta="video-{ctx['num']}-{lang}-end-book">{t['end_b']}</a>
-      <a href="/ai-video-course-booking.html" class="cta-secondary" data-cta="video-{ctx['num']}-{lang}-end-course">{t['end_2']}</a>
+      <a href="{BOOK}" target="_blank" rel="noopener" data-cta="{ctx['prefix']}-{ctx['num']}-{lang}-end-book">{t['end_b']}</a>
+      <a href="{ctx['second_url'][lang]}" class="cta-secondary" data-cta="{ctx['prefix']}-{ctx['num']}-{lang}-end-course">{t['end_2']}</a>
     </div>
 
     <p class="sources"><strong>{t['src']}</strong> {L['sources']}{credit(ctx, lang)}</p>
 
-    <div class="related" data-series="ai-video"></div>
+    <div class="related" data-series="{ctx['data_series']}"></div>
 
   </div>
 </article>
@@ -153,9 +160,14 @@ def strip(s):
 
 def main(spec_path):
     S = runpy.run_path(spec_path)
-    out = SERIES / S["DIR"]
+    series = pathlib.Path(spec_path).resolve().parent.parent
+    cfg = json.loads((series / "series.json").read_text()) if (series / "series.json").exists() else {}
+    out = series / S["DIR"]
     out.mkdir(parents=True, exist_ok=True)
     ctx = {"num": S["NUM"], "tag": S["TAG"], "img": S["IMG"],
+           "prefix": cfg.get("cta_prefix", "video"), "data_series": cfg.get("data_series", "ai-video"),
+           "second_url": cfg.get("second_url", {l: "/ai-video-course-booking.html" for l in ("en", "es", "it")}),
+           "strings": cfg.get("strings", {}),
            "slugs": {l: (L["slug"] if l == "en" else L["local_slug"]) for l, L in S["L"].items()}}
     if S.get("PHOTO_CREDIT"):
         name, url = S["PHOTO_CREDIT"]
@@ -183,10 +195,10 @@ def main(spec_path):
     if S.get("VISUAL_HTML"): imgs["visual_html"] = S["VISUAL_HTML"]
     (out / "images.json").write_text(json.dumps(imgs, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, str(ROOT / "_tools/render_video_series_images.py"), str(out / "images.json")], check=True)
-    q = json.loads((SERIES / "queue.json").read_text())
+    q = json.loads((series / "queue.json").read_text())
     if not any(i["dir"] == S["DIR"] for i in q):
         q.append({"dir": S["DIR"], "approved": False, "published": None})
-        (SERIES / "queue.json").write_text(json.dumps(q, indent=1, ensure_ascii=False) + "\n")
+        (series / "queue.json").write_text(json.dumps(q, indent=1, ensure_ascii=False) + "\n")
     print("draft ready:", out)
 
 
