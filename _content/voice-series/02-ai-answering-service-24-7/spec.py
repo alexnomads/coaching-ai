@@ -83,7 +83,7 @@ L = {
   ["How much does a 24/7 AI answering service cost?", "Usually cents per minute on platforms like Retell AI, or a flat monthly fee: Goodcall starts at $79 a month for 100 unique callers and Smith.ai's AI Basic plan at $50 a month for 25 calls. Human answering services cost more; Smith.ai's start at $300 a month."],
   ["Do callers mind talking to an AI?", "Many don't if it's fast and useful, but tell them it's an AI. In Invoca's 2026 survey, 59% of consumers said they prefer a human when both options are equally available, so offer a callback from a person for anything the AI can't solve."]],
  end_h="Cover your nights and weekends this month.",
- end_p="In a 50-minute diagnostic we map when you miss calls, write the after-hours rules and pick the forwarding mode that fits.",
+ end_p="In a 50-minute entry call we map when you miss calls, write the after-hours rules and pick the forwarding mode that fits.",
  sources=SRC["en"]),
 
 "es": dict(
@@ -145,7 +145,7 @@ L = {
   ["¿Cuánto cuesta una atención telefónica 24/7 con IA?", "Normalmente céntimos por minuto en plataformas como Retell AI, o una cuota fija: Goodcall empieza en 79 $ al mes para 100 llamantes distintos y el plan AI Basic de Smith.ai en 50 $ al mes por 25 llamadas. Los servicios con personas cuestan más; los de Smith.ai empiezan en 300 $ al mes."],
   ["¿A los clientes les molesta hablar con una IA?", "A muchos no, si es rápida y útil, pero dile que es una IA. En la encuesta de Invoca de 2026, el 59% de los consumidores dijo que prefiere a una persona cuando ambas opciones son iguales, así que ofrece que le llame una persona para lo que la IA no resuelva."]],
  end_h="Cubre tus noches y fines de semana este mes.",
- end_p="En un diagnóstico de 50 minutos vemos cuándo pierdes llamadas, escribimos las reglas fuera de horario y elegimos el modo de desvío que te encaja.",
+ end_p="En una primera llamada de 50 minutos vemos cuándo pierdes llamadas, escribimos las reglas fuera de horario y elegimos el modo de desvío que te encaja.",
  sources=SRC["es"]),
 
 "it": dict(
@@ -207,6 +207,6 @@ L = {
   ["Quanto costa una risposta telefonica 24/7 con AI?", "Di solito centesimi al minuto su piattaforme come Retell AI, oppure un canone fisso: Goodcall parte da 79 $ al mese per 100 chiamanti diversi e il piano AI Basic di Smith.ai da 50 $ al mese per 25 chiamate. I servizi con operatori costano di più; quelli di Smith.ai partono da 300 $ al mese."],
   ["Ai clienti dà fastidio parlare con un'AI?", "A molti no, se è veloce e utile, ma digli che è un'AI. Nel sondaggio Invoca del 2026, il 59% dei consumatori ha detto di preferire una persona quando le opzioni si equivalgono, quindi offri un richiamo da una persona per ciò che l'AI non risolve."]],
  end_h="Copri notti e weekend già questo mese.",
- end_p="In una diagnosi di 50 minuti vediamo quando perdi chiamate, scriviamo le regole fuori orario e scegliamo la modalità di inoltro giusta.",
+ end_p="In una prima call di 50 minuti vediamo quando perdi chiamate, scriviamo le regole fuori orario e scegliamo la modalità di inoltro giusta.",
  sources=SRC["it"]),
 }

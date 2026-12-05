@@ -2,7 +2,7 @@
 
 Owner: Alessandro Capezza (AI Coach Alex). Started 5 Dec 2026.
 Goal: rank in Google and AI answers (SEO/AEO/GEO) for small-business owners looking for a 24/7 AI receptionist,
-and send them to the hub, where they book the 49€ diagnostic.
+and send them to the hub, where they book the 45€ entry call (the service then runs from 250€ a month).
 
 Hubs (service pages, done-for-you offer): /ai-receptionist-for-small-business.html,
 /recepcionista-ia-para-pymes.es.html, /receptionist-ai-per-piccole-imprese.it.html

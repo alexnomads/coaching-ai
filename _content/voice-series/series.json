@@ -48,23 +48,23 @@
  "strings": {
   "en": {
    "cta_h": "Want an AI receptionist answering your calls?",
-   "cta_p": "I set it up for you: script, phone number, calendar and test calls, on a platform in your own account. It starts with a 50-minute diagnostic.",
-   "cta_b": "Book the 49€ diagnostic →",
-   "end_b": "Book the 49€ diagnostic →",
+   "cta_p": "I set it up for you: script, phone number, calendar and test calls, on a platform in your own account. It starts with a 45€ entry call, then from 250€ a month.",
+   "cta_b": "Book the 45€ entry call →",
+   "end_b": "Book the 45€ entry call →",
    "end_2": "AI receptionist, done for you"
   },
   "es": {
    "cta_h": "¿Quieres una recepcionista con IA atendiendo tus llamadas?",
-   "cta_p": "Te la configuro yo: guion, número, calendario y llamadas de prueba, en una plataforma a nombre de tu empresa. Empieza con un diagnóstico de 50 minutos.",
-   "cta_b": "Reservar diagnóstico de 49 € →",
-   "end_b": "Reservar diagnóstico de 49 € →",
+   "cta_p": "Te la configuro yo: guion, número, calendario y llamadas de prueba, en una plataforma a nombre de tu empresa. Empieza con una primera llamada de 45 €, después desde 250 € al mes.",
+   "cta_b": "Reservar primera llamada de 45 € →",
+   "end_b": "Reservar primera llamada de 45 € →",
    "end_2": "Recepcionista con IA, llave en mano"
   },
   "it": {
    "cta_h": "Vuoi una receptionist AI che risponda alle tue chiamate?",
-   "cta_p": "La configuro io per te: copione, numero, calendario e chiamate di prova, su una piattaforma intestata alla tua azienda. Si parte da una diagnosi di 50 minuti.",
-   "cta_b": "Prenota la diagnosi da 49 € →",
-   "end_b": "Prenota la diagnosi da 49 € →",
+   "cta_p": "La configuro io per te: copione, numero, calendario e chiamate di prova, su una piattaforma intestata alla tua azienda. Si parte da una prima call da 45 €, poi da 250 € al mese.",
+   "cta_b": "Prenota la prima call da 45 € →",
+   "end_b": "Prenota la prima call da 45 € →",
    "end_2": "Receptionist AI chiavi in mano"
   }
  }

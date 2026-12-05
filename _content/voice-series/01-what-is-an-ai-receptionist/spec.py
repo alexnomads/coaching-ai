@@ -97,7 +97,7 @@ L = {
   ["Will callers know they are talking to an AI?", "They should. Set the greeting to say it's an AI assistant. In Invoca's 2026 survey, 83% of consumers said it matters that a brand's AI identifies itself."],
   ["Is an AI receptionist better than an answering service?", "For simple, repetitive calls, bookings and after-hours cover, an AI receptionist is usually cheaper and always available. For calls that need judgment or empathy, a human answering service or your own team is still better. Many businesses use the AI first and transfer the hard calls."]],
  end_h="Find out if an AI receptionist fits your calls.",
- end_p="In a 50-minute diagnostic we look at when you miss calls, what the agent should handle, and what it would cost to run.",
+ end_p="In a 50-minute entry call we look at when you miss calls, what the agent should handle, and what it would cost to run.",
  sources=SRC["en"]),
 
 "es": dict(
@@ -166,7 +166,7 @@ L = {
   ["¿Sabrá quien llama que habla con una IA?", "Debería. Configura el saludo para que diga que es un asistente de IA. En la encuesta de Invoca de 2026, el 83% de los consumidores dijo que importa que la IA de una marca se identifique."],
   ["¿Es mejor una recepcionista con IA que un servicio de atención telefónica?", "Para llamadas sencillas y repetitivas, citas y cobertura fuera de horario, la recepcionista con IA suele ser más barata y está siempre disponible. Para llamadas que requieren criterio o empatía, sigue siendo mejor un servicio con personas o tu propio equipo. Muchos negocios ponen primero la IA y le pasan las llamadas difíciles a una persona."]],
  end_h="Descubre si una recepcionista con IA encaja con tus llamadas.",
- end_p="En un diagnóstico de 50 minutos vemos cuándo pierdes llamadas, qué debería atender el agente y cuánto costaría mantenerlo.",
+ end_p="En una primera llamada de 50 minutos vemos cuándo pierdes llamadas, qué debería atender el agente y cuánto costaría mantenerlo.",
  sources=SRC["es"]),
 
 "it": dict(
@@ -235,6 +235,6 @@ L = {
   ["Chi chiama saprà di parlare con un'AI?", "Dovrebbe. Imposta il saluto in modo che dica che è un assistente AI. Nel sondaggio Invoca del 2026, l'83% dei consumatori ha detto che conta che l'AI di un marchio si presenti come tale."],
   ["Meglio una receptionist AI o un servizio di segreteria?", "Per chiamate semplici e ripetitive, appuntamenti e copertura fuori orario, la receptionist AI di solito costa meno ed è sempre disponibile. Per chiamate che richiedono giudizio o empatia, un servizio con operatori o il tuo team restano migliori. Molte attività mettono prima l'AI e passano le chiamate difficili a una persona."]],
  end_h="Scopri se una receptionist AI fa per le tue chiamate.",
- end_p="In una diagnosi di 50 minuti guardiamo quando perdi chiamate, cosa dovrebbe gestire l'agente e quanto costerebbe tenerlo attivo.",
+ end_p="In una prima call di 50 minuti guardiamo quando perdi chiamate, cosa dovrebbe gestire l'agente e quanto costerebbe tenerlo attivo.",
  sources=SRC["it"]),
 }

@@ -72,7 +72,7 @@ L = {
           "<strong>Setup.</strong> Writing the script and rules, connecting the calendar and running test calls takes days, not minutes. Skip the testing and the first angry customer tests it for you."]),
   ("h2", "Is it worth it?"),
   ("p", "Compare it with what a missed call is worth to you. If one emergency call-out, one new patient or one kitchen quote is worth a few hundred euros, a receptionist that costs $34 to $80 a month pays for itself the first time it catches a call you would have missed. Compare it with the alternative too: Smith.ai's human answering plans start at $300 a month."),
-  ("p", "If you'd like it built for you, I set up <a href=\"/ai-receptionist-for-small-business.html\">AI receptionists for small businesses</a>. It starts with a 49€ diagnostic call; the setup is a fixed price quoted after that call, and the platform minutes are paid by you, directly to the platform, in your own account. For what the receptionist actually does, start with <a href=\"/blog/what-is-an-ai-receptionist.html\">what an AI receptionist is</a>."),
+  ("p", "If you'd like it built for you, I set up <a href=\"/ai-receptionist-for-small-business.html\">AI receptionists for small businesses</a>. It starts with a 45€ entry call, and the done-for-you service then runs from 250€ a month; the platform minutes are paid by you, directly to the platform, in your own account. For what the receptionist actually does, start with <a href=\"/blog/what-is-an-ai-receptionist.html\">what an AI receptionist is</a>."),
  ],
  faq=[
   ["How much does an AI receptionist cost per month?", "Most small businesses pay between about $30 and $80 a month in platform costs: cents per minute on platforms like Retell AI (from $0.07 a minute), or a flat fee on apps like Goodcall ($79 a month for 100 unique callers). Setup is a separate, one-off cost."],
@@ -81,7 +81,7 @@ L = {
   ["Are there setup fees?", "Platforms don't usually charge one, but the setup takes work: writing the agent's instructions, connecting your calendar and phone number, and testing with fake calls. You either do it yourself or pay someone a one-off fee."],
   ["How much does the AI voice model cost?", "Very little. Google's Gemini 3.8 Live costs about half a cent per minute of listening and under two cents per minute of speaking, and OpenAI's GPT-Live-1 is listed at $0.05 a minute. Platforms add hosting, telephony and their margin on top."]],
  end_h="Get a real number for your business.",
- end_p="In a 50-minute diagnostic we estimate your call minutes, pick the cheapest platform that fits, and price the setup.",
+ end_p="In a 50-minute entry call we estimate your call minutes and pick the cheapest platform that fits.",
  sources=SRC["en"]),
 
 "es": dict(
@@ -130,7 +130,7 @@ L = {
           "<strong>La configuración.</strong> Escribir el guion y las reglas, conectar el calendario y hacer las llamadas de prueba lleva días, no minutos. Si te saltas las pruebas, el primer cliente enfadado las hace por ti."]),
   ("h2", "¿Merece la pena?"),
   ("p", "Compáralo con lo que vale para ti una llamada perdida. Si una urgencia, un paciente nuevo o un presupuesto de cocina vale unos cientos de euros, una recepcionista que cuesta entre 34 y 80 $ al mes se paga sola la primera vez que coge una llamada que habrías perdido. Compárala también con la alternativa: los planes con personas de Smith.ai empiezan en 300 $ al mes."),
-  ("p", "Si prefieres que te la monte yo, configuro <a href=\"/recepcionista-ia-para-pymes.es.html\">recepcionistas con IA para pymes</a>. Empieza con un diagnóstico de 49 €; la configuración tiene un precio cerrado que te doy después de esa llamada, y los minutos de la plataforma los pagas tú, directamente, en una cuenta a tu nombre. Para ver qué hace exactamente, empieza por <a href=\"/blog/que-es-una-recepcionista-con-ia.es.html\">qué es una recepcionista con IA</a>."),
+  ("p", "Si prefieres que te la monte yo, configuro <a href=\"/recepcionista-ia-para-pymes.es.html\">recepcionistas con IA para pymes</a>. Empieza con una primera llamada de 45 €, y después el servicio llave en mano cuesta desde 250 € al mes; los minutos de la plataforma los pagas tú, directamente, en una cuenta a tu nombre. Para ver qué hace exactamente, empieza por <a href=\"/blog/que-es-una-recepcionista-con-ia.es.html\">qué es una recepcionista con IA</a>."),
  ],
  faq=[
   ["¿Cuánto cuesta al mes una recepcionista con IA?", "La mayoría de pymes paga entre unos 30 y 80 $ al mes de plataforma: céntimos por minuto en plataformas como Retell AI (desde 0,07 $ por minuto) o una cuota fija en apps como Goodcall (79 $ al mes para 100 llamantes distintos). La configuración es un coste aparte y único."],
@@ -139,7 +139,7 @@ L = {
   ["¿Hay costes de configuración?", "Las plataformas no suelen cobrarlos, pero configurarla lleva trabajo: escribir las instrucciones del agente, conectar tu calendario y tu número y probarla con llamadas falsas. O lo haces tú o pagas a alguien un precio único."],
   ["¿Cuánto cuesta el modelo de voz de IA?", "Muy poco. Gemini 3.8 Live de Google cuesta más o menos medio céntimo por minuto escuchando y menos de dos céntimos por minuto hablando, y GPT-Live-1 de OpenAI aparece a 0,05 $ por minuto. Las plataformas añaden hosting, telefonía y su margen."]],
  end_h="Ponle un número real a tu negocio.",
- end_p="En un diagnóstico de 50 minutos calculamos tus minutos de llamada, elegimos la plataforma más barata que te encaje y te doy el precio de la configuración.",
+ end_p="En una primera llamada de 50 minutos calculamos tus minutos de llamada, y elegimos la plataforma más barata que te encaje.",
  sources=SRC["es"]),
 
 "it": dict(
@@ -188,7 +188,7 @@ L = {
           "<strong>La configurazione.</strong> Scrivere copione e regole, collegare il calendario e fare le chiamate di prova richiede giorni, non minuti. Se salti i test, li fa per te il primo cliente arrabbiato."]),
   ("h2", "Conviene?"),
   ("p", "Confrontala con quanto vale per te una chiamata persa. Se un intervento urgente, un nuovo paziente o un preventivo per una cucina valgono qualche centinaio di euro, una receptionist che costa 34-80 $ al mese si ripaga la prima volta che prende una chiamata che avresti perso. Confrontala anche con l'alternativa: i piani con operatori di Smith.ai partono da 300 $ al mese."),
-  ("p", "Se preferisci che la configuri io, imposto <a href=\"/receptionist-ai-per-piccole-imprese.it.html\">receptionist AI per piccole imprese</a>. Si parte da una diagnosi da 49 €; la configurazione ha un prezzo fisso che ti do dopo quella call, e i minuti della piattaforma li paghi tu, direttamente, su un account intestato a te. Per capire cosa fa esattamente, parti da <a href=\"/blog/cos-e-una-receptionist-ai.it.html\">cos'è una receptionist AI</a>."),
+  ("p", "Se preferisci che la configuri io, imposto <a href=\"/receptionist-ai-per-piccole-imprese.it.html\">receptionist AI per piccole imprese</a>. Si parte da una prima call da 45 €, poi il servizio chiavi in mano parte da 250 € al mese; i minuti della piattaforma li paghi tu, direttamente, su un account intestato a te. Per capire cosa fa esattamente, parti da <a href=\"/blog/cos-e-una-receptionist-ai.it.html\">cos'è una receptionist AI</a>."),
  ],
  faq=[
   ["Quanto costa al mese una receptionist AI?", "La maggior parte delle piccole imprese paga circa 30-80 $ al mese di piattaforma: centesimi al minuto su piattaforme come Retell AI (da 0,07 $ al minuto) o un canone fisso su app come Goodcall (79 $ al mese per 100 chiamanti diversi). La configurazione è un costo a parte, una tantum."],
@@ -197,6 +197,6 @@ L = {
   ["Ci sono costi di configurazione?", "Le piattaforme di solito non li fanno pagare, ma la configurazione richiede lavoro: scrivere le istruzioni dell'agente, collegare calendario e numero e provarla con chiamate finte. O lo fai tu, o paghi qualcuno una tantum."],
   ["Quanto costa il modello vocale AI?", "Pochissimo. Gemini 3.8 Live di Google costa circa mezzo centesimo al minuto di ascolto e meno di due centesimi al minuto di parlato, e GPT-Live-1 di OpenAI è indicato a 0,05 $ al minuto. Le piattaforme aggiungono hosting, telefonia e il loro margine."]],
  end_h="Dai un numero vero alla tua attività.",
- end_p="In una diagnosi di 50 minuti stimiamo i tuoi minuti di chiamata, scegliamo la piattaforma più economica adatta a te e ti do il prezzo della configurazione.",
+ end_p="In una prima call di 50 minuti stimiamo i tuoi minuti di chiamata, e scegliamo la piattaforma più economica adatta a te.",
  sources=SRC["it"]),
 }

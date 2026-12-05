@@ -1,17 +1,17 @@
 [
  {
   "dir": "01-what-is-an-ai-receptionist",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "02-ai-answering-service-24-7",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "03-ai-receptionist-cost",
-  "approved": false,
+  "approved": true,
   "published": null
  }
 ]
