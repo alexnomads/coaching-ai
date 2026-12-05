@@ -28,6 +28,7 @@
 
 ## Who I work with
 
+- [AI business roadmap for small business owners](https://aicoachalex.com/ai-business-roadmap/): seven steps to run a small business's marketing with AI: brand brain, competitor watch, shopper audit, AI ad agency, email flows, landing pages and a weekly report, with two paths: learn it in 1:1 coaching or build it with an AI implementation partner.
 - [Who I work with](https://aicoachalex.com/who-i-work-with/): a map of real, anonymised coaching engagements, each with a day-in-the-life page.
 - [AI for event and live production companies](https://aicoachalex.com/who-i-work-with/events-production-companies/): The Operations-Heavy Owner, events & live production, Italy. An event production company can use AI to turn one site-visit transcript into three documents at once: a logistics brief, a technical brief and a client quote. The trick is a written price list and discount rules the AI can read, not a longer prompt.
 - [AI for electricians and trades business owners](https://aicoachalex.com/who-i-work-with/electricians-and-trades/): The Trades Business Owner, electrical contracting, Australia. A trades business can connect AI to its job management and accounting software to spot unpaid completed jobs, leads nobody followed up and jobs missing notes. The value is in finding leaks, not counting jobs.
