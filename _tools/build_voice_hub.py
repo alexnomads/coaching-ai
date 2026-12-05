@@ -85,6 +85,7 @@ C = {
  service_desc="Done-for-you AI receptionist and voice agent setup for small businesses: 24/7 call answering, appointment booking, lead qualification and call summaries, in English, Spanish and Italian.",
  offer_names=["Entry call (50 minutes)", "AI receptionist service, per month, from"],
  webname="AI Receptionist for Small Business, 24/7",
+ fig_alt="AI receptionist for small business: an AI voice agent and a human receptionist with headsets, answering calls 24/7",
 ),
 "es": dict(
  title="Recepcionista con IA para pymes, 24/7 | AI Coach Alex",
@@ -147,6 +148,7 @@ C = {
  service_desc="Configuración llave en mano de una recepcionista con IA y agente de voz para pymes: atención telefónica 24/7, citas, calificación de contactos y resúmenes de llamadas, en español, inglés e italiano.",
  offer_names=["Primera llamada (50 minutos)", "Servicio de recepcionista con IA, al mes, desde"],
  webname="Recepcionista con IA para pymes, 24/7",
+ fig_alt="Recepcionista con IA para pymes: un agente de voz con IA y una recepcionista con auriculares atendiendo llamadas 24/7",
 ),
 "it": dict(
  title="Receptionist AI per piccole imprese, 24/7 | AI Coach Alex",
@@ -209,6 +211,7 @@ C = {
  service_desc="Configurazione chiavi in mano di una receptionist AI e di un agente vocale per piccole imprese: risposta telefonica 24/7, appuntamenti, qualificazione dei contatti e riepiloghi delle chiamate, in italiano, inglese e spagnolo.",
  offer_names=["Prima call (50 minuti)", "Servizio di receptionist AI, al mese, da"],
  webname="Receptionist AI per piccole imprese, 24/7",
+ fig_alt="Receptionist AI per piccole imprese: un agente vocale AI e una receptionist con cuffie che rispondono alle chiamate 24/7",
 ),
 }
 
@@ -229,8 +232,15 @@ CSS = """<style id="voice-css">
   .res-list a{color:var(--ink);text-decoration:none;font-size:17px;font-weight:600;}
   .res-list a:hover{text-decoration:underline;text-decoration-color:var(--lime);}
   .res-tag{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--green);border:1px solid var(--rule);padding:3px 8px;border-radius:20px;}
+  .hub-fig{margin:40px 0 0;max-width:860px;}
+  .hub-fig img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--rule);}
   @media(max-width:760px){.stat-grid,.report-grid.two{grid-template-columns:1fr;}}
 </style>"""
+
+
+def img_name(lang):
+    """Hub hero image, one copy per language named after that page's slug (SEO image-name rule)."""
+    return PAGE[lang].split(".")[0]
 
 
 def esc(s):
@@ -264,6 +274,7 @@ def body(lang, resources):
     <a class="btn btn-out" href="#what">{c['see']}</a>
   </div>
   <p class="hero-note">{c['note']}</p>
+  <figure class="hub-fig"><img src="/assets/voice/{img_name(lang)}.webp" width="1200" height="675" alt="{esc(c['fig_alt'])}" fetchpriority="high"></figure>
 </header>
 
 <section id="why">
@@ -373,6 +384,7 @@ def build(lang):
     ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', head, re.S)
     person = next(n for n in json.loads(ld.group(1))["@graph"] if n["@type"] == "Person")
     head = head.replace(ld.group(1), json.dumps(jsonld(lang, person), ensure_ascii=False))
+    head = head.replace("https://aicoachalex.com/ALEXAICOACH-SHAREv2.png", f"{BASE}assets/voice/{img_name(lang)}.jpg")  # JPG: LinkedIn/Facebook previews
     head = re.sub(r'<style id="impl-css">.*?</style>', lambda _: CSS, head, flags=re.S)
     # keep already-published guides
     out = ROOT / PAGE[lang]

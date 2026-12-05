@@ -1,10 +1,10 @@
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "_tools"))
-from voice_visuals import missed
+from voice_visuals import art
 
 NUM = "02"; DIR = "02-ai-answering-service-24-7"; TAG = "Voice AI"; IMG = "voice-02-ai-answering-service"
 LOGOS = []; BADGES = []
-VISUAL_HTML = {l: missed(l) for l in ("en", "es", "it")}
+VISUAL_HTML = art("ai-receptionist-and-human-agent")
 
 INV = "https://www.invoca.com/blog/5-insights-60-million-phone-conversations"
 SURV = "https://www.marketingdive.com/press-release/20260608-new-invoca-study-finds-consumers-wont-wait-ai-gives-brands-the-speed-to-w/"
@@ -33,7 +33,7 @@ L = {
  excerpt="A 24/7 AI answering service picks up nights, weekends and the calls you miss while working. The three ways to switch it on, the rules to write first, and what it costs.",
  keywords="AI answering service, 24/7 AI call answering, after-hours answering service AI, AI answering service for small business, missed calls, call forwarding AI",
  read_min=7,
- hero_alt="AI answering service 24/7: a call log where every missed call was answered by the AI instead",
+ hero_alt="AI answering service 24/7: an AI voice agent and a human receptionist with headsets side by side",
  list_alt="How to set up 24/7 AI call answering in four steps: decide what it handles, write the after-hours rules, forward your number, read the summaries",
  tldr="<strong>An AI answering service picks up when you can't: at night, at weekends and when you're busy.</strong> You keep your number and forward calls to the AI in one of three ways: all calls, only after hours, or only when nobody answers. It answers questions, books appointments, transfers real emergencies and sends you a summary. Start with after-hours and missed calls, and write the emergency rules before anything else.",
  chips=[["24/7", "nights and weekends"], ["3 modes", "all · after hours · no answer"], ["79%", "switch to a faster rival"], ["0", "new hires"]],
@@ -95,7 +95,7 @@ L = {
  excerpt="Un contestador con IA 24/7 atiende de noche, en fin de semana y cuando no puedes coger el teléfono. Las tres formas de activarlo, las reglas que debes escribir y lo que cuesta.",
  keywords="servicio de contestador automático con IA, atención telefónica 24/7 con IA, contestador fuera de horario con IA, llamadas perdidas, desvío de llamadas IA, pymes",
  read_min=7,
- hero_alt="Contestador automático con IA 24/7: registro de llamadas donde cada llamada perdida la atendió la IA",
+ hero_alt="Contestador automático con IA 24/7: un agente de voz con IA y una recepcionista con auriculares, una al lado de la otra",
  list_alt="Cómo activar la atención telefónica 24/7 con IA en cuatro pasos: decide qué atiende, escribe las reglas fuera de horario, desvía tu número, lee los resúmenes",
  tldr="<strong>Un contestador automático con IA atiende cuando tú no puedes: de noche, en fin de semana y cuando estás ocupado.</strong> Mantienes tu número y desvías las llamadas a la IA de una de tres formas: todas, solo fuera de horario o solo cuando nadie contesta. Responde preguntas, agenda citas, pasa las urgencias de verdad y te envía un resumen. Empieza por las llamadas fuera de horario y las perdidas, y escribe antes que nada las reglas para urgencias.",
  chips=[["24/7", "noches y fines de semana"], ["3 modos", "todas · fuera de horario · sin respuesta"], ["79%", "se va a un rival más rápido"], ["0", "contrataciones"]],
@@ -157,7 +157,7 @@ L = {
  excerpt="Una segreteria telefonica AI 24/7 risponde di notte, nel weekend e quando non puoi rispondere. I tre modi per attivarla, le regole da scrivere prima e quanto costa.",
  keywords="servizio di segreteria telefonica AI, risposta telefonica 24/7 con AI, segreteria telefonica AI fuori orario, chiamate perse, inoltro di chiamata AI, piccole imprese",
  read_min=7,
- hero_alt="Segreteria telefonica AI 24/7: registro chiamate dove ogni chiamata persa è stata gestita dall'AI",
+ hero_alt="Segreteria telefonica AI 24/7: un agente vocale AI e una receptionist con cuffie, fianco a fianco",
  list_alt="Come attivare la risposta telefonica 24/7 con AI in quattro passaggi: decidi cosa gestisce, scrivi le regole fuori orario, inoltra il numero, leggi i riepiloghi",
  tldr="<strong>Una segreteria telefonica AI risponde quando tu non puoi: di notte, nel weekend e quando sei occupato.</strong> Tieni il tuo numero e inoltri le chiamate all'AI in uno di tre modi: tutte, solo fuori orario o solo quando nessuno risponde. Risponde alle domande, prenota appuntamenti, passa le vere urgenze e ti manda un riepilogo. Parti dalle chiamate fuori orario e perse, e scrivi per prima cosa le regole per le urgenze.",
  chips=[["24/7", "notti e weekend"], ["3 modi", "tutte · fuori orario · senza risposta"], ["79%", "passa a un rivale più rapido"], ["0", "assunzioni"]],
