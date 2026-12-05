@@ -116,5 +116,5 @@ Bing and AI answer engines (ChatGPT search, Perplexity, Gemini, AI Overviews) ca
 - Every `<img>` has a descriptive alt text in the page's language.
 
 Use `seo_image_name()` from `_tools/seo_image_names.py` when generating names. `check_seo.py` (rule 7) fails
-every blog post that breaks the rule, except the older posts listed in `_tools/legacy_image_names.txt`
+every blog post that breaks the rule, (the legacy allowlist `_tools/legacy_image_names.txt` is now empty; never add pages to it)
 (still to be renamed: remove a line once fixed, never add a new post there).
