@@ -83,6 +83,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [How to create an AI avatar in Higgsfield (Soul ID guide)](https://aicoachalex.com/blog/how-to-create-ai-avatar-higgsfield.html): Create an AI avatar in Higgsfield step by step: train a Soul ID on your photos or build a character in AI Influencer Studio, then turn it into video.
 - [How you use AI matters more than how much: Anthropic's 2,000-user study | AI Coach Alex](https://aicoachalex.com/blog/ai-use-wellbeing-anthropic-study-intentional-use.html): Anthropic's study of about 2,000 Claude users found hours barely tracked wellbeing; using AI on purpose did. Plus a 10-minute audit for your own habits.
 - [How to create an AI avatar: free and paid, step by step](https://aicoachalex.com/blog/how-to-create-ai-avatar.html): How to create an AI avatar in 2026: photo avatars, talking video avatars and digital twins, the best free and paid tools, and a 5-step method.
 - [How Much Does an AI Coach Cost in 2026? vs a Business Coach](https://aicoachalex.com/blog/how-much-does-an-ai-coach-cost.html): What an AI coach costs in 2026 vs a business coach ($250/hour typical), AI tutors and coaching apps, what's included, and a simple test to see if it pays off.
