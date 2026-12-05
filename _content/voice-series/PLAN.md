@@ -24,7 +24,13 @@ Hubs (service pages, done-for-you offer): /ai-receptionist-for-small-business.ht
   emergency call-outs; his phones are answered by remote assistants. No voice agent has been built for him (yet).
 - Each article: TL;DR, H2s phrased as searched questions, a comparison table or list, early CTA, FAQ (5),
   end CTA to the 49€ diagnostic and a second link to the hub, Sources. Localised slugs for ES/IT.
-- Hero: brand illustration from `_tools/voice_visuals.py` (phone / missed / cost) or a free Unsplash photo
+- Hero: first choice is one of Alessandro's illustrations in `_content/voice-series/library/` via
+  `VISUAL_HTML = art("<name>")` (reuse across articles is fine; he supplied them 5 Dec 2026):
+  ai-receptionist-robot-and-caller (used in 01), ai-receptionist-and-human-agent (02 and the hub),
+  ai-voice-agent-microphone (unused: good for voice assistants / no-code build),
+  ai-phone-agent-features-calls-leads-booking-support (unused; has English labels: inbound and outbound calls,
+  lead qualification, appointment booking, customer support; good for 05, 08, 12).
+  Otherwise a brand illustration from `_tools/voice_visuals.py` (phone / missed / cost) or a free Unsplash photo
   (Unsplash License only, never Unsplash+; credit the photographer). Image names follow the SEO rule
   (`_tools/seo_image_names.py`, enforced by check_seo.py).
 - Tell readers the AI should say it's an AI; never claim legal compliance on their behalf.

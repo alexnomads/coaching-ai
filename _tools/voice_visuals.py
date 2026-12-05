@@ -3,6 +3,7 @@
 phone(lang)   a phone screen: the AI assistant answering a late call and booking it
 missed(lang)  a call log: missed calls that the AI answered instead
 cost(lang)    a worked cost example for one month of calls
+art(name)     one of Alessandro's illustrations in _content/voice-series/library/<name>.jpg, shown as a framed card
 """
 import html
 
@@ -91,3 +92,14 @@ def cost(lang):
             f'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:16px"><span class="f" style="font-size:22px;font-weight:700">{e(t["tot"])}</span>'
             f'<span class="f" style="font-size:34px;font-weight:900;color:#163300">{e(t["totv"])}</span></div>'
             f'<div style="font-size:14px;color:#7a7670;margin-top:8px">{e(t["note"])}</div></div>')
+
+
+def art(name):
+    """A library illustration (cream background, brand colours) as a framed card on the dark hero.
+    Sized by viewport orientation (the renderer sets the viewport to each image's size)."""
+    return (BG + RINGS +
+            '<style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;'
+            'border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);'
+            'left:62%;top:50%;max-width:66%;max-height:76%}'
+            '@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style>'
+            f'<img class="vart" src="{{{{IMG:_content/voice-series/library/{name}.jpg}}}}">')

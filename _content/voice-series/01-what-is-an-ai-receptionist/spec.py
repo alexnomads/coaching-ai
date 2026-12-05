@@ -1,10 +1,10 @@
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "_tools"))
-from voice_visuals import phone
+from voice_visuals import art
 
 NUM = "01"; DIR = "01-what-is-an-ai-receptionist"; TAG = "Voice AI"; IMG = "voice-01-ai-receptionist"
 LOGOS = []; BADGES = []
-VISUAL_HTML = {l: phone(l) for l in ("en", "es", "it")}
+VISUAL_HTML = art("ai-receptionist-robot-and-caller")
 
 INV = "https://www.invoca.com/blog/5-insights-60-million-phone-conversations"
 SURV = "https://www.marketingdive.com/press-release/20260608-new-invoca-study-finds-consumers-wont-wait-ai-gives-brands-the-speed-to-w/"
@@ -40,7 +40,7 @@ L = {
  excerpt="An AI receptionist answers your business phone 24/7, books appointments and sends you a summary of each call. How it works, what it costs, and when a small business needs one.",
  keywords="what is an AI receptionist, AI receptionist for small business, virtual AI receptionist, AI phone agent, AI answering service, AI voice agent",
  read_min=7,
- hero_alt="What is an AI receptionist: a phone screen where an AI assistant answers a late call and books an appointment",
+ hero_alt="What is an AI receptionist: an AI voice agent with a headset talking to a smiling customer on the phone",
  list_alt="What an AI receptionist does on every call: answers, understands, acts and reports",
  tldr="<strong>An AI receptionist is a voice agent that answers your business phone for you.</strong> It greets callers, answers common questions from information you give it, books appointments in your calendar, transfers urgent calls, and sends you a written summary of every call. It works 24/7, handles several calls at once and costs cents per minute. It's worth it when you regularly miss calls while working, after hours or at weekends.",
  chips=[["24/7", "every call answered"], ["<1 s", "to reply"], ["cents", "per minute"], ["1 rule", "it says it's an AI"]],
@@ -109,7 +109,7 @@ L = {
  excerpt="Una recepcionista con IA atiende el teléfono de tu negocio 24/7, agenda citas y te envía un resumen de cada llamada. Cómo funciona, cuánto cuesta y cuándo la necesita una pyme.",
  keywords="qué es una recepcionista con IA, recepcionista con IA para pequeñas empresas, recepcionista virtual con inteligencia artificial, agente telefónico de voz IA, contestador automático con IA",
  read_min=7,
- hero_alt="Qué es una recepcionista con IA: pantalla de un móvil donde un asistente de IA atiende una llamada nocturna y agenda una cita",
+ hero_alt="Qué es una recepcionista con IA: un agente de voz con IA y auriculares hablando con un cliente sonriente al teléfono",
  list_alt="Lo que hace una recepcionista con IA en cada llamada: atiende, entiende, actúa e informa",
  tldr="<strong>Una recepcionista con IA es un agente de voz que atiende el teléfono de tu negocio por ti.</strong> Saluda, responde las preguntas habituales con la información que le das, agenda citas en tu calendario, pasa las llamadas urgentes y te envía un resumen escrito de cada llamada. Funciona 24/7, atiende varias llamadas a la vez y cuesta céntimos por minuto. Merece la pena si a menudo pierdes llamadas mientras trabajas, fuera de horario o en fin de semana.",
  chips=[["24/7", "todas las llamadas"], ["<1 s", "para responder"], ["céntimos", "por minuto"], ["1 regla", "dice que es una IA"]],
@@ -178,7 +178,7 @@ L = {
  excerpt="Una receptionist AI risponde al telefono della tua attività 24/7, prenota appuntamenti e ti manda un riepilogo di ogni chiamata. Come funziona, quanto costa e quando serve a una piccola impresa.",
  keywords="cos'è una receptionist AI, receptionist AI per piccole imprese, receptionist virtuale con intelligenza artificiale, agente vocale AI telefonico, segreteria telefonica AI",
  read_min=7,
- hero_alt="Cos'è una receptionist AI: lo schermo di un telefono dove un assistente AI risponde a una chiamata serale e prenota un appuntamento",
+ hero_alt="Cos'è una receptionist AI: un agente vocale AI con cuffie che parla al telefono con un cliente sorridente",
  list_alt="Cosa fa una receptionist AI a ogni chiamata: risponde, capisce, agisce e riferisce",
  tldr="<strong>Una receptionist AI è un agente vocale che risponde al telefono della tua attività al posto tuo.</strong> Saluta, risponde alle domande frequenti con le informazioni che le dai, prenota appuntamenti nel tuo calendario, passa le chiamate urgenti e ti manda un riepilogo scritto di ogni chiamata. Funziona 24/7, gestisce più chiamate insieme e costa centesimi al minuto. Conviene se perdi spesso chiamate mentre lavori, fuori orario o nel weekend.",
  chips=[["24/7", "ogni chiamata"], ["<1 s", "per rispondere"], ["centesimi", "al minuto"], ["1 regola", "dice di essere un'AI"]],

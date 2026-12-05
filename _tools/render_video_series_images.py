@@ -153,6 +153,10 @@ def main(spec_path):
         slugs = spec.get("slugs") or {}
         for l, L in spec["langs"].items():
             vis = visual.get(l) if isinstance(visual, dict) else visual  # visual_html may be one per language
+            if vis and "{{IMG:" in vis:  # {{IMG:repo/path.jpg}} -> data URI, so images.json stays small
+                import re as _re, mimetypes as _mt
+                vis = _re.sub(r"\{\{IMG:([^}]+)\}\}", lambda m: f"data:{_mt.guess_type(m.group(1))[0] or 'image/jpeg'};base64,"
+                              + base64.b64encode((ROOT / m.group(1)).read_bytes()).decode(), vis)
             H = ((lambda L, w, h, v=False, vis=vis: hero_visual(L, logos, w, h, v, vis)) if vis
                  else (lambda L, w, h, v=False: hero(L, logos, w, h, v)))
             if not slugs.get(l):
