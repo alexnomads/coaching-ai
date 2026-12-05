@@ -1,0 +1,152 @@
+{
+ "out": "assets/blog/voice-03-ai-receptionist-cost",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "How much does an AI receptionist cost?",
+   "em": "Real 2026 prices.",
+   "chips": [
+    [
+     "$0.07",
+     "per minute, from"
+    ],
+    [
+     "$50–80",
+     "flat apps, per month"
+    ],
+    [
+     "≈ $34",
+     "150 calls, example"
+    ],
+    [
+     "setup",
+     "the real cost"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "The four costs of",
+   "list_em": "an AI receptionist.",
+   "items": [
+    [
+     "Platform minutes",
+     "Cents per minute, or a flat monthly plan"
+    ],
+    [
+     "Phone number",
+     "About $2 a month on per-minute platforms"
+    ],
+    [
+     "Setup and testing",
+     "Script, calendar, rules, test calls"
+    ],
+    [
+     "Your time",
+     "Reading summaries and tuning the script"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "¿Cuánto cuesta una recepcionista con IA?",
+   "em": "Precios reales de 2026.",
+   "chips": [
+    [
+     "0,07 $",
+     "por minuto, desde"
+    ],
+    [
+     "50–80 $",
+     "apps planas, al mes"
+    ],
+    [
+     "≈ 34 $",
+     "150 llamadas, ejemplo"
+    ],
+    [
+     "configurar",
+     "el coste real"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Los cuatro costes de",
+   "list_em": "una recepcionista con IA.",
+   "items": [
+    [
+     "Minutos de plataforma",
+     "Céntimos por minuto o un plan mensual fijo"
+    ],
+    [
+     "Número de teléfono",
+     "Unos 2 $ al mes en plataformas por minuto"
+    ],
+    [
+     "Configuración y pruebas",
+     "Guion, calendario, reglas, llamadas de prueba"
+    ],
+    [
+     "Tu tiempo",
+     "Leer resúmenes y ajustar el guion"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Quanto costa una receptionist AI?",
+   "em": "Prezzi reali del 2026.",
+   "chips": [
+    [
+     "0,07 $",
+     "al minuto, da"
+    ],
+    [
+     "50–80 $",
+     "app a canone, al mese"
+    ],
+    [
+     "≈ 34 $",
+     "150 chiamate, esempio"
+    ],
+    [
+     "setup",
+     "il costo vero"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "I quattro costi di",
+   "list_em": "una receptionist AI.",
+   "items": [
+    [
+     "Minuti della piattaforma",
+     "Centesimi al minuto o un piano mensile fisso"
+    ],
+    [
+     "Numero di telefono",
+     "Circa 2 $ al mese sulle piattaforme al minuto"
+    ],
+    [
+     "Configurazione e test",
+     "Copione, calendario, regole, chiamate di prova"
+    ],
+    [
+     "Il tuo tempo",
+     "Leggere i riepiloghi e sistemare il copione"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "how-much-does-an-ai-receptionist-cost",
+  "es": "cuanto-cuesta-una-recepcionista-con-ia",
+  "it": "quanto-costa-una-receptionist-ai"
+ },
+ "visual_html": {
+  "en": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><div style=\"position:absolute;left:62%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);width:500px;border-radius:14px;background:#f8f6f1;box-shadow:0 0 90px rgba(159,232,112,.3);padding:30px 34px;color:#0d0c0a\"><div class=\"lbl\" style=\"font-size:15px;color:#163300\">Example month</div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Calls answered</span><span style=\"font-weight:600\">150</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Minutes (about 3 each)</span><span style=\"font-weight:600\">450</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Platform at $0.07/min</span><span style=\"font-weight:600\">$31.50</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Phone number</span><span style=\"font-weight:600\">≈ $2</span></div><div style=\"display:flex;justify-content:space-between;align-items:baseline;margin-top:16px\"><span class=\"f\" style=\"font-size:22px;font-weight:700\">Running cost</span><span class=\"f\" style=\"font-size:34px;font-weight:900;color:#163300\">≈ $34 / month</span></div><div style=\"font-size:14px;color:#7a7670;margin-top:8px\">Setup and your time not included</div></div>",
+  "es": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><div style=\"position:absolute;left:62%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);width:500px;border-radius:14px;background:#f8f6f1;box-shadow:0 0 90px rgba(159,232,112,.3);padding:30px 34px;color:#0d0c0a\"><div class=\"lbl\" style=\"font-size:15px;color:#163300\">Mes de ejemplo</div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Llamadas atendidas</span><span style=\"font-weight:600\">150</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Minutos (unos 3 cada una)</span><span style=\"font-weight:600\">450</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Plataforma a 0,07 $/min</span><span style=\"font-weight:600\">31,50 $</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Número de teléfono</span><span style=\"font-weight:600\">≈ 2 $</span></div><div style=\"display:flex;justify-content:space-between;align-items:baseline;margin-top:16px\"><span class=\"f\" style=\"font-size:22px;font-weight:700\">Coste de uso</span><span class=\"f\" style=\"font-size:34px;font-weight:900;color:#163300\">≈ 34 $ / mes</span></div><div style=\"font-size:14px;color:#7a7670;margin-top:8px\">Sin contar configuración ni tu tiempo</div></div>",
+  "it": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><div style=\"position:absolute;left:62%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);width:500px;border-radius:14px;background:#f8f6f1;box-shadow:0 0 90px rgba(159,232,112,.3);padding:30px 34px;color:#0d0c0a\"><div class=\"lbl\" style=\"font-size:15px;color:#163300\">Mese di esempio</div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Chiamate gestite</span><span style=\"font-weight:600\">150</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Minuti (circa 3 l'una)</span><span style=\"font-weight:600\">450</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Piattaforma a 0,07 $/min</span><span style=\"font-weight:600\">31,50 $</span></div><div style=\"display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px\"><span>Numero di telefono</span><span style=\"font-weight:600\">≈ 2 $</span></div><div style=\"display:flex;justify-content:space-between;align-items:baseline;margin-top:16px\"><span class=\"f\" style=\"font-size:22px;font-weight:700\">Costo di utilizzo</span><span class=\"f\" style=\"font-size:34px;font-weight:900;color:#163300\">≈ 34 $ / mese</span></div><div style=\"font-size:14px;color:#7a7670;margin-top:8px\">Esclusi configurazione e tuo tempo</div></div>"
+ }
+}

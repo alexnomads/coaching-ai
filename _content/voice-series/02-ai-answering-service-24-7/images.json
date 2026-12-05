@@ -1,0 +1,152 @@
+{
+ "out": "assets/blog/voice-02-ai-answering-service",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "AI answering service:",
+   "em": "answer every call, 24/7.",
+   "chips": [
+    [
+     "24/7",
+     "nights and weekends"
+    ],
+    [
+     "3 modes",
+     "all · after hours · no answer"
+    ],
+    [
+     "79%",
+     "switch to a faster rival"
+    ],
+    [
+     "0",
+     "new hires"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Set up 24/7 AI call answering",
+   "list_em": "in four steps.",
+   "items": [
+    [
+     "Decide what it handles",
+     "Bookings, questions, new leads, emergencies"
+    ],
+    [
+     "Write the after-hours rules",
+     "What's urgent, who gets woken up, what waits"
+    ],
+    [
+     "Forward your number",
+     "All calls, after hours, or when nobody answers"
+    ],
+    [
+     "Read the summaries",
+     "Every morning: who called, what they need, what's booked"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Contestador automático con IA:",
+   "em": "atiende cada llamada, 24/7.",
+   "chips": [
+    [
+     "24/7",
+     "noches y fines de semana"
+    ],
+    [
+     "3 modos",
+     "todas · fuera de horario · sin respuesta"
+    ],
+    [
+     "79%",
+     "se va a un rival más rápido"
+    ],
+    [
+     "0",
+     "contrataciones"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Activa la atención 24/7 con IA",
+   "list_em": "en cuatro pasos.",
+   "items": [
+    [
+     "Decide qué atiende",
+     "Citas, preguntas, clientes nuevos, urgencias"
+    ],
+    [
+     "Escribe las reglas fuera de horario",
+     "Qué es urgente, a quién se despierta, qué espera"
+    ],
+    [
+     "Desvía tu número",
+     "Todas, fuera de horario o cuando nadie contesta"
+    ],
+    [
+     "Lee los resúmenes",
+     "Cada mañana: quién llamó, qué necesita, qué se ha reservado"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Segreteria telefonica AI:",
+   "em": "rispondi a ogni chiamata, 24/7.",
+   "chips": [
+    [
+     "24/7",
+     "notti e weekend"
+    ],
+    [
+     "3 modi",
+     "tutte · fuori orario · senza risposta"
+    ],
+    [
+     "79%",
+     "passa a un rivale più rapido"
+    ],
+    [
+     "0",
+     "assunzioni"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Attiva la risposta 24/7 con AI",
+   "list_em": "in quattro passaggi.",
+   "items": [
+    [
+     "Decidi cosa gestisce",
+     "Appuntamenti, domande, nuovi contatti, urgenze"
+    ],
+    [
+     "Scrivi le regole fuori orario",
+     "Cosa è urgente, chi si sveglia, cosa può aspettare"
+    ],
+    [
+     "Inoltra il tuo numero",
+     "Tutte, fuori orario o quando nessuno risponde"
+    ],
+    [
+     "Leggi i riepiloghi",
+     "Ogni mattina: chi ha chiamato, cosa serve, cosa è prenotato"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-answering-service-24-7",
+  "es": "contestador-automatico-ia-24-7",
+  "it": "segreteria-telefonica-ai-24-7"
+ },
+ "visual_html": {
+  "en": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><div style=\"position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:520px;border-radius:24px;background:rgba(13,12,10,.9);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:28px 32px;color:#f8f6f1\"><div class=\"lbl\" style=\"font-size:15px;color:#9fe870\">☎ Calls today</div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">07:12</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">New customer · quote</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Missed</span><span style=\"color:#9fe870;margin-left:10px\">✓ Answered by AI</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">12:40</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Reschedule</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Missed</span><span style=\"color:#9fe870;margin-left:10px\">✓ Answered by AI</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">19:55</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Emergency · transferred</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Missed</span><span style=\"color:#9fe870;margin-left:10px\">✓ Answered by AI</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">21:47</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Booking · tomorrow 09:00</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Missed</span><span style=\"color:#9fe870;margin-left:10px\">✓ Answered by AI</span></div></div></div></div>",
+  "es": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><div style=\"position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:520px;border-radius:24px;background:rgba(13,12,10,.9);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:28px 32px;color:#f8f6f1\"><div class=\"lbl\" style=\"font-size:15px;color:#9fe870\">☎ Llamadas de hoy</div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">07:12</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Cliente nuevo · presupuesto</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Perdida</span><span style=\"color:#9fe870;margin-left:10px\">✓ Atendida por la IA</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">12:40</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Cambio de cita</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Perdida</span><span style=\"color:#9fe870;margin-left:10px\">✓ Atendida por la IA</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">19:55</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Urgencia · transferida</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Perdida</span><span style=\"color:#9fe870;margin-left:10px\">✓ Atendida por la IA</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">21:47</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Reserva · mañana 09:00</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Perdida</span><span style=\"color:#9fe870;margin-left:10px\">✓ Atendida por la IA</span></div></div></div></div>",
+  "it": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><div style=\"position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:520px;border-radius:24px;background:rgba(13,12,10,.9);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:28px 32px;color:#f8f6f1\"><div class=\"lbl\" style=\"font-size:15px;color:#9fe870\">☎ Chiamate di oggi</div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">07:12</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Nuovo cliente · preventivo</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Persa</span><span style=\"color:#9fe870;margin-left:10px\">✓ Gestita dall'AI</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">12:40</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Spostamento</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Persa</span><span style=\"color:#9fe870;margin-left:10px\">✓ Gestita dall'AI</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">19:55</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Urgenza · trasferita</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Persa</span><span style=\"color:#9fe870;margin-left:10px\">✓ Gestita dall'AI</span></div></div></div><div style=\"display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><div class=\"f\" style=\"font-size:26px;font-weight:700;width:86px\">21:47</div><div style=\"flex:1\"><div style=\"font-size:17px;color:#f8f6f1\">Prenotazione · domani 09:00</div><div style=\"font-size:14px;margin-top:2px\"><span style=\"color:#e0786b;text-decoration:line-through\">Persa</span><span style=\"color:#9fe870;margin-left:10px\">✓ Gestita dall'AI</span></div></div></div></div>"
+ }
+}

@@ -1,0 +1,93 @@
+"""Brand illustrations for the Voice AI / AI receptionist series heroes (used as VISUAL_HTML, one per language).
+
+phone(lang)   a phone screen: the AI assistant answering a late call and booking it
+missed(lang)  a call log: missed calls that the AI answered instead
+cost(lang)    a worked cost example for one month of calls
+"""
+import html
+
+e = lambda s: html.escape(s, quote=False)
+BG = '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)"></div>'
+RINGS = ('<div style="position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)"></div>'
+         '<div style="position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)"></div>')
+
+T = {
+ "en": dict(time="21:47", incoming="Incoming call", ai="AI assistant",
+            a1="Hi, you've reached the workshop. I'm the AI assistant. How can I help?",
+            c1="The boiler stopped working. Can someone come tomorrow?",
+            a2="Yes. I can book you in tomorrow at 9:00. What's the address?",
+            ok="Appointment booked", okd="Tomorrow, 09:00 · summary sent to the owner",
+            log="Calls today", missed="Missed", answered="Answered by AI",
+            calls=[("07:12", "New customer · quote"), ("12:40", "Reschedule"), ("19:55", "Emergency · transferred"), ("21:47", "Booking · tomorrow 09:00")],
+            ex="Example month", rows=[("Calls answered", "150"), ("Minutes (about 3 each)", "450"), ("Platform at $0.07/min", "$31.50"), ("Phone number", "≈ $2")],
+            tot="Running cost", totv="≈ $34 / month", note="Setup and your time not included"),
+ "es": dict(time="21:47", incoming="Llamada entrante", ai="Asistente de IA",
+            a1="Hola, has llamado al taller. Soy el asistente de IA. ¿En qué te ayudo?",
+            c1="Se ha estropeado la caldera. ¿Puede venir alguien mañana?",
+            a2="Sí. Te reservo mañana a las 9:00. ¿Cuál es la dirección?",
+            ok="Cita reservada", okd="Mañana, 09:00 · resumen enviado al dueño",
+            log="Llamadas de hoy", missed="Perdida", answered="Atendida por la IA",
+            calls=[("07:12", "Cliente nuevo · presupuesto"), ("12:40", "Cambio de cita"), ("19:55", "Urgencia · transferida"), ("21:47", "Reserva · mañana 09:00")],
+            ex="Mes de ejemplo", rows=[("Llamadas atendidas", "150"), ("Minutos (unos 3 cada una)", "450"), ("Plataforma a 0,07 $/min", "31,50 $"), ("Número de teléfono", "≈ 2 $")],
+            tot="Coste de uso", totv="≈ 34 $ / mes", note="Sin contar configuración ni tu tiempo"),
+ "it": dict(time="21:47", incoming="Chiamata in arrivo", ai="Assistente AI",
+            a1="Ciao, hai chiamato l'officina. Sono l'assistente AI. Come posso aiutarti?",
+            c1="Si è rotta la caldaia. Può venire qualcuno domani?",
+            a2="Sì. Ti prenoto domani alle 9:00. Qual è l'indirizzo?",
+            ok="Appuntamento prenotato", okd="Domani, 09:00 · riepilogo inviato al titolare",
+            log="Chiamate di oggi", missed="Persa", answered="Gestita dall'AI",
+            calls=[("07:12", "Nuovo cliente · preventivo"), ("12:40", "Spostamento"), ("19:55", "Urgenza · trasferita"), ("21:47", "Prenotazione · domani 09:00")],
+            ex="Mese di esempio", rows=[("Chiamate gestite", "150"), ("Minuti (circa 3 l'una)", "450"), ("Piattaforma a 0,07 $/min", "31,50 $"), ("Numero di telefono", "≈ 2 $")],
+            tot="Costo di utilizzo", totv="≈ 34 $ / mese", note="Esclusi configurazione e tuo tempo"),
+}
+
+
+def _bubble(text, ai):
+    side = "flex-start" if ai else "flex-end"
+    bg = "#f8f6f1" if ai else "#9fe870"
+    return (f'<div style="align-self:{side};max-width:82%;background:{bg};color:#0d0c0a;border-radius:18px;'
+            f'padding:12px 16px;font-size:17px;line-height:1.3">{e(text)}</div>')
+
+
+def phone(lang):
+    t = T[lang]
+    screen = (f'<div style="display:flex;justify-content:space-between;font-size:15px;color:#a9a59e"><span>{t["time"]}</span><span>●●●</span></div>'
+              f'<div style="text-align:center;margin-top:6px"><div class="lbl" style="font-size:13px;color:#9fe870">{e(t["incoming"])}</div>'
+              f'<div class="f" style="font-size:30px;font-weight:700;margin-top:4px">{e(t["ai"])}</div>'
+              f'<div style="margin:10px auto 0;width:150px;height:26px;display:flex;gap:5px;align-items:center;justify-content:center">'
+              + "".join(f'<span style="width:6px;height:{h}px;border-radius:3px;background:#9fe870"></span>' for h in (8, 18, 26, 14, 22, 10, 24, 16, 9, 20, 12))
+              + '</div></div>'
+              f'<div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">{_bubble(t["a1"], True)}{_bubble(t["c1"], False)}{_bubble(t["a2"], True)}</div>'
+              f'<div style="margin-top:auto;border:2px solid #9fe870;border-radius:16px;padding:12px 14px;background:rgba(159,232,112,.1)">'
+              f'<div style="font-size:18px;font-weight:600;color:#9fe870">✓ {e(t["ok"])}</div><div style="font-size:14px;color:#d8d4cc;margin-top:3px">{e(t["okd"])}</div></div>')
+    return (BG + RINGS +
+            '<div style="position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:400px;height:640px;border-radius:52px;'
+            'background:#0d0c0a;border:3px solid #3a3a34;box-shadow:0 0 90px rgba(159,232,112,.28);padding:26px 22px;display:flex;flex-direction:column;color:#f8f6f1">'
+            + screen + '</div>')
+
+
+def missed(lang):
+    t = T[lang]
+    rows = "".join(
+        f'<div style="display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(248,246,241,.12)">'
+        f'<div class="f" style="font-size:26px;font-weight:700;width:86px">{tm}</div>'
+        f'<div style="flex:1"><div style="font-size:17px;color:#f8f6f1">{e(what)}</div>'
+        f'<div style="font-size:14px;margin-top:2px"><span style="color:#e0786b;text-decoration:line-through">{e(t["missed"])}</span>'
+        f'<span style="color:#9fe870;margin-left:10px">✓ {e(t["answered"])}</span></div></div></div>' for tm, what in t["calls"])
+    return (BG + RINGS +
+            '<div style="position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:520px;border-radius:24px;background:rgba(13,12,10,.9);'
+            'border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:28px 32px;color:#f8f6f1">'
+            f'<div class="lbl" style="font-size:15px;color:#9fe870">☎ {e(t["log"])}</div>{rows}</div>')
+
+
+def cost(lang):
+    t = T[lang]
+    rows = "".join(f'<div style="display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed rgba(13,12,10,.2);font-size:19px">'
+                   f'<span>{e(a)}</span><span style="font-weight:600">{e(b)}</span></div>' for a, b in t["rows"])
+    return (BG + RINGS +
+            '<div style="position:absolute;left:62%;top:50%;transform:translate(-50%,-50%) rotate(-2deg);width:500px;border-radius:14px;background:#f8f6f1;'
+            'box-shadow:0 0 90px rgba(159,232,112,.3);padding:30px 34px;color:#0d0c0a">'
+            f'<div class="lbl" style="font-size:15px;color:#163300">{e(t["ex"])}</div>{rows}'
+            f'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:16px"><span class="f" style="font-size:22px;font-weight:700">{e(t["tot"])}</span>'
+            f'<span class="f" style="font-size:34px;font-weight:900;color:#163300">{e(t["totv"])}</span></div>'
+            f'<div style="font-size:14px;color:#7a7670;margin-top:8px">{e(t["note"])}</div></div>')

@@ -150,9 +150,11 @@ def main(spec_path):
             visual = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
         elif spec.get("visual_html"):
             visual = spec["visual_html"]
-        H = (lambda L, w, h, v=False: hero_visual(L, logos, w, h, v, visual)) if visual else (lambda L, w, h, v=False: hero(L, logos, w, h, v))
         slugs = spec.get("slugs") or {}
         for l, L in spec["langs"].items():
+            vis = visual.get(l) if isinstance(visual, dict) else visual  # visual_html may be one per language
+            H = ((lambda L, w, h, v=False, vis=vis: hero_visual(L, logos, w, h, v, vis)) if vis
+                 else (lambda L, w, h, v=False: hero(L, logos, w, h, v)))
             if not slugs.get(l):
                 raise SystemExit(f'images.json needs "slugs": {{"{l}": "<page slug>"}} for SEO image names')
             n = lambda role, ext="webp", v=False: out / seo_image_name(slugs[l], role, l, ext, vertical=v)
