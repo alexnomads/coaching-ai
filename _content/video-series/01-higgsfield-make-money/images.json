@@ -144,5 +144,10 @@
    ]
   }
  },
- "photo": "_content/video-series/01-higgsfield-make-money/photo.jpg"
+ "photo": "_content/video-series/01-higgsfield-make-money/photo.jpg",
+ "slugs": {
+  "en": "how-to-use-higgsfield-make-money-ai-videos",
+  "es": "como-usar-higgsfield-ganar-dinero-videos-ia",
+  "it": "come-usare-higgsfield-guadagnare-video-ia"
+ }
 }

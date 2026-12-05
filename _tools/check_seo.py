@@ -17,6 +17,10 @@ Rules it enforces (each one maps to a Google Search Console "not indexed" reason
   4. ES/IT pages declare hreflang alternates.
   5. Every indexable page has at least one internal link pointing to it (no orphans).
   6. <title> <= 70 chars and meta description present and <= 160 chars (Ahrefs site-audit limits).
+  7. Blog post images (Google Images / AI search): every /assets/blog/ image a post uses (img, source,
+     og:image, twitter:image, JSON-LD image) exists, has an SEO file name that starts with the post's slug
+     (see _tools/seo_image_names.py for the rule and the helper), and every <img> has alt text.
+     Applies to posts published from IMAGE_RULE_FROM onwards and to every AI Video series post.
 """
 import collections
 import html as htmllib
@@ -27,6 +31,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "_tools"))
+from seo_image_names import name_problem  # noqa: E402
+
+IMAGE_RULE_FROM = "2026-12-05"  # older news posts keep their original image names
 BASE = "https://aicoachalex.com/"
 SITEMAP = ROOT / "sitemap.xml"
 
@@ -85,6 +93,38 @@ def internal_targets(rel: str, html: str):
         yield url_of(href.lstrip("/"))
 
 
+def image_problems(rel: str, html: str):
+    """Rule 7: SEO file names + alt text for blog post images."""
+    if not rel.startswith("blog/") or Path(rel).name.startswith("index"):
+        return []
+    date = re.search(r'"datePublished":\s*"([0-9-]{10})', html)
+    if not ((date and date.group(1) >= IMAGE_RULE_FROM) or "/assets/blog/video-" in html):
+        return []
+    own = re.sub(r"(\.(es|it))?\.html$", "", Path(rel).name)
+    en = re.search(r'hreflang=["\']en["\'][^>]*href=["\'][^"\']*/blog/([^"\'/]+?)\.html', html) or \
+        re.search(r'href=["\'][^"\']*/blog/([^"\'/]+?)\.html["\'][^>]*hreflang=["\']en["\']', html)
+    allowed = {own, en.group(1) if en else ""}
+    refs = re.findall(r'(?:src|srcset|content)=["\']([^"\'\s]*/assets/blog/[^"\'\s]+)', html)
+    refs += re.findall(r'"image":\s*"([^"]*/assets/blog/[^"]+)"', html)
+    out = []
+    for ref in sorted(set(refs)):
+        path = re.sub(r"^https?://(www\.)?aicoachalex\.com", "", ref)
+        if "/assets/blog/logos/" in path:
+            continue
+        if not (ROOT / path.lstrip("/")).exists():
+            out.append(f"{rel}: image {path} does not exist")
+        why = name_problem(Path(path).stem, allowed)
+        if why:
+            out.append(f"{rel}: image {Path(path).name} - {why} (see _tools/seo_image_names.py)")
+    for tag in re.findall(r"<img\b[^>]*/assets/blog/[^>]*>", html):
+        if "/assets/blog/logos/" in tag:
+            continue
+        alt = re.search(r'alt=["\']([^"\']*)', tag)
+        if not alt or len(alt.group(1).strip()) < 5:
+            out.append(f"{rel}: <img> without a descriptive alt text: {tag[:90]}")
+    return out
+
+
 def git_lastmod(path: Path):
     out = subprocess.run(
         ["git", "log", "-1", "--format=%cs", "--", str(path)],
@@ -139,6 +179,7 @@ def main():
             problems.append(f"{rel}: meta description is {len(htmllib.unescape(d.group(1)))} chars (max 160, aim for 155)")
         if re.search(r"\.(es|it)\.html$|^(es|it)/", rel) and "hreflang=" not in head:
             problems.append(f"{rel}: ES/IT page without hreflang alternates")
+        problems.extend(image_problems(rel, html))
         if inbound[url] == 0 and url != BASE:
             problems.append(f"{rel}: orphan - no internal page links to it")
 

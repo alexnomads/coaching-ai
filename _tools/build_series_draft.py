@@ -19,6 +19,9 @@ and appends the draft to queue.json (approved: false) if it isn't there yet.
 """
 import sys, json, html, pathlib, runpy, subprocess
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from seo_image_names import seo_image_name  # SEO image naming rule, see that file
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SERIES = ROOT / "_content/video-series"
 HIGGS = "https://higgsfield.ai?fpr=alessandro-8c0b05"
@@ -75,8 +78,8 @@ def block(b, lang, ctx):
                 f'      <a href="{BOOK}" target="_blank" rel="noopener" data-cta="video-{ctx["num"]}-{lang}-early-book">{t["cta_b"]}</a>\n    </div>\n')
     if k == "figure":
         d = ctx["img"]
-        return (f'    <figure class="post-figure">\n      <picture>\n        <source media="(max-width: 640px)" srcset="/assets/blog/{d}/ways-v-{lang}.webp" width="1080" height="1350">\n'
-                f'        <img src="/assets/blog/{d}/ways-h-{lang}.webp" width="1600" height="900" alt="{html.escape(ctx["L"]["list_alt"])}" loading="lazy">\n      </picture>\n    </figure>\n')
+        return (f'    <figure class="post-figure">\n      <picture>\n        <source media="(max-width: 640px)" srcset="/assets/blog/{d}/{seo_image_name(ctx["slugs"][lang], "steps", lang, vertical=True)}" width="1080" height="1350">\n'
+                f'        <img src="/assets/blog/{d}/{seo_image_name(ctx["slugs"][lang], "steps", lang)}" width="1600" height="900" alt="{html.escape(ctx["L"]["list_alt"])}" loading="lazy">\n      </picture>\n    </figure>\n')
     raise ValueError(k)
 
 
@@ -112,8 +115,8 @@ def article(lang, L, ctx):
 
     <figure class="post-figure hero-figure">
       <picture>
-        <source media="(max-width: 640px)" srcset="/assets/blog/{d}/hero-v-{lang}.webp" width="1080" height="1350">
-        <img src="/assets/blog/{d}/hero-h-{lang}.webp" width="1600" height="900" alt="{html.escape(L['hero_alt'])}" fetchpriority="high">
+        <source media="(max-width: 640px)" srcset="/assets/blog/{d}/{seo_image_name(ctx["slugs"][lang], "hero", lang, vertical=True)}" width="1080" height="1350">
+        <img src="/assets/blog/{d}/{seo_image_name(ctx["slugs"][lang], "hero", lang)}" width="1600" height="900" alt="{html.escape(L['hero_alt'])}" fetchpriority="high">
       </picture>
     </figure>
 
@@ -152,7 +155,8 @@ def main(spec_path):
     S = runpy.run_path(spec_path)
     out = SERIES / S["DIR"]
     out.mkdir(parents=True, exist_ok=True)
-    ctx = {"num": S["NUM"], "tag": S["TAG"], "img": S["IMG"]}
+    ctx = {"num": S["NUM"], "tag": S["TAG"], "img": S["IMG"],
+           "slugs": {l: (L["slug"] if l == "en" else L["local_slug"]) for l, L in S["L"].items()}}
     if S.get("PHOTO_CREDIT"):
         name, url = S["PHOTO_CREDIT"]
         ctx["credit"] = f' {{"en": "Header photo", "es": "Foto de cabecera", "it": "Foto di copertina"}}: <a href="{url}" target="_blank" rel="noopener">{name}</a> on Unsplash.'
@@ -162,7 +166,7 @@ def main(spec_path):
         (out / f"article{suf}.html").write_text(article(lang, L, ctx))
         m = {"slug": S["L"]["en"]["slug"], "title": L["title"], "og_title": L["title"], "description": L["description"],
              "tag": S["TAG"], "read_min": L["read_min"], "excerpt": L["excerpt"], "keywords": L["keywords"],
-             "image": f"/assets/blog/{S['IMG']}/og-{lang}.png", "faq": [[strip(q), strip(a)] for q, a in L["faq"]]}
+             "image": f"/assets/blog/{S['IMG']}/{seo_image_name(ctx['slugs'][lang], 'og', lang, 'png')}", "faq": [[strip(q), strip(a)] for q, a in L["faq"]]}
         if lang == "en":
             m["resource_title"] = L.get("resource_title", L["title"])
         else:
@@ -174,7 +178,7 @@ def main(spec_path):
                        "em": strip(L["h1_em"]) + ".", "chips": L["chips"], "logos": S.get("LOGOS", []),
                        "badges": S.get("BADGES", []), "list_title": L["list_title"], "list_em": L["list_em"], "items": L["items"]}
     imgs = {"out": f"assets/blog/{S['IMG']}", "fonts": "/tmp/fontpkg/node_modules",
-            "logos": {k: LOGO_FILES[k] for k in S.get("LOGOS", [])}, "langs": langs}
+            "logos": {k: LOGO_FILES[k] for k in S.get("LOGOS", [])}, "langs": langs, "slugs": ctx["slugs"]}
     if S.get("PHOTO"): imgs["photo"] = S["PHOTO"]
     if S.get("VISUAL_HTML"): imgs["visual_html"] = S["VISUAL_HTML"]
     (out / "images.json").write_text(json.dumps(imgs, ensure_ascii=False, indent=1))

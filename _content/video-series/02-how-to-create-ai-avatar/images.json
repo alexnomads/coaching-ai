@@ -155,5 +155,10 @@
    ]
   }
  },
- "photo": "_content/video-series/02-how-to-create-ai-avatar/photo.jpg"
+ "photo": "_content/video-series/02-how-to-create-ai-avatar/photo.jpg",
+ "slugs": {
+  "en": "how-to-create-ai-avatar",
+  "es": "como-crear-avatar-ia",
+  "it": "come-creare-avatar-ia"
+ }
 }

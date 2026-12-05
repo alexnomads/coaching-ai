@@ -155,5 +155,10 @@
    ]
   }
  },
- "photo": "_content/video-series/06-create-video-using-ai/photo.jpg"
+ "photo": "_content/video-series/06-create-video-using-ai/photo.jpg",
+ "slugs": {
+  "en": "how-to-create-video-using-ai",
+  "es": "como-crear-video-con-ia",
+  "it": "come-creare-video-con-ia"
+ }
 }
