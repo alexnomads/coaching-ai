@@ -207,6 +207,23 @@ fbq('track', 'PageView');
   .case .case-tag,.case .stat-num,.final-cta h2 em,.case h2 em{color:var(--lime)!important;}
   .final-cta .btn-primary{background:var(--lime);}
   #book{scroll-margin-top:90px;}
+  .fc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+  .fc-me{display:flex;gap:14px;align-items:flex-start;margin-top:30px;padding-top:22px;border-top:1px solid rgba(159,232,112,.25)}
+  .fc-me img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--lime);flex:0 0 auto}
+  .fc-me p{margin:0;font-size:14.5px;line-height:1.55;color:rgba(248,246,241,.85)}
+  .fc-me b{color:var(--cream)}
+  .fc-me a{color:var(--lime);font-weight:600}
+  .fc-proof{display:grid;gap:10px}
+  .fc-k{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime)}
+  .fc-tile{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:rgba(248,246,241,.06);border:1px solid rgba(159,232,112,.25);border-radius:14px;padding:10px;color:rgba(248,246,241,.8);font-size:13.5px;line-height:1.45;text-decoration:none}
+  .fc-tile video{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:#000;display:block}
+  .fc-tile b{display:block;font-family:var(--font-display);font-size:19px;color:var(--cream);font-weight:600}
+  .fc-link{grid-template-columns:1fr;padding:14px 16px}
+  .fc-link:hover{border-color:var(--lime)}
+  .case-li{margin:22px 0 6px}
+  .case-li iframe{width:100%;max-width:504px;height:399px;border:1px solid var(--line);border-radius:12px;background:#fff;display:block}
+  .case-li p{font-size:14px;color:var(--text-dim);margin:8px 0 0}
+  @media(max-width:860px){.fc-grid{grid-template-columns:1fr}.fc-tile{grid-template-columns:120px 1fr}.fc-tile video{width:120px}}
   /* proof gallery */
   .gallery-section{background:var(--bg);}
   .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
@@ -694,6 +711,10 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
     <h2>Built for a real client, not a demo reel.</h2>
     <div class="sec-sub">This framework isn't theoretical — it's the exact system behind a live deliverable.</div> <br>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/3l9rlgDepsg?si=gfUTrCnH-xosqdWR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <div class="case-li">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7084502516956078081?compact=1" height="399" width="504" frameborder="0" allowfullscreen="" title="AI video for a gaming client (LinkedIn post)" loading="lazy"></iframe>
+      <p>Also: a video I created with AI for a gaming client.</p>
+    </div>
     <br>
     <br>
 
@@ -738,11 +759,25 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 </section>
 
 <div class="wrap final-cta" id="book">
+ <div class="fc-grid">
+  <div>
   <h2>Learn the system, not just the <em>prompts.</em></h2>
   <div class="final-lede">One 50-minute session: book a slot and we'll go through the framework on your own project.</div>
   <div class="cta-row">
     <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="btn btn-primary aicoach-book-link">Book a lesson →</a>
   </div>
+  <div class="fc-me">
+    <img src="/assets/alex-portrait.webp" alt="Alessandro Capezza, AI Coach Alex" width="64" height="64" loading="lazy">
+    <p><b>Who's teaching you.</b> I'm Alessandro Capezza, an AI coach in Barcelona. Before coaching I ran growth and video content for LandVault, BlueStacks + Game.tv and GenLayer, and today I make AI videos for clients. <a href="/about.html">More about me →</a></p>
+  </div>
+  </div>
+  <div class="fc-proof">
+    <div class="fc-k">Videos I've made for clients</div>
+    <div class="fc-tile"><video autoplay muted loop playsinline preload="metadata" src="/assets/genlayer-video.mp4" aria-label="GenLayer video"></video><div><b>550k organic views</b>GenLayer · AI-assisted video pipeline, zero ad spend</div></div>
+    <div class="fc-tile"><video autoplay muted loop playsinline preload="metadata" src="/assets/gametv-video.mp4" aria-label="BlueStacks and Game.tv video"></video><div><b>7M YouTube views</b>BlueStacks + Game.tv · 1,300+ videos produced</div></div>
+    <a class="fc-tile fc-link" href="#case-study"><div><b>Approved by the client CEO</b>Terra Solida sponsor video, plus an AI video for a gaming client · see the case study ↑</div></a>
+  </div>
+ </div>
 </div>
 
 <!-- ===== Proof gallery lightbox ===== -->
