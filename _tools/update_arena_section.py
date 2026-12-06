@@ -17,8 +17,9 @@ MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 CSS = """<style>
   .arena-lead{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-bottom:22px}
   .arena-card{background:var(--bg-card);border:1px solid var(--line);border-radius:4px;padding:22px 24px}
-  .arena-card.top{background:var(--green);border-color:rgba(159,232,112,.5)}
+  .arena-card.top{color:var(--cream);background:var(--green);border-color:rgba(159,232,112,.5)}
   .arena-card.top .arena-p{color:rgba(248,246,241,.82)}
+  .arena-card.top .arena-k{color:var(--lime)}
   .arena-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
   .arena-big{font-family:var(--font-display);font-weight:700;font-size:30px;line-height:1.15;margin-bottom:8px}
   .arena-p{font-size:13.5px;color:var(--text-dim);line-height:1.6;margin:0}
@@ -29,7 +30,7 @@ CSS = """<style>
   .arena-rank{font-family:var(--font-display);font-style:italic;font-size:20px;color:var(--accent);width:44px}
   .arena-name{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:600;font-size:17px}
   .arena-name small{display:block;font-family:var(--font-body);font-size:12px;color:var(--text-dim)}
-  .arena-logo{width:22px;height:22px;object-fit:contain;filter:invert(.92)}
+  .arena-logo{width:22px;height:22px;object-fit:contain}
   .arena-lock{width:22px;height:22px;color:var(--text-dim)}
   .arena-tr:first-child td{background:var(--accent-dim)}
   .arena-crit{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}

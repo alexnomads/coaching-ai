@@ -43,16 +43,18 @@ fbq('track', 'PageView');
 <meta name="description" content="Learn to direct AI video generation like a filmmaker, not a prompt-typer — camera movement, shot composition, and a repeatable production workflow.">
 <style>
   :root{
-    --bg: #0d0c0a;
-    --bg-card: #161512;
-    --bg-card-hover: #1c1b18;
-    --line: rgba(248,246,241,0.12);
-    --accent: #9fe870;
-    --accent-dim: rgba(159,232,112,0.10);
+    --bg: #f8f6f1;
+    --bg-card: #ffffff;
+    --bg-card-hover: #fbfaf6;
+    --line: rgba(13,12,10,0.12);
+    --accent: #3d6b22;
+    --lime: #9fe870;
+    --accent-dim: rgba(159,232,112,0.18);
     --green: #163300;
     --cream: #f8f6f1;
-    --text: #f8f6f1;
-    --text-dim: #a29d92;
+    --ink: #0d0c0a;
+    --text: #0d0c0a;
+    --text-dim: #5e5a52;
     --font-display: 'Fraunces', Georgia, 'Iowan Old Style', serif;
     --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
@@ -93,7 +95,7 @@ fbq('track', 'PageView');
 
   /* hero */
   .hero{padding-top:64px;padding-bottom:64px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;}
-  .hero-media{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(159,232,112,.35);box-shadow:0 0 0 6px rgba(159,232,112,.06),0 24px 60px rgba(0,0,0,.5);background:#000;aspect-ratio:1352/760;}
+  .hero-media{position:relative;border-radius:18px;overflow:hidden;border:2px solid var(--ink);box-shadow:0 0 0 6px rgba(159,232,112,.35),0 24px 50px rgba(13,12,10,.18);background:#000;aspect-ratio:1352/760;}
   .hero-media video{width:100%;height:100%;object-fit:cover;display:block;}
   @media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px;}}
   .tag-box{
@@ -110,9 +112,9 @@ fbq('track', 'PageView');
     font-family:var(--font-body);font-size:14.5px;font-weight:600;letter-spacing:0;
     padding:13px 24px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:background .18s,border-color .18s,color .18s;
   }
-  .btn-primary{background:var(--accent);color:#0d0c0a;}
+  .btn-primary{background:var(--lime);color:#0d0c0a;}
   .btn-primary:hover{background:#b3f08c;}
-  .btn-secondary{border:1px solid rgba(248,246,241,.28);color:var(--text);}
+  .btn-secondary{border:1px solid rgba(13,12,10,.25);color:var(--text);}
   .btn-secondary:hover{border-color:var(--accent);color:var(--accent);}
 
   /* section shared */
@@ -131,12 +133,12 @@ fbq('track', 'PageView');
   .card{background:var(--bg-card);border:1px solid var(--line);border-radius:4px;padding:24px;transition:border-color .18s,transform .18s;}
   .card:hover{border-color:var(--accent);transform:translateY(-2px);}
   .card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px;}
-  .card-num{font-family:var(--font-display);font-size:26px;font-style:italic;color:rgba(248,246,241,.28);}
+  .card-num{font-family:var(--font-display);font-size:26px;font-style:italic;color:rgba(13,12,10,.25);}
   .card-tag{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(159,232,112,.35);padding:3px 8px;border-radius:20px;}
   .card-title{font-family:var(--font-display);font-weight:600;font-size:19px;margin-bottom:10px;line-height:1.3;}
   .card-desc{font-size:13px;color:var(--text-dim);line-height:1.55;margin-bottom:14px;}
   .prompt-box{
-    background:#0d0c0a;border:1px solid var(--line);border-radius:3px;padding:10px 12px;
+    background:#f3efe6;border:1px solid var(--line);border-radius:6px;padding:10px 12px;
     font-family:var(--font-mono);font-size:11px;color:var(--text-dim);line-height:1.5;
   }
   @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);}}
@@ -177,7 +179,7 @@ fbq('track', 'PageView');
   .final-lede{color:var(--text-dim);font-size:15px;max-width:52ch;margin:16px 0 30px;}
   .guide-strip{display:block;margin-top:26px;padding:14px 18px;border:1px solid rgba(159,232,112,.35);border-radius:6px;color:var(--text);text-decoration:none;font-size:15px;line-height:1.45;}
   .guide-strip:hover{border-color:var(--accent);color:var(--accent);}
-  .guide-kicker{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#0d0c0a;background:var(--accent);padding:3px 8px;border-radius:3px;margin-right:8px;}
+  .guide-kicker{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#0d0c0a;background:var(--lime);padding:3px 8px;border-radius:3px;margin-right:8px;}
   .res-list{list-style:none;counter-reset:r;margin:8px 0 0;padding:0;border-top:1px solid var(--line);}
   .res-list li{counter-increment:r;padding:16px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;}
   .res-list li::before{content:counter(r,decimal-leading-zero);font-family:var(--font-display);font-style:italic;color:var(--accent);font-size:18px;min-width:30px;}
@@ -200,6 +202,11 @@ fbq('track', 'PageView');
   .footer-email{display:inline-flex;align-items:center;gap:0.5rem;color:#9fe870;text-decoration:none;font-size:0.9rem;min-height:44px;}
   .footer-email:hover{text-decoration:underline;}
 
+
+  .case,.final-cta{color:var(--cream);}
+  .case .case-tag,.case .stat-num,.final-cta h2 em,.case h2 em{color:var(--lime)!important;}
+  .final-cta .btn-primary{background:var(--lime);}
+  #book{scroll-margin-top:90px;}
   /* proof gallery */
   .gallery-section{background:var(--bg);}
   .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
@@ -275,7 +282,7 @@ fbq('track', 'PageView');
   .output-placeholder{color:var(--text-dim);font-style:italic;}
   .copy-btn{
     font-family:var(--font-body);font-size:13.5px;
-    background:var(--accent);color:#0d0c0a;border:none;padding:11px 20px;border-radius:999px;
+    background:var(--lime);color:#0d0c0a;border:none;padding:11px 20px;border-radius:999px;
     cursor:pointer;font-weight:600;
   }
   .copy-btn:active{opacity:.8;}
@@ -306,7 +313,7 @@ fbq('track', 'PageView');
     flex:1;padding:12px 16px;border-radius:999px;font-family:var(--font-body);
     font-size:14px;cursor:pointer;border:none;
   }
-  .aicoach-btn-yes{background:var(--accent);color:#0d0c0a;font-weight:600;}
+  .aicoach-btn-yes{background:var(--lime);color:#0d0c0a;font-weight:600;}
   .aicoach-btn-no{background:transparent;color:var(--text);border:1px solid var(--line);}
   #aicoach-email-panel{display:none;margin-top:4px;}
   .aicoach-field-label{
@@ -325,7 +332,7 @@ fbq('track', 'PageView');
   #aicoach-email-submit{
     width:100%;padding:12px 16px;border-radius:999px;font-family:var(--font-body);
     font-weight:600;font-size:14px;
-    cursor:pointer;border:none;background:var(--accent);color:#0d0c0a;margin-top:16px;
+    cursor:pointer;border:none;background:var(--lime);color:#0d0c0a;margin-top:16px;
   }
   #aicoach-thankyou-msg{display:none;font-size:14.5px;color:var(--accent);font-weight:600;}
 
@@ -418,6 +425,44 @@ fbq('track', 'PageView');
   .vr .rm-tab{min-width:108px}
 }
 @media (prefers-reduced-motion:reduce){.vr .rm-street,.vr .rm-alex,.vr .rm-alex .depth{transition:none!important}}
+.vr .rm-panel{display:block}
+.vr-work{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start;margin-top:14px}
+.vr-panels .rm-panel{margin-top:0}
+.vr .rm-panel .rm-get{margin:16px 0 4px}
+.vr .rm-panel h4{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:22px 0 10px}
+.vr-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.vr-card:hover{transform:none}
+.vr-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.vr-chips button{font:500 12.5px var(--f-body);background:#f3efe6;border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer;color:var(--ink)}
+.vr-chips button:hover{border-color:var(--ink);background:#eef7e6}
+.vr .field-group{margin-bottom:12px}
+.vr select,.vr input[type=text]{background:#fff;border-radius:10px}
+.vr .movement-desc{background:#f3efe6;border-left-color:var(--lime)}
+.vr-hint{font-size:14.5px!important;margin:10px 0 0!important}
+.vr-hint a,.vr-blog{color:var(--moss);font-weight:600}
+.vr-blog{display:block;margin:18px 0 0;font-size:14.5px;text-decoration:none}
+.vr-blog:hover{text-decoration:underline}
+.vr-next{margin-top:16px}
+.vr .rm-panel p.note{font-size:12px;line-height:1.5;color:var(--muted);margin-top:10px}
+.vr .rm-panel p.note a{color:var(--moss)}
+.vr-tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vr-tools div{background:#f3efe6;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.45}
+.vr-tools b{display:block;font-family:var(--f-display);font-size:18px;margin-bottom:2px}
+.vr-plat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vr-plat .tool-name{display:flex;align-items:center;gap:8px;font-weight:600}
+.vr-plat .tool-name img{border-radius:6px}
+.vr-plat .btn{margin-top:14px}
+.vr-prompt{position:sticky;top:84px;background:var(--ink);color:var(--cream);border-radius:22px;padding:22px}
+.vr-prompt .output-label{color:var(--lime)}
+.vr-prompt .output-text{color:var(--cream);min-height:140px;font-size:12.5px}
+.vr-prompt .output-placeholder{color:rgba(248,246,241,.55)}
+.vr-run{color:var(--lime);font-weight:600;font-size:13.5px;align-self:center;text-decoration:none}
+.vr-steps{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:16px}
+.vr-steps span{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(248,246,241,.2);border-radius:999px;padding:5px 9px;color:rgba(248,246,241,.6)}
+.vr-steps span.ok{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.vr .rm-alex .bubble.book{pointer-events:auto;cursor:pointer;background:var(--lime)}
+@media(max-width:960px){.vr-work{grid-template-columns:1fr}.vr-prompt{position:static}}
+@media(max-width:600px){.vr-tools,.vr-plat{grid-template-columns:1fr}}
 </style>
 <style id="page-nav-fix">iframe[src*="youtube.com/embed"]{max-width:100%;height:auto;aspect-ratio:16/9}</style>
 <style id="site-nav-css">
@@ -514,7 +559,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 /></noscript>
 
-<div class="sn sn-dark" id="siteNav" role="navigation" aria-label="Menu">
+<div class="sn" id="siteNav" role="navigation" aria-label="Menu">
   <div class="sn-in">
     <a class="sn-logo" href="/" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark.png" alt="AI Coach Alex" width="38" height="38"></a>
     <div class="sn-links">
@@ -568,7 +613,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="sec-label">Curriculum · 6 stations</div>
     <h2>What the course actually <em>covers.</em></h2>
-    <div class="sec-sub">The six steps of the system you leave with, in the order we work through them. Follow Alex through each station, or tap one to jump.</div>
+    <div class="sec-sub">The six steps of the system you leave with, in the order we work through them. Follow Alex through each station and build your first AI video prompt on the way, or tap a station to jump.</div>
     <div class="rm-scene" id="rmScene">
       <div class="rm-tagline">The AI video production line</div>
       <div class="rm-ctrl"><button type="button" class="pv" aria-label="Previous station">←</button><button type="button" class="pp" aria-label="Pause">❚❚ Pause</button><button type="button" class="nx" aria-label="Next station">→</button></div>
@@ -579,7 +624,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
       </div>
     </div>
     <div class="rm-tabs" role="tablist" aria-label="Curriculum stations" id="rmTabs"><button class="rm-tab" role="tab" id="vt0" aria-controls="vp0" aria-selected="true"><small>Station 01</small><b>Character Reference Sheets</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt1" aria-controls="vp1" aria-selected="false" tabindex="-1"><small>Station 02</small><b>Location & Props Sheets</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt2" aria-controls="vp2" aria-selected="false" tabindex="-1"><small>Station 03</small><b>Cinematography Direction</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt3" aria-controls="vp3" aria-selected="false" tabindex="-1"><small>Station 04</small><b>Tool Selection & Prompting</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt4" aria-controls="vp4" aria-selected="false" tabindex="-1"><small>Station 05</small><b>Cherry-Picking & Video-to-Video</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt5" aria-controls="vp5" aria-selected="false" tabindex="-1"><small>Station 06</small><b>Assembly & Delivery</b><span class="bar"></span></button></div>
-    <article class="rm-panel" role="tabpanel" id="vp0" aria-labelledby="vt0"><div><div class="eyebrow">Station 01 / 06 · Character Reference Sheets</div><h3>Lock who your character is</h3><p>Build your first 8-section continuity document and test it across several shots, so the same face shows up in shot one and shot ten.</p></div><div class="rm-get"><b>You leave with</b>A character sheet you can paste into any model.</div></article><article class="rm-panel" role="tabpanel" id="vp1" aria-labelledby="vt1" hidden><div><div class="eyebrow">Station 02 / 06 · Location & Props Sheets</div><h3>Lock the world around them</h3><p>Lock your setting and recurring objects with the same rigor as your characters, so the room, the light and the props stop changing between cuts.</p></div><div class="rm-get"><b>You leave with</b>A location and props sheet for your project.</div></article><article class="rm-panel" role="tabpanel" id="vp2" aria-labelledby="vt2" hidden><div><div class="eyebrow">Station 03 / 06 · Cinematography Direction</div><h3>Write shots, not wishes</h3><p>Write a real camera and shot spec instead of one-off prompts: camera movement, framing and pacing, shot by shot.</p></div><div class="rm-get"><b>You leave with</b>A shot list with camera moves you can reuse.</div></article><article class="rm-panel" role="tabpanel" id="vp3" aria-labelledby="vt3" hidden><div><div class="eyebrow">Station 04 / 06 · Tool Selection & Prompting</div><h3>Kling vs. Seedance vs. others</h3><p>What each model is actually good at, which one to open for which shot, and how to simplify prompts so the model understands them.</p></div><div class="rm-get"><b>You leave with</b>A tool map: which model for which shot.</div></article><article class="rm-panel" role="tabpanel" id="vp4" aria-labelledby="vt4" hidden><div><div class="eyebrow">Station 05 / 06 · Cherry-Picking & Video-to-Video</div><h3>Keep the best seconds</h3><p>Get a full sequence out of imperfect generations: keep the best segments, iterate video-to-video, and stop burning your credit budget.</p></div><div class="rm-get"><b>You leave with</b>A workflow that saves credits on every project.</div></article><article class="rm-panel" role="tabpanel" id="vp5" aria-labelledby="vt5" hidden><div><div class="eyebrow">Station 06 / 06 · Assembly & Delivery</div><h3>Ship something a client approves</h3><p>Edit the final cut together and deliver something a real client can sign off on, with the continuity checks done.</p></div><div class="rm-get"><b>You leave with</b>A finished, client-ready video.</div></article>
+    <div class="vr-work"><div class="vr-panels"><article class="rm-panel" role="tabpanel" id="vp0" aria-labelledby="vt0"><div class="eyebrow">Station 01 / 06 · Character Reference Sheets</div><h3>Lock who your character is</h3><p>Build your first 8-section continuity document and test it across several shots, so the same face shows up in shot one and shot ten.</p><div class="rm-get"><b>You leave with</b>A character sheet you can paste into any model.</div><h4>Try it: describe your character</h4><div class="field-group"><label class="field-label" for="fieldSubject">Subject</label><input type="text" id="fieldSubject" placeholder="e.g. a woman in a red coat"><div class="vr-chips"><button type="button" data-fill="fieldSubject" data-v="a woman in a red coat">a woman in a red coat</button><button type="button" data-fill="fieldSubject" data-v="a bearded chef in a white apron">a bearded chef in a white apron</button><button type="button" data-fill="fieldSubject" data-v="a golden retriever puppy">a golden retriever puppy</button></div></div><h4>Techniques at this station</h4><div class="vr-cards"><div class="card vr-card"><div class="card-top"><span class="card-num">01</span><span class="card-tag">Consistency</span></div><div class="card-title">Character Reference Sheet</div><div class="card-desc">An 8-section continuity document that locks a character's identity before you generate a single shot.</div><div class="prompt-box">hair, face structure, build, wardrobe, age, distinguishing features, expression range, camera-facing angle...</div></div><div class="card vr-card"><div class="card-top"><span class="card-num">03</span><span class="card-tag">Coherence</span></div><div class="card-title">The Grid Technique</div><div class="card-desc">Overlaying a grid on a character's face for frame-to-frame facial coherence: a small trick that fixes one of the most common AI-video tells.</div><div class="prompt-box">grid overlay reference → facial landmark lock → frame-to-frame comparison</div></div></div><a class="vr-blog" href="/blog/how-to-create-ai-avatar.html">Free guide: How to create an AI avatar →</a><button type="button" class="btn btn-secondary vr-next" data-go="1">Next: Location & Props →</button></article><article class="rm-panel" role="tabpanel" id="vp1" aria-labelledby="vt1" hidden><div class="eyebrow">Station 02 / 06 · Location &amp; Props Sheets</div><h3>Lock the world around them</h3><p>Lock your setting and recurring objects with the same rigor as your characters, so the room, the light and the props stop changing between cuts.</p><div class="rm-get"><b>You leave with</b>A location and props sheet for your project.</div><h4>Try it: set the scene</h4><div class="field-group"><label class="field-label" for="fieldLocation">Location</label><input type="text" id="fieldLocation" placeholder="e.g. a rain-slicked city street at night"><div class="vr-chips"><button type="button" data-fill="fieldLocation" data-v="a rain-slicked city street at night">a rain-slicked city street at night</button><button type="button" data-fill="fieldLocation" data-v="a sunlit bakery at 7am">a sunlit bakery at 7am</button><button type="button" data-fill="fieldLocation" data-v="a minimalist white studio">a minimalist white studio</button></div></div><h4>Technique at this station</h4><div class="vr-cards"><div class="card vr-card"><div class="card-top"><span class="card-num">02</span><span class="card-tag">Consistency</span></div><div class="card-title">Location &amp; Props Sheet</div><div class="card-desc">Locks the setting and recurring objects the same way the character sheet locks a face, so your world doesn't shift between cuts.</div><div class="prompt-box">time of day, weather, recurring objects, materials, color palette, camera height reference...</div></div></div><a class="vr-blog" href="/blog/how-to-make-ai-videos-beginners.html">Free guide: How to make AI videos: the beginner's guide →</a><button type="button" class="btn btn-secondary vr-next" data-go="2">Next: Cinematography →</button></article><article class="rm-panel" role="tabpanel" id="vp2" aria-labelledby="vt2" hidden><div class="eyebrow">Station 03 / 06 · Cinematography Direction</div><h3>Write shots, not wishes</h3><p>Write a real camera and shot spec instead of one-off prompts: camera movement, framing and pacing, shot by shot.</p><div class="rm-get"><b>You leave with</b>A shot list with camera moves you can reuse.</div><h4>Try it: pick a camera move (free tool)</h4><div class="field-group"><label class="field-label" for="movementSelect">Camera movement</label><select id="movementSelect" onchange="updateMovementDesc()"></select><div class="movement-desc" id="movementDesc">Select a movement to see its description.</div></div><div class="field-group"><label class="field-label" for="fieldAction">Scene action</label><input type="text" id="fieldAction" placeholder="e.g. walking toward the camera"><div class="vr-chips"><button type="button" data-fill="fieldAction" data-v="walking toward the camera">walking toward the camera</button><button type="button" data-fill="fieldAction" data-v="turns and smiles">turns and smiles</button><button type="button" data-fill="fieldAction" data-v="pours coffee in slow motion">pours coffee in slow motion</button></div></div><p class="vr-hint">46 camera moves in the list: the same ones the course teaches, as a free reference.</p><a class="vr-blog" href="/blog/how-to-make-ai-videos-beginners.html">Free guide: Your first AI clip, step by step →</a><button type="button" class="btn btn-secondary vr-next" data-go="3">Next: Tool Selection →</button></article><article class="rm-panel" role="tabpanel" id="vp3" aria-labelledby="vt3" hidden><div class="eyebrow">Station 04 / 06 · Tool Selection &amp; Prompting</div><h3>Kling vs. Seedance vs. others</h3><p>What each model is actually good at, which one to open for which shot, and how to simplify prompts so the model understands them.</p><div class="rm-get"><b>You leave with</b>A tool map: which model for which shot.</div><h4>Try it: set the mood, in plain words</h4><div class="field-group"><label class="field-label" for="fieldMood">Mood / style</label><input type="text" id="fieldMood" placeholder="e.g. cinematic, moody, high contrast"><div class="vr-chips"><button type="button" data-fill="fieldMood" data-v="cinematic, moody, high contrast">cinematic, moody, high contrast</button><button type="button" data-fill="fieldMood" data-v="bright, warm, natural light">bright, warm, natural light</button><button type="button" data-fill="fieldMood" data-v="handheld documentary feel">handheld documentary feel</button></div></div><div class="vr-cards"><div class="card vr-card"><div class="card-top"><span class="card-num">06</span><span class="card-tag">Direction</span></div><div class="card-title">Prompt Simplification</div><div class="card-desc">Replace proper nouns, brand names and place names with plain visual descriptions the model can actually interpret.</div><div class="prompt-box">"[brand name] paving" → "light beige permeable stone pathway"</div></div></div><h4>Which model for which shot</h4><div class="vr-tools"><div><b>Seedance</b>Higher overall quality across most shot types: the default for the bulk of a sequence.</div><div><b>Kling</b>Stronger at video openings: reach for it on the first seconds, even when Seedance carries the rest.</div></div><h4>Where to run your prompt</h4><div class="vr-plat"><div class="tool-card"><div class="tool-name"><img src="/assets/blog/logos/higgsfield.webp" alt="" width="26" height="26">Higgsfield</div><div class="tool-note">Production studios for ads, short dramas, AI avatars and cinematic camera moves. Where most of my client work ends up.</div><a class="btn btn-primary" href="https://higgsfield.ai?fpr=alessandro-8c0b05" target="_blank" rel="noopener sponsored" data-cta="hub-higgsfield-ref">Try Higgsfield →</a></div><div class="tool-card"><div class="tool-name"><img src="/assets/blog/logos/venice.webp" alt="" width="26" height="26">Venice.ai</div><div class="tool-note">Several image and video models in one place, with a strong privacy focus. The cheapest way to practise the framework.</div><a class="btn btn-primary" href="https://venice.ai/chat?ref=05rQoP" target="_blank" rel="noopener sponsored" data-cta="hub-venice-ref">Claim $10 on Venice →</a></div></div><p class="note">Affiliate links: if you sign up through them I may earn a commission, at no extra cost to you. I only list tools I use with students. See <a href="#arena">this month's ranking</a> for the newest models.</p><a class="vr-blog" href="/blog/how-to-use-higgsfield-make-money-ai-videos.html">Free guide: How to use Higgsfield to make money with AI videos →</a><button type="button" class="btn btn-secondary vr-next" data-go="4">Next: Cherry-Picking →</button></article><article class="rm-panel" role="tabpanel" id="vp4" aria-labelledby="vt4" hidden><div class="eyebrow">Station 05 / 06 · Cherry-Picking &amp; Video-to-Video</div><h3>Keep the best seconds</h3><p>Get a full sequence out of imperfect generations: keep the best segments, iterate video-to-video, and stop burning your credit budget.</p><div class="rm-get"><b>You leave with</b>A workflow that saves credits on every project.</div><h4>Techniques at this station</h4><div class="vr-cards"><div class="card vr-card"><div class="card-top"><span class="card-num">04</span><span class="card-tag">Efficiency</span></div><div class="card-title">Cherry-Pick, Don't Accept</div><div class="card-desc">Download every variant, keep only the best segments from each, and re-edit, instead of accepting one full generation as final.</div><div class="prompt-box">generate 4-6 variants → isolate best 2-3s segments → reassemble in edit</div></div><div class="card vr-card"><div class="card-top"><span class="card-num">05</span><span class="card-tag">Efficiency</span></div><div class="card-title">Video-to-Video Iteration</div><div class="card-desc">When a generation is close but not right, iterate on the actual video instead of burning credits on a fresh text-to-video run.</div><div class="prompt-box">source clip + targeted prompt delta → video-to-video pass → compare</div></div></div><p class="vr-hint">Run your prompt 4 times, then keep the best 2–3 seconds of each. <a href="#gallery">See real generations and their prompts →</a></p><a class="vr-blog" href="/blog/how-to-create-ai-avatar-higgsfield.html">Free guide: How to create an AI avatar in Higgsfield →</a><button type="button" class="btn btn-secondary vr-next" data-go="5">Next: Assembly &amp; Delivery →</button></article><article class="rm-panel" role="tabpanel" id="vp5" aria-labelledby="vt5" hidden><div class="eyebrow">Station 06 / 06 · Assembly &amp; Delivery</div><h3>Ship something a client approves</h3><p>Edit the final cut together and deliver something a real client can sign off on, with the continuity checks done.</p><div class="rm-get"><b>You leave with</b>A finished, client-ready video.</div><h4>Your first prompt is ready</h4><p class="vr-hint">Copy it from the box, paste it into Higgsfield or Venice, and generate your first clip. In the session we turn it into a full sequence with your own brand.</p><div class="cta-row"><a class="btn btn-primary" href="#book" data-cta="station-book">Book the session ↓</a><button type="button" class="btn btn-secondary" data-go="3">Back to the tools</button></div><p class="vr-hint"><a href="#case-study">See the client case study →</a></p></article></div><aside class="vr-prompt" aria-label="Your first prompt"><div class="output-label">Your first prompt · builds as you walk</div><div class="output-text" id="outputText"><span class="output-placeholder">Fill in the stations to build your prompt.</span></div><div class="cta-row"><button class="copy-btn" id="copyBtn" onclick="copyPrompt()">Copy Prompt</button><a class="vr-run" href="https://higgsfield.ai?fpr=alessandro-8c0b05" target="_blank" rel="noopener sponsored" data-cta="prompt-run-higgsfield">Run it on Higgsfield ↗</a></div><div class="vr-steps"><span data-f="fieldSubject">01 Character</span><span data-f="fieldLocation">02 Location</span><span data-f="fieldAction">03 Camera</span><span data-f="fieldMood">04 Mood</span></div></aside></div>
     <p class="note" style="margin:16px 0 0"><a href="/blog/how-to-make-ai-videos-beginners.html" style="color:var(--moss)">New to AI video? Start with the free beginner's guide →</a></p>
   </div>
 </section>
@@ -599,8 +644,9 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 <style>
   .arena-lead{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-bottom:22px}
   .arena-card{background:var(--bg-card);border:1px solid var(--line);border-radius:4px;padding:22px 24px}
-  .arena-card.top{background:var(--green);border-color:rgba(159,232,112,.5)}
+  .arena-card.top{color:var(--cream);background:var(--green);border-color:rgba(159,232,112,.5)}
   .arena-card.top .arena-p{color:rgba(248,246,241,.82)}
+  .arena-card.top .arena-k{color:var(--lime)}
   .arena-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
   .arena-big{font-family:var(--font-display);font-weight:700;font-size:30px;line-height:1.15;margin-bottom:8px}
   .arena-p{font-size:13.5px;color:var(--text-dim);line-height:1.6;margin:0}
@@ -611,7 +657,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   .arena-rank{font-family:var(--font-display);font-style:italic;font-size:20px;color:var(--accent);width:44px}
   .arena-name{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:600;font-size:17px}
   .arena-name small{display:block;font-family:var(--font-body);font-size:12px;color:var(--text-dim)}
-  .arena-logo{width:22px;height:22px;object-fit:contain;filter:invert(.92)}
+  .arena-logo{width:22px;height:22px;object-fit:contain}
   .arena-lock{width:22px;height:22px;color:var(--text-dim)}
   .arena-tr:first-child td{background:var(--accent-dim)}
   .arena-crit{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
@@ -641,118 +687,6 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   </div>
 </section>
 <!-- ARENA:END -->
-
-<section>
-  <div class="wrap">
-    <div class="sec-label">The Framework</div>
-    <h2>Six techniques. <em>One</em> consistent pipeline.</h2>
-    <div class="sec-sub">Not a list of prompt tricks — the actual system used to take an AI video project from a rough idea to a deliverable a real client signed off on.</div>
-
-    <div class="grid">
-
-      <div class="card">
-        <div class="card-top"><span class="card-num">01</span><span class="card-tag">Consistency</span></div>
-        <div class="card-title">Character Reference Sheet</div>
-        <div class="card-desc">An 8-section continuity document that locks a character's identity before you generate a single shot — so they don't quietly turn into a different person by shot four.</div>
-        <div class="prompt-box">hair, face structure, build, wardrobe, age, distinguishing features, expression range, camera-facing angle...</div>
-      </div>
-
-      <div class="card">
-        <div class="card-top"><span class="card-num">02</span><span class="card-tag">Consistency</span></div>
-        <div class="card-title">Location &amp; Props Sheet</div>
-        <div class="card-desc">The companion technique — locks the setting and recurring objects the same way the character sheet locks a face, so your world doesn't shift between cuts either.</div>
-        <div class="prompt-box">time of day, weather, recurring objects, materials, color palette, camera height reference...</div>
-      </div>
-
-      <div class="card">
-        <div class="card-top"><span class="card-num">03</span><span class="card-tag">Coherence</span></div>
-        <div class="card-title">The Grid Technique</div>
-        <div class="card-desc">Overlaying a grid on a character's face for frame-to-frame facial coherence — a small trick that fixes one of the most common AI-video tells.</div>
-        <div class="prompt-box">grid overlay reference → facial landmark lock → frame-to-frame comparison</div>
-      </div>
-
-      <div class="card">
-        <div class="card-top"><span class="card-num">04</span><span class="card-tag">Efficiency</span></div>
-        <div class="card-title">Cherry-Pick, Don't Accept</div>
-        <div class="card-desc">Download every variant a generation gives you, keep only the best segments from each, and re-edit — instead of accepting one full generation as final.</div>
-        <div class="prompt-box">generate 4-6 variants → isolate best 2-3s segments → reassemble in edit</div>
-      </div>
-
-      <div class="card">
-        <div class="card-top"><span class="card-num">05</span><span class="card-tag">Efficiency</span></div>
-        <div class="card-title">Video-to-Video Iteration</div>
-        <div class="card-desc">When a generation is close but not right, iterate on the actual video instead of burning tokens on a full fresh text-to-video generation.</div>
-        <div class="prompt-box">source clip + targeted prompt delta → video-to-video pass → compare</div>
-      </div>
-
-      <div class="card">
-        <div class="card-top"><span class="card-num">06</span><span class="card-tag">Direction</span></div>
-        <div class="card-title">Prompt Simplification</div>
-        <div class="card-desc">Replace proper nouns, brand names, and place names with plain visual descriptions the model can actually interpret — jargon it doesn't recognize is jargon it ignores.</div>
-        <div class="prompt-box">"[brand name] paving" → "light beige permeable stone pathway"</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="prompt-builder" style="border-bottom:none;">
-  <div class="wrap">
-    <div class="sec-label">Free Tool</div>
-    <h2>Build a camera movement <em>prompt.</em></h2>
-    <div class="sec-sub">Pick a movement, add your scene details, copy the combined prompt into Kling, Seedance, or whichever tool you're using. Same underlying technique the course teaches, as a standalone reference.</div>
-
-    <div class="builder-layout">
-      <div>
-        <div class="field-group">
-          <label class="field-label">Camera Movement</label>
-          <select id="movementSelect" onchange="updateMovementDesc()"></select>
-          <div class="movement-desc" id="movementDesc">Select a movement to see its description.</div>
-        </div>
-        <div class="field-group">
-          <label class="field-label">Subject</label>
-          <input type="text" id="fieldSubject" placeholder="e.g. a woman in a red coat">
-        </div>
-        <div class="field-group">
-          <label class="field-label">Location</label>
-          <input type="text" id="fieldLocation" placeholder="e.g. a rain-slicked city street at night">
-        </div>
-        <div class="field-group">
-          <label class="field-label">Scene Action</label>
-          <input type="text" id="fieldAction" placeholder="e.g. walking toward the camera">
-        </div>
-        <div class="field-group">
-          <label class="field-label">Mood / Style</label>
-          <input type="text" id="fieldMood" placeholder="e.g. cinematic, moody, high contrast">
-        </div>
-      </div>
-
-      <div class="output-box">
-        <div class="output-label">Generated Prompt</div>
-        <div class="output-text" id="outputText"><span class="output-placeholder">Fill in the fields on the left to generate a prompt.</span></div>
-        <button class="copy-btn" id="copyBtn" onclick="copyPrompt()">Copy Prompt</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-label">Tool Selection</div>
-    <h2>Knowing <em>which</em> tool matters as much as the prompt.</h2>
-    <div class="sec-sub">Part of the course is a living comparison of the current best AI video tools — not theory, findings from real production work.</div>
-    <div class="compare">
-      <div class="tool-card">
-        <div class="tool-name">Seedance</div>
-        <div class="tool-note">Higher overall generation quality across most shot types — the default choice for the bulk of a sequence.</div>
-      </div>
-      <div class="tool-card">
-        <div class="tool-name">Kling</div>
-        <div class="tool-note">Stronger specifically at video openings — worth reaching for on the first few seconds of a sequence even when Seedance carries the rest.</div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section id="case-study">
   <div class="wrap">
@@ -787,27 +721,6 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   </div>
 </section>
 
-<section id="tools">
-  <div class="wrap">
-    <div class="sec-label">Where to practise</div>
-    <h2>The two platforms I start <em>students</em> on.</h2>
-    <div class="sec-sub">Both give you several top video and image models under one login, so you learn the method instead of juggling subscriptions.</div>
-    <div class="compare">
-      <div class="tool-card">
-        <div class="tool-name"><img src="/assets/blog/logos/higgsfield.webp" alt="" width="28" height="28" style="vertical-align:-6px;margin-right:8px;border-radius:6px">Higgsfield</div>
-        <div class="tool-note">Production studios for ads, short dramas, AI avatars and cinematic camera moves. Where most of my client work ends up.</div>
-        <a class="btn btn-primary" style="margin-top:16px" href="https://higgsfield.ai?fpr=alessandro-8c0b05" target="_blank" rel="noopener sponsored" data-cta="hub-higgsfield-ref">Try Higgsfield →</a>
-      </div>
-      <div class="tool-card">
-        <div class="tool-name"><img src="/assets/blog/logos/venice.webp" alt="" width="28" height="28" style="vertical-align:-6px;margin-right:8px;border-radius:6px">Venice.ai</div>
-        <div class="tool-note">Several image and video models in one place, with a strong privacy focus. The cheapest way to practise the framework.</div>
-        <a class="btn btn-primary" style="margin-top:16px" href="https://venice.ai/chat?ref=05rQoP" target="_blank" rel="noopener sponsored" data-cta="hub-venice-ref">Claim $10 on Venice →</a>
-      </div>
-    </div>
-    <div class="note">Affiliate links: if you sign up through them I may earn a commission, at no extra cost to you. I only list tools I use with students.</div>
-  </div>
-</section>
-
 <section id="resources">
   <div class="wrap">
     <div class="sec-label">Learn more</div>
@@ -824,7 +737,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   </div>
 </section>
 
-<div class="wrap final-cta">
+<div class="wrap final-cta" id="book">
   <h2>Learn the system, not just the <em>prompts.</em></h2>
   <div class="final-lede">One 50-minute session: book a slot and we'll go through the framework on your own project.</div>
   <div class="cta-row">
@@ -1242,7 +1155,7 @@ function generatePrompt(){
   const mood = document.getElementById('fieldMood').value.trim();
 
   if(!m){
-    document.getElementById('outputText').innerHTML = '<span class="output-placeholder">Fill in the fields on the left to generate a prompt.</span>';
+    document.getElementById('outputText').innerHTML = '<span class="output-placeholder">Fill in the stations to build your prompt.</span>';
     return;
   }
 
@@ -1262,7 +1175,7 @@ function generatePrompt(){
 function copyPrompt(){
   const text = document.getElementById('outputText').textContent;
   const btn = document.getElementById('copyBtn');
-  if(!text || text.includes('Fill in the fields')) return;
+  if(!text || text.includes('Fill in the')) return;
   navigator.clipboard.writeText(text).then(() => {
     btn.textContent = 'Copied ✓';
     btn.classList.add('copied');
@@ -1453,7 +1366,7 @@ function place(nx,cb,fast){
   if(t>0)walking(true);
   var my=token;later(function(){if(my!==token)return;walking(false);cb&&cb()},t*1000+30);
 }
-function say(txt){if(!txt){bubble.classList.remove('on');return}bubble.textContent=txt;bubble.classList.add('on')}
+function say(txt){bubble.classList.remove('book');if(!txt){bubble.classList.remove('on');return}bubble.textContent=txt;bubble.classList.add('on')}
 function select(i){
   tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;t.classList.toggle('done',k<i);var b=t.querySelector('.bar');b.style.transition='none';b.style.width='';});
   panels.forEach(function(p,k){p.hidden=k!==i;p.classList.remove('live')});
@@ -1475,7 +1388,7 @@ function go(i,fast){
       if(my!==token)return;
       shopEls[i].classList.add('open');
       later(function(){if(my!==token)return;alex.classList.add('in');inside=true;if(!fast)select(i);
-        if(i===LAST){setAuto(false);progress();later(function(){if(my!==token)return;alex.classList.remove('in');inside=false;facing='front';draw();say('Book the session ↓')},DWELL);return}if(auto)dwell();
+        if(i===LAST){var wasAuto=auto;setAuto(false);later(function(){if(my!==token)return;alex.classList.remove('in');inside=false;facing='front';draw();say('Book the session ↓');bubble.classList.add('book');if(wasAuto)later(function(){if(my!==token)return;var r=scene.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)document.getElementById('book').scrollIntoView({behavior:'smooth',block:'start'})},1800)},1400);return}if(auto)dwell();
       },reduce||fast?0:280);
     },fast);
   }
@@ -1485,6 +1398,7 @@ function go(i,fast){
 }
 function setAuto(on){auto=on;ppBtn.innerHTML=on?'❚❚ Pause':'▶ Play';ppBtn.setAttribute('aria-label',on?'Pause':'Play')}
 function user(i){setAuto(false);started=true;go(i,true)}
+window.vrGo=user;
 ppBtn.addEventListener('click',function(){
   if(auto){setAuto(false);clearTimeout(dwellT);var b=tabs[cur]&&tabs[cur].querySelector('.bar');if(b){var w=getComputedStyle(b).width;b.style.transition='none';b.style.width=w}return}
   setAuto(true);started=true;
@@ -1503,6 +1417,17 @@ var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeou
 function begin(){if(started)return;started=true;if(auto)later(function(){go(0)},700)}
 if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)begin()})},{threshold:.4}).observe(scene)}else begin();
 document.addEventListener('visibilitychange',function(){if(document.hidden&&auto){setAuto(false);clearTimeout(dwellT)}});
+})();
+</script>
+<script>
+(function(){
+function done(){[].forEach.call(document.querySelectorAll('.vr-steps span'),function(s){var f=document.getElementById(s.getAttribute('data-f'));var ok=s.getAttribute('data-f')==='fieldAction'?true:(f&&f.value.trim());s.classList.toggle('ok',!!ok)})}
+document.addEventListener('click',function(e){
+  var c=e.target.closest('[data-fill]');if(c){var f=document.getElementById(c.getAttribute('data-fill'));f.value=c.getAttribute('data-v');f.dispatchEvent(new Event('input'));done();try{(window.dataLayer=window.dataLayer||[]).push({event:'station_try',field:f.id})}catch(_){}}
+  var g=e.target.closest('[data-go]');if(g&&window.vrGo){window.vrGo(+g.getAttribute('data-go'));document.getElementById('rmScene').scrollIntoView({behavior:'smooth',block:'start'})}
+  var bb=e.target.closest('.bubble.book');if(bb){document.getElementById('book').scrollIntoView({behavior:'smooth',block:'start'})}
+});
+['fieldSubject','fieldLocation','fieldAction','fieldMood'].forEach(function(id){var f=document.getElementById(id);f&&f.addEventListener('input',done)});
 })();
 </script>
 </body>
