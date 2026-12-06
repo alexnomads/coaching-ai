@@ -328,6 +328,96 @@ fbq('track', 'PageView');
     cursor:pointer;border:none;background:var(--accent);color:#0d0c0a;margin-top:16px;
   }
   #aicoach-thankyou-msg{display:none;font-size:14.5px;color:var(--accent);font-weight:600;}
+
+.vr{--ink:#0d0c0a;--lime:#9fe870;--cream:#f8f6f1;--moss:#3d6b22;--warm:#e8b04b;--deep:#163300;--paper:#efeadf;--muted:#6b675e;--line:rgba(13,12,10,.12);--f-display:'Fraunces',Georgia,serif;--f-mono:'IBM Plex Mono',ui-monospace,monospace;--f-body:'Inter',-apple-system,Segoe UI,sans-serif;background:var(--cream);color:var(--ink);border-bottom:0!important}
+.vr .sec-label{color:var(--muted)}.vr .sec-label::after{background:var(--line)}
+.vr h2 em{color:var(--moss)}.vr .sec-sub{color:#3a372f}
+.vr .rm-scene{--shopW:250px;--gap:70px;--px:5;position:relative;height:340px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(#eef6e6 0%,#f8f6f1 62%);isolation:isolate;user-select:none;-webkit-user-select:none}
+.vr .rm-street{position:absolute;left:0;top:0;bottom:0;will-change:transform;transition:transform var(--camT,1.2s) linear}
+.vr .rm-sky{position:absolute;left:-400px;right:-400px;top:0;height:250px;pointer-events:none}
+.vr .rm-sky i{position:absolute;bottom:0;background:#e3ddcf;border-radius:3px 3px 0 0}
+.vr .rm-sun{position:absolute;right:60px;top:26px;width:46px;height:46px;border-radius:50%;background:var(--warm);opacity:.85;z-index:0}
+.vr .rm-walk{position:absolute;left:-400px;right:-400px;bottom:0;height:92px;background:#ddd5c3;border-top:3px solid var(--ink)}
+.vr .rm-walk::before{content:"";position:absolute;left:0;right:0;top:46px;height:2px;background:repeating-linear-gradient(90deg,rgba(13,12,10,.18) 0 46px,transparent 46px 60px)}
+.vr .rm-walk::after{content:"";position:absolute;left:0;right:0;bottom:0;height:20px;background:#c9c0ac;border-top:2px solid rgba(13,12,10,.25)}
+
+.vr .rm-shop{position:absolute;bottom:92px;width:var(--shopW);height:210px;display:flex;flex-direction:column;align-items:stretch;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit}
+.vr .rm-shop .sign{order:1;margin:0 18px;background:var(--ink);color:var(--lime);font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;line-height:1.25;padding:7px 8px;border-radius:6px 6px 0 0;text-align:center;min-height:42px;display:flex;align-items:center;justify-content:center;border:2px solid var(--ink)}
+.vr .rm-shop .aw{order:2;height:22px;border:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--c) 0 22px,var(--cream) 22px 44px);border-radius:0 0 10px 10px;margin:0 6px;position:relative;z-index:2}
+.vr .rm-shop .fr{order:3;flex:1;margin:-6px 14px 0;background:var(--b);border:2px solid var(--ink);border-bottom:0;display:flex;gap:12px;align-items:flex-end;padding:18px 14px 0}
+.vr .rm-shop .win{flex:1;height:84px;align-self:center;margin-bottom:22px;background:#fdfbf6;border:2px solid var(--ink);border-radius:4px;display:grid;place-items:center;position:relative;overflow:hidden}
+.vr .rm-shop .win::after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,rgba(255,255,255,.7) 0 18%,transparent 18% 30%,rgba(255,255,255,.45) 30% 36%,transparent 36%)}
+.vr .rm-shop .win svg{width:46px;height:46px}
+.vr .rm-shop .door{flex:0 0 58px;height:104px;background:#2a2116;border:2px solid var(--ink);border-bottom:0;border-radius:28px 28px 0 0;position:relative;overflow:hidden}
+.vr .rm-shop .door::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 75%,#ffd98a 0,#e8b04b 35%,#6b4f2e 100%);opacity:0;transition:opacity .35s}
+.vr .rm-shop .door span{position:absolute;inset:0;background:var(--c);transform-origin:left center;transition:transform .45s ease;border-right:2px solid var(--ink)}
+.vr .rm-shop .door span::after{content:"";position:absolute;right:9px;top:54%;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.vr .rm-shop.open .door::before{opacity:1}
+.vr .rm-shop.open .door span{transform:perspective(200px) rotateY(-68deg)}
+.vr .rm-shop .num{position:absolute;left:24px;top:84px;z-index:3;font-family:var(--f-mono);font-size:11px;background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:1px 7px}
+.vr .rm-shop.done .num{background:var(--lime)}
+.vr .rm-shop:focus-visible{outline:3px solid var(--moss);outline-offset:4px;border-radius:8px}
+.vr .rm-deco{position:absolute;bottom:92px;width:28px;pointer-events:none}
+.vr .rm-deco.tree b{display:block;width:44px;height:44px;margin-left:-8px;border-radius:50%;background:var(--moss);border:2px solid var(--ink)}
+.vr .rm-deco.tree i{display:block;width:8px;height:46px;margin:-4px auto 0;background:#6b4f2e;border:2px solid var(--ink);border-bottom:0}
+.vr .rm-deco.lamp i{display:block;width:6px;height:110px;margin:0 auto;background:var(--ink)}
+.vr .rm-deco.lamp b{display:block;width:22px;height:14px;margin:0 auto;background:var(--warm);border:2px solid var(--ink);border-radius:4px 4px 0 0}
+
+.vr .rm-cross{position:absolute;bottom:92px;width:220px;height:190px}
+.vr .rm-cross .post{position:absolute;left:104px;bottom:0;width:10px;height:150px;background:#6b4f2e;border:2px solid var(--ink)}
+.vr .rm-cross .arm{position:absolute;font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;padding:8px 14px;border:2px solid var(--ink);white-space:nowrap}
+.vr .rm-cross .arm{border-radius:6px}
+.vr .rm-cross .a1{right:104px;top:6px;background:var(--lime)}
+.vr .rm-cross .a2{left:112px;top:52px;background:var(--cream)}
+
+/* Alex sprite */
+.vr .rm-alex{position:absolute;bottom:18px;left:0;z-index:5;transition:left var(--walkT,1s) linear;pointer-events:none}
+.vr .rm-alex .depth{transform-origin:50% 100%;transition:transform .6s ease,opacity .5s ease .15s;margin-left:-30px}
+.vr .rm-alex.in .depth{transform:translateY(-58px) scale(.62);opacity:0}
+.vr .rm-alex canvas{display:block;width:calc(12px * var(--px));height:calc(22px * var(--px));image-rendering:pixelated}
+.vr .rm-alex .shadow{width:calc(10px * var(--px));height:10px;margin:-6px auto 0;border-radius:50%;background:rgba(13,12,10,.18)}
+.vr .rm-alex .bubble{position:absolute;bottom:calc(22px * var(--px) + 14px);left:50%;transform:translateX(-50%);background:#fff;border:2px solid var(--ink);border-radius:10px;padding:6px 10px;font-family:var(--f-mono);font-size:11.5px;white-space:nowrap;opacity:0;transition:opacity .3s}
+.vr .rm-alex .bubble.on{opacity:1}
+.vr .rm-alex .bubble::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-top-color:var(--ink);border-bottom:0}
+
+.vr .rm-ctrl{position:absolute;right:12px;top:12px;z-index:8;display:flex;gap:6px}
+.vr .rm-ctrl button{font:600 12.5px var(--f-body);background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer;color:var(--ink)}
+.vr .rm-ctrl button:hover{background:#fff;border-color:var(--ink)}
+.vr .rm-ctrl .pp{background:var(--ink);color:var(--cream);border-color:var(--ink);min-width:78px}
+.vr .rm-tagline{position:absolute;left:14px;top:14px;z-index:8;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:rgba(248,246,241,.9);padding:5px 9px;border-radius:6px}
+
+/* tabs */
+.vr .rm-tabs{display:flex;gap:8px;margin:18px 0 0;padding:2px 2px 8px;overflow-x:auto;scrollbar-width:thin;scroll-snap-type:x proximity}
+.vr .rm-tab{flex:1 0 auto;min-width:118px;scroll-snap-align:start;position:relative;overflow:hidden;text-align:left;font:inherit;cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;color:var(--muted)}
+.vr .rm-tab small{display:block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.vr .rm-tab b{display:block;font-size:13.5px;line-height:1.25;color:var(--ink);font-weight:600;margin-top:3px;white-space:nowrap}
+.vr .rm-tab .bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--moss)}
+.vr .rm-tab.done{background:#eef7e6}
+.vr .rm-tab.done .bar{width:100%;background:var(--lime)}
+.vr .rm-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink)}
+.vr .rm-tab[aria-selected="true"] small{color:var(--lime)}
+.vr .rm-tab[aria-selected="true"] b{color:var(--cream)}
+.vr .rm-tab[aria-selected="true"] .bar{background:var(--lime)}
+.vr .rm-panel{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 30px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.vr .rm-panel[hidden]{display:none}
+.vr .rm-panel .eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.vr .rm-panel h3{font-family:var(--f-display);font-weight:700;font-size:clamp(26px,3vw,36px);line-height:1.05;margin:8px 0 10px;letter-spacing:-.02em}
+.vr .rm-panel p{font-size:16.5px;line-height:1.5;color:#3a372f;margin:0}
+.vr .rm-get{background:var(--deep);color:var(--cream);border-radius:14px;padding:16px 18px;font-size:15px;line-height:1.45}
+.vr .rm-get b{color:var(--lime);font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:4px;font-weight:400}
+@media (max-width:760px){.vr .rm-panel{grid-template-columns:1fr;padding:22px}}
+@media (max-width:600px){
+  .vr .rm-scene{--shopW:200px;--gap:46px;--px:4;height:300px}
+  .vr .rm-shop{height:190px}
+  .vr .rm-shop .sign{font-size:10.5px;margin:0 12px}
+  .vr .rm-shop .fr{margin:-6px 10px 0;padding:14px 10px 0;gap:8px}
+  .vr .rm-shop .door{flex-basis:50px;height:92px}
+  .vr .rm-shop .win{height:70px}
+  .vr .rm-ctrl .pv,.vr .rm-ctrl .nx{display:none}
+  .vr .rm-tagline{display:none}
+  .vr .rm-tab{min-width:108px}
+}
+@media (prefers-reduced-motion:reduce){.vr .rm-street,.vr .rm-alex,.vr .rm-alex .depth{transition:none!important}}
 </style>
 <style id="page-nav-fix">iframe[src*="youtube.com/embed"]{max-width:100%;height:auto;aspect-ratio:16/9}</style>
 <style id="site-nav-css">
@@ -473,6 +563,27 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   <video autoplay muted loop playsinline preload="auto" poster="/assets/ai-video-course-hero-poster.webp" aria-label="How to create amazing video with AI: Seedance, Kling, Black Falcon, Minimax and Wan"><source src="/assets/how-to-create-amazing-video-using-ai-seedance-kling-black-falcon-minimax-wan.mp4" type="video/mp4"></video>
  </div>
 </div>
+
+<section id="curriculum" class="vr" aria-label="Curriculum roadmap">
+  <div class="wrap">
+    <div class="sec-label">Curriculum · 6 stations</div>
+    <h2>What the course actually <em>covers.</em></h2>
+    <div class="sec-sub">The six steps of the system you leave with, in the order we work through them. Follow Alex through each station, or tap one to jump.</div>
+    <div class="rm-scene" id="rmScene">
+      <div class="rm-tagline">The AI video production line</div>
+      <div class="rm-ctrl"><button type="button" class="pv" aria-label="Previous station">←</button><button type="button" class="pp" aria-label="Pause">❚❚ Pause</button><button type="button" class="nx" aria-label="Next station">→</button></div>
+      <div class="rm-street" id="rmStreet">
+        <div class="rm-sky" id="rmSky" aria-hidden="true"></div>
+        <div class="rm-walk" aria-hidden="true"></div>
+        <div class="rm-alex" id="rmAlex" aria-hidden="true"><div class="depth"><div class="bubble" id="rmBubble">Follow me →</div><canvas id="rmSprite" width="12" height="22"></canvas><div class="shadow"></div></div></div>
+      </div>
+    </div>
+    <div class="rm-tabs" role="tablist" aria-label="Curriculum stations" id="rmTabs"><button class="rm-tab" role="tab" id="vt0" aria-controls="vp0" aria-selected="true"><small>Station 01</small><b>Character Reference Sheets</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt1" aria-controls="vp1" aria-selected="false" tabindex="-1"><small>Station 02</small><b>Location & Props Sheets</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt2" aria-controls="vp2" aria-selected="false" tabindex="-1"><small>Station 03</small><b>Cinematography Direction</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt3" aria-controls="vp3" aria-selected="false" tabindex="-1"><small>Station 04</small><b>Tool Selection & Prompting</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt4" aria-controls="vp4" aria-selected="false" tabindex="-1"><small>Station 05</small><b>Cherry-Picking & Video-to-Video</b><span class="bar"></span></button><button class="rm-tab" role="tab" id="vt5" aria-controls="vp5" aria-selected="false" tabindex="-1"><small>Station 06</small><b>Assembly & Delivery</b><span class="bar"></span></button></div>
+    <article class="rm-panel" role="tabpanel" id="vp0" aria-labelledby="vt0"><div><div class="eyebrow">Station 01 / 06 · Character Reference Sheets</div><h3>Lock who your character is</h3><p>Build your first 8-section continuity document and test it across several shots, so the same face shows up in shot one and shot ten.</p></div><div class="rm-get"><b>You leave with</b>A character sheet you can paste into any model.</div></article><article class="rm-panel" role="tabpanel" id="vp1" aria-labelledby="vt1" hidden><div><div class="eyebrow">Station 02 / 06 · Location & Props Sheets</div><h3>Lock the world around them</h3><p>Lock your setting and recurring objects with the same rigor as your characters, so the room, the light and the props stop changing between cuts.</p></div><div class="rm-get"><b>You leave with</b>A location and props sheet for your project.</div></article><article class="rm-panel" role="tabpanel" id="vp2" aria-labelledby="vt2" hidden><div><div class="eyebrow">Station 03 / 06 · Cinematography Direction</div><h3>Write shots, not wishes</h3><p>Write a real camera and shot spec instead of one-off prompts: camera movement, framing and pacing, shot by shot.</p></div><div class="rm-get"><b>You leave with</b>A shot list with camera moves you can reuse.</div></article><article class="rm-panel" role="tabpanel" id="vp3" aria-labelledby="vt3" hidden><div><div class="eyebrow">Station 04 / 06 · Tool Selection & Prompting</div><h3>Kling vs. Seedance vs. others</h3><p>What each model is actually good at, which one to open for which shot, and how to simplify prompts so the model understands them.</p></div><div class="rm-get"><b>You leave with</b>A tool map: which model for which shot.</div></article><article class="rm-panel" role="tabpanel" id="vp4" aria-labelledby="vt4" hidden><div><div class="eyebrow">Station 05 / 06 · Cherry-Picking & Video-to-Video</div><h3>Keep the best seconds</h3><p>Get a full sequence out of imperfect generations: keep the best segments, iterate video-to-video, and stop burning your credit budget.</p></div><div class="rm-get"><b>You leave with</b>A workflow that saves credits on every project.</div></article><article class="rm-panel" role="tabpanel" id="vp5" aria-labelledby="vt5" hidden><div><div class="eyebrow">Station 06 / 06 · Assembly & Delivery</div><h3>Ship something a client approves</h3><p>Edit the final cut together and deliver something a real client can sign off on, with the continuity checks done.</p></div><div class="rm-get"><b>You leave with</b>A finished, client-ready video.</div></article>
+    <p class="note" style="margin:16px 0 0"><a href="/blog/how-to-make-ai-videos-beginners.html" style="color:var(--moss)">New to AI video? Start with the free beginner's guide →</a></p>
+  </div>
+</section>
+
 
 <section class="gallery-section" id="gallery">
   <div class="wrap">
@@ -671,42 +782,6 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
           <div class="stat-num">1</div>
           <div class="stat-label">Live industry event sponsorship</div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="curriculum">
-  <div class="wrap">
-    <div class="sec-label">Curriculum</div>
-    <h2>What the course actually <em>covers.</em></h2>
-    <div class="sec-sub">The six steps of the system you leave with, in the order we work through them. Same structure as real client work, not a generic "AI video 101."</div>
-    <p class="note" style="margin:0 0 18px"><a href="/blog/how-to-make-ai-videos-beginners.html" style="color:var(--accent)">New to AI video? Start with the free beginner's guide →</a></p>
-
-    <div class="modules">
-      <div class="module">
-        <div class="mod-num">01</div>
-        <div><div class="mod-title">Character Reference Sheets</div><div class="mod-desc">Building your first 8-section continuity document and testing it across multiple shots.</div></div>
-      </div>
-      <div class="module">
-        <div class="mod-num">02</div>
-        <div><div class="mod-title">Location &amp; Props Sheets</div><div class="mod-desc">Locking your setting and recurring objects with the same rigor as your characters.</div></div>
-      </div>
-      <div class="module">
-        <div class="mod-num">03</div>
-        <div><div class="mod-title">Cinematography Direction</div><div class="mod-desc">Writing a real camera/shot spec instead of one-off prompts — camera movement, framing, pacing.</div></div>
-      </div>
-      <div class="module">
-        <div class="mod-num">04</div>
-        <div><div class="mod-title">Tool Selection &amp; Prompting</div><div class="mod-desc">Kling vs. Seedance vs. others — what each is actually good at, and prompt simplification.</div></div>
-      </div>
-      <div class="module">
-        <div class="mod-num">05</div>
-        <div><div class="mod-title">Cherry-Picking &amp; Video-to-Video</div><div class="mod-desc">Getting a full sequence out of imperfect generations without burning your token budget.</div></div>
-      </div>
-      <div class="module">
-        <div class="mod-num">06</div>
-        <div><div class="mod-title">Assembly &amp; Delivery</div><div class="mod-desc">Editing the final cut together and delivering something a real client can approve.</div></div>
       </div>
     </div>
   </div>
@@ -1305,6 +1380,129 @@ if(t)t.addEventListener('click',function(e){if(window.matchMedia('(hover:hover)'
 document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+<script>
+(function(){
+'use strict';
+var scene=document.getElementById('rmScene');if(!scene)return;
+var street=document.getElementById('rmStreet'),alex=document.getElementById('rmAlex'),bubble=document.getElementById('rmBubble');
+var sprite=document.getElementById('rmSprite'),sctx=sprite.getContext('2d');
+var tabs=[].slice.call(document.querySelectorAll('.rm-tab')),panels=tabs.map(function(t){return document.getElementById(t.getAttribute('aria-controls'))});
+var ppBtn=scene.querySelector('.pp'),reduce=false;
+try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+
+/* ---------- pixel sprites ---------- */
+var PAL={H:'#2b1d14',h:'#4a3426',S:'#d9a27c',s:'#b98060',e:'#1a1a1a',m:'#7a2e22',w:'#ffffff',T:'#141414',t:'#2e2e2e',J:'#2f4a6b',j:'#253a55',B:'#f8f6f1'};
+var BODY=['.TTTTTTTTTT.','TTTTTTTTTTTT','TTTtTTTTtTTT','TTTTTTTTTTTT','STTTTTTTTTTS','STTTTTTTTTTS','S.TTTTTTTT.S','..JJJJJJJJ..','..JJJJjJJJ..'];
+var BACK=['..hHhHHhH...','.hHHHHHHHHh.','hHHhHHHHhHHh','HHHHHHHHHHHH','HHHHHHHHHHHH','sHHHHHHHHHHs','.HHHHHHHHHH.','..SSSSSSSS..','...SSSSSS...'];
+var FRONT=['..hHhHHhH...','.hHHHHHHHHh.','hHHhHHHHhHHh','HHSSSSSSSSHH','HSShSSSShSSH','sSSeSSSSeSSs','.SSSSssSSSS.','.SSmwwwwmSS.','..SSSSSSSS..'];
+var LEGS={stand:['..JJJ..JJJ..','..JJJ..JJJ..','..JJJ..JJJ..','..BBB..BBB..'],a:['..JJJ..JJJ..','..JJJ..JJJ..','..BBB..JJJ..','.......BBB..'],b:['..JJJ..JJJ..','..JJJ..JJJ..','..JJJ..BBB..','..BBB.......']};
+var FACE16=['...hHhHHhHHh....','..hHHHHHHHHHHh..','.hHHhHHHHHHhHHh.','.HHHHHHHHHHHHHH.','.HHHSSSSSSSSHHH.','.HHSSSSSSSSSSHH.','.HSShhSSSShhSSH.','sSSSeSSSSSSeSSSs','.SSSSSSssSSSSSS.','.SSSSSSssSSSSSS.','.SSSmwwwwwwmSSS.','..SSSmmmmmmSSS..','..sSSSSSSSSSSs..','...sSSSSSSSSs...','.....SSSSSS.....','..TTTTTTTTTTTT..'];
+function paint(ctx,rows,w){ctx.clearRect(0,0,w,rows.length);rows.forEach(function(r,y){for(var x=0;x<r.length;x++){var c=PAL[r[x]];if(c){ctx.fillStyle=c;ctx.fillRect(x,y,1,1)}}})}
+var face=document.getElementById('rmFace');if(face)paint(face.getContext('2d'),FACE16,16);
+var facing='back',leg='stand';
+function draw(){paint(sctx,(facing==='front'?FRONT:BACK).concat(BODY,LEGS[leg]),12)}
+draw();
+var walkTimer=null;
+function walking(on){clearInterval(walkTimer);if(!on){leg='stand';draw();return}var f=0;walkTimer=setInterval(function(){leg=(f++%2)?'a':'b';draw()},150)}
+
+/* ---------- build the street ---------- */
+var SHOPS=[
+ ['Character Reference Sheets','#9fe870','#f3efe6','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'],
+ ['Location & Props Sheets','#e8b04b','#f8f6f1','<path d="M3 20l6-10 4 6 3-4 5 8z"/><circle cx="17" cy="6" r="2"/>'],
+ ['Cinematography Direction','#3d6b22','#cfe6c0','<rect x="3" y="7" width="13" height="10" rx="2"/><path d="m16 11 5-3v8l-5-3z"/>'],
+ ['Tool Selection & Prompting','#343331','#ddd5c3','<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>'],
+ ['Cherry-Picking & Video-to-Video','#163300','#efeadf','<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/>'],
+ ['Assembly & Delivery','#9fe870','#c3daaa','<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m9 12 2 2 4-4"/>']
+];
+var N=SHOPS.length,LAST=N-1,START=200,shopEls=[],cross,walkEl=street.querySelector('.rm-walk');
+function css(n){return parseFloat(getComputedStyle(scene).getPropertyValue(n))}
+function build(){
+  shopEls.forEach(function(s){s.remove()});shopEls=[];
+  [].slice.call(street.querySelectorAll('.rm-deco,.rm-cross')).forEach(function(d){d.remove()});
+  var W=css('--shopW'),G=css('--gap');
+  SHOPS.forEach(function(s,i){
+    var b=document.createElement('button');b.type='button';b.className='rm-shop';b.style.left=(START+i*(W+G))+'px';
+    b.style.setProperty('--c',s[1]);b.style.setProperty('--b',s[2]);
+    b.setAttribute('aria-label','Stop '+(i+1)+': '+s[0]);b.tabIndex=-1;
+    b.innerHTML='<span class="sign">'+s[0]+'</span><span class="aw"></span><span class="fr"><span class="win"><svg viewBox="0 0 24 24" fill="none" stroke="#0d0c0a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+s[3]+'</svg></span><span class="door"><span></span></span></span><span class="num">0'+(i+1)+'</span>';
+    b.addEventListener('click',function(){user(i)});
+    street.insertBefore(b,alex);shopEls.push(b);
+    var d=document.createElement('div');d.className='rm-deco '+(i%2?'lamp':'tree');d.innerHTML='<b></b><i></i>';
+    d.style.left=(START+i*(W+G)+W+G/2-14)+'px';street.insertBefore(d,alex);
+  });
+  street.style.width=(START+N*(W+G)+160)+'px';
+  var sky=document.getElementById('rmSky');if(!sky.firstChild){var x=0,h='';while(x<START+N*(W+G)+700){var bw=40+((x*7)%60),bh=40+((x*13)%90);h+='<i style="left:'+x+'px;width:'+bw+'px;height:'+bh+'px"></i>';x+=bw+12}sky.innerHTML=h+'<span class="rm-sun"></span>'}
+}
+function doorX(i){
+  var s=shopEls[i],d=s.querySelector('.door'),fr=s.querySelector('.fr');
+  return s.offsetLeft+fr.offsetLeft+d.offsetLeft+d.offsetWidth/2;
+}
+
+/* ---------- motion ---------- */
+var cur=-1,x=110,inside=false,auto=true,timers=[],token=0,started=false,dwellT=null;
+var DWELL=8000,SPEED=reduce?1e9:380;
+function later(fn,ms){timers.push(setTimeout(fn,ms))}
+function clear(){timers.forEach(clearTimeout);timers=[];clearTimeout(dwellT);token++}
+function dwell(){var my=token;progress();clearTimeout(dwellT);dwellT=setTimeout(function(){if(my===token&&auto)go(cur+1)},DWELL)}
+function camera(t){var W=scene.clientWidth,SW=street.offsetWidth,tx=Math.min(0,Math.max(W-SW,W/2-x));street.style.setProperty('--camT',t+'s');street.style.transform='translateX('+tx+'px)'}
+function place(nx,cb,fast){
+  var dist=Math.abs(nx-x),t=reduce?0:fast?Math.min(.35,dist/1400):Math.max(.25,dist/SPEED);x=nx;
+  alex.style.setProperty('--walkT',t+'s');alex.style.left=x+'px';camera(t);
+  if(t>0)walking(true);
+  var my=token;later(function(){if(my!==token)return;walking(false);cb&&cb()},t*1000+30);
+}
+function say(txt){if(!txt){bubble.classList.remove('on');return}bubble.textContent=txt;bubble.classList.add('on')}
+function select(i){
+  tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;t.classList.toggle('done',k<i);var b=t.querySelector('.bar');b.style.transition='none';b.style.width='';});
+  panels.forEach(function(p,k){p.hidden=k!==i;p.classList.remove('live')});
+  shopEls.forEach(function(s,k){s.classList.toggle('done',k<i)});
+  var p=panels[i];setTimeout(function(){p.classList.add('live');[].slice.call(p.querySelectorAll('.mk-bars span')).forEach(function(b){b.style.height=b.getAttribute('data-h')+'%'})},60);
+  var tb=tabs[i],row=tb.parentNode;row.scrollTo({left:tb.offsetLeft-row.clientWidth/2+tb.offsetWidth/2,behavior:reduce?'auto':'smooth'});
+  cur=i;try{(window.dataLayer=window.dataLayer||[]).push({event:'video_curriculum_stop',stop:i+1})}catch(e){}
+}
+function progress(){
+  var b=tabs[cur].querySelector('.bar');b.style.transition='none';b.style.width='0';void b.offsetWidth;
+  b.style.transition='width '+DWELL+'ms linear';b.style.width='100%';
+}
+function go(i,fast){
+  if(i<0||i>LAST)return;clear();var my=token;say('');
+  if(fast){select(i)}
+  function walk(){
+    facing='back';draw();
+    place(doorX(i),function(){
+      if(my!==token)return;
+      shopEls[i].classList.add('open');
+      later(function(){if(my!==token)return;alex.classList.add('in');inside=true;if(!fast)select(i);
+        if(i===LAST){setAuto(false);progress();later(function(){if(my!==token)return;alex.classList.remove('in');inside=false;facing='front';draw();say('Book the session ↓')},DWELL);return}if(auto)dwell();
+      },reduce||fast?0:280);
+    },fast);
+  }
+  if(inside&&!fast){alex.classList.remove('in');inside=false;later(function(){if(my!==token)return;shopEls.forEach(function(s){s.classList.remove('open')});walk()},reduce?0:520)}
+  else if(inside&&fast){alex.classList.remove('in');inside=false;shopEls.forEach(function(s){s.classList.remove('open')});walk()}
+  else{shopEls.forEach(function(s){s.classList.remove('open')});walk()}
+}
+function setAuto(on){auto=on;ppBtn.innerHTML=on?'❚❚ Pause':'▶ Play';ppBtn.setAttribute('aria-label',on?'Pause':'Play')}
+function user(i){setAuto(false);started=true;go(i,true)}
+ppBtn.addEventListener('click',function(){
+  if(auto){setAuto(false);clearTimeout(dwellT);var b=tabs[cur]&&tabs[cur].querySelector('.bar');if(b){var w=getComputedStyle(b).width;b.style.transition='none';b.style.width=w}return}
+  setAuto(true);started=true;
+  if(cur===LAST)go(0);else if(inside)dwell();else go(cur<0?0:cur);
+});
+scene.querySelector('.pv').addEventListener('click',function(){user(Math.max(0,cur-1))});
+scene.querySelector('.nx').addEventListener('click',function(){user(Math.min(LAST,cur+1))});
+tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){user(i)});
+  t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!k)return;e.preventDefault();var n=Math.min(LAST,Math.max(0,i+k));tabs[n].focus();user(n)});
+});
+
+/* ---------- start ---------- */
+build();alex.style.left=x+'px';camera(0);say('Follow me →');select(0);
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){build();if(cur>=0){x=doorX(cur);alex.style.setProperty('--walkT','0s');alex.style.left=x+'px';if(inside)shopEls[cur].classList.add('open')}camera(0)},150)});
+function begin(){if(started)return;started=true;if(auto)later(function(){go(0)},700)}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)begin()})},{threshold:.4}).observe(scene)}else begin();
+document.addEventListener('visibilitychange',function(){if(document.hidden&&auto){setAuto(false);clearTimeout(dwellT)}});
 })();
 </script>
 </body>
