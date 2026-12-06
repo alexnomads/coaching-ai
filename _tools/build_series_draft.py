@@ -197,7 +197,10 @@ def main(spec_path):
     subprocess.run([sys.executable, str(ROOT / "_tools/render_video_series_images.py"), str(out / "images.json")], check=True)
     q = json.loads((series / "queue.json").read_text())
     if not any(i["dir"] == S["DIR"] for i in q):
-        q.append({"dir": S["DIR"], "approved": False, "published": None})
+        item = {"dir": S["DIR"], "approved": False, "published": None}
+        if S.get("NOT_BEFORE"):  # optional spec variable: hold publishing until this date (YYYY-MM-DD)
+            item["not_before"] = S["NOT_BEFORE"]
+        q.append(item)
         (series / "queue.json").write_text(json.dumps(q, indent=1, ensure_ascii=False) + "\n")
     print("draft ready:", out)
 
