@@ -7,7 +7,8 @@ Drafts live in _content/video-series/<dir>/ (underscore folder = never served by
   meta.es.json, article.es.html      Spanish (local_slug required)
   meta.it.json, article.it.html      Italian (local_slug required)
 Order and status: _content/video-series/queue.json
-  [{"dir": "...", "approved": true|false, "published": null|"YYYY-MM-DD"}, ...]
+  [{"dir": "...", "approved": true|false, "published": null|"YYYY-MM-DD", "not_before": "YYYY-MM-DD" (optional)}, ...]
+  An item with not_before is held until that date and then goes ahead of undated items (earliest date first).
 
 Each run (Europe/Madrid date):
   - stops if a series article was already published today (one per day)
@@ -128,7 +129,10 @@ def main(argv):
     if any(i.get("published") == day for i in q):
         print(f"Already published a series article on {day}.")
         return 3
-    nxt = next((i for i in q if i.get("approved") and not i.get("published")), None)
+    ready = [i for i in q if i.get("approved") and not i.get("published") and i.get("not_before", "") <= day]
+    # dated items (e.g. the monthly "best AI video model" articles) go out on their date; the rest keep queue order
+    nxt = min((i for i in ready if i.get("not_before")), key=lambda i: i["not_before"], default=None) \
+        or next(iter(ready), None)
     if not nxt:
         print("Nothing approved left in the queue.")
         return 3
