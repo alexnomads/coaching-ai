@@ -17,23 +17,24 @@ MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 CSS = """<style>
   .arena-lead{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-bottom:22px}
   .arena-card{background:var(--bg-card);border:1px solid var(--line);border-radius:4px;padding:22px 24px}
-  .arena-card.top{border-color:rgba(185,227,92,.55)}
+  .arena-card.top{background:var(--green);border-color:rgba(159,232,112,.5)}
+  .arena-card.top .arena-p{color:rgba(248,246,241,.82)}
   .arena-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
-  .arena-big{font-family:'Fraunces',var(--font-display);font-weight:900;font-size:30px;line-height:1.15;margin-bottom:8px}
+  .arena-big{font-family:var(--font-display);font-weight:700;font-size:30px;line-height:1.15;margin-bottom:8px}
   .arena-p{font-size:13.5px;color:var(--text-dim);line-height:1.6;margin:0}
   .arena-table{width:100%;border-collapse:collapse;font-size:14px}
   .arena-table th{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-weight:400}
   .arena-table td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
   .arena-table td.n,.arena-table th.n{text-align:right;font-variant-numeric:tabular-nums}
-  .arena-rank{font-family:'Fraunces',var(--font-display);font-style:italic;font-size:20px;color:var(--accent);width:44px}
-  .arena-name{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:17px}
+  .arena-rank{font-family:var(--font-display);font-style:italic;font-size:20px;color:var(--accent);width:44px}
+  .arena-name{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:600;font-size:17px}
   .arena-name small{display:block;font-family:var(--font-body);font-size:12px;color:var(--text-dim)}
   .arena-logo{width:22px;height:22px;object-fit:contain;filter:invert(.92)}
   .arena-lock{width:22px;height:22px;color:var(--text-dim)}
   .arena-tr:first-child td{background:var(--accent-dim)}
   .arena-crit{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
   .arena-crit div{background:var(--bg-card);border:1px solid var(--line);border-radius:4px;padding:14px 16px;font-size:13px;color:var(--text-dim)}
-  .arena-crit b{display:block;color:var(--text);font-family:var(--font-display);font-size:16px;margin:4px 0 2px;font-weight:400}
+  .arena-crit b{display:block;color:var(--text);font-family:var(--font-display);font-size:16px;margin:4px 0 2px;font-weight:600}
   .arena-note{font-size:12.5px;color:var(--text-dim);line-height:1.6;max-width:80ch;margin:18px 0 0}
   .arena-note a{color:var(--accent)}
   @media(max-width:760px){.arena-lead,.arena-crit{grid-template-columns:1fr}.arena-table .hide-m{display:none}.arena-big{font-size:25px}}
