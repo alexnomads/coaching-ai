@@ -86,6 +86,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [How to create an AI avatar for free (photo and video)](https://aicoachalex.com/blog/how-to-create-ai-avatar-for-free.html): Create an AI avatar for free in 2026: photo avatars with ChatGPT or Gemini, a talking video avatar on HeyGen's free plan, and Google Flow's free credits.
 - [What is an AI receptionist? A small business guide (2026)](https://aicoachalex.com/blog/what-is-an-ai-receptionist.html): An AI receptionist answers your business phone 24/7, books appointments and qualifies leads. How it works, what it costs and when you need one.
 - [How to create an AI avatar in Higgsfield (Soul ID guide)](https://aicoachalex.com/blog/how-to-create-ai-avatar-higgsfield.html): Create an AI avatar in Higgsfield step by step: train a Soul ID on your photos or build a character in AI Influencer Studio, then turn it into video.
 - [How you use AI matters more than how much: Anthropic's 2,000-user study | AI Coach Alex](https://aicoachalex.com/blog/ai-use-wellbeing-anthropic-study-intentional-use.html): Anthropic's study of about 2,000 Claude users found hours barely tracked wellbeing; using AI on purpose did. Plus a 10-minute audit for your own habits.
