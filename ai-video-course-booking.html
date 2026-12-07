@@ -625,7 +625,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 
 
 <section class="hero-bg" aria-label="AI Video Course">
- <div class="hero-vid" aria-hidden="true"><iframe tabindex="-1" src="https://www.youtube-nocookie.com/embed/2VsuORaB5_k?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=2VsuORaB5_k&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="How to create amazing video with AI" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <div class="hero-vid" aria-hidden="true"><iframe tabindex="-1" id="heroYT" src="https://www.youtube-nocookie.com/embed/2VsuORaB5_k?autoplay=1&amp;mute=1&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;iv_load_policy=3&amp;enablejsapi=1" title="How to create amazing video with AI" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
  <div class="hero-shade" aria-hidden="true"></div>
  <div class="hero wrap">
  <div class="hero-copy">
@@ -1476,6 +1476,11 @@ document.addEventListener('click',function(e){
 });
 ['fieldSubject','fieldLocation','fieldAction','fieldMood'].forEach(function(id){var f=document.getElementById(id);f&&f.addEventListener('input',done)});
 })();
+</script>
+<script>
+(function(){var t=document.createElement('script');t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t);
+var prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=function(){if(prev)prev();
+new YT.Player('heroYT',{events:{onReady:function(e){e.target.mute();e.target.playVideo()},onStateChange:function(e){if(e.data===YT.PlayerState.ENDED){e.target.seekTo(0,true);e.target.playVideo()}}}})}})();
 </script>
 </body>
 </html>
