@@ -10,24 +10,26 @@ RSB = "https://www.retellai.com/blog/best-ai-phone-systems-small-businesses"
 RET = "https://www.retellai.com/blog/best-ai-voice-platforms-virtual-receptionists"
 CLO = "https://close.com/blog/best-ai-voice-agent-small-business"
 DUP = "https://dupple.com/learn/vapi-vs-retell-ai"
+SURV = "https://www.marketingdive.com/press-release/20260608-new-invoca-study-finds-consumers-wont-wait-ai-gives-brands-the-speed-to-w/"
 GEM = "https://startupik.com/ai-voice-agent-cost-per-minute-gemini-3-8-live-gpt-live-1-2026/"
 _S = ('Retell AI, <a href="' + RSB + '" target="_blank" rel="noopener">"Best automated phone systems for small businesses"</a> (reviewed December 2026): {a}. '
       'Retell AI, <a href="' + RET + '" target="_blank" rel="noopener">"Best AI voice platforms for virtual receptionists"</a>: {b}. '
       'Close, <a href="' + CLO + '" target="_blank" rel="noopener">"Best AI voice agents for small business in 2026"</a> (updated August 2026): {c}. '
       'Dupple, <a href="' + DUP + '" target="_blank" rel="noopener">"Vapi vs Retell AI 2026"</a>: {d}. '
-      'Startupik, <a href="' + GEM + '" target="_blank" rel="noopener">"AI voice agent cost per minute"</a>: {e}.')
+      'Startupik, <a href="' + GEM + '" target="_blank" rel="noopener">"AI voice agent cost per minute"</a>: {e}. '
+      'Invoca consumer survey, <a href="' + SURV + '" target="_blank" rel="noopener">press release, June 2026</a>: {f}.')
 SRC = {"en": _S.format(a="setup times from the author's tests, Goodcall, RingCentral and Synthflow plans, Retell's compliance (Retell ranks itself first)",
                        b="Smith.ai AI plan and languages",
                        c="Vapi and Bland plans, free credits and transfers (Close sells its own voice agent)",
-                       d="Vapi all-in cost per minute", e="Gemini 3.8 Live model prices"),
+                       d="Vapi all-in cost per minute", e="Gemini 3.8 Live model prices", f="83% say it matters that a brand's AI identifies itself (Invoca sells AI voice agents)"),
        "es": _S.format(a="tiempos de configuración de las pruebas del autor, planes de Goodcall, RingCentral y Synthflow, cumplimiento de Retell (Retell se pone primero)",
                        b="plan con IA de Smith.ai e idiomas",
                        c="planes de Vapi y Bland, créditos gratis y transferencias (Close vende su propio agente de voz)",
-                       d="coste total por minuto de Vapi", e="precios del modelo Gemini 3.8 Live"),
+                       d="coste total por minuto de Vapi", e="precios del modelo Gemini 3.8 Live", f="al 83% le importa que la IA de una marca se identifique (Invoca vende agentes de voz con IA)"),
        "it": _S.format(a="tempi di configurazione dai test dell'autore, piani di Goodcall, RingCentral e Synthflow, conformità di Retell (Retell si mette al primo posto)",
                        b="piano AI di Smith.ai e lingue",
                        c="piani di Vapi e Bland, crediti gratuiti e trasferimenti (Close vende un proprio agente vocale)",
-                       d="costo complessivo al minuto di Vapi", e="prezzi del modello Gemini 3.8 Live")}
+                       d="costo complessivo al minuto di Vapi", e="prezzi del modello Gemini 3.8 Live", f="per l'83% conta che l'AI di un marchio si presenti come tale (Invoca vende agenti vocali AI)")}
 
 L = {
 "en": dict(
