@@ -1,0 +1,35 @@
+{
+ "slug": "best-ai-voice-agent-small-business",
+ "title": "Mejor agente de voz con IA para pymes (comparativa 2026)",
+ "og_title": "Mejor agente de voz con IA para pymes (comparativa 2026)",
+ "description": "El mejor agente de voz con IA para pymes en 2026: Goodcall, Retell AI, Vapi, Bland, Smith.ai, RingCentral y Synthflow comparados en precio y configuración.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Ocho agentes de voz con IA comparados para pymes: para quién es cada uno, precios de partida, tiempo de configuración en una prueba real y las cinco cosas que revisar antes de elegir.",
+ "keywords": "mejor agente de voz IA para pymes, mejor recepcionista con IA, comparativa agentes telefónicos IA, Retell AI vs Vapi, Goodcall opiniones, Bland AI, Smith.ai, plataformas de agentes de voz",
+ "image": "/assets/blog/voice-04-best-ai-voice-agent/mejor-agente-de-voz-ia-para-pymes-guia.png",
+ "faq": [
+  [
+   "¿Cuál es el mejor agente de voz con IA para una pyme?",
+   "Depende de quién lo monta. Para empezar sin código, una app como Goodcall (79 $ al mes para 100 llamantes distintos) es lo más sencillo. Para reglas propias, reservas en el calendario y transferencias, una plataforma por minuto como Retell AI (desde 0,07 $ el minuto) da más control. Vapi y Bland son para desarrolladores y mucho volumen."
+  ],
+  [
+   "¿Es mejor Retell AI que Vapi?",
+   "Están hechos para gente distinta. Retell AI te deja crear un agente a medida sin mucha ingeniería, desde 0,07 $ el minuto. Vapi está pensado para desarrolladores: 0,05 $ el minuto de hosting más los proveedores de modelos, unos 0,08 a 0,13 $ el minuto en total. Si no tienes un desarrollador, Retell es el más fácil de los dos."
+  ],
+  [
+   "¿Qué recepcionista con IA es más fácil de configurar?",
+   "Las apps sin código. En una prueba publicada de seis semanas, Goodcall tardó unos 25 minutos en configurarse y Retell AI unos 90. Plataformas como Vapi y Bland necesitan un desarrollador. Ese tiempo no incluye las pruebas, que llevan más."
+  ],
+  [
+   "¿Los agentes de voz con IA hablan español e italiano?",
+   "Muchos modelos de voz son multilingües, pero el soporte cambia según la herramienta y las comparativas casi nunca lo prueban. Smith.ai indica inglés y español. Con cualquier herramienta, haz llamadas de prueba en el idioma de tus clientes, con nombres y direcciones reales, antes de activarla."
+  ],
+  [
+   "¿Puedo probar un agente de voz con IA gratis?",
+   "Sí. Retell AI y Vapi dan 10 $ de crédito gratis, Bland tiene un plan Start gratuito, Goodcall te deja crear un agente de demostración antes de conectar un número y Google AI Studio te permite probar una conversación con Gemini Live en el navegador."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "mejor-agente-de-voz-ia-para-pymes"
+}

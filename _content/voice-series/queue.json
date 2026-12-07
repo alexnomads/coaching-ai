@@ -13,5 +13,10 @@
   "dir": "03-ai-receptionist-cost",
   "approved": true,
   "published": null
+ },
+ {
+  "dir": "04-best-ai-voice-agent-small-business",
+  "approved": false,
+  "published": null
  }
 ]

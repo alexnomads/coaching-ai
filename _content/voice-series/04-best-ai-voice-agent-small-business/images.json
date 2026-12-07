@@ -1,0 +1,148 @@
+{
+ "out": "assets/blog/voice-04-best-ai-voice-agent",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "Best AI voice agent for small business:",
+   "em": "8 options compared.",
+   "chips": [
+    [
+     "8",
+     "tools compared"
+    ],
+    [
+     "$0.07",
+     "per minute, from"
+    ],
+    [
+     "$79",
+     "flat app, per month"
+    ],
+    [
+     "≈ 25 min",
+     "fastest setup tested"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Four kinds of",
+   "list_em": "AI voice agent.",
+   "items": [
+    [
+     "No-code app",
+     "Goodcall, Smith.ai: fill in a form, connect a number"
+    ],
+    [
+     "Per-minute platform",
+     "Retell AI: custom rules, calendar, transfers"
+    ],
+    [
+     "Developer platform",
+     "Vapi, Bland: full control, needs code"
+    ],
+    [
+     "Phone-system add-on",
+     "RingCentral and others: AI on the line you have"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "El mejor agente de voz con IA para pymes:",
+   "em": "8 opciones comparadas.",
+   "chips": [
+    [
+     "8",
+     "herramientas comparadas"
+    ],
+    [
+     "0,07 $",
+     "por minuto, desde"
+    ],
+    [
+     "79 $",
+     "app fija, al mes"
+    ],
+    [
+     "≈ 25 min",
+     "configuración más rápida"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cuatro tipos de",
+   "list_em": "agente de voz con IA.",
+   "items": [
+    [
+     "App sin código",
+     "Goodcall, Smith.ai: rellenas un formulario y conectas un número"
+    ],
+    [
+     "Plataforma por minuto",
+     "Retell AI: reglas propias, calendario, transferencias"
+    ],
+    [
+     "Plataforma para desarrolladores",
+     "Vapi, Bland: control total, requiere código"
+    ],
+    [
+     "Extra de la centralita",
+     "RingCentral y otras: IA en la línea que ya tienes"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Il miglior agente vocale AI per PMI:",
+   "em": "8 opzioni a confronto.",
+   "chips": [
+    [
+     "8",
+     "strumenti a confronto"
+    ],
+    [
+     "0,07 $",
+     "al minuto, da"
+    ],
+    [
+     "79 $",
+     "app a canone, al mese"
+    ],
+    [
+     "≈ 25 min",
+     "configurazione più rapida"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Quattro tipi di",
+   "list_em": "agente vocale AI.",
+   "items": [
+    [
+     "App senza codice",
+     "Goodcall, Smith.ai: compili un modulo, colleghi un numero"
+    ],
+    [
+     "Piattaforma al minuto",
+     "Retell AI: regole tue, calendario, trasferimenti"
+    ],
+    [
+     "Piattaforma per sviluppatori",
+     "Vapi, Bland: controllo totale, serve codice"
+    ],
+    [
+     "Estensione del centralino",
+     "RingCentral e altri: AI sulla linea che hai già"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "best-ai-voice-agent-small-business",
+  "es": "mejor-agente-de-voz-ia-para-pymes",
+  "it": "miglior-agente-vocale-ai-per-pmi"
+ },
+ "visual_html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-voice-agent-microphone.jpg}}\">"
+}
