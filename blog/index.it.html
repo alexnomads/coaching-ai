@@ -247,7 +247,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 @media(min-width:640px){.atm-sec+.atm-sec::before{content:"";position:absolute;left:-1.25rem;top:0;bottom:0;border-left:1px solid var(--border)}}
 .atm-sec h3{font-family:'Fraunces',serif;font-weight:700;font-size:1.12rem;line-height:1.22;letter-spacing:-.01em}
 .atm-rail{display:flex;flex-direction:column;gap:1.5rem}
-@media(min-width:1024px){.atm-rail{border-left:1px solid var(--border);padding-left:2rem}}
+@media(min-width:1024px){.atm-rail{border-left:1px solid var(--border);padding-left:2rem}.atm-rail .atm-sub-box{position:sticky;top:5.5rem}}
 .atm-rail-head{display:flex;align-items:center;gap:.5rem;font-family:'Fraunces',serif;font-weight:900;font-size:1.3rem;letter-spacing:-.02em;padding-bottom:.6rem;margin-bottom:.9rem;border-bottom:3px solid var(--green)}
 .atm-video{background:var(--black);color:var(--white);padding:1rem;border-radius:4px}
 .atm-video .atm-rail-head{color:var(--white)}
@@ -265,6 +265,37 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .atm-vmore-item img,.atm-vplay img{width:100%;height:100%;object-fit:cover;display:block;color:transparent;font-size:0}
 .atm-vlinks{display:flex;justify-content:space-between;gap:.5rem;margin-top:.75rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
 .atm-vlinks a{color:var(--green);text-decoration:none}
+.atm-yt{margin-top:2.5rem}
+.atm-yt .atm-rail-head{flex-wrap:wrap}
+.atm-yt-logo{width:26px;height:18px;border-radius:5px;background:#ff0033;position:relative;flex:none}
+.atm-yt-logo::after{content:"";position:absolute;left:10px;top:5px;border-left:8px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.atm-yt-lang{font-family:'Instrument Sans',sans-serif;font-weight:400;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.atm-yt-sub{display:inline-flex;align-items:center;gap:.45rem;background:#ff0033;color:#fff;text-decoration:none;font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:.85rem;padding:.65rem 1.1rem;border-radius:999px;white-space:nowrap;letter-spacing:.01em}
+.atm-yt-sub::before{content:"";border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.atm-yt-sub:hover{background:#cc0029}
+.atm-yt-sub-sm{margin-left:auto;font-size:.72rem;padding:.45rem .8rem}
+.atm-player{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:4px}
+.atm-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.atm-play{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.atm-play img{width:100%;height:100%;object-fit:cover;display:block;color:transparent;font-size:0;transition:transform .4s}
+.atm-play:hover img{transform:scale(1.03)}
+.atm-play:focus-visible{outline:3px solid var(--green);outline-offset:-3px}
+.atm-player:not(.atm-player-big) .atm-vbtn{width:44px;height:44px;margin:-22px 0 0 -22px}
+.atm-player:not(.atm-player-big) .atm-vbtn::after{left:17px;top:13px;border-left-width:13px;border-top-width:9px;border-bottom-width:9px}
+.atm-player-big .atm-vbtn{width:84px;height:84px;margin:-42px 0 0 -42px}
+.atm-player-big .atm-vbtn::after{left:33px;top:26px;border-left-width:24px;border-top-width:16px;border-bottom-width:16px}
+.atm-yt-feat{margin-bottom:1.75rem}
+.atm-yt-feat .atm-flag{display:inline-block;margin-top:.9rem}
+.atm-yt-feat h3{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(1.3rem,2.6vw,1.8rem);line-height:1.1;letter-spacing:-.02em;margin-top:.5rem}
+.atm-yt h3 a,.atm-yt h4 a{color:inherit;text-decoration:none}
+.atm-yt h3 a:hover,.atm-yt h4 a:hover{color:var(--green-deep)}
+.atm-yt-label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:1.25rem;border-top:1px solid var(--border);margin-bottom:.9rem}
+.atm-yt-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
+@media(min-width:640px){.atm-yt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.atm-yt-item h4{font-family:'Fraunces',serif;font-weight:700;font-size:1rem;line-height:1.25;margin-top:.6rem}
+.atm-yt-cta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:1.5rem;padding:1.1rem 1.25rem;background:var(--black);color:var(--white);border-radius:4px}
+.atm-yt-cta b{font-family:'Fraunces',serif;font-weight:900;font-size:1.2rem;letter-spacing:-.02em}
+.atm-yt-cta p{font-size:.88rem;color:rgba(248,246,241,.75);margin-top:.2rem}
 .atm-sub-box{background:var(--green);color:var(--black);padding:1.25rem;border-radius:4px}
 .atm-sub-kick{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
 .atm-sub-title{font-family:'Fraunces',serif;font-weight:900;font-size:1.35rem;line-height:1.12;letter-spacing:-.02em;margin:.35rem 0 .45rem}
@@ -402,6 +433,36 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
           <li><time class="atm-when" datetime="2026-12-03">3 dicembre 2026</time><a href="/blog/come-usare-higgsfield-guadagnare-video-ia.it.html">Come usare Higgsfield per guadagnare con i video IA</a></li>
           <li><time class="atm-when" datetime="2026-12-02">2 dicembre 2026</time><a href="/blog/google-search-personal-ai-agent-calls-businesses-2027.it.html">Google vuole che Search smetta di mostrare link e inizi a fare</a></li>
       </ul>
+    </section>
+    <section class="atm-yt" id="videos" aria-label="Video">
+      <div class="atm-rail-head"><span class="atm-yt-logo" aria-hidden="true"></span>Video<span class="atm-yt-lang">In inglese</span><a class="atm-yt-sub atm-yt-sub-sm" href="https://www.youtube.com/@alexislimitless?sub_confirmation=1" target="_blank" rel="noopener" data-loc="yt_head">Iscriviti su YouTube</a></div>
+      <article class="atm-yt-feat">
+        <div class="atm-player atm-player-big"><button class="atm-play" type="button" data-vid="3Qyapr5euV0" aria-label="Guarda il video: Why I want to help people to learn AI"><img src="https://i.ytimg.com/vi/3Qyapr5euV0/hqdefault.jpg" alt="Why I want to help people to learn AI" loading="lazy" width="480" height="360"><span class="atm-vbtn" aria-hidden="true"></span></button></div>
+        <span class="atm-flag">Inizia da qui</span>
+        <h3><a href="https://www.youtube.com/watch?v=3Qyapr5euV0" target="_blank" rel="noopener">Why I want to help people to learn AI</a></h3>
+      </article>
+      <div class="atm-yt-label">Ultimi video</div>
+      <div class="atm-yt-grid">
+        <article class="atm-yt-item">
+          <div class="atm-player"><button class="atm-play" type="button" data-vid="U9m6L8mdzf0" aria-label="Guarda il video: I Am Begging You To Stop Letting AI Pick Your Stocks"><img src="https://i.ytimg.com/vi/U9m6L8mdzf0/hqdefault.jpg" alt="I Am Begging You To Stop Letting AI Pick Your Stocks" loading="lazy" width="480" height="360"><span class="atm-vbtn" aria-hidden="true"></span></button></div>
+          <h4><a href="https://www.youtube.com/watch?v=U9m6L8mdzf0" target="_blank" rel="noopener">I Am Begging You To Stop Letting AI Pick Your Stocks</a></h4>
+          <time class="atm-when" datetime="2026-11-24">24 novembre 2026</time>
+        </article>
+        <article class="atm-yt-item">
+          <div class="atm-player"><button class="atm-play" type="button" data-vid="VEDS2UIOJyg" aria-label="Guarda il video: My 20-Minute Sunday Ritual That Runs My Whole Portfolio"><img src="https://i.ytimg.com/vi/VEDS2UIOJyg/hqdefault.jpg" alt="My 20-Minute Sunday Ritual That Runs My Whole Portfolio" loading="lazy" width="480" height="360"><span class="atm-vbtn" aria-hidden="true"></span></button></div>
+          <h4><a href="https://www.youtube.com/watch?v=VEDS2UIOJyg" target="_blank" rel="noopener">My 20-Minute Sunday Ritual That Runs My Whole Portfolio</a></h4>
+          <time class="atm-when" datetime="2026-11-24">24 novembre 2026</time>
+        </article>
+        <article class="atm-yt-item">
+          <div class="atm-player"><button class="atm-play" type="button" data-vid="MgP1yrR58EQ" aria-label="Guarda il video: Stop Doomscrolling. Do This 5-Minute AI Check Instead."><img src="https://i.ytimg.com/vi/MgP1yrR58EQ/hqdefault.jpg" alt="Stop Doomscrolling. Do This 5-Minute AI Check Instead." loading="lazy" width="480" height="360"><span class="atm-vbtn" aria-hidden="true"></span></button></div>
+          <h4><a href="https://www.youtube.com/watch?v=MgP1yrR58EQ" target="_blank" rel="noopener">Stop Doomscrolling. Do This 5-Minute AI Check Instead.</a></h4>
+          <time class="atm-when" datetime="2026-11-24">24 novembre 2026</time>
+        </article>
+      </div>
+      <div class="atm-yt-cta">
+        <div><b>Nuovi video ogni settimana</b><p>Iscriviti su YouTube per seguirmi e non perderne nessuno.</p></div>
+        <a class="atm-yt-sub" href="https://www.youtube.com/@alexislimitless?sub_confirmation=1" target="_blank" rel="noopener" data-loc="yt_cta">Iscriviti su YouTube</a>
+      </div>
     </section>
   </div>
   <aside class="atm-rail">
@@ -1473,6 +1534,11 @@ if(f){var vids=[];try{vids=JSON.parse(f.getAttribute('data-videos'))}catch(e){}
   p.addEventListener('click',function(){play(p.getAttribute('data-vid'))});
   document.querySelectorAll('.atm-vmore-item').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();play(a.getAttribute('data-vid'));f.scrollIntoView({behavior:'smooth',block:'center'});})});
 }
+// YouTube section: click a thumbnail to play inline; track subscribe clicks
+document.querySelectorAll('.atm-play').forEach(function(b){b.addEventListener('click',function(){var id=b.getAttribute('data-vid');
+  b.parentNode.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'blog_video_play',video_id:id});});});
+document.querySelectorAll('.atm-yt-sub').forEach(function(a){a.addEventListener('click',function(){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'youtube_subscribe_click',click_location:a.getAttribute('data-loc')});});});
 })();
 </script>
 </body>

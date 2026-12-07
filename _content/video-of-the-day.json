@@ -4,13 +4,61 @@
   "youtube": "https://www.youtube.com/@alexislimitless/shorts",
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
-    {"id": "jiGIKTKnf-I", "title": "Your competitor market research, always on, one prompt away"},
-    {"id": "ItmjPqk9wOo", "title": "Stop outsourcing your brain to AI"},
-    {"id": "ZDH7kpRauuQ", "title": "The hottest new role of 2026: the AI GTM Engineer"},
-    {"id": "sN9unVSyrD8", "title": "\"Upload your ID to continue\": why it keeps happening"},
-    {"id": "ELBDGdqLuPY", "title": "When Fable & Mythos went dark: the case for decentralised AI"},
-    {"id": "a1-mj1Qz16k", "title": "Two things to do before you vibe-code an MVP"},
-    {"id": "ppfCvoiFo54", "title": "The #1 reason you're stuck at basic prompts"},
-    {"id": "q9ASA8Bs7uk", "title": "Is your career going in the right direction? Ask your AI coach"}
+    {
+      "id": "jiGIKTKnf-I",
+      "title": "Your competitor market research, always on, one prompt away"
+    },
+    {
+      "id": "ItmjPqk9wOo",
+      "title": "Stop outsourcing your brain to AI"
+    },
+    {
+      "id": "ZDH7kpRauuQ",
+      "title": "The hottest new role of 2026: the AI GTM Engineer"
+    },
+    {
+      "id": "sN9unVSyrD8",
+      "title": "\"Upload your ID to continue\": why it keeps happening"
+    },
+    {
+      "id": "ELBDGdqLuPY",
+      "title": "When Fable & Mythos went dark: the case for decentralised AI"
+    },
+    {
+      "id": "a1-mj1Qz16k",
+      "title": "Two things to do before you vibe-code an MVP"
+    },
+    {
+      "id": "ppfCvoiFo54",
+      "title": "The #1 reason you're stuck at basic prompts"
+    },
+    {
+      "id": "q9ASA8Bs7uk",
+      "title": "Is your career going in the right direction? Ask your AI coach"
+    }
+  ],
+  "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
+  "featured_video": {
+    "id": "3Qyapr5euV0",
+    "title": "Why I want to help people to learn AI"
+  },
+  "uploads_feed": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF3p4C2NQPezdoRUzOgpzbcA",
+  "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
+  "latest_videos": [
+    {
+      "id": "U9m6L8mdzf0",
+      "title": "I Am Begging You To Stop Letting AI Pick Your Stocks",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "VEDS2UIOJyg",
+      "title": "My 20-Minute Sunday Ritual That Runs My Whole Portfolio",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "MgP1yrR58EQ",
+      "title": "Stop Doomscrolling. Do This 5-Minute AI Check Instead.",
+      "date": "2026-11-24"
+    }
   ]
 }

@@ -1,0 +1,42 @@
+name: Blog - refresh latest YouTube videos
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: youtube-videos
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull latest long-form videos and rebuild blog front page
+        run: python3 _tools/update_youtube_videos.py
+      - name: Commit and push if changed
+        id: push
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "AlexNomads"
+          git config user.email "167419833+alexnomads@users.noreply.github.com"
+          git add _content/video-of-the-day.json blog/index.html blog/index.es.html blog/index.it.html
+          git commit -m "Blog: refresh latest YouTube videos"
+          git pull --rebase origin main
+          git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Ask GitHub Pages to rebuild (pushes made by this workflow don't trigger it)
+        if: steps.push.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

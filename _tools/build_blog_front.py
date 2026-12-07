@@ -46,6 +46,9 @@ TAG2DESK = {t.lower(): d for d, tags in DESKS for t in tags}
 T = {
     "en": {
         "file": "blog/index.html", "locale": "en-GB",
+        "yt_head": "Videos", "yt_pinned": "Start here", "yt_latest": "Latest videos", "yt_lang": "",
+        "yt_cta_title": "New videos every week", "yt_cta_text": "Subscribe on YouTube to follow along and never miss one.",
+        "yt_btn": "Subscribe on YouTube",
         "title": "Ask the Machine: AI news and guides by AI Coach Alex",
         "desc": "Ask the Machine, a blog by AI Coach Alex: daily AI news, voice AI, AI video and field notes for small businesses and professionals, with what to do next.",
         "by": "a blog by AI Coach Alex",
@@ -73,6 +76,9 @@ T = {
     },
     "es": {
         "file": "blog/index.es.html", "locale": "es-ES",
+        "yt_head": "Vídeos", "yt_pinned": "Empieza aquí", "yt_latest": "Últimos vídeos", "yt_lang": "En inglés",
+        "yt_cta_title": "Vídeos nuevos cada semana", "yt_cta_text": "Suscríbete en YouTube para seguirme y no perderte ninguno.",
+        "yt_btn": "Suscríbete en YouTube",
         "title": "Ask the Machine: noticias y guías de IA de AI Coach Alex",
         "desc": "Ask the Machine, el blog de AI Coach Alex: noticias de IA cada día, voz con IA, vídeo con IA y casos reales para pymes y profesionales, con qué hacer después.",
         "by": "un blog de AI Coach Alex",
@@ -100,6 +106,9 @@ T = {
     },
     "it": {
         "file": "blog/index.it.html", "locale": "it-IT",
+        "yt_head": "Video", "yt_pinned": "Inizia da qui", "yt_latest": "Ultimi video", "yt_lang": "In inglese",
+        "yt_cta_title": "Nuovi video ogni settimana", "yt_cta_text": "Iscriviti su YouTube per seguirmi e non perderne nessuno.",
+        "yt_btn": "Iscriviti su YouTube",
         "title": "Ask the Machine: notizie e guide IA di AI Coach Alex",
         "desc": "Ask the Machine, il blog di AI Coach Alex: notizie IA ogni giorno, voce IA, video IA e casi reali per piccole imprese e professionisti, con cosa fare dopo.",
         "by": "un blog di AI Coach Alex",
@@ -249,6 +258,45 @@ def video_rail(cfg, L):
     </section>"""
 
 
+def yt_block(cfg, L, lang):
+    feat = cfg.get("featured_video") or {}
+    latest = [v for v in cfg.get("latest_videos", []) if v.get("id") and v["id"] != feat.get("id")][:3]
+    if not feat.get("id") and not latest:
+        return ""
+    sub = esc(cfg.get("subscribe_url", "https://www.youtube.com/@alexislimitless?sub_confirmation=1"))
+    lang_note = f'<span class="atm-yt-lang">{L["yt_lang"]}</span>' if L["yt_lang"] else ""
+    def player(v, big):
+        return (f'<div class="atm-player{" atm-player-big" if big else ""}"><button class="atm-play" type="button" '
+                f'data-vid="{esc(v["id"])}" aria-label="{esc(L["play"])}: {esc(v["title"])}">'
+                f'<img src="https://i.ytimg.com/vi/{esc(v["id"])}/hqdefault.jpg" alt="{esc(v["title"])}" '
+                f'loading="lazy" width="480" height="360"><span class="atm-vbtn" aria-hidden="true"></span></button></div>')
+    feat_html = ""
+    if feat.get("id"):
+        feat_html = f"""
+      <article class="atm-yt-feat">
+        {player(feat, True)}
+        <span class="atm-flag">{L['yt_pinned']}</span>
+        <h3><a href="https://www.youtube.com/watch?v={esc(feat['id'])}" target="_blank" rel="noopener">{esc(feat['title'])}</a></h3>
+      </article>"""
+    grid = "".join(f"""
+        <article class="atm-yt-item">
+          {player(v, False)}
+          <h4><a href="https://www.youtube.com/watch?v={esc(v['id'])}" target="_blank" rel="noopener">{esc(v['title'])}</a></h4>
+          {when(v, lang)}
+        </article>""" for v in latest)
+    return f"""
+    <section class="atm-yt" id="videos" aria-label="{esc(L['yt_head'])}">
+      <div class="atm-rail-head"><span class="atm-yt-logo" aria-hidden="true"></span>{L['yt_head']}{lang_note}<a class="atm-yt-sub atm-yt-sub-sm" href="{sub}" target="_blank" rel="noopener" data-loc="yt_head">{L['yt_btn']}</a></div>{feat_html}
+      <div class="atm-yt-label">{L['yt_latest']}</div>
+      <div class="atm-yt-grid">{grid}
+      </div>
+      <div class="atm-yt-cta">
+        <div><b>{L['yt_cta_title']}</b><p>{L['yt_cta_text']}</p></div>
+        <a class="atm-yt-sub" href="{sub}" target="_blank" rel="noopener" data-loc="yt_cta">{L['yt_btn']}</a>
+      </div>
+    </section>"""
+
+
 def build(lang):
     L = T[lang]
     path = ROOT / L["file"]
@@ -348,7 +396,7 @@ def build(lang):
       <div class="atm-rail-head"><span class="atm-dot"></span>{L['latest']}</div>
       <ul>{latest_html}
       </ul>
-    </section>
+    </section>{yt_block(cfg, L, lang)}
   </div>
   <aside class="atm-rail">
     {video_rail(cfg, L)}
@@ -444,7 +492,7 @@ FRONT_CSS = r"""
 @media(min-width:640px){.atm-sec+.atm-sec::before{content:"";position:absolute;left:-1.25rem;top:0;bottom:0;border-left:1px solid var(--border)}}
 .atm-sec h3{font-family:'Fraunces',serif;font-weight:700;font-size:1.12rem;line-height:1.22;letter-spacing:-.01em}
 .atm-rail{display:flex;flex-direction:column;gap:1.5rem}
-@media(min-width:1024px){.atm-rail{border-left:1px solid var(--border);padding-left:2rem}}
+@media(min-width:1024px){.atm-rail{border-left:1px solid var(--border);padding-left:2rem}.atm-rail .atm-sub-box{position:sticky;top:5.5rem}}
 .atm-rail-head{display:flex;align-items:center;gap:.5rem;font-family:'Fraunces',serif;font-weight:900;font-size:1.3rem;letter-spacing:-.02em;padding-bottom:.6rem;margin-bottom:.9rem;border-bottom:3px solid var(--green)}
 .atm-video{background:var(--black);color:var(--white);padding:1rem;border-radius:4px}
 .atm-video .atm-rail-head{color:var(--white)}
@@ -462,6 +510,37 @@ FRONT_CSS = r"""
 .atm-vmore-item img,.atm-vplay img{width:100%;height:100%;object-fit:cover;display:block;color:transparent;font-size:0}
 .atm-vlinks{display:flex;justify-content:space-between;gap:.5rem;margin-top:.75rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
 .atm-vlinks a{color:var(--green);text-decoration:none}
+.atm-yt{margin-top:2.5rem}
+.atm-yt .atm-rail-head{flex-wrap:wrap}
+.atm-yt-logo{width:26px;height:18px;border-radius:5px;background:#ff0033;position:relative;flex:none}
+.atm-yt-logo::after{content:"";position:absolute;left:10px;top:5px;border-left:8px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.atm-yt-lang{font-family:'Instrument Sans',sans-serif;font-weight:400;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.atm-yt-sub{display:inline-flex;align-items:center;gap:.45rem;background:#ff0033;color:#fff;text-decoration:none;font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:.85rem;padding:.65rem 1.1rem;border-radius:999px;white-space:nowrap;letter-spacing:.01em}
+.atm-yt-sub::before{content:"";border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.atm-yt-sub:hover{background:#cc0029}
+.atm-yt-sub-sm{margin-left:auto;font-size:.72rem;padding:.45rem .8rem}
+.atm-player{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:4px}
+.atm-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.atm-play{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.atm-play img{width:100%;height:100%;object-fit:cover;display:block;color:transparent;font-size:0;transition:transform .4s}
+.atm-play:hover img{transform:scale(1.03)}
+.atm-play:focus-visible{outline:3px solid var(--green);outline-offset:-3px}
+.atm-player:not(.atm-player-big) .atm-vbtn{width:44px;height:44px;margin:-22px 0 0 -22px}
+.atm-player:not(.atm-player-big) .atm-vbtn::after{left:17px;top:13px;border-left-width:13px;border-top-width:9px;border-bottom-width:9px}
+.atm-player-big .atm-vbtn{width:84px;height:84px;margin:-42px 0 0 -42px}
+.atm-player-big .atm-vbtn::after{left:33px;top:26px;border-left-width:24px;border-top-width:16px;border-bottom-width:16px}
+.atm-yt-feat{margin-bottom:1.75rem}
+.atm-yt-feat .atm-flag{display:inline-block;margin-top:.9rem}
+.atm-yt-feat h3{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(1.3rem,2.6vw,1.8rem);line-height:1.1;letter-spacing:-.02em;margin-top:.5rem}
+.atm-yt h3 a,.atm-yt h4 a{color:inherit;text-decoration:none}
+.atm-yt h3 a:hover,.atm-yt h4 a:hover{color:var(--green-deep)}
+.atm-yt-label{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-top:1.25rem;border-top:1px solid var(--border);margin-bottom:.9rem}
+.atm-yt-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
+@media(min-width:640px){.atm-yt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.atm-yt-item h4{font-family:'Fraunces',serif;font-weight:700;font-size:1rem;line-height:1.25;margin-top:.6rem}
+.atm-yt-cta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:1.5rem;padding:1.1rem 1.25rem;background:var(--black);color:var(--white);border-radius:4px}
+.atm-yt-cta b{font-family:'Fraunces',serif;font-weight:900;font-size:1.2rem;letter-spacing:-.02em}
+.atm-yt-cta p{font-size:.88rem;color:rgba(248,246,241,.75);margin-top:.2rem}
 .atm-sub-box{background:var(--green);color:var(--black);padding:1.25rem;border-radius:4px}
 .atm-sub-kick{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
 .atm-sub-title{font-family:'Fraunces',serif;font-weight:900;font-size:1.35rem;line-height:1.12;letter-spacing:-.02em;margin:.35rem 0 .45rem}
@@ -537,6 +616,11 @@ if(f){var vids=[];try{vids=JSON.parse(f.getAttribute('data-videos'))}catch(e){}
   p.addEventListener('click',function(){play(p.getAttribute('data-vid'))});
   document.querySelectorAll('.atm-vmore-item').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();play(a.getAttribute('data-vid'));f.scrollIntoView({behavior:'smooth',block:'center'});})});
 }
+// YouTube section: click a thumbnail to play inline; track subscribe clicks
+document.querySelectorAll('.atm-play').forEach(function(b){b.addEventListener('click',function(){var id=b.getAttribute('data-vid');
+  b.parentNode.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'blog_video_play',video_id:id});});});
+document.querySelectorAll('.atm-yt-sub').forEach(function(a){a.addEventListener('click',function(){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'youtube_subscribe_click',click_location:a.getAttribute('data-loc')});});});
 })();
 """
 
