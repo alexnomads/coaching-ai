@@ -1,0 +1,16 @@
+{
+  "_how": "Newest first. The blog home shows a different video from this list each day (rotation). Set pin=true to keep the first one fixed. Add YouTube Shorts as {\"id\": \"VIDEO_ID\", \"title\": \"...\"} (the ID is the part after /shorts/). Then run: python3 _tools/build_blog_front.py",
+  "pin": false,
+  "youtube": "https://www.youtube.com/@alexislimitless/shorts",
+  "instagram": "https://www.instagram.com/alexislimitless/",
+  "videos": [
+    {"id": "jiGIKTKnf-I", "title": "Your competitor market research, always on, one prompt away"},
+    {"id": "ItmjPqk9wOo", "title": "Stop outsourcing your brain to AI"},
+    {"id": "ZDH7kpRauuQ", "title": "The hottest new role of 2026: the AI GTM Engineer"},
+    {"id": "sN9unVSyrD8", "title": "\"Upload your ID to continue\": why it keeps happening"},
+    {"id": "ELBDGdqLuPY", "title": "When Fable & Mythos went dark: the case for decentralised AI"},
+    {"id": "a1-mj1Qz16k", "title": "Two things to do before you vibe-code an MVP"},
+    {"id": "ppfCvoiFo54", "title": "The #1 reason you're stuck at basic prompts"},
+    {"id": "q9ASA8Bs7uk", "title": "Is your career going in the right direction? Ask your AI coach"}
+  ]
+}

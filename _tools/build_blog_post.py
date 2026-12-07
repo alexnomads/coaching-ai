@@ -223,6 +223,9 @@ def main(meta_path, article_path):
 """
         s = s.replace('<section class="blog-grid">\n', '<section class="blog-grid">\n' + card, 1)
         idx.write_text(s)
+    # refresh the "Ask the Machine" news front page (lead story, desks, video rail) from the card list
+    import subprocess as _sp
+    _sp.call([sys.executable, str(ROOT / "_tools/build_blog_front.py"), 'en'])
 
     # --- sitemap ---
     sm = ROOT / "sitemap.xml"
