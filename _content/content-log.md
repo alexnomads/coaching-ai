@@ -88,3 +88,5 @@ One line per published piece. Newest at the bottom. Format:
 2026-12-03 | linkedin | 30 Best-fit customers | S7 | Amazon Ergo open-weight model for agents (TechCrunch, 1 Dec) | A lead engineer at a bank didn't ask me for a certificate.
 2026-12-04 | linkedin | 8 Buyer mistakes | S5 | Microsoft voluntary buyouts ~60,000 staff, accept by first week of Dec (Fortune, 26 Oct) | 60,000 Microsoft employees had until this week to decide.
 2026-12-04 | instagram | 8 Buyer mistakes | S5 | Microsoft voluntary buyouts ~60,000 staff (Fortune) | 60,000 Microsoft employees had until this week to decide.
+2026-12-07 | linkedin | 19 Viral take reaction | S9 | Etsy terms let seller content train AI from 16 Dec, sellers closing shops (PC Gamer / Value Added Resource) | Etsy sellers are closing their shops over one line in the terms.
+2026-12-07 | instagram | 19 Viral take reaction | S9 | Etsy AI-training terms from 16 Dec (PC Gamer) | Etsy sellers are closing shops over one line in the terms.
