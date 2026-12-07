@@ -106,7 +106,23 @@ fbq('track', 'PageView');
   }
   h1{font-family:var(--font-display);font-weight:700;letter-spacing:-.015em;font-size:54px;line-height:1.08;margin:0 0 22px;max-width:15ch;}
   h1 em,h2 em{color:var(--accent);font-style:italic;font-weight:600;}
-  .hero h1{font-size:42px;max-width:20ch;}
+  .hero h1{font-size:46px;max-width:20ch;}
+  .hero-bg{position:relative;overflow:hidden;background:#0d0c0a;container-type:size;height:clamp(600px,88vh,780px);border-bottom:0;}
+  .hero-vid{position:absolute;inset:0;pointer-events:none;}
+  .hero-vid iframe{position:absolute;top:50%;left:50%;border:0;width:max(100cqw,177.78cqh);height:max(56.25cqw,100cqh);transform:translate(-50%,-50%) scale(1.9);}
+  .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,12,10,.92) 0%,rgba(13,12,10,.78) 45%,rgba(13,12,10,.35) 100%),linear-gradient(0deg,rgba(13,12,10,.55),transparent 40%);}
+  .hero-bg .hero{position:relative;z-index:1;display:flex;align-items:center;height:100%;padding-top:0;padding-bottom:0;border-bottom:0;}
+  .hero-bg .hero-copy{max-width:640px;}
+  .hero-bg h1{color:var(--cream);}
+  .hero-bg h1 em{color:var(--lime);}
+  .hero-bg .hero-lede{color:rgba(248,246,241,.85);}
+  .hero-bg .tag-box{color:var(--lime);border-color:var(--lime);}
+  .hero-bg .btn-secondary{color:var(--cream);border-color:rgba(248,246,241,.45);}
+  .hero-bg .btn-secondary:hover{color:var(--lime);border-color:var(--lime);}
+  .hero-bg .guide-strip{color:var(--cream);background:rgba(13,12,10,.45);border-color:rgba(159,232,112,.45);backdrop-filter:blur(4px);}
+  .hero-bg .guide-strip:hover{color:var(--lime);}
+  @media(max-width:640px){.hero-bg{height:auto;min-height:640px;container-type:normal}.hero-bg .hero{padding-top:48px;padding-bottom:48px}.hero-vid iframe{width:340%;height:100%;transform:translate(-50%,-50%) scale(1.4)}.hero-shade{background:rgba(13,12,10,.72)}}
+
   .hero-lede{font-size:16.5px;color:var(--text-dim);max-width:56ch;line-height:1.65;margin-bottom:36px;}
   .cta-row{display:flex;gap:14px;flex-wrap:wrap;}
   .btn{
@@ -608,7 +624,10 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 </div>
 
 
-<div class="hero wrap">
+<section class="hero-bg" aria-label="AI Video Course">
+ <div class="hero-vid" aria-hidden="true"><iframe tabindex="-1" src="https://www.youtube-nocookie.com/embed/2VsuORaB5_k?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=2VsuORaB5_k&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="How to create amazing video with AI" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+ <div class="hero-shade" aria-hidden="true"></div>
+ <div class="hero wrap">
  <div class="hero-copy">
   <div class="tag-box">AI Video Course</div>
   <h1>Turn unpredictable AI prompts into consistent, <em>brand-safe</em> video assets, in one 50-minute session</h1>
@@ -619,10 +638,8 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   </div>
   <a class="guide-strip" href="/blog/how-to-make-ai-videos-beginners.html" data-cta="hub-hero-guide"><span class="guide-kicker">Free guide</span> New to AI video? Read the beginner's guide first: tools, prompts and your first clip →</a>
  </div>
- <div class="hero-media">
-  <iframe src="https://www.youtube-nocookie.com/embed/2VsuORaB5_k?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=2VsuORaB5_k&amp;controls=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="How to create amazing video with AI" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
- </div>
 </div>
+</section>
 
 <section id="curriculum" class="vr" aria-label="Curriculum roadmap">
   <div class="wrap">
