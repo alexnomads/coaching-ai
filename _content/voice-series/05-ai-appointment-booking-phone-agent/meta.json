@@ -1,0 +1,34 @@
+{
+ "slug": "ai-appointment-booking-phone-agent",
+ "title": "AI appointment booking phone agent: how it works (2026)",
+ "og_title": "AI appointment booking phone agent: how it works (2026)",
+ "description": "How an AI appointment booking phone agent works: live calendar checks, booking during the call, Cal.com, Calendly and Google Calendar, setup steps and pitfalls.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "How an AI phone agent checks your calendar, offers real slots and books before the caller hangs up: supported calendars, setup steps and the mistakes that cause double bookings.",
+ "keywords": "AI appointment booking phone agent, AI appointment scheduling, AI receptionist booking appointments, voice agent calendar integration, AI phone booking Cal.com, AI booking agent small business",
+ "image": "/assets/blog/voice-05-ai-appointment-booking/ai-appointment-booking-phone-agent-guide.png",
+ "faq": [
+  [
+   "Can an AI receptionist book appointments?",
+   "Yes. During the call it checks your calendar for free slots, offers them to the caller and books the one they choose, then a confirmation is sent. It can also reschedule or cancel an existing booking if your booking system allows it."
+  ],
+  [
+   "Does an AI booking agent work with Google Calendar?",
+   "Some do directly: Goodcall books into Google Calendar, and Vapi and Smith.ai list Google Calendar connections. Retell AI listed Google Calendar as coming soon in November 2026 and connects natively to Cal.com, Calendly and GoHighLevel, which can sit on top of your Google Calendar."
+  ],
+  [
+   "Can it double-book me?",
+   "Not if the calendar is the single source of truth. The agent checks live availability and the booking system rejects a slot that was taken in the meantime. Double bookings happen when time is blocked somewhere the agent can't see, like a paper diary or a second calendar."
+  ],
+  [
+   "What does the agent need to ask before booking?",
+   "Usually the caller's name, phone number, what they need and when suits them, plus an address for home visits. Keep it short and ask one question at a time; anything you need later can go in a follow-up text."
+  ],
+  [
+   "How long does it take to set up?",
+   "Connecting the calendar takes minutes. Deciding the rules, slot lengths and what it may book alone, then testing with fake calls, takes a few days. That testing is what stops it booking the wrong job at the wrong time."
+  ]
+ ],
+ "resource_title": "AI appointment booking phone agent: how it works"
+}
