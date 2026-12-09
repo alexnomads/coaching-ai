@@ -1,0 +1,36 @@
+{
+ "slug": "meta-muse-video-content-reels",
+ "title": "Muse di Meta per i video: cosa può fare per i tuoi Reel",
+ "og_title": "Muse di Meta per creare video: cosa può (e non può) fare per i tuoi Reel",
+ "description": "Muse di Meta crea video? Cosa fa oggi per i tuoi Reel in Italia (pianificazione, montaggi con Edits, copioni), cos'è Muse Video e con cosa generare le immagini.",
+ "tag": "Video IA",
+ "read_min": 7,
+ "excerpt": "Muse non gira e non genera i tuoi Reel: li pianifica, scrive il copione, monta un primo taglio in Edits dal Mac e aspetta il tuo ok. Ecco il flusso.",
+ "keywords": "Muse di Meta video, creare video con Muse, Muse Reel, Muse Video, Muse Edits, agente IA per Reel, creare video con IA Italia",
+ "image": "/assets/blog/muse-03-muse-video-content/muse-di-meta-creare-video-reels-ia-guida.png",
+ "faq": [
+  [
+   "Muse di Meta può creare video?",
+   "Non ancora da solo. L'agente Muse pianifica, scrive e monta contenuti video e può usare strumenti di montaggio, ma il modello Muse Video di Meta è stato mostrato solo in anteprima a luglio 2026 ed è annunciato come in arrivo."
+  ],
+  [
+   "Cos'è Muse Video?",
+   "È il modello testo-video di Meta Superintelligence Labs, mostrato in anteprima a luglio 2026. È arrivato n. 3 su Arena per il testo-video e ha audio nativo, con la sincronia audio-video ancora in miglioramento."
+  ],
+  [
+   "Come funziona Muse con l'app Edits?",
+   "Edits per Mac (Apple silicon) apre i suoi strumenti via MCP. Puoi chiedere a Muse di usarla su un video: monta un primo taglio che si apre in Edits, dove finisci il montaggio e pubblichi su Instagram."
+  ],
+  [
+   "Muse può pubblicare Reel senza il mio ok?",
+   "No. Muse chiede l'approvazione prima di pubblicare e decidi tu il livello di accesso di ogni connettore."
+  ],
+  [
+   "Con cosa genero le riprese video con l'IA?",
+   "Con un modello video dedicato, per esempio Higgsfield per personaggi e avatar coerenti, o Venice per generare in privato. Poi Muse può pianificare, montare e programmare i contenuti."
+  ]
+ ],
+ "resource_title": "Muse di Meta per creare video: cosa può (e non può) fare per i tuoi Reel",
+ "lang": "it",
+ "local_slug": "muse-di-meta-creare-video-reels-ia"
+}

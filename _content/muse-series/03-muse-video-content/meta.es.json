@@ -1,0 +1,36 @@
+{
+ "slug": "meta-muse-video-content-reels",
+ "title": "Muse de Meta para vídeo: qué puede hacer por tus Reels",
+ "og_title": "Muse de Meta para crear vídeos: qué puede (y qué no) hacer por tus Reels",
+ "description": "¿Puede Muse de Meta crear vídeos? Qué hace hoy por tus Reels en España (planificar, montar con Edits, guiones), qué es Muse Video y con qué generar imágenes.",
+ "tag": "Vídeo con IA",
+ "read_min": 7,
+ "excerpt": "Muse no graba ni genera tus Reels: los planifica, escribe el guion, monta un primer corte en Edits desde el Mac y espera tu visto bueno. Así es el flujo.",
+ "keywords": "Muse de Meta vídeo, crear vídeos con Muse, Muse Reels, Muse Video, Muse Edits, agente de IA para Reels, crear vídeos con IA España",
+ "image": "/assets/blog/muse-03-muse-video-content/muse-de-meta-crear-videos-reels-ia-guia.png",
+ "faq": [
+  [
+   "¿Puede Muse de Meta crear vídeos?",
+   "Todavía no por sí solo. El agente Muse planifica, escribe y monta contenido de vídeo y puede manejar herramientas de edición, pero el modelo Muse Video de Meta solo se mostró como vista previa en julio de 2026 y está anunciado como próximamente."
+  ],
+  [
+   "¿Qué es Muse Video?",
+   "Es el modelo de texto a vídeo de Meta Superintelligence Labs, mostrado como vista previa en julio de 2026. Quedó n.º 3 en Arena en texto a vídeo y tiene audio nativo, con la sincronización de audio y vídeo aún en mejora."
+  ],
+  [
+   "¿Cómo funciona Muse con la app Edits?",
+   "Edits para Mac (Apple silicon) abre sus herramientas por MCP. Puedes pedirle a Muse que la use con un vídeo: monta un primer corte que se abre en Edits, donde terminas la edición y publicas en Instagram."
+  ],
+  [
+   "¿Puede Muse publicar Reels sin mi permiso?",
+   "No. Muse pide aprobación antes de publicar y tú decides el nivel de acceso de cada conector."
+  ],
+  [
+   "¿Con qué genero las imágenes de vídeo con IA?",
+   "Con un modelo de vídeo dedicado, por ejemplo Higgsfield para personajes y avatares coherentes, o Venice para generar en privado. Después Muse puede planificar, montar y programar el contenido."
+  ]
+ ],
+ "resource_title": "Muse de Meta para crear vídeos: qué puede (y qué no) hacer por tus Reels",
+ "lang": "es",
+ "local_slug": "muse-de-meta-crear-videos-reels-ia"
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "meta-muse-video-content-reels",
+ "title": "Meta Muse for video: what it can do for your Reels",
+ "og_title": "Meta Muse for video content: what the AI agent can (and can't) do for your Reels",
+ "description": "Can Meta Muse make videos? What the agent does for Reels today (planning, Edits rough cuts, briefs), what Muse Video is, and where to generate the footage.",
+ "tag": "AI Video",
+ "read_min": 7,
+ "excerpt": "Muse doesn't film or render your Reels. It plans them, briefs them, drives Edits on a Mac for a rough cut and waits for your approval. Here's the workflow.",
+ "keywords": "Meta Muse video, Muse Reels, Muse Video model, Muse Edits MCP, AI agent for Instagram Reels, Meta AI video content, Muse content creation",
+ "image": "/assets/blog/muse-03-muse-video-content/meta-muse-video-content-reels-guide.png",
+ "faq": [
+  [
+   "Can Meta Muse make videos?",
+   "Not on its own yet. The Muse agent plans, briefs and assembles video content and can drive editing tools, but Meta's Muse Video generation model was only shown in preview in July 2026 and is listed as coming soon."
+  ],
+  [
+   "What is Muse Video?",
+   "Muse Video is Meta Superintelligence Labs' text-to-video model, shown as an early preview in July 2026. It ranked No. 3 on Arena for text-to-video and has native audio, with audio-video sync still being improved."
+  ],
+  [
+   "How does Muse work with the Edits app?",
+   "Edits for Mac (Apple silicon) exposes its tools through MCP. You can ask Muse to use it on a video: it builds a rough cut that opens in Edits, where you finish the edit and publish to Instagram."
+  ],
+  [
+   "Can Muse post Reels without my approval?",
+   "No. Muse asks for approval before publishing, and you can set each connector's access level."
+  ],
+  [
+   "What should I use to generate AI video footage?",
+   "A dedicated video model, for example Higgsfield for consistent characters and avatars, or Venice for private generation. Muse can then plan, assemble and schedule the content."
+  ]
+ ],
+ "resource_title": "Meta Muse for video content: what the AI agent can (and can't) do for your Reels"
+}

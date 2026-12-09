@@ -1,0 +1,36 @@
+{
+ "slug": "what-is-meta-muse-ai-agent",
+ "title": "Muse di Meta arriva in Italia: cos'è e come usarlo",
+ "og_title": "Muse di Meta è arrivato in Italia: cos'è l'agente IA e come usarlo",
+ "description": "Muse, l'agente IA di Meta, ora funziona in Italia e in tutta l'UE. Cosa fa, quanto costa, privacy e 5 primi compiti da provare questa settimana.",
+ "tag": "Agenti IA",
+ "read_min": 7,
+ "excerpt": "Dal 7 dicembre l'agente personale di Meta funziona in Italia e in tutta l'UE: prenota, compra, insegue i rimborsi e continua a lavorare ad app chiusa.",
+ "keywords": "Muse di Meta, Muse Meta Italia, agente IA Meta, cos'è Muse, come usare Muse, Muse prezzo, Muse Unione Europea, Muse WhatsApp",
+ "image": "/assets/blog/muse-01-what-is-meta-muse/muse-di-meta-agente-ia-italia-cos-e-come-usarlo-guida.png",
+ "faq": [
+  [
+   "Cos'è Muse di Meta?",
+   "Muse è l'agente personale di IA di Meta. Gli dai un compito o un obiettivo e lo porta avanti passo per passo nelle app e nei siti che colleghi, sul suo computer nel cloud, chiedendo il tuo ok prima di azioni importanti come inviare un'email o pagare."
+  ],
+  [
+   "Muse è disponibile in Italia?",
+   "Sì. Meta ha aperto Muse in tutta l'Unione Europea, Italia compresa, il 7 dicembre 2026, per chi ha almeno 18 anni, su iOS, Android, muse.ai e WhatsApp."
+  ],
+  [
+   "Quanto costa Muse?",
+   "È gratis per la maggior parte degli usi. Meta vende anche il piano Power a 20 $ al mese (500M token a settimana, 10 chiamate con IA al giorno) e il Maximum a 100 $ al mese (3 miliardi di token, 20 chiamate al giorno). Il prezzo in euro è indicato nell'app."
+  ],
+  [
+   "Muse vede le mie password?",
+   "Secondo Meta no: ogni Muse gira sul suo computer virtuale, dove restano i tuoi accessi, e non vede password né metodi di pagamento. Chiede comunque il permesso prima di comprare."
+  ],
+  [
+   "Si può usare Muse da WhatsApp?",
+   "Sì. Puoi parlare con lo stesso agente nell'app Muse o direttamente in WhatsApp, e la memoria è condivisa tra i due."
+  ]
+ ],
+ "resource_title": "Muse di Meta è arrivato in Italia: cos'è l'agente IA e come usarlo",
+ "lang": "it",
+ "local_slug": "muse-di-meta-agente-ia-italia-cos-e-come-usarlo"
+}

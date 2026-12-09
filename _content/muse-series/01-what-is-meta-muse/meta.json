@@ -1,0 +1,34 @@
+{
+ "slug": "what-is-meta-muse-ai-agent",
+ "title": "What is Meta Muse? How to use Meta's AI agent",
+ "og_title": "What is Meta Muse? How to use Meta's new AI agent (now in Europe)",
+ "description": "Meta Muse explained: what the AI agent does, what it costs (free, $20, $100), privacy controls, the EU launch and 5 first tasks to try this week.",
+ "tag": "AI Agents",
+ "read_min": 7,
+ "excerpt": "Meta's personal AI agent books, buys, chases refunds and keeps working after you close the app. What it does, what it costs, and five first tasks to hand it.",
+ "keywords": "what is Meta Muse, Meta Muse AI agent, how to use Muse, Muse Meta price, Muse Spark, Muse EU launch, personal AI agent",
+ "image": "/assets/blog/muse-01-what-is-meta-muse/what-is-meta-muse-ai-agent-guide.png",
+ "faq": [
+  [
+   "What is Meta Muse?",
+   "Muse is Meta's personal AI agent. You give it a task or a goal and it works through the steps across your connected apps and websites, on its own cloud computer, asking your approval before important actions like sending an email or paying."
+  ],
+  [
+   "Is Meta Muse free?",
+   "Yes, Muse is free for most uses. Meta also sells a Power plan at $20 a month (500M tokens a week, 10 AI phone calls a day) and a Maximum plan at $100 a month (3B tokens a week, 20 calls a day). Prices in euros are shown in the app."
+  ],
+  [
+   "Is Muse available in Europe?",
+   "Yes. Meta made Muse available across the EU on 7 December 2026 for adults 18 and over, on iOS, Android, muse.ai and WhatsApp. It reached the UK on 24 November and the US on 8 September."
+  ],
+  [
+   "Can Muse see my passwords?",
+   "Meta says no: each Muse runs on its own virtual computer where your logins are stored, and Muse has no visibility into your passwords or payment methods. It still asks for approval before purchases."
+  ],
+  [
+   "What model does Muse use?",
+   "Muse runs on Muse Spark, the first model from Meta Superintelligence Labs, built for agentic work."
+  ]
+ ],
+ "resource_title": "What is Meta Muse? How to use Meta's new AI agent (now in Europe)"
+}
