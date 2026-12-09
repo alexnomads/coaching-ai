@@ -1,6 +1,8 @@
 """Render brand-book blog images (AI Coach Alex) from HTML templates with headless Chromium.
 Usage: python3 render.py <out_dir>
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+from readable_type import make_readable  # readable text in every image (rule, 9 Dec 2026)
 import sys, os, base64, pathlib
 from playwright.sync_api import sync_playwright
 
@@ -75,6 +77,7 @@ def main(out):
             pg.set_content(f"<html><head><style>{FONTS}{BASE}</style></head><body>{body}</body></html>")
             pg.evaluate("document.fonts.ready")
             pg.wait_for_timeout(300)
+            for c in make_readable(pg, w): print(name, "readable:", c)
             pg.screenshot(path=os.path.join(out, name), type="png")
         b.close()
 

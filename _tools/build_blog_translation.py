@@ -13,12 +13,14 @@ Usage:
   python3 _tools/build_blog_translation.py meta.<lang>.json article.<lang>.html
 
 meta keys: slug (the English slug), lang (es|it), local_slug (the translated slug in the
-target language, e.g. "terminos-meta-ia-errores"; required for new posts), title, og_title,
+target language, e.g. "terminos-meta-ia-errores"; ALWAYS REQUIRED: the keyword a Spanish/Italian
+reader would actually search for, never the English slug), title (translated), og_title,
 description, date, tag, read_min, excerpt, keywords, image, faq [[q,a],...]
 
 Output is blog/<local_slug>.<lang>.html. The EN slug -> localised slug map is kept in
-_tools/blog_slugs.json so every version can find the others. Posts translated before
-localised slugs existed have no entry and keep blog/<slug>.<lang>.html.
+_tools/blog_slugs.json so every version can find the others. The build refuses to run without a
+translated local_slug (rule set by Alessandro, 9 Dec 2026: every ES/IT article gets a translated
+keyword slug, always). Old posts translated before the rule keep blog/<slug>.<lang>.html.
 """
 import json, re, sys, html, pathlib, datetime
 
@@ -107,10 +109,16 @@ def seo_meta(m):
 def main(meta_path, article_path):
     m = json.loads(pathlib.Path(meta_path).read_text())
     slug, lang = m["slug"], m["lang"]
-    if m.get("local_slug"):
-        sm_ = slug_map()
-        sm_.setdefault(slug, {})[lang] = m["local_slug"]
-        SLUG_MAP.write_text(json.dumps(sm_, indent=1, ensure_ascii=False) + "\n")
+    ls = (m.get("local_slug") or "").strip()
+    en_words = set(slug.split("-"))
+    if (not ls or ls == slug or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ls)
+            or len(set(ls.split("-")) - en_words) < 2):
+        sys.exit(f'ERROR: meta.json needs "local_slug": the {lang.upper()} keyword slug a reader would search for '
+                 f'(lowercase ASCII, hyphens, no accents), translated, not the English slug "{slug}". '
+                 f'Example: "como-usar-grok-para-hacer-crecer-tu-negocio" / "come-usare-grok-per-far-crescere-la-tua-attivita".')
+    sm_ = slug_map()
+    sm_.setdefault(slug, {})[lang] = ls
+    SLUG_MAP.write_text(json.dumps(sm_, indent=1, ensure_ascii=False) + "\n")
     L = L10N[lang]
     esc = lambda s: html.escape(s, quote=True)
     en_url, url = page_url(slug, "en"), page_url(slug, lang)
