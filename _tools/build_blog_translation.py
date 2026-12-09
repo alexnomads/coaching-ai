@@ -122,13 +122,15 @@ def main(meta_path, article_path):
     L = L10N[lang]
     esc = lambda s: html.escape(s, quote=True)
     en_url, url = page_url(slug, "en"), page_url(slug, lang)
-    img = f"https://aicoachalex.com{m['image']}"
 
     base = (ROOT / f"blog/{slug}.html").read_text()
     loc = (ROOT / f"blog/{LOCALE_TEMPLATE_SLUG}.{lang}.html").read_text()
     article = add_utm(pathlib.Path(article_path).read_text(), f"{slug}-{lang}").strip()
     # translations mirror the English post; only guarantee the end booking block exists
     article = ensure_ctas(article, lang, f"news-{m['date']}-{slug}-{lang}", early=False).strip()
+    from share_image import share_image
+    m["image"] = share_image(article, m["image"])   # share preview = the article's cover (rule, 9 Dec 2026)
+    img = f"https://aicoachalex.com{m['image']}"
 
     s = base
     s = s.replace('<html lang="en">', f'<html lang="{lang}">', 1)

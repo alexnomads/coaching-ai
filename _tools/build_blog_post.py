@@ -16,6 +16,7 @@ read_min, excerpt, keywords, image (site path to og image), faq [[q,a],...]
 import json, re, sys, html, pathlib, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "_tools"))
 TEMPLATE = ROOT / "blog/claude-haiku-5-5-vs-sonnet-vs-opus.html"
 TEMPLATE_SLUG = "claude-haiku-5-5-vs-sonnet-vs-opus"
 LINKEDIN = "https://www.linkedin.com/in/alessandrocapezza/"
@@ -152,6 +153,8 @@ def main(meta_path, article_path):
     m = json.loads(pathlib.Path(meta_path).read_text())
     article = add_utm(pathlib.Path(article_path).read_text(), m["slug"])
     article = ensure_ctas(article, "en", f"news-{m['date']}-{m['slug']}")
+    from share_image import share_image
+    m["image"] = share_image(article, m["image"])   # share preview = the article's cover (rule, 9 Dec 2026)
     t = TEMPLATE.read_text()
     url = f"https://aicoachalex.com/blog/{m['slug']}.html"
     img = f"https://aicoachalex.com{m['image']}"
