@@ -1,0 +1,36 @@
+{
+ "slug": "what-is-meta-muse-ai-agent",
+ "title": "Muse de Meta llega a España: qué es y cómo usarlo",
+ "og_title": "Muse de Meta ya está en España: qué es el agente de IA y cómo usarlo",
+ "description": "Muse, el agente de IA de Meta, ya funciona en España y en toda la UE. Qué hace, cuánto cuesta, privacidad y 5 primeras tareas para probarlo esta semana.",
+ "tag": "Agentes de IA",
+ "read_min": 7,
+ "excerpt": "Desde el 7 de diciembre el agente personal de Meta funciona en España y en toda la UE: reserva, compra, reclama reembolsos y sigue trabajando con la app cerrada.",
+ "keywords": "Muse de Meta, Muse Meta España, agente de IA Meta, qué es Muse, cómo usar Muse, Muse precio, Muse Unión Europea, Muse WhatsApp",
+ "image": "/assets/blog/muse-01-what-is-meta-muse/muse-de-meta-agente-ia-espana-que-es-como-usarlo-guia.png",
+ "faq": [
+  [
+   "¿Qué es Muse de Meta?",
+   "Muse es el agente personal de IA de Meta. Le das una tarea o un objetivo y la resuelve paso a paso en las apps y webs que conectes, en su propio ordenador en la nube, pidiendo tu permiso antes de acciones importantes como enviar un correo o pagar."
+  ],
+  [
+   "¿Muse está disponible en España?",
+   "Sí. Meta abrió Muse en toda la Unión Europea, también en España, el 7 de diciembre de 2026, para mayores de 18 años, en iOS, Android, muse.ai y WhatsApp."
+  ],
+  [
+   "¿Cuánto cuesta Muse?",
+   "Es gratis para la mayoría de usos. Meta vende también el plan Power a 20 $ al mes (500M tokens a la semana, 10 llamadas con IA al día) y el Maximum a 100 $ al mes (3.000M tokens, 20 llamadas al día). El precio en euros aparece en la app."
+  ],
+  [
+   "¿Muse ve mis contraseñas?",
+   "Según Meta, no: cada Muse funciona en su propio ordenador virtual, donde se guardan tus accesos, y no ve tus contraseñas ni tus métodos de pago. Aun así pide permiso antes de comprar."
+  ],
+  [
+   "¿Se puede usar Muse desde WhatsApp?",
+   "Sí. Puedes hablar con el mismo agente en la app de Muse o directamente en WhatsApp, y la memoria se comparte entre los dos."
+  ]
+ ],
+ "resource_title": "Muse de Meta ya está en España: qué es el agente de IA y cómo usarlo",
+ "lang": "es",
+ "local_slug": "muse-de-meta-agente-ia-espana-que-es-como-usarlo"
+}

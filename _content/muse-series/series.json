@@ -1,0 +1,12 @@
+{
+ "_doc": "Meta Muse series (3 articles, Dec 2026). Read by publish_video_series.py --series muse-series. Covers: render_covers.py.",
+ "data_series": "muse",
+ "hubs": {},
+ "guide": {},
+ "course": {
+  "en": ["/personal-ai-agent.html", "Your own AI agent, set up with you"],
+  "es": ["/ai-for-business-owners.es.html", "Evaluación de IA para dueños de negocio"],
+  "it": ["/ai-for-business-owners.it.html", "Valutazione IA per imprenditori"]
+ },
+ "start_here": {"en": "Start here", "es": "Empieza aquí", "it": "Inizia da qui"}
+}
