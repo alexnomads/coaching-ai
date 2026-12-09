@@ -38,5 +38,11 @@
   "dir": "08-higgsfield-vs-runway-vs-kling",
   "approved": true,
   "published": null
+ },
+ {
+  "dir": "M01-best-ai-video-model-january-2027",
+  "approved": false,
+  "published": null,
+  "not_before": "2026-12-20"
  }
 ]
