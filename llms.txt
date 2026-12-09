@@ -86,6 +86,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [How much does an AI receptionist cost? (2026 prices)](https://aicoachalex.com/blog/how-much-does-an-ai-receptionist-cost.html): AI receptionist cost in 2026: per-minute platforms from $0.07, flat apps from $50 a month, setup costs, hidden fees and a worked example for a small business.
 - [AI labs found cracks in encryption maths. What small businesses should do](https://aicoachalex.com/blog/ai-found-encryption-weaknesses-what-small-business-should-do.html): OpenAI and Anthropic say AI found weak spots in encryption maths. Nothing is broken today. Here is what a small business should do this week.
 - [AI answering service: 24/7 call answering for small business](https://aicoachalex.com/blog/ai-answering-service-24-7.html): How a 24/7 AI answering service covers after-hours and missed calls for a small business: the three forwarding modes, the rules to write, and real costs.
 - [How to create an AI avatar for free (photo and video)](https://aicoachalex.com/blog/how-to-create-ai-avatar-for-free.html): Create an AI avatar for free in 2026: photo avatars with ChatGPT or Gemini, a talking video avatar on HeyGen's free plan, and Google Flow's free credits.
