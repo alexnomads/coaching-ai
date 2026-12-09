@@ -35,6 +35,7 @@ jobs:
         id: pub
         if: steps.window.outputs.run == 'true'
         run: |
+          pip install --quiet pillow
           set +e
           python3 _tools/publish_video_series.py --series muse-series
           code=$?
@@ -46,7 +47,7 @@ jobs:
         run: |
           git config user.name "AlexNomads"
           git config user.email "167419833+alexnomads@users.noreply.github.com"
-          git add -A blog sitemap.xml llms.txt _content/muse-series _tools/blog_slugs.json
+          git add -A blog assets/blog sitemap.xml llms.txt _content/muse-series _tools/blog_slugs.json
           git commit -m "Muse series: publish $(python3 -c "import json;q=json.load(open('_content/muse-series/queue.json'));print([i['dir'] for i in q if i.get('published')][-1])") ($(TZ=Europe/Madrid date +%F))"
           git pull --rebase origin main
           git push origin main

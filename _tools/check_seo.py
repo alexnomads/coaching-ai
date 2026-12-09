@@ -74,6 +74,25 @@ def is_noindex(head: str) -> bool:
     return bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', head, re.I))
 
 
+SHARE_RULE_FROM = "2026-12-09"   # posts from here on: share image must be the article's cover picture
+
+
+def share_image_problem(rel, html):
+    """Rule (9 Dec 2026): og:image shows the same picture as the article's cover."""
+    if not rel.startswith("blog/") or "<article>" not in html:
+        return None
+    d = re.search(r'article:published_time" content="(\d{4}-\d{2}-\d{2})', html)
+    if not d or d.group(1) < SHARE_RULE_FROM:
+        return None
+    og = re.search(r'property="og:image" content="[^"]*?(/assets/[^"]+)"', html)
+    art = html[html.index("<article>"):]
+    cov = (re.search(r'hero-figure.*?<img[^>]*\ssrc="(/assets/[^"]+)"', art, re.S)
+           or re.search(r'<img[^>]*\ssrc="(/assets/[^"]+)"', art))
+    if og and cov and og.group(1).rsplit(".", 1)[0] != cov.group(1).rsplit(".", 1)[0]:
+        return f"{rel}: share image {og.group(1)} is not the article's cover {cov.group(1)} (rebuild with build_blog_post.py)"
+    return None
+
+
 def is_redirect(head: str) -> bool:
     return bool(re.search(r'http-equiv=["\']refresh', head, re.I))
 
@@ -181,6 +200,9 @@ def main():
         if re.search(r"\.(es|it)\.html$|^(es|it)/", rel) and "hreflang=" not in head:
             problems.append(f"{rel}: ES/IT page without hreflang alternates")
         problems.extend(image_problems(rel, html))
+        sp = share_image_problem(rel, html)
+        if sp:
+            problems.append(sp)
         if inbound[url] == 0 and url != BASE:
             problems.append(f"{rel}: orphan - no internal page links to it")
 
