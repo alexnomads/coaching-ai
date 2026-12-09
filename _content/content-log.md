@@ -90,3 +90,5 @@ One line per published piece. Newest at the bottom. Format:
 2026-12-04 | instagram | 8 Buyer mistakes | S5 | Microsoft voluntary buyouts ~60,000 staff (Fortune) | 60,000 Microsoft employees had until this week to decide.
 2026-12-07 | linkedin | 19 Viral take reaction | S9 | Etsy terms let seller content train AI from 16 Dec, sellers closing shops (PC Gamer / Value Added Resource) | Etsy sellers are closing their shops over one line in the terms.
 2026-12-07 | instagram | 19 Viral take reaction | S9 | Etsy AI-training terms from 16 Dec (PC Gamer) | Etsy sellers are closing shops over one line in the terms.
+2026-12-09 | linkedin | 2 Contrarian take | S1 | Microsoft Frontier Tuning: HR agents 13% → 87% task success (Microsoft Inside Track, 3 Dec, via Anicca 7 Dec) | 200 prompts didn't fix his form. Writing down his rules did.
+2026-12-09 | instagram | 2 Contrarian take | S1 | Microsoft Frontier Tuning 13% → 87% (Inside Track, 3 Dec) | 200 prompts. One form. Still wrong.
