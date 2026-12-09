@@ -46,6 +46,11 @@
   "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
   "latest_videos": [
     {
+      "id": "U9ciKhokysc",
+      "title": "WARNING If Quantum Breaks Bitcoin, Your Bank Is Next.",
+      "date": "2026-12-09"
+    },
+    {
       "id": "U9m6L8mdzf0",
       "title": "I Am Begging You To Stop Letting AI Pick Your Stocks",
       "date": "2026-11-24"
@@ -53,11 +58,6 @@
     {
       "id": "VEDS2UIOJyg",
       "title": "My 20-Minute Sunday Ritual That Runs My Whole Portfolio",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "MgP1yrR58EQ",
-      "title": "Stop Doomscrolling. Do This 5-Minute AI Check Instead.",
       "date": "2026-11-24"
     }
   ]
