@@ -1,0 +1,35 @@
+{
+ "slug": "ai-appointment-booking-phone-agent",
+ "title": "Agente de voz con IA para agendar citas: cómo funciona",
+ "og_title": "Agente de voz con IA para agendar citas: cómo funciona",
+ "description": "Cómo funciona un agente de voz con IA para agendar citas: calendario en directo, Cal.com, Calendly, Google Calendar, configuración y errores comunes.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "Cómo un agente telefónico con IA consulta tu calendario, ofrece huecos reales y reserva antes de que el cliente cuelgue: calendarios compatibles, configuración y los errores que causan dobles reservas.",
+ "keywords": "agente de voz para agendar citas, agendar citas con IA, recepcionista IA reservas, agente de voz calendario, reservas por teléfono con IA, agente IA citas pymes",
+ "image": "/assets/blog/voice-05-ai-appointment-booking/agente-de-voz-para-agendar-citas-guia.png",
+ "faq": [
+  [
+   "¿Puede una recepcionista con IA agendar citas?",
+   "Sí. Durante la llamada consulta los huecos libres de tu calendario, se los ofrece al cliente y reserva el que elija; después se envía una confirmación. También puede cambiar o cancelar una cita si tu sistema de reservas lo permite."
+  ],
+  [
+   "¿Un agente de reservas con IA funciona con Google Calendar?",
+   "Algunos directamente: Goodcall reserva en Google Calendar, y Vapi y Smith.ai indican conexión con Google Calendar. Retell AI tenía Google Calendar como \"próximamente\" en noviembre de 2026 y se conecta de forma nativa con Cal.com, Calendly y GoHighLevel, que pueden ir encima de tu Google Calendar."
+  ],
+  [
+   "¿Puede reservarme dos citas a la misma hora?",
+   "No si el calendario es la única referencia. El agente consulta la disponibilidad en directo y el sistema de reservas rechaza un hueco que alguien ha ocupado mientras tanto. Las dobles reservas pasan cuando hay horas bloqueadas donde el agente no ve, como una agenda de papel o un segundo calendario."
+  ],
+  [
+   "¿Qué tiene que preguntar el agente antes de reservar?",
+   "Normalmente el nombre, el teléfono, qué necesita y cuándo le viene bien, y la dirección si es una visita a domicilio. Que sea breve y con una pregunta cada vez; lo que necesites después puede ir en un SMS."
+  ],
+  [
+   "¿Cuánto se tarda en configurarlo?",
+   "Conectar el calendario lleva minutos. Decidir las reglas, la duración de los huecos y qué puede reservar sola, y probarlo con llamadas falsas, lleva unos días. Esas pruebas son lo que evita que reserve el trabajo equivocado a la hora equivocada."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "agente-de-voz-para-agendar-citas"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "ai-appointment-booking-phone-agent",
+ "title": "Agente vocale AI per prenotare appuntamenti: come funziona",
+ "og_title": "Agente vocale AI per prenotare appuntamenti: come funziona",
+ "description": "Come funziona un agente vocale AI per prenotare appuntamenti: calendario in diretta, Cal.com, Calendly, Google Calendar, configurazione ed errori.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "Come un agente telefonico AI controlla il calendario, propone orari reali e prenota prima che il cliente riattacchi: calendari supportati, configurazione e gli errori che causano doppie prenotazioni.",
+ "keywords": "agente vocale prenotazione appuntamenti, prenotare appuntamenti con AI, receptionist AI prenotazioni, agente vocale calendario, prenotazioni telefoniche AI, agente AI appuntamenti PMI",
+ "image": "/assets/blog/voice-05-ai-appointment-booking/agente-vocale-prenotazione-appuntamenti-guida.png",
+ "faq": [
+  [
+   "Una receptionist AI può prenotare appuntamenti?",
+   "Sì. Durante la chiamata controlla gli orari liberi nel tuo calendario, li propone al cliente e prenota quello scelto; poi parte una conferma. Può anche spostare o cancellare un appuntamento, se il tuo sistema di prenotazione lo consente."
+  ],
+  [
+   "Un agente di prenotazione AI funziona con Google Calendar?",
+   "Alcuni direttamente: Goodcall prenota su Google Calendar, e Vapi e Smith.ai indicano un collegamento con Google Calendar. Retell AI aveva Google Calendar \"in arrivo\" a novembre 2026 e si collega in modo nativo a Cal.com, Calendly e GoHighLevel, che possono appoggiarsi al tuo Google Calendar."
+  ],
+  [
+   "Può prenotarmi due appuntamenti alla stessa ora?",
+   "No, se il calendario è l'unico riferimento. L'agente controlla la disponibilità in diretta e il sistema di prenotazione rifiuta un orario occupato nel frattempo. Le doppie prenotazioni succedono quando ci sono orari bloccati dove l'agente non vede, come un'agenda di carta o un secondo calendario."
+  ],
+  [
+   "Cosa deve chiedere l'agente prima di prenotare?",
+   "Di solito nome, numero di telefono, di cosa ha bisogno e quando gli va bene, più l'indirizzo per gli interventi a domicilio. Meglio poche domande, una alla volta; quello che ti serve dopo può arrivare con un SMS."
+  ],
+  [
+   "Quanto ci vuole a configurarlo?",
+   "Collegare il calendario richiede pochi minuti. Decidere le regole, la durata degli appuntamenti e cosa può prenotare da sola, e poi provarlo con chiamate finte, richiede qualche giorno. Sono quei test a evitare che prenoti il lavoro sbagliato all'ora sbagliata."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "agente-vocale-prenotazione-appuntamenti"
+}

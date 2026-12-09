@@ -1,0 +1,148 @@
+{
+ "out": "assets/blog/voice-05-ai-appointment-booking",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "AI appointment booking phone agent:",
+   "em": "how it books during the call.",
+   "chips": [
+    [
+     "2 tools",
+     "check slots, then book"
+    ],
+    [
+     "36%",
+     "of firms ask to book"
+    ],
+    [
+     "79%",
+     "switch to faster rivals"
+    ],
+    [
+     "1 call",
+     "booked and confirmed"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "How it books",
+   "list_em": "an appointment.",
+   "items": [
+    [
+     "Collect details",
+     "Name, number, what they need"
+    ],
+    [
+     "Check the calendar",
+     "Live free slots, not guesses"
+    ],
+    [
+     "Offer and book",
+     "Caller picks, agent confirms"
+    ],
+    [
+     "Confirm",
+     "Email or text, summary to you"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Agente de voz con IA para agendar citas:",
+   "em": "cómo reserva durante la llamada.",
+   "chips": [
+    [
+     "2 herramientas",
+     "consultar y reservar"
+    ],
+    [
+     "36%",
+     "de empresas pide reservar"
+    ],
+    [
+     "79%",
+     "se va a quien responde antes"
+    ],
+    [
+     "1 llamada",
+     "reservada y confirmada"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cómo reserva",
+   "list_em": "una cita.",
+   "items": [
+    [
+     "Recoge los datos",
+     "Nombre, teléfono, qué necesita"
+    ],
+    [
+     "Consulta el calendario",
+     "Huecos libres reales, no suposiciones"
+    ],
+    [
+     "Ofrece y reserva",
+     "El cliente elige, el agente confirma"
+    ],
+    [
+     "Confirma",
+     "Email o SMS, resumen para ti"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Agente vocale AI per prenotare appuntamenti:",
+   "em": "come prenota durante la chiamata.",
+   "chips": [
+    [
+     "2 strumenti",
+     "controlla e prenota"
+    ],
+    [
+     "36%",
+     "delle aziende chiede di prenotare"
+    ],
+    [
+     "79%",
+     "va da chi risponde prima"
+    ],
+    [
+     "1 chiamata",
+     "prenotata e confermata"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Come prenota",
+   "list_em": "un appuntamento.",
+   "items": [
+    [
+     "Raccoglie i dati",
+     "Nome, numero, di cosa ha bisogno"
+    ],
+    [
+     "Controlla il calendario",
+     "Orari liberi reali, non ipotesi"
+    ],
+    [
+     "Propone e prenota",
+     "Il cliente sceglie, l'agente conferma"
+    ],
+    [
+     "Conferma",
+     "Email o SMS, riepilogo per te"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-appointment-booking-phone-agent",
+  "es": "agente-de-voz-para-agendar-citas",
+  "it": "agente-vocale-prenotazione-appuntamenti"
+ },
+ "visual_html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-phone-agent-features-calls-leads-booking-support.jpg}}\">"
+}
