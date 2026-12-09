@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T93CHX6Z');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2696345404134131');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18591414066"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18591414066');
+</script>
+<!-- End Google Ads tag -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" hreflang="en" href="https://aicoachalex.com/blog/how-kids-can-build-games-with-ai.html">
+<link rel="alternate" hreflang="es" href="https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html">
+<link rel="alternate" hreflang="it" href="https://aicoachalex.com/blog/come-creare-videogiochi-con-ia-per-ragazzi.it.html">
+<link rel="alternate" hreflang="x-default" href="https://aicoachalex.com/blog/how-kids-can-build-games-with-ai.html">
+<title>Cómo tus hijos pueden crear videojuegos con IA fácilmente</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="description" content="Una alumna de 13 años creó un videojuego con Claude en una clase. La clave: separar la historia de la mecánica. Pasos, prompt y reglas de seguridad.">
+<link rel="canonical" href="https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Alessandro Capezza">
+<link rel="author" href="https://www.linkedin.com/in/alessandrocapezza/">
+<meta property="og:title" content="Cómo tus hijos pueden crear videojuegos con IA: el primer juego de una alumna de 13 años en una clase">
+<meta property="og:description" content="Una alumna de 13 años creó un videojuego con Claude en una clase. La clave: separar la historia de la mecánica. Pasos, prompt y reglas de seguridad.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html">
+<meta property="og:image" content="https://aicoachalex.com/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos-guia.png">
+<meta property="article:published_time" content="2026-12-09">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo tus hijos pueden crear videojuegos con IA: el primer juego de una alumna de 13 años en una clase">
+<meta name="twitter:description" content="Una alumna de 13 años creó un videojuego con Claude en una clase. La clave: separar la historia de la mecánica. Pasos, prompt y reglas de seguridad.">
+<meta name="twitter:image" content="https://aicoachalex.com/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos-guia.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KL6X6FVDWQ"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-KL6X6FVDWQ');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--white:#f8f6f1;--black:#0d0c0a;--green:#9fe870;--green-deep:#163300;--muted:#7a7670;--border:rgba(13,12,10,0.1);}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--black);font-family:'Instrument Sans',sans-serif;font-weight:400;overflow-x:hidden;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem;background:var(--white);border-bottom:1px solid var(--border);}
+@media (min-width:768px){nav{padding:1.5rem 3.5rem;}}
+.nav-logo{font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:var(--black);text-decoration:none;letter-spacing:-0.02em;}
+.nav-links{display:none;gap:2rem;list-style:none;}
+@media (min-width:768px){.nav-links{display:flex;}}
+.nav-links a{font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;color:var(--black);padding:12px 0;display:inline-block;}
+.nav-links a:hover{color:var(--green-deep);}
+.article-header{padding:8rem 1.5rem 3rem;max-width:720px;margin:0 auto;}
+@media (min-width:768px){.article-header{padding:10rem 3.5rem 4rem;}}
+.article-meta{display:flex;gap:1rem;align-items:center;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem;}
+.article-tag{background:var(--green);color:var(--black);padding:0.2rem 0.6rem;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;}
+.article-title{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:900;line-height:1.05;letter-spacing:-0.03em;margin-bottom:1.5rem;}
+.article-title em{font-style:italic;color:var(--green-deep);}
+.article-body{max-width:720px;margin:0 auto;padding:0 1.5rem 6rem;}
+@media (min-width:768px){.article-body{padding:0 3.5rem 8rem;}}
+.article-body h2{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;line-height:1.2;letter-spacing:-0.02em;margin:3rem 0 1rem;}
+.article-body h3{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;line-height:1.3;margin:2rem 0 0.75rem;}
+.article-body p{font-size:1.1rem;line-height:1.8;color:var(--muted);margin-bottom:1.25rem;}
+.article-body strong{color:var(--black);font-weight:600;}
+.article-body em{font-style:italic;color:var(--green-deep);}
+.article-body ul,.article-body ol{margin:1rem 0 1.5rem 1.5rem;font-size:1.1rem;line-height:1.8;color:var(--muted);}
+.article-body li{margin-bottom:0.5rem;}
+.article-body blockquote{border-left:3px solid var(--green);padding:1rem 1.5rem;margin:2rem 0;background:rgba(159,232,112,0.05);font-style:italic;color:var(--muted);font-size:1.1rem;line-height:1.7;}
+.risk-table{width:100%;border-collapse:collapse;margin:2rem 0;font-size:0.95rem;}
+.risk-table th{text-align:left;padding:0.75rem 1rem;border-bottom:2px solid var(--black);font-family:'Fraunces',serif;font-size:0.85rem;font-weight:700;letter-spacing:-0.01em;}
+.risk-table td{padding:0.75rem 1rem;border-bottom:1px solid var(--border);color:var(--muted);font-size:0.95rem;}
+.risk-table tr:hover{background:rgba(159,232,112,0.03);}
+.risk-high{color:#c0392b;font-weight:600;}
+.risk-med{color:#e67e22;font-weight:600;}
+.risk-low{color:var(--green-deep);font-weight:600;}
+.article-cta{background:var(--green-deep);color:var(--white);padding:3rem 1.5rem;margin:3rem 0;border-radius:8px;text-align:center;}
+@media (min-width:768px){.article-cta{padding:4rem 3rem;}}
+.article-cta h3{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:700;margin-bottom:0.75rem;}
+.article-cta p{color:rgba(159,232,112,0.7);margin-bottom:1.5rem;font-size:1rem;}
+.article-cta a{display:inline-flex;align-items:center;gap:0.5rem;background:var(--green);color:var(--black);padding:1rem 2rem;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;font-weight:500;border-radius:4px;}
+.article-back{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-bottom:2rem;transition:color 0.2s;}
+.article-back:hover{color:var(--green-deep);}
+.footer{background:var(--black);color:var(--white);padding:3rem 1.5rem;border-top:1px solid rgba(255,255,255,0.1);}
+@media (min-width:768px){.footer{padding:4rem 3.5rem;}}
+.footer-grid{display:flex;flex-direction:column;gap:2rem;max-width:1200px;margin:0 auto;align-items:center;text-align:center;}
+@media (min-width:768px){.footer-grid{flex-direction:row;justify-content:space-between;align-items:center;text-align:left;}}
+.footer-brand{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;}
+.footer-tagline{font-size:0.85rem;color:var(--muted);margin-top:0.25rem;}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;}
+.footer-link{color:var(--white);text-decoration:none;font-size:0.9rem;transition:color 0.2s;}
+.footer-link:hover{color:var(--green);}
+.nav-lang{display:inline-flex;align-items:center;gap:0.15rem;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;list-style:none;}
+.nav-lang a{color:rgba(13,12,10,0.45);text-decoration:none;padding:0.35rem 0.5rem;transition:color 0.15s;display:inline-block;}
+.nav-lang a.active{color:var(--green);}
+.nav-lang a:hover{color:var(--black);}
+.nav-lang .sep{color:rgba(13,12,10,0.2);padding:0 0.1rem;}
+.nav-mobile-lang{display:flex;align-items:center;gap:0.5rem;margin-top:1.5rem;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;justify-content:center;}
+.nav-mobile-lang a{color:rgba(248,246,241,0.5);text-decoration:none;padding:0.5rem 0.75rem;}
+.nav-mobile-lang a.active{color:var(--green);}
+.nav-mobile-lang .sep{color:rgba(13,12,10,0.2);}
+</style>
+<style id="site-footer-css">
+.footer{background:#0d0c0a;color:#f8f6f1;padding:3rem 1.5rem;border-top:1px solid rgba(255,255,255,0.1);display:block;font-size:inherit;margin:0}
+@media (min-width:768px){.footer{padding:4rem 3.5rem;}}
+.footer-grid{display:flex;flex-direction:column;gap:2rem;max-width:1200px;margin:0 auto;align-items:center;text-align:center;}
+@media (min-width:768px){.footer-grid{flex-direction:row;justify-content:space-between;align-items:center;text-align:left;}}
+.footer-brand{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;color:#f8f6f1}
+.footer-tagline{font-size:0.85rem;color:#7a7670;margin-top:0.25rem;}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;}
+@media (min-width:768px){.footer-links{gap:2rem;}}
+.footer-link{display:flex;align-items:center;gap:0.5rem;color:#f8f6f1;text-decoration:none;font-size:0.9rem;transition:color 0.2s;min-height:44px;}
+.footer-link:hover{color:#9fe870;}
+.footer-link svg{width:20px;height:20px;}
+.footer-email{display:inline-flex;align-items:center;gap:0.5rem;color:#9fe870;text-decoration:none;font-size:0.9rem;min-height:44px;}
+.footer-email:hover{text-decoration:underline;}
+</style>
+<style id="page-nav-fix">.blog-header,.article-header{padding-top:3.5rem}@media(min-width:768px){.blog-header,.article-header{padding-top:5rem}}.risk-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}</style>
+<style id="site-nav-css">
+/* ===== Shared site nav (same on every page) ===== */
+.nav-quiz{display:inline-flex;align-items:center;background:#9fe870;color:#0d0c0a!important;padding:5px 12px;border-radius:999px;font-weight:600;text-decoration:none!important;white-space:nowrap;line-height:1.25;animation:navQuizPulse 2.6s ease-out infinite}
+.nav-quiz:hover{background:#b3f08c}
+@keyframes navQuizPulse{0%{box-shadow:0 0 0 0 rgba(159,232,112,.6)}70%{box-shadow:0 0 0 9px rgba(159,232,112,0)}100%{box-shadow:0 0 0 0 rgba(159,232,112,0)}}
+@media (prefers-reduced-motion:reduce){.nav-quiz{animation:none}}
+.sn{position:sticky;top:0;z-index:900;background:rgba(248,246,241,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(13,12,10,.1);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;line-height:1.4;text-align:left;mix-blend-mode:normal}
+.sn *{box-sizing:border-box}
+.sn-in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px}
+.sn-logo{display:block;flex:0 0 auto;line-height:0}
+.sn-logo img{width:38px;height:38px;display:block}
+.sn-links{display:flex;align-items:center;gap:20px;margin-left:6px;flex:1 1 auto;min-width:0}
+.sn .sn-links>a,.sn .sn-dd-t{font-size:13.5px;font-weight:500;color:#5e5a52;text-decoration:none;white-space:nowrap;background:none;border:0;padding:0;margin:0;cursor:pointer;font-family:inherit;letter-spacing:0;text-transform:none}
+.sn .sn-links>a:hover,.sn .sn-dd-t:hover{color:#0d0c0a}
+.sn .sn-links>a.sn-cur{color:#0d0c0a;font-weight:700}
+.sn a.nav-quiz,.sn-dark a.nav-quiz{background:#9fe870;color:#0d0c0a!important;padding:5px 12px;font-weight:600}
+.sn a.nav-quiz:hover,.sn-dark a.nav-quiz:hover{background:#b3f08c}
+.sn-dd{position:relative}
+.sn-dd-m{position:absolute;top:calc(100% + 12px);left:-14px;min-width:210px;background:#fff;border:1px solid rgba(13,12,10,.12);border-radius:10px;box-shadow:0 12px 30px rgba(13,12,10,.14);padding:6px;display:none;flex-direction:column;z-index:2}
+.sn-dd-m::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.sn-dd.open .sn-dd-m{display:flex}
+@media (hover:hover){.sn-dd:hover .sn-dd-m{display:flex}}
+.sn .sn-dd-m a{padding:9px 12px;border-radius:7px;font-size:13.5px;color:#0d0c0a;text-decoration:none;white-space:nowrap}
+.sn .sn-dd-m a:hover{background:#eef7e6}
+.sn-right{display:flex;align-items:center;gap:14px;margin-left:auto;flex:0 0 auto}
+.sn-lang{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.sn .sn-lang a{color:#8a8577;text-decoration:none;padding:2px 3px}
+.sn .sn-lang a.on{color:#0d0c0a;font-weight:600}
+.sn .sn-lang .sep{color:rgba(13,12,10,.25)}
+.sn a.sn-cta{display:inline-block;background:#0d0c0a;color:#f8f6f1!important;text-decoration:none;font-size:12.5px;font-weight:600;padding:9px 15px;border-radius:999px;white-space:nowrap;letter-spacing:0;text-transform:none;border:0;line-height:1.3}
+.sn a.sn-cta:hover{background:#163300}
+.sn-quiz-m{display:none!important}
+.sn-burger{display:none;flex-direction:column;gap:4px;background:none;border:0;cursor:pointer;padding:10px 6px;margin:0}
+.sn-burger span{display:block;width:22px;height:2px;background:#0d0c0a;transition:transform .2s,opacity .2s}
+.sn.sn-open .sn-burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.sn.sn-open .sn-burger span:nth-child(2){opacity:0}
+.sn.sn-open .sn-burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.sn-mob{display:none;border-top:1px solid rgba(13,12,10,.1);padding:6px 20px 20px;max-height:calc(100vh - 60px);overflow-y:auto}
+.sn .sn-mob a{display:block;padding:12px 0;border-bottom:1px solid rgba(13,12,10,.08);color:#0d0c0a;text-decoration:none;font-size:15px;font-weight:500}
+.sn .sn-mob a.nav-quiz{display:inline-flex;border-bottom:0;margin:12px 0 4px;padding:7px 16px}
+.sn .sn-mob a.sn-cur{font-weight:700}
+.sn-mob-sub{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8a8577;padding:16px 0 2px}
+.sn .sn-mob .sn-mob-course{padding-left:14px}
+.sn .sn-mob .sn-lang{padding:16px 0 4px}
+.sn .sn-mob .sn-lang a{display:inline;border:0;padding:2px 4px;font-size:12px}
+.sn .sn-mob a.sn-cta{display:inline-block;margin-top:14px;border:0;font-size:14px;padding:11px 18px}
+@media (max-width:1100px){.sn-links,.sn-right>.sn-lang{display:none!important}.sn-burger{display:flex}.sn-quiz-m{display:inline-flex!important}.sn.sn-open .sn-mob{display:block}}
+@media (max-width:560px){.sn-right>.sn-cta{display:none!important}.sn-in{gap:10px;padding:8px 16px}.sn .sn-quiz-m{font-size:12.5px;padding:5px 11px}}
+/* dark variant */
+.sn.sn-dark{background:rgba(13,12,10,.94);border-bottom-color:rgba(248,246,241,.1)}
+.sn-dark .sn-links>a,.sn-dark .sn-dd-t{color:rgba(248,246,241,.68)!important}
+.sn-dark .sn-links>a:hover,.sn-dark .sn-dd-t:hover,.sn-dark .sn-links>a.sn-cur{color:#f8f6f1!important}
+.sn-dark .sn-dd-m{background:#1a1917;border-color:rgba(248,246,241,.12)}
+.sn-dark .sn-dd-m a{color:#f8f6f1!important}
+.sn-dark .sn-dd-m a:hover{background:rgba(159,232,112,.12)}
+.sn-dark .sn-lang a{color:rgba(248,246,241,.45)!important}
+.sn-dark .sn-lang a.on{color:#9fe870!important}
+.sn-dark .sn-lang .sep{color:rgba(248,246,241,.25)}
+.sn-dark a.sn-cta{background:#9fe870;color:#0d0c0a!important}
+.sn-dark a.sn-cta:hover{background:#b3f08c}
+.sn-dark .sn-burger span{background:#f8f6f1}
+.sn-dark .sn-mob{border-top-color:rgba(248,246,241,.1)}
+.sn-dark .sn-mob a{color:#f8f6f1!important;border-bottom-color:rgba(248,246,241,.08)}
+.sn-dark .sn-mob a.nav-quiz,.sn-dark .sn-mob a.sn-cta{color:#0d0c0a!important}
+.sn-dark .sn-links>a.nav-quiz,.sn-dark .sn-right>a.nav-quiz{color:#0d0c0a!important}
+@media (max-width:1240px){.sn-links{gap:14px}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "NewsArticle",
+   "@id": "https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html#article",
+   "headline": "Cómo tus hijos pueden crear videojuegos con IA: el primer juego de una alumna de 13 años en una clase",
+   "description": "Una alumna de 13 años creó un videojuego con Claude en una clase. La clave: separar la historia de la mecánica. Pasos, prompt y reglas de seguridad.",
+   "image": "https://aicoachalex.com/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos-guia.png",
+   "datePublished": "2026-12-09",
+   "dateModified": "2026-12-09",
+   "inLanguage": "es",
+   "keywords": "crear videojuegos con IA para niños, cómo hacer un juego con IA, IA para niños, programar juegos sin código, clases de IA para niños, Claude para niños, app de estudio gamificada",
+   "mainEntityOfPage": "https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html",
+   "author": {
+    "@type": "Person",
+    "name": "Alessandro Capezza",
+    "url": "https://www.linkedin.com/in/alessandrocapezza/",
+    "jobTitle": "AI Coach",
+    "sameAs": [
+     "https://www.linkedin.com/in/alessandrocapezza/",
+     "https://www.instagram.com/alexislimitless/",
+     "https://www.youtube.com/@alexislimitless"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "AI Coach Alex",
+    "url": "https://aicoachalex.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://aicoachalex.com/assets/aicoachalex-mark.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "AI Coach Alex",
+     "item": "https://aicoachalex.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://aicoachalex.com/blog/index.es.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cómo tus hijos pueden crear videojuegos con IA: el primer juego de una alumna de 13 años en una clase",
+     "item": "https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Los niños pueden crear un videojuego con IA sin saber programar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Con una herramienta como Claude, el niño describe el juego con palabras sencillas y en pocos minutos recibe una página web jugable. Lo que practica es describir con claridad: la historia, la mecánica y las reglas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿A qué edad se puede empezar a crear juegos con IA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Desde los 10 años aproximadamente, con un adulto cerca. Los adolescentes de 13 a 15 años suelen escribir y mejorar sus propios prompts después de una sesión guiada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué herramienta de IA debería usar mi hijo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sirve cualquier asistente que cree páginas interactivas. En mis clases usamos Claude, que muestra el juego junto al chat y permite exportarlo como un único archivo HTML que la familia abre en el navegador."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Es seguro que los niños creen juegos con IA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Puede serlo, con reglas sencillas: nada de nombres reales, fotos ni nombre del colegio en los prompts, solo apodos en las clasificaciones, y nada se publica sin el permiso de los padres. Revisa la edad mínima de la herramienta y usa la cuenta de un adulto si hace falta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto se tarda en crear el primer juego?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La primera versión jugable tardó unos cinco minutos en generarse. La mayor parte de la clase fue pensar: convertir una historia en una mecánica clara y luego probar y cambiar una cosa cada vez."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="article-extra">
+.article-dek{font-size:1.2rem;line-height:1.6;color:var(--muted);max-width:640px;}
+.article-meta{flex-wrap:wrap;}
+.tldr{border:1px solid var(--black);border-left:6px solid var(--green);background:#fff;padding:1.25rem 1.5rem;margin:0 0 2.5rem;border-radius:4px;}
+.tldr-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green-deep);font-weight:600;margin-bottom:0.5rem;}
+.tldr p{margin:0;color:var(--black);font-size:1.05rem;line-height:1.7;}
+.article-body a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px;}
+.article-body .article-cta a,.article-body .deal a,.article-body .related a{text-decoration:none;}
+.article-cta.inline{padding:2.25rem 1.5rem;text-align:left;}
+.article-cta .cta-secondary{background:transparent;color:var(--green);border:1px solid rgba(159,232,112,0.5);margin-left:0.5rem;margin-top:0.5rem;}
+.prompt-box{position:relative;background:var(--black);color:var(--white);border-radius:8px;padding:1.5rem;margin:1.5rem 0 2rem;}
+.prompt-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green);margin-bottom:0.75rem;}
+.prompt-box pre{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.85rem;line-height:1.65;color:var(--white);}
+.copy-btn{position:absolute;top:1rem;right:1rem;background:var(--green);color:var(--black);border:0;border-radius:999px;padding:0.35rem 0.85rem;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;cursor:pointer;}
+.compare{display:grid;grid-template-columns:1fr;gap:0.75rem;margin:1.5rem 0 2rem;}
+@media (min-width:640px){.compare{grid-template-columns:1fr 2fr;}}
+.compare-bad,.compare-good{padding:1rem 1.25rem;border-radius:6px;border:1px solid var(--border);}
+.compare-bad{background:#fbeceb;}
+.compare-good{background:rgba(159,232,112,0.18);border-color:rgba(22,51,0,0.25);}
+.compare-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;margin-bottom:0.35rem;}
+.compare-bad .compare-label{color:#c0392b;}
+.compare-good .compare-label{color:var(--green-deep);}
+.compare p{margin:0;color:var(--black);font-size:1rem;line-height:1.6;}
+.deal{display:flex;flex-direction:column;gap:1rem;align-items:flex-start;background:var(--green);color:var(--black);padding:1.5rem;border-radius:8px;margin:2rem 0 0.5rem;}
+@media (min-width:640px){.deal{flex-direction:row;align-items:center;justify-content:space-between;}}
+.deal-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:var(--green-deep);margin-bottom:0.35rem;}
+.deal p{margin:0;color:var(--black);font-size:1rem;line-height:1.6;}
+.deal-btn{flex-shrink:0;background:var(--black);color:var(--white)!important;padding:0.85rem 1.4rem;border-radius:999px;font-size:0.85rem;font-weight:600;white-space:nowrap;}
+.disclosure{font-size:0.8rem!important;color:var(--muted);margin-bottom:2rem!important;}
+.faq{margin:1rem 0 2rem;border-top:1px solid var(--black);}
+.faq details{border-bottom:1px solid var(--border);padding:1rem 0;}
+.faq summary{cursor:pointer;font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:'+';color:var(--green-deep);}
+.faq details[open] summary::after{content:'–';}
+.faq details p{margin:0.75rem 0 0;font-size:1rem;}
+.sources{font-size:0.85rem!important;line-height:1.6!important;}
+.related{margin-top:2.5rem;border-top:1px solid var(--black);padding-top:1.25rem;display:flex;flex-direction:column;gap:0.75rem;}
+.related-label{font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);}
+.related a{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;color:var(--black);}
+.related a:hover{color:var(--green-deep);}
+</style>
+<style id="news-extra">
+.byline{color:var(--black);text-decoration:underline;text-underline-offset:3px;}
+.byline:hover{color:var(--green-deep);}
+.post-figure{margin:0 0 2.5rem;}
+.post-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--border);}
+.post-figure figcaption{font-size:0.85rem;color:var(--muted);margin-top:0.6rem;line-height:1.5;}
+.hero-figure{margin-top:-1rem;}
+.post-figure picture{display:block;}
+.post-figure img.tall{max-width:460px;margin:0 auto;}
+@media (max-width:640px){.post-figure img.tall{max-width:100%;}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="sn" id="siteNav" role="navigation" aria-label="Menú">
+  <div class="sn-in">
+    <a class="sn-logo" href="/index.es.html" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark.png" alt="AI Coach Alex" width="38" height="38"></a>
+    <div class="sn-links">
+      <a href="/index.es.html#method">Método</a>
+      <a class="nav-quiz" href="/career-risk-assessment.html">Test de Riesgo</a>
+      <a href="/blog/index.es.html" class="sn-cur">Blog</a>
+      <a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Cursos <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
+      <a href="/es/con-quien-trabajo/">Con Quién Trabajo</a><a href="/es/clases-de-ia-para-ninos/">IA para Niños</a>
+      <a href="/about.es.html">Sobre mí</a>
+    </div>
+    <div class="sn-right">
+      <div class="sn-lang"><a href="/blog/how-kids-can-build-games-with-ai.html" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/blog/como-crear-videojuegos-con-ia-para-ninos.es.html" class="on" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/blog/come-creare-videogiochi-con-ia-per-ragazzi.it.html" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Test de Riesgo</a>
+      <a class="sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Reservar Diagnóstico</a>
+      <button class="sn-burger" type="button" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="sn-mob">
+    <a href="/index.es.html#method">Método</a>
+    <a class="nav-quiz" href="/career-risk-assessment.html">Test de Riesgo</a>
+    <a href="/blog/index.es.html" class="sn-cur">Blog</a>
+    <a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a>
+    <a class="sn-mob-sub" href="/courses.html">Cursos →</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
+    <a href="/es/con-quien-trabajo/">Con Quién Trabajo</a><a href="/es/clases-de-ia-para-ninos/">IA para Niños</a>
+    <a href="/about.es.html">Sobre mí</a>
+    <div class="sn-lang"><a href="/blog/how-kids-can-build-games-with-ai.html" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/blog/como-crear-videojuegos-con-ia-para-ninos.es.html" class="on" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/blog/come-creare-videogiochi-con-ia-per-ragazzi.it.html" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+    <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Reservar Diagnóstico</a>
+  </div>
+</div>
+
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Volver al blog</a>
+    <div class="article-meta">
+      <span class="article-tag">From the Coaching Room</span>
+      <span>7 min de lectura</span>
+      <span>9 dic 2026</span>
+      <span>Por <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">Cómo tus hijos pueden crear <em>videojuegos</em> con IA fácilmente</h1>
+    <p class="article-dek">Una alumna de 13 años llegó con una historia preciosa y sin juego. Cincuenta minutos después estaba jugando al suyo. El código fue lo fácil. La verdadera lección fue una idea que cualquier niño puede aprender: una historia no es un juego hasta que decides qué pasa en la pantalla.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos.webp" width="1600" height="900" alt="Un videojuego creado con IA por una alumna de 13 años: una madre corre por la nieve recogiendo monedas, leña y comida mientras esquiva lobos, y la pantalla de fin de partida con el temporizador de descanso" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Respuesta corta</span>
+      <p><strong>Los niños pueden crear un videojuego jugable con IA en una sola sesión, sin escribir código: se lo describen a un asistente como Claude y reciben un juego que pueden jugar y compartir como página web.</strong> Lo que hace que funcione es separar la idea en dos. La <em>historia</em> es por qué al jugador le importa. La <em>mecánica</em> es lo que hacen sus dedos en la pantalla. Cuando un niño sabe decir cada una en una frase, la IA hace el resto en minutos.</p>
+    </div>
+
+    <h2>Quería dejar de procrastinar</h2>
+
+    <p>Mi alumna tiene 13 años. No le gustan sus asignaturas de ciencias y, como la mayoría de los adolescentes, deja el estudio para después. Por eso, en las últimas clases ha ido construyendo su propia app de estudio: un quiz de tarjetas y un temporizador de concentración de 25 minutos, hechos con Claude.</p>
+
+    <p>Su idea para el siguiente paso era muy buena: convertir el estudio en un juego. Cada respuesta correcta da puntos, los puntos desbloquean un nivel corto de un minijuego y las mejores puntuaciones van a una clasificación. Primero el esfuerzo, después la recompensa.</p>
+
+    <p>Entonces le pregunté cuál era el juego.</p>
+
+    <div class="article-cta inline">
+      <h3>¿Tu hijo tiene un proyecto que le encantaría construir?</h3>
+      <p>Clases de IA para niños y adolescentes de 10 a 17 años: una app de estudio, un juego, el plan de una tienda o un debate, creados con IA con sus propias palabras. Los padres reciben un resumen después de cada clase.</p>
+      <a href="/es/clases-de-ia-para-ninos/" data-cta="kids-games-2026-12-09-es-early-kids">Ver las clases de IA para niños →</a>
+    </div>
+
+    <h2>Una historia no es un juego</h2>
+
+    <p>Había visto el anuncio de un juego para móvil y le encantaba su historia: una madre y su hija sin hogar, muertas de frío en invierno, y el jugador las ayuda. Cada nivel que ganas da dinero, y el dinero paga mejoras: arreglar la ventana por la que entra el frío, construir una chimenea, llenar la cocina.</p>
+
+    <p>Una historia preciosa. Pero cuando le pregunté «¿qué pasa en la pantalla cuando juegas?», no supo decirlo. No es un defecto suyo. Es el vacío más común que veo, en niños y en adultos: describimos el <em>porqué</em> y nos saltamos el <em>cómo</em>. Una IA no puede construir un juego a partir de un sentimiento, así que rellena el hueco con sus propias suposiciones, y el resultado es su juego, no el tuyo.</p>
+
+    <p>Así que separamos las dos cosas, como hacen los diseñadores de videojuegos. Piensa en Super Mario. La historia es «salvar a la princesa». Nadie juega a Mario por la historia. Juega porque correr y saltar sienta bien. Eso es la mecánica.</p>
+
+    <h2>Toma prestada una mecánica que ya funciona</h2>
+
+    <p>Inventar una mecánica totalmente nueva es difícil. Tomar prestada una que funciona es como empiezan los estudios de verdad. A ella le encanta Subway Surfers, así que usamos su idea central: un personaje corre hacia delante por tres carriles y cambia de carril para esquivar obstáculos.</p>
+
+    <p>Después puso su historia encima. La madre corre por la nieve, recoge leña y comida para que su hija y su casa estén calientes, y esquiva rocas, agujeros y animales salvajes. Tres vidas. Un nivel corto. Con sus palabras, escritas por ella en Claude, el prompt era más o menos así:</p>
+
+    <div class="prompt-box">
+      <span class="prompt-label">Su prompt (un poco ordenado)</span>
+      <button class="copy-btn" data-copy="herPrompt" type="button">Copiar</button>
+<pre id="herPrompt">Crea un minijuego al que los usuarios de mi app de estudio puedan jugar cada vez
+que terminen una sesión de estudio de 25 minutos. Les da 5 minutos de descanso de juego.
+El objetivo: ayudar a una madre y a su hija sin hogar a no pasar frío en invierno.
+La madre recoge dinero, leña y comida para mantener caliente a su hija y su casa,
+mientras esquiva obstáculos como rocas, agujeros y animales salvajes.
+Es un juego 2D, parecido a Subway Surfers.
+Tengo 3 vidas. Chocar con un obstáculo quita una vida.</pre>
+    </div>
+
+    <p>Unos minutos después, Claude le devolvió un juego al que llamó <strong>Warm Home Run</strong>. Lo exportamos como un único archivo HTML, ella hizo doble clic y ya estaba jugando.</p>
+
+    <figure class="post-figure">
+      <img class="tall" src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-runner-game.webp" width="732" height="1008" alt="Warm Home Run, un juego de carreras creado con Claude por una alumna de 13 años: una madre con abrigo rojo corre por tres carriles nevados entre lobos, monedas y leña" loading="lazy">
+      <figcaption>Warm Home Run: tres carriles, monedas, leña y comida que recoger, lobos que esquivar. Flechas en el portátil, deslizar en el móvil.</figcaption>
+    </figure>
+
+    <p>Su primera reacción: «¿Puedo usar las flechas del teclado?». La segunda: volver a jugar. Es la mejor prueba de cualquier juego.</p>
+
+    <figure class="post-figure">
+      <img src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-game-over-study-break.webp" width="530" height="486" alt="Pantalla de fin de partida: has recogido 10 monedas, 5 de comida y 5 de leña. Inténtalo de nuevo. Descanso de juego: quedan 3:46" loading="lazy">
+      <figcaption>Fíjate en la última línea: «Game break: 3:46 left». El juego sabe que es una recompensa y te devuelve al estudio cuando termina el descanso.</figcaption>
+    </figure>
+
+    <h2>Las cuatro reglas de un buen minijuego</h2>
+
+    <p>Antes de construir nada, acordamos cuatro reglas que usan los diseñadores para juegos cortos. Hacen el prompt más claro y el juego mejor:</p>
+
+    <ol>
+      <li><strong>Un nivel dura más o menos un minuto.</strong> Lo bastante corto para ser una recompensa, no una nueva forma de procrastinar.</li>
+      <li><strong>Controles sencillos.</strong> Flechas, un toque o deslizar.</li>
+      <li><strong>Empieza fácil y se complica.</strong> Los primeros segundos tienen que sentirse como una victoria.</li>
+      <li><strong>Termina con claridad.</strong> «¡Nivel completado!» o «Fin de la partida», nunca un juego que simplemente se para.</li>
+    </ol>
+
+    <h2>La mejor decisión de la clase fue suya</h2>
+
+    <p>Un juego también es un conjunto de reglas, y esas las escribió ella. Diez puntos por cada tarjeta que sabe, 50 puntos extra por terminar una sesión de concentración de 25 minutos y 150 puntos para desbloquear un nivel. Una sesión completa de estudio da más o menos un nivel: primero estudiar, después jugar.</p>
+
+    <p>Luego le hice una pregunta de diseño: cuando fallas una tarjeta y pulsas «Otra vez», ¿debería quitarte puntos? Su respuesta, casi palabra por palabra: no, porque si quita puntos la gente dejará de pulsar «Otra vez», y entonces no aprenderá de verdad. Así que «Otra vez» da cero puntos, nunca una penalización.</p>
+
+    <p>Eso es pensar como un producto. Vio que un sistema de puntos puede premiar el comportamiento equivocado y lo corrigió antes de lanzarlo. Esa decisión no la tomó ninguna IA.</p>
+
+    <h2>Cómo probarlo en casa</h2>
+
+    <ol>
+      <li><strong>Empieza por algo que a tu hijo ya le encanta.</strong> Un juego al que juega, una historia que le importa, una asignatura que le aburre.</li>
+      <li><strong>Pídele la historia en una frase.</strong> «¿A quién ayudamos y por qué?»</li>
+      <li><strong>Pídele la mecánica en una frase.</strong> «¿Qué hacen tus dedos?» Si se atasca, tomad prestada la mecánica de un juego que conozca: carriles, atrapar, emparejar, tocar.</li>
+      <li><strong>Añade las cuatro reglas</strong> y pega el prompt de abajo en Claude o en un asistente parecido.</li>
+      <li><strong>Jugad y cambiad una cosa cada vez.</strong> «Haz el principio más fácil.» «Pon un sonido cuando recojo leña.» Un cambio por mensaje.</li>
+    </ol>
+
+    <div class="prompt-box">
+      <span class="prompt-label">Prompt para copiar</span>
+      <button class="copy-btn" data-copy="gamePrompt" type="button">Copiar</button>
+<pre id="gamePrompt">Crea un minijuego en una sola página web llamado "[nombre]".
+HISTORIA: [a quién ayudamos y por qué, en una frase].
+MECÁNICA: [qué hace el jugador en la pantalla, en una frase].
+Controles: flechas en el portátil, deslizar en el móvil.
+Un nivel dura unos 60 segundos y se complica poco a poco.
+Tengo 3 vidas. Pantallas finales: "¡Nivel completado!" o "Fin de la partida".</pre>
+    </div>
+
+    <h2>Con seguridad</h2>
+
+    <p>Las reglas que usamos en todas las clases para niños: nada de nombres reales, fotos ni nombre del colegio en los prompts; solo apodos en cualquier clasificación; y nada se publica sin que los padres digan que sí. Su clasificación empezará en su propio dispositivo, y una versión compartida con amigos llegará después, solo con el permiso de sus padres. Revisa la edad mínima de la herramienta de IA que uses y usa la cuenta de un adulto cuando haga falta.</p>
+
+    <h2>Lo siguiente para ella</h2>
+
+    <p>Sus deberes son el examen de verdad: inventar dos juegos propios, historia y mecánica, sin mí. En la próxima clase añadimos la clasificación. Y su idea original, monedas que compran mejoras para que la casa de la familia esté más caliente, sigue esperando. Ahora ya sabe cómo describirla.</p>
+
+    <h2>Preguntas de los padres</h2>
+    <div class="faq">
+      <details><summary>¿Los niños pueden crear un videojuego con IA sin saber programar?</summary><p>Sí. Con una herramienta como Claude, el niño describe el juego con palabras sencillas y en pocos minutos recibe una página web jugable. Lo que practica es describir con claridad: la historia, la mecánica y las reglas.</p></details>
+      <details><summary>¿A qué edad se puede empezar a crear juegos con IA?</summary><p>Desde los 10 años aproximadamente, con un adulto cerca. Los adolescentes de 13 a 15 años suelen escribir y mejorar sus propios prompts después de una sesión guiada.</p></details>
+      <details><summary>¿Qué herramienta de IA debería usar mi hijo?</summary><p>Sirve cualquier asistente que cree páginas interactivas. En mis clases usamos Claude, que muestra el juego junto al chat y permite exportarlo como un único archivo HTML que la familia abre en el navegador.</p></details>
+      <details><summary>¿Es seguro que los niños creen juegos con IA?</summary><p>Puede serlo, con reglas sencillas: nada de nombres reales, fotos ni nombre del colegio en los prompts, solo apodos en las clasificaciones, y nada se publica sin el permiso de los padres. Revisa la edad mínima de la herramienta y usa la cuenta de un adulto si hace falta.</p></details>
+      <details><summary>¿Cuánto se tarda en crear el primer juego?</summary><p>La primera versión jugable tardó unos cinco minutos en generarse. La mayor parte de la clase fue pensar: convertir una historia en una mecánica clara y luego probar y cambiar una cosa cada vez.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>¿Quieres que tu hijo cree su propio juego o su propia app de estudio?</h3>
+      <p>Clases individuales de IA para niños y adolescentes de 10 a 17 años: ellos piensan, la IA ayuda, y cada alumno termina con un proyecto real. Los padres reciben el resumen de cada clase.</p>
+      <a href="/es/clases-de-ia-para-ninos/" data-cta="kids-games-2026-12-09-es-end-kids">Ver las clases de IA para niños →</a>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="cta-secondary" data-cta="kids-games-2026-12-09-es-end-book">Reservar una llamada</a>
+    </div>
+
+    <p class="sources"><strong>Nota:</strong> el nombre de la alumna y algunos detalles se omiten para proteger su privacidad. El juego, el prompt y las reglas de puntos proceden de una clase real del 9 de diciembre de 2026.</p>
+
+    <div class="related">
+      <span class="related-label">Sigue leyendo</span>
+      <a href="/es/clases-de-ia-para-ninos/asignaturas-del-colegio/">Clases de IA para niños: asignaturas y métodos de estudio →</a>
+      <a href="/es/clases-de-ia-para-ninos/jovenes-emprendedores/">Clases de IA para jóvenes emprendedores →</a>
+      <a href="/es/clases-de-ia-para-ninos/seguridad-online/">IA y seguridad online para niños →</a>
+    </div>
+
+  </div>
+</article>
+
+<footer class="footer">
+<!-- ATM:SUB:START -->
+<style id="atm-sub-css">
+.atm-subband{max-width:1200px;margin:0 auto 3rem;padding:0 0 2.5rem;border-bottom:1px solid rgba(255,255,255,.12);display:grid;gap:1.25rem;align-items:center;text-align:left}
+@media(min-width:860px){.atm-subband{grid-template-columns:1.1fr 1fr;gap:3rem}}
+.atm-subband .atm-sub-kick{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#9fe870}
+.atm-subband h3{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.08;letter-spacing:-.03em;margin:.4rem 0 .5rem;color:#f8f6f1}
+.atm-subband h3 em{font-style:italic;color:#9fe870}
+.atm-subband p{color:rgba(248,246,241,.7);line-height:1.55;font-size:.95rem}
+.atm-sub-row{display:flex;gap:.4rem}
+.atm-sub-row input{flex:1;min-width:0;border:1.5px solid #0d0c0a;background:#f8f6f1;color:#0d0c0a;padding:.7rem .75rem;font:inherit;font-size:.92rem;border-radius:3px}
+.atm-sub-row button{border:0;background:#0d0c0a;color:#f8f6f1;padding:.7rem 1rem;font:inherit;font-size:.82rem;font-weight:500;letter-spacing:.04em;cursor:pointer;border-radius:3px;white-space:nowrap}
+.atm-subband .atm-sub-row input{border-color:#f8f6f1}
+.atm-subband .atm-sub-row button{background:#9fe870;color:#0d0c0a}
+.atm-sub-msg{font-size:.82rem;margin-top:.5rem;min-height:1em}
+.atm-subband .atm-sub-msg{color:#9fe870}
+.atm-sub-done .atm-sub-row{display:none}
+.atm-toast{position:fixed;z-index:150;right:1rem;bottom:1rem;left:1rem;max-width:380px;margin-left:auto;background:#9fe870;color:#0d0c0a;padding:1.1rem 1.1rem 1rem;border-radius:6px;box-shadow:0 18px 50px -12px rgba(13,12,10,.5);transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.8,.2,1);text-align:left}
+.atm-toast.show{transform:none}
+.atm-toast-x{position:absolute;top:.35rem;right:.45rem;background:none;border:0;font-size:1.4rem;line-height:1;cursor:pointer;color:#0d0c0a;padding:.25rem .45rem}
+.atm-toast b{display:block;font-family:'Fraunces',serif;font-weight:900;font-size:1.15rem;letter-spacing:-.02em;margin-bottom:.3rem;padding-right:1.5rem}
+.atm-toast p{font-size:.86rem;line-height:1.45;margin-bottom:.7rem}
+@media(prefers-reduced-motion:reduce){.atm-toast{transition:none}}
+</style>
+<div class="atm-subband">
+  <div><span class="atm-sub-kick">Ask the Machine · correo semanal gratis</span><h3>Recibe <em>AI Superpowers</em> cada semana</h3><p>Las noticias de IA que importan para tu trabajo y tu negocio, y qué hacer exactamente. Un correo a la semana, sin spam.</p></div>
+  <form class="atm-sub-form " data-loc="footer_band" novalidate><div class="atm-sub-row"><input type="email" name="email" required placeholder="tu@email.com" aria-label="Email"><button type="submit">Suscribirme</button></div><p class="atm-sub-msg" data-ok="¡Listo! El primer correo llega la semana que viene." data-bad="Ese correo no parece correcto." aria-live="polite"></p></form>
+</div>
+<div class="atm-toast" id="atmToast" hidden role="dialog" aria-label="AI Superpowers">
+  <button class="atm-toast-x" type="button" aria-label="Cerrar">&times;</button>
+  <b>Recibe AI Superpowers cada semana</b><p>¿Te está gustando? Recibe las noticias de IA de la semana en un solo correo.</p>
+  <form class="atm-sub-form " data-loc="slide_in" novalidate><div class="atm-sub-row"><input type="email" name="email" required placeholder="tu@email.com" aria-label="Email"><button type="submit">Suscribirme</button></div><p class="atm-sub-msg" data-ok="¡Listo! El primer correo llega la semana que viene." data-bad="Ese correo no parece correcto." aria-live="polite"></p></form>
+</div>
+<script id="atm-sub-js">
+(function(){
+var FORM='https://docs.google.com/forms/d/e/1FAIpQLSfH0CszjE1gNCxj6CSMX4WQsIQpt6AoHvbGvXo2LheBm6HNoQ/formResponse',ENTRY='entry.1582122762';
+var SUBK='atm_subscribed',DISK='atm_sub_dismissed_at';
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function done(f){f.classList.add('atm-sub-done');var m=f.querySelector('.atm-sub-msg');if(m)m.textContent=m.getAttribute('data-ok');}
+document.addEventListener('submit',function(e){
+  var f=e.target;if(!f.classList||!f.classList.contains('atm-sub-form'))return;e.preventDefault();
+  var i=f.querySelector('input[type=email]'),m=f.querySelector('.atm-sub-msg'),v=(i.value||'').trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){if(m)m.textContent=m.getAttribute('data-bad');i.focus();return;}
+  fetch(FORM,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:ENTRY+'='+encodeURIComponent(v)}).catch(function(){});
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'newsletter_signup',signup_location:f.getAttribute('data-loc')||'blog',page_language:document.documentElement.lang||''});
+  ls(SUBK,'1');document.querySelectorAll('.atm-sub-form').forEach(done);
+  var t=document.getElementById('atmToast');if(t)setTimeout(function(){t.classList.remove('show')},2200);
+});
+if(ls(SUBK)){document.querySelectorAll('.atm-sub-form').forEach(function(f){f.classList.add('atm-sub-done')});return;}
+var t=document.getElementById('atmToast');if(!t)return;
+var dis=parseInt(ls(DISK)||'0',10);if(dis&&Date.now()-dis<7*864e5)return;
+var shown=false,home=!!document.querySelector('.atm-mast');
+function show(){if(shown)return;shown=true;t.hidden=false;requestAnimationFrame(function(){t.classList.add('show')});
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'newsletter_prompt_shown'});}
+function onScroll(){var h=document.documentElement,p=(h.scrollTop+innerHeight)/h.scrollHeight;if(p>(home?0.4:0.5)){show();removeEventListener('scroll',onScroll);}}
+addEventListener('scroll',onScroll,{passive:true});
+if(home)setTimeout(show,30000);
+t.querySelector('.atm-toast-x').addEventListener('click',function(){t.classList.remove('show');ls(DISK,String(Date.now()));});
+})();
+</script>
+<!-- ATM:SUB:END -->
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Alessandro Capezza</div>
+      <div class="footer-tagline">Coach de Carrera de la Era de la IA</div>
+    </div>
+
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/alessandrocapezza/" class="footer-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+
+      <a href="https://x.com/alexNomads" class="footer-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L3.99 21.75H.69l7.73-8.835L.03 2.25h6.164l4.715 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        X/Twitter
+      </a>
+
+      <a href="https://chatgpt.com/b/aicoachalex-com?utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=footer" class="footer-link" target="_blank" rel="noopener" title="AI Coach Alex: verified business profile on ChatGPT">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3 3.2.1zm-1.3 13.9l6-6-1.4-1.4-4.6 4.6-2.3-2.3-1.4 1.4z"/></svg>
+        Verificado en ChatGPT
+      </a>
+
+      <a href="https://www.instagram.com/alexislimitless/" class="footer-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Instagram
+      </a>
+
+      <a href="mailto:aicoachalex@gmail.com" class="footer-email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        aicoachalex@gmail.com
+      </a>
+      <a href="/es/con-quien-trabajo/" class="footer-link">Who I Work With</a><a href="/es/clases-de-ia-para-ninos/" class="footer-link">IA para Niños</a>
+      <a href="/personal-ai-agent.html" class="footer-link">Your Own AI</a>
+      <a href="/ai-video-course-booking.html" class="footer-link">AI VideoGen</a>
+      <a href="/voice-ai-agents.html" class="footer-link">Voice AI Agents</a>
+      <a href="/personal-ai-setup.html" class="footer-link">Personal AI Setup</a>
+      <a href="/120-prompts.html" class="footer-link">120 Prompts</a>
+      <a href="/ai-for-your-finances.html" class="footer-link">AI for Your Finances</a>
+      <a href="/ai-for-business-owners.es.html" class="footer-link">AI for Business Owners</a>
+      <a href="/openclaw-ai-agent-setup.es.html" class="footer-link">OpenClaw Agent Setup</a>
+    </div>
+  </div>
+</footer>
+
+<script id="site-nav-js">
+(function(){var n=document.getElementById('siteNav');if(!n)return;
+var b=n.querySelector('.sn-burger'),dd=n.querySelector('.sn-dd'),t=n.querySelector('.sn-dd-t');
+function closeDD(){if(dd){dd.classList.remove('open');t.setAttribute('aria-expanded','false');}}
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('sn-open');b.setAttribute('aria-expanded',o?'true':'false');});
+if(t)t.addEventListener('click',function(e){e.stopPropagation();var o=dd.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});
+document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
+var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+<script id="article-copy-js">
+document.querySelectorAll('.copy-btn').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.copy).textContent;var ok=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1600)};if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok)}if(window.dataLayer){dataLayer.push({event:'blog_prompt_copied',page:location.pathname})}})});
+</script>
+</body>
+</html>
