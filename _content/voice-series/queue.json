@@ -23,5 +23,10 @@
   "dir": "05-ai-appointment-booking-phone-agent",
   "approved": false,
   "published": null
+ },
+ {
+  "dir": "06-ai-answering-service-plumbers-electricians",
+  "approved": false,
+  "published": null
  }
 ]

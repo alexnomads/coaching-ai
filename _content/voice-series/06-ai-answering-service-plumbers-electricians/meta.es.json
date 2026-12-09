@@ -1,0 +1,35 @@
+{
+ "slug": "ai-answering-service-plumbers-electricians",
+ "title": "Recepcionista con IA para fontaneros, electricistas y climatización (2026)",
+ "og_title": "Recepcionista con IA para fontaneros, electricistas y climatización (2026)",
+ "description": "Recepcionista con IA para fontaneros, electricistas y climatización: cómo filtra urgencias, agenda trabajos y te avisa, las reglas que necesita y precios 2026.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Cómo una recepcionista con IA atiende y clasifica las llamadas de fontaneros, electricistas y empresas de climatización, las reglas de urgencia que necesita y cuánto cuestan Jobber, ServiceTitan y las plataformas generales.",
+ "keywords": "recepcionista con IA para fontaneros, contestador automático IA electricistas, atención de llamadas IA climatización, servicio de urgencias 24 horas IA, agente de voz IA para reformas y oficios",
+ "image": "/assets/blog/voice-06-ai-answering-service-trades/recepcionista-ia-fontaneros-electricistas-guia.png",
+ "faq": [
+  [
+   "¿Cuál es la mejor recepcionista con IA para fontaneros?",
+   "Si ya usas Jobber o ServiceTitan, empieza por su recepcionista con IA integrada: reserva directamente en tu software de gestión. Si no, sirve una app sin código como Goodcall (79 $ al mes) o un agente a medida en una plataforma como Retell AI (desde 0,07 $ por minuto). Las reglas que escribas importan más que la marca."
+  ],
+  [
+   "¿Puede una recepcionista con IA gestionar urgencias?",
+   "Puede reconocerlas y pasarlas. Le das palabras de urgencia (tubería reventada, sin luz, sin calefacción) y transfiere la llamada a quien esté de guardia o te manda un aviso por SMS. Nunca debe intentar arreglar el problema por teléfono, y si hay olor a gas o humo le dice a quien llama que salga y llame a urgencias."
+  ],
+  [
+   "¿Cuánto cuesta para un negocio de oficios?",
+   "La AI Receptionist de Jobber es un extra de 99 $ al mes, Goodcall empieza en 79 $ al mes para 100 llamantes distintos y las plataformas por minuto como Retell AI empiezan en 0,07 $ por minuto. Los servicios con personas empiezan en unos 300 $ al mes. La configuración y las pruebas son un coste aparte: tu tiempo o un precio cerrado."
+  ],
+  [
+   "¿Sabrán los clientes que hablan con una IA?",
+   "Deberían. Haz que el agente diga que es un asistente de IA en su primera frase. En la encuesta de Invoca de 2026, al 83% de los consumidores le importa que la IA de una marca se identifique."
+  ],
+  [
+   "¿Puede reservar trabajos en Jobber, ServiceTitan o Housecall Pro?",
+   "Los agentes propios de Jobber y ServiceTitan reservan directamente en su software. Otros servicios se conectan con integraciones que cambian según el plan, así que comprueba la que usas antes de pagar."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "recepcionista-ia-fontaneros-electricistas"
+}

@@ -47,7 +47,7 @@ def _bubble(text, ai):
     side = "flex-start" if ai else "flex-end"
     bg = "#f8f6f1" if ai else "#9fe870"
     return (f'<div style="align-self:{side};max-width:82%;background:{bg};color:#0d0c0a;border-radius:18px;'
-            f'padding:12px 16px;font-size:17px;line-height:1.3">{e(text)}</div>')
+            f'padding:10px 14px;font-size:16px;line-height:1.28">{e(text)}</div>')
 
 
 def phone(lang):
@@ -58,12 +58,14 @@ def phone(lang):
               f'<div style="margin:10px auto 0;width:150px;height:26px;display:flex;gap:5px;align-items:center;justify-content:center">'
               + "".join(f'<span style="width:6px;height:{h}px;border-radius:3px;background:#9fe870"></span>' for h in (8, 18, 26, 14, 22, 10, 24, 16, 9, 20, 12))
               + '</div></div>'
-              f'<div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">{_bubble(t["a1"], True)}{_bubble(t["c1"], False)}{_bubble(t["a2"], True)}</div>'
-              f'<div style="margin-top:auto;border:2px solid #9fe870;border-radius:16px;padding:12px 14px;background:rgba(159,232,112,.1)">'
+              f'<div style="display:flex;flex-direction:column;gap:8px;margin:12px 0 14px">{_bubble(t["a1"], True)}{_bubble(t["c1"], False)}{_bubble(t["a2"], True)}</div>'
+              f'<div style="margin-top:auto;flex-shrink:0;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)">'
               f'<div style="font-size:18px;font-weight:600;color:#9fe870">✓ {e(t["ok"])}</div><div style="font-size:14px;color:#d8d4cc;margin-top:3px">{e(t["okd"])}</div></div>')
     return (BG + RINGS +
-            '<div style="position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:400px;height:640px;border-radius:52px;'
-            'background:#0d0c0a;border:3px solid #3a3a34;box-shadow:0 0 90px rgba(159,232,112,.28);padding:26px 22px;display:flex;flex-direction:column;color:#f8f6f1">'
+            '<style>.vphone{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:400px;min-height:600px;max-height:860px;border-radius:52px;'
+            'background:#0d0c0a;border:3px solid #3a3a34;box-shadow:0 0 90px rgba(159,232,112,.28);padding:24px 22px 26px;display:flex;flex-direction:column;color:#f8f6f1;overflow:hidden}'
+            '@media (orientation:portrait){.vphone{left:50%;top:44%;transform:translate(-50%,-50%) scale(.82)}}</style>'
+            '<div class="vphone">'
             + screen + '</div>')
 
 
