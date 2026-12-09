@@ -92,3 +92,4 @@ One line per published piece. Newest at the bottom. Format:
 2026-12-07 | instagram | 19 Viral take reaction | S9 | Etsy AI-training terms from 16 Dec (PC Gamer) | Etsy sellers are closing shops over one line in the terms.
 2026-12-09 | linkedin | 2 Contrarian take | S1 | Microsoft Frontier Tuning: HR agents 13% → 87% task success (Microsoft Inside Track, 3 Dec, via Anicca 7 Dec) | 200 prompts didn't fix his form. Writing down his rules did.
 2026-12-09 | instagram | 2 Contrarian take | S1 | Microsoft Frontier Tuning 13% → 87% (Inside Track, 3 Dec) | 200 prompts. One form. Still wrong.
+2026-12-09 | blog-weekly | 25 Authority teardown + 35 Surprising data + 17 Buyer checklist | S2 | Greg Isenberg ep. Voice AI is getting too good (solo, 3 Dec 2026): four-question test, Invoca 56% of calls reach a person | Before you let AI answer your phone, ask four questions
