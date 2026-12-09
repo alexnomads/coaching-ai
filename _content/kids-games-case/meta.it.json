@@ -1,0 +1,36 @@
+{
+ "slug": "how-kids-can-build-games-with-ai",
+ "lang": "it",
+ "local_slug": "come-creare-videogiochi-con-ia-per-ragazzi",
+ "title": "Come i tuoi figli possono creare videogiochi con l'IA",
+ "og_title": "Come i tuoi figli possono creare videogiochi con l'IA: il primo gioco di una studentessa di 13 anni in una lezione",
+ "description": "Una studentessa di 13 anni ha creato un videogioco con Claude in una lezione. Il segreto: separare storia e meccaniche. Passi, prompt e regole di sicurezza.",
+ "date": "2026-12-09",
+ "tag": "From the Coaching Room",
+ "read_min": 7,
+ "excerpt": "Una studentessa di 13 anni ha trasformato lo studio in un gioco e ha creato il suo primo videogioco con Claude in una lezione. L'idea che l'ha reso possibile, il prompt che ha usato e come provarlo a casa in sicurezza.",
+ "keywords": "creare videogiochi con IA per ragazzi, come fare un gioco con l'IA, IA per bambini, programmare giochi senza codice, corsi di IA per ragazzi, Claude per ragazzi, app di studio gamificata",
+ "image": "/assets/blog/kids-build-games-with-ai/come-creare-videogiochi-con-ia-per-ragazzi-guida.png",
+ "faq": [
+  [
+   "I ragazzi possono davvero creare un videogioco con l'IA senza saper programmare?",
+   "Sì. Con uno strumento come Claude, il ragazzo descrive il gioco a parole e in pochi minuti riceve una pagina web giocabile. Quello che allena è descrivere con chiarezza: la storia, le meccaniche e le regole."
+  ],
+  [
+   "A che età si può iniziare a creare giochi con l'IA?",
+   "Più o meno dai 10 anni, con un adulto vicino. I ragazzi dai 13 ai 15 anni di solito scrivono e migliorano i propri prompt dopo una sessione guidata."
+  ],
+  [
+   "Quale strumento di IA dovrebbe usare mio figlio?",
+   "Va bene qualsiasi assistente che crei pagine interattive. Nelle mie lezioni usiamo Claude, che mostra il gioco accanto alla chat e permette di esportarlo come un unico file HTML che la famiglia apre nel browser."
+  ],
+  [
+   "È sicuro per i ragazzi creare giochi con l'IA?",
+   "Può esserlo, con regole semplici: niente nomi veri, foto o nome della scuola nei prompt, solo nickname nelle classifiche, e niente va online senza il permesso dei genitori. Controlla l'età minima dello strumento e usa l'account di un adulto se serve."
+  ],
+  [
+   "Quanto ci vuole per creare il primo gioco?",
+   "La prima versione giocabile ha richiesto circa cinque minuti. Quasi tutta la lezione è servita a pensare: trasformare una storia in meccaniche chiare, poi provare e cambiare una cosa alla volta."
+  ]
+ ]
+}

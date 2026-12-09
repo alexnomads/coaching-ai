@@ -1,0 +1,156 @@
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Volver al blog</a>
+    <div class="article-meta">
+      <span class="article-tag">From the Coaching Room</span>
+      <span>7 min de lectura</span>
+      <span>9 dic 2026</span>
+      <span>Por <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">Cómo tus hijos pueden crear <em>videojuegos</em> con IA fácilmente</h1>
+    <p class="article-dek">Una alumna de 13 años llegó con una historia preciosa y sin juego. Cincuenta minutos después estaba jugando al suyo. El código fue lo fácil. La verdadera lección fue una idea que cualquier niño puede aprender: una historia no es un juego hasta que decides qué pasa en la pantalla.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos.webp" width="1600" height="900" alt="Un videojuego creado con IA por una alumna de 13 años: una madre corre por la nieve recogiendo monedas, leña y comida mientras esquiva lobos, y la pantalla de fin de partida con el temporizador de descanso" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Respuesta corta</span>
+      <p><strong>Los niños pueden crear un videojuego jugable con IA en una sola sesión, sin escribir código: se lo describen a un asistente como Claude y reciben un juego que pueden jugar y compartir como página web.</strong> Lo que hace que funcione es separar la idea en dos. La <em>historia</em> es por qué al jugador le importa. La <em>mecánica</em> es lo que hacen sus dedos en la pantalla. Cuando un niño sabe decir cada una en una frase, la IA hace el resto en minutos.</p>
+    </div>
+
+    <h2>Quería dejar de procrastinar</h2>
+
+    <p>Mi alumna tiene 13 años. No le gustan sus asignaturas de ciencias y, como la mayoría de los adolescentes, deja el estudio para después. Por eso, en las últimas clases ha ido construyendo su propia app de estudio: un quiz de tarjetas y un temporizador de concentración de 25 minutos, hechos con Claude.</p>
+
+    <p>Su idea para el siguiente paso era muy buena: convertir el estudio en un juego. Cada respuesta correcta da puntos, los puntos desbloquean un nivel corto de un minijuego y las mejores puntuaciones van a una clasificación. Primero el esfuerzo, después la recompensa.</p>
+
+    <p>Entonces le pregunté cuál era el juego.</p>
+
+    <div class="article-cta inline">
+      <h3>¿Tu hijo tiene un proyecto que le encantaría construir?</h3>
+      <p>Clases de IA para niños y adolescentes de 10 a 17 años: una app de estudio, un juego, el plan de una tienda o un debate, creados con IA con sus propias palabras. Los padres reciben un resumen después de cada clase.</p>
+      <a href="/es/clases-de-ia-para-ninos/" data-cta="kids-games-2026-12-09-es-early-kids">Ver las clases de IA para niños →</a>
+    </div>
+
+    <h2>Una historia no es un juego</h2>
+
+    <p>Había visto el anuncio de un juego para móvil y le encantaba su historia: una madre y su hija sin hogar, muertas de frío en invierno, y el jugador las ayuda. Cada nivel que ganas da dinero, y el dinero paga mejoras: arreglar la ventana por la que entra el frío, construir una chimenea, llenar la cocina.</p>
+
+    <p>Una historia preciosa. Pero cuando le pregunté «¿qué pasa en la pantalla cuando juegas?», no supo decirlo. No es un defecto suyo. Es el vacío más común que veo, en niños y en adultos: describimos el <em>porqué</em> y nos saltamos el <em>cómo</em>. Una IA no puede construir un juego a partir de un sentimiento, así que rellena el hueco con sus propias suposiciones, y el resultado es su juego, no el tuyo.</p>
+
+    <p>Así que separamos las dos cosas, como hacen los diseñadores de videojuegos. Piensa en Super Mario. La historia es «salvar a la princesa». Nadie juega a Mario por la historia. Juega porque correr y saltar sienta bien. Eso es la mecánica.</p>
+
+    <h2>Toma prestada una mecánica que ya funciona</h2>
+
+    <p>Inventar una mecánica totalmente nueva es difícil. Tomar prestada una que funciona es como empiezan los estudios de verdad. A ella le encanta Subway Surfers, así que usamos su idea central: un personaje corre hacia delante por tres carriles y cambia de carril para esquivar obstáculos.</p>
+
+    <p>Después puso su historia encima. La madre corre por la nieve, recoge leña y comida para que su hija y su casa estén calientes, y esquiva rocas, agujeros y animales salvajes. Tres vidas. Un nivel corto. Con sus palabras, escritas por ella en Claude, el prompt era más o menos así:</p>
+
+    <div class="prompt-box">
+      <span class="prompt-label">Su prompt (un poco ordenado)</span>
+      <button class="copy-btn" data-copy="herPrompt" type="button">Copiar</button>
+<pre id="herPrompt">Crea un minijuego al que los usuarios de mi app de estudio puedan jugar cada vez
+que terminen una sesión de estudio de 25 minutos. Les da 5 minutos de descanso de juego.
+El objetivo: ayudar a una madre y a su hija sin hogar a no pasar frío en invierno.
+La madre recoge dinero, leña y comida para mantener caliente a su hija y su casa,
+mientras esquiva obstáculos como rocas, agujeros y animales salvajes.
+Es un juego 2D, parecido a Subway Surfers.
+Tengo 3 vidas. Chocar con un obstáculo quita una vida.</pre>
+    </div>
+
+    <p>Unos minutos después, Claude le devolvió un juego al que llamó <strong>Warm Home Run</strong>. Lo exportamos como un único archivo HTML, ella hizo doble clic y ya estaba jugando.</p>
+
+    <figure class="post-figure">
+      <img class="tall" src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-runner-game.webp" width="732" height="1008" alt="Warm Home Run, un juego de carreras creado con Claude por una alumna de 13 años: una madre con abrigo rojo corre por tres carriles nevados entre lobos, monedas y leña" loading="lazy">
+      <figcaption>Warm Home Run: tres carriles, monedas, leña y comida que recoger, lobos que esquivar. Flechas en el portátil, deslizar en el móvil.</figcaption>
+    </figure>
+
+    <p>Su primera reacción: «¿Puedo usar las flechas del teclado?». La segunda: volver a jugar. Es la mejor prueba de cualquier juego.</p>
+
+    <figure class="post-figure">
+      <img src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-game-over-study-break.webp" width="530" height="486" alt="Pantalla de fin de partida: has recogido 10 monedas, 5 de comida y 5 de leña. Inténtalo de nuevo. Descanso de juego: quedan 3:46" loading="lazy">
+      <figcaption>Fíjate en la última línea: «Game break: 3:46 left». El juego sabe que es una recompensa y te devuelve al estudio cuando termina el descanso.</figcaption>
+    </figure>
+
+    <h2>Las cuatro reglas de un buen minijuego</h2>
+
+    <p>Antes de construir nada, acordamos cuatro reglas que usan los diseñadores para juegos cortos. Hacen el prompt más claro y el juego mejor:</p>
+
+    <ol>
+      <li><strong>Un nivel dura más o menos un minuto.</strong> Lo bastante corto para ser una recompensa, no una nueva forma de procrastinar.</li>
+      <li><strong>Controles sencillos.</strong> Flechas, un toque o deslizar.</li>
+      <li><strong>Empieza fácil y se complica.</strong> Los primeros segundos tienen que sentirse como una victoria.</li>
+      <li><strong>Termina con claridad.</strong> «¡Nivel completado!» o «Fin de la partida», nunca un juego que simplemente se para.</li>
+    </ol>
+
+    <h2>La mejor decisión de la clase fue suya</h2>
+
+    <p>Un juego también es un conjunto de reglas, y esas las escribió ella. Diez puntos por cada tarjeta que sabe, 50 puntos extra por terminar una sesión de concentración de 25 minutos y 150 puntos para desbloquear un nivel. Una sesión completa de estudio da más o menos un nivel: primero estudiar, después jugar.</p>
+
+    <p>Luego le hice una pregunta de diseño: cuando fallas una tarjeta y pulsas «Otra vez», ¿debería quitarte puntos? Su respuesta, casi palabra por palabra: no, porque si quita puntos la gente dejará de pulsar «Otra vez», y entonces no aprenderá de verdad. Así que «Otra vez» da cero puntos, nunca una penalización.</p>
+
+    <p>Eso es pensar como un producto. Vio que un sistema de puntos puede premiar el comportamiento equivocado y lo corrigió antes de lanzarlo. Esa decisión no la tomó ninguna IA.</p>
+
+    <h2>Cómo probarlo en casa</h2>
+
+    <ol>
+      <li><strong>Empieza por algo que a tu hijo ya le encanta.</strong> Un juego al que juega, una historia que le importa, una asignatura que le aburre.</li>
+      <li><strong>Pídele la historia en una frase.</strong> «¿A quién ayudamos y por qué?»</li>
+      <li><strong>Pídele la mecánica en una frase.</strong> «¿Qué hacen tus dedos?» Si se atasca, tomad prestada la mecánica de un juego que conozca: carriles, atrapar, emparejar, tocar.</li>
+      <li><strong>Añade las cuatro reglas</strong> y pega el prompt de abajo en Claude o en un asistente parecido.</li>
+      <li><strong>Jugad y cambiad una cosa cada vez.</strong> «Haz el principio más fácil.» «Pon un sonido cuando recojo leña.» Un cambio por mensaje.</li>
+    </ol>
+
+    <div class="prompt-box">
+      <span class="prompt-label">Prompt para copiar</span>
+      <button class="copy-btn" data-copy="gamePrompt" type="button">Copiar</button>
+<pre id="gamePrompt">Crea un minijuego en una sola página web llamado "[nombre]".
+HISTORIA: [a quién ayudamos y por qué, en una frase].
+MECÁNICA: [qué hace el jugador en la pantalla, en una frase].
+Controles: flechas en el portátil, deslizar en el móvil.
+Un nivel dura unos 60 segundos y se complica poco a poco.
+Tengo 3 vidas. Pantallas finales: "¡Nivel completado!" o "Fin de la partida".</pre>
+    </div>
+
+    <h2>Con seguridad</h2>
+
+    <p>Las reglas que usamos en todas las clases para niños: nada de nombres reales, fotos ni nombre del colegio en los prompts; solo apodos en cualquier clasificación; y nada se publica sin que los padres digan que sí. Su clasificación empezará en su propio dispositivo, y una versión compartida con amigos llegará después, solo con el permiso de sus padres. Revisa la edad mínima de la herramienta de IA que uses y usa la cuenta de un adulto cuando haga falta.</p>
+
+    <h2>Lo siguiente para ella</h2>
+
+    <p>Sus deberes son el examen de verdad: inventar dos juegos propios, historia y mecánica, sin mí. En la próxima clase añadimos la clasificación. Y su idea original, monedas que compran mejoras para que la casa de la familia esté más caliente, sigue esperando. Ahora ya sabe cómo describirla.</p>
+
+    <h2>Preguntas de los padres</h2>
+    <div class="faq">
+      <details><summary>¿Los niños pueden crear un videojuego con IA sin saber programar?</summary><p>Sí. Con una herramienta como Claude, el niño describe el juego con palabras sencillas y en pocos minutos recibe una página web jugable. Lo que practica es describir con claridad: la historia, la mecánica y las reglas.</p></details>
+      <details><summary>¿A qué edad se puede empezar a crear juegos con IA?</summary><p>Desde los 10 años aproximadamente, con un adulto cerca. Los adolescentes de 13 a 15 años suelen escribir y mejorar sus propios prompts después de una sesión guiada.</p></details>
+      <details><summary>¿Qué herramienta de IA debería usar mi hijo?</summary><p>Sirve cualquier asistente que cree páginas interactivas. En mis clases usamos Claude, que muestra el juego junto al chat y permite exportarlo como un único archivo HTML que la familia abre en el navegador.</p></details>
+      <details><summary>¿Es seguro que los niños creen juegos con IA?</summary><p>Puede serlo, con reglas sencillas: nada de nombres reales, fotos ni nombre del colegio en los prompts, solo apodos en las clasificaciones, y nada se publica sin el permiso de los padres. Revisa la edad mínima de la herramienta y usa la cuenta de un adulto si hace falta.</p></details>
+      <details><summary>¿Cuánto se tarda en crear el primer juego?</summary><p>La primera versión jugable tardó unos cinco minutos en generarse. La mayor parte de la clase fue pensar: convertir una historia en una mecánica clara y luego probar y cambiar una cosa cada vez.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>¿Quieres que tu hijo cree su propio juego o su propia app de estudio?</h3>
+      <p>Clases individuales de IA para niños y adolescentes de 10 a 17 años: ellos piensan, la IA ayuda, y cada alumno termina con un proyecto real. Los padres reciben el resumen de cada clase.</p>
+      <a href="/es/clases-de-ia-para-ninos/" data-cta="kids-games-2026-12-09-es-end-kids">Ver las clases de IA para niños →</a>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="cta-secondary" data-cta="kids-games-2026-12-09-es-end-book">Reservar una llamada</a>
+    </div>
+
+    <p class="sources"><strong>Nota:</strong> el nombre de la alumna y algunos detalles se omiten para proteger su privacidad. El juego, el prompt y las reglas de puntos proceden de una clase real del 9 de diciembre de 2026.</p>
+
+    <div class="related">
+      <span class="related-label">Sigue leyendo</span>
+      <a href="/es/clases-de-ia-para-ninos/asignaturas-del-colegio/">Clases de IA para niños: asignaturas y métodos de estudio →</a>
+      <a href="/es/clases-de-ia-para-ninos/jovenes-emprendedores/">Clases de IA para jóvenes emprendedores →</a>
+      <a href="/es/clases-de-ia-para-ninos/seguridad-online/">IA y seguridad online para niños →</a>
+    </div>
+
+  </div>
+</article>

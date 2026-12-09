@@ -1,0 +1,34 @@
+{
+ "slug": "how-kids-can-build-games-with-ai",
+ "title": "How Your Kids Can Easily Build Games With AI",
+ "og_title": "How Your Kids Can Easily Build Games With AI: a 13-year-old's first game in one lesson",
+ "description": "A 13-year-old built a playable game with Claude in one lesson. The trick: split story from mechanics. Steps, a prompt to copy and safety tips for parents.",
+ "date": "2026-12-09",
+ "tag": "From the Coaching Room",
+ "read_min": 7,
+ "excerpt": "A 13-year-old turned studying into a game and built her first playable game with Claude in one lesson. Here's the one idea that made it work, the prompt she used, and how to try it at home safely.",
+ "keywords": "how kids can build games with AI, make a game with AI for kids, AI game maker for kids, Claude game for kids, coding for kids with AI, AI lessons for kids, gamified study app, kids game design",
+ "image": "/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-guide.png",
+ "faq": [
+  [
+   "Can kids really build a game with AI without coding?",
+   "Yes. With a tool like Claude, a child describes the game in plain words and gets a playable web page back in a few minutes. The skill they practise is describing clearly: the story, the mechanics and the rules."
+  ],
+  [
+   "What age is right for building games with AI?",
+   "From about 10, with a parent or teacher nearby. Teens of 13 to 15 can usually write and improve their own prompts after one guided session."
+  ],
+  [
+   "Which AI tool should my child use?",
+   "Any assistant that can create interactive pages works. In my lessons we use Claude, which shows the game next to the chat and can export it as a single HTML file the family can open in a browser."
+  ],
+  [
+   "Is it safe for kids to build games with AI?",
+   "It can be, with simple rules: no real names, photos or school names in prompts, nicknames only on leaderboards, and nothing shared online without a parent's OK. Check the AI tool's age rules and use a parent's account where needed."
+  ],
+  [
+   "How long does it take to build a first game?",
+   "The first playable version took about five minutes to generate. Most of the lesson went into the thinking: turning a story into clear mechanics, then testing and changing one thing at a time."
+  ]
+ ]
+}

@@ -23,6 +23,21 @@ BOX = {"lab": (-30, -48, 60, 54), "time": (-16, -62, 32, 66), "market": (-30, -5
 KIDS_FONTS = ''
 
 
+# Case study from the blog, shown on the hub before the safety rules (added 9 Dec 2026).
+BLOGCASE = {
+    "en": ("From the coaching room", "How your kids can easily build games with AI", "A 13-year-old wanted to stop procrastinating, so she turned studying into a game, then built her first playable game with Claude in one lesson. The one idea that made it work: split the story from the mechanics.", "/blog/how-kids-can-build-games-with-ai.html", "Read the case study →", "/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai.webp", "A runner game built by a 13-year-old with AI"),
+    "es": ("Desde las clases", "Cómo tus hijos pueden crear videojuegos con IA fácilmente", "Una alumna de 13 años quería dejar de procrastinar, así que convirtió el estudio en un juego y creó su primer videojuego con Claude en una clase. La idea clave: separar la historia de la mecánica.", "/blog/como-crear-videojuegos-con-ia-para-ninos.es.html", "Leer el caso →", "/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos.webp", "Un juego de carreras creado con IA por una alumna de 13 años"),
+    "it": ("Dalle lezioni", "Come i tuoi figli possono creare videogiochi con l'IA", "Una studentessa di 13 anni voleva smettere di procrastinare, così ha trasformato lo studio in un gioco e ha creato il suo primo videogioco con Claude in una lezione. L'idea chiave: separare la storia dalle meccaniche.", "/blog/come-creare-videogiochi-con-ia-per-ragazzi.it.html", "Leggi il caso →", "/assets/blog/kids-build-games-with-ai/come-creare-videogiochi-con-ia-per-ragazzi.webp", "Un gioco di corsa creato con l'IA da una studentessa di 13 anni"),
+}
+
+
+def blogcase_html(lang):
+    eb, h, t, u, c, img, alt = BLOGCASE[lang]
+    return (f'<section class="section wrap" aria-labelledby="h-blogcase"><h2 class="display" id="h-blogcase">{esc(h)}</h2><div class="projects kids-blogcase">'
+            f'<a class="project c0" href="{u}" style="display:block;color:inherit;text-decoration:none;grid-column:1/-1"><img src="{img}" alt="{esc(alt)}" width="1600" height="900" loading="lazy" style="position:static;width:100%;max-width:720px;height:auto;border-radius:10px;display:block;image-rendering:auto;margin-bottom:12px">'
+            f'<span class="eyebrow">{esc(eb)}</span><p style="margin-top:8px">{esc(t)}</p><p style="margin-top:12px"><b>{esc(c)}</b></p></a></div></section>\n')
+
+
 def money(s):
     return s.format(**PRICE)
 
@@ -191,7 +206,7 @@ def hub(lang):
   {WM}
 </section>
 <section class="section wrap" aria-labelledby="h-proj"><h2 class="display" id="h-proj">{esc(k['projects_h'])}</h2><p class="lead">{esc(k['projects_note'])}</p><div class="projects">{projects}</div></section>
-<section class="section wrap" aria-labelledby="h-safe"><h2 class="display" id="h-safe">{esc(k['safety_h'])}</h2><div class="rules">{safety}</div></section>
+{blogcase_html(lang)}<section class="section wrap" aria-labelledby="h-safe"><h2 class="display" id="h-safe">{esc(k['safety_h'])}</h2><div class="rules">{safety}</div></section>
 <section class="section wrap" id="book" aria-labelledby="h-price"><h2 class="display" id="h-price">{esc(k['pricing_h'])}</h2><div class="plans">{plans_html(lang)}</div><p class="lead small">{esc(k['plans_note'])}</p>
   <p class="book-row"><a class="btn btn-dark" href="{BOOK}" target="_blank" rel="noopener">{esc(k['book_call'])} →</a> <span class="eyebrow">{esc(k['call_note'])}</span></p></section>
 {G.faq_html(k['faq'], k['faq_h'])}

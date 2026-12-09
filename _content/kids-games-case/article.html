@@ -1,0 +1,156 @@
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Back to Blog</a>
+    <div class="article-meta">
+      <span class="article-tag">From the Coaching Room</span>
+      <span>7 min read</span>
+      <span>9 Dec 2026</span>
+      <span>By <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">How your kids can easily build <em>games</em> with AI</h1>
+    <p class="article-dek">A 13-year-old student of mine arrived with a beautiful story and no game. Fifty minutes later she was playing her own. The code was the easy part. The real lesson was one idea every child can learn: a story is not a game until you decide what happens on the screen.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai.webp" width="1600" height="900" alt="A game built by a 13-year-old with AI: a mother runs through the snow collecting coins, wood and food while dodging wolves, and a game over screen with a study break timer" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Short answer</span>
+      <p><strong>Kids can build a playable game with AI in one session, without writing code: they describe it to an assistant like Claude and get a game they can play and share as a web page.</strong> What makes it work is splitting the idea in two. The <em>story</em> is why players care. The <em>mechanics</em> are what their fingers do on the screen. Once a child can say both in one sentence each, the AI does the rest in minutes.</p>
+    </div>
+
+    <h2>She wanted to stop procrastinating</h2>
+
+    <p>My student is 13. She doesn't like her science subjects, and like most teenagers she puts studying off. So over the last few lessons she has been building her own study app: a flashcard quiz and a 25-minute focus timer, made with Claude.</p>
+
+    <p>Her idea for the next step was clever. Turn studying into a game. Every right answer earns points, points unlock a short level of a mini-game, and the best scores go on a leaderboard. Effort first, reward second.</p>
+
+    <p>Then I asked her what the game was.</p>
+
+    <div class="article-cta inline">
+      <h3>Does your child have a project they'd love to build?</h3>
+      <p>AI lessons for kids and teens aged 10 to 17: a study app, a game, a shop plan or a debate case, built with AI in their own words. Parents get a recap after every lesson.</p>
+      <a href="/ai-lessons-for-kids/" data-cta="kids-games-2026-12-09-early-kids">See AI lessons for kids →</a>
+    </div>
+
+    <h2>A story is not a game</h2>
+
+    <p>She had seen an ad for a mobile game and loved its story: a mother and her daughter with no home, freezing in winter, and the player helps them. Every level you win earns money, and the money pays for upgrades: fix the window that lets the cold in, build a chimney, fill the kitchen.</p>
+
+    <p>A lovely story. But when I asked "what happens on the screen when you play?", she couldn't say. That's not a weakness of hers. It's the most common gap I see, in kids and in adults: we describe the <em>why</em> and skip the <em>how</em>. An AI can't build a game from a feeling, so it fills the gap with its own guesses, and the result is its game, not yours.</p>
+
+    <p>So we separated the two, the way game designers do. Think of Super Mario. The story is "save the princess". Nobody plays Mario for the story. They play because running and jumping feels good. That's the mechanic.</p>
+
+    <h2>Borrow a mechanic that already works</h2>
+
+    <p>Inventing a brand-new mechanic is hard. Borrowing a proven one is how real studios start. She loves Subway Surfers, so we used its core idea: a character runs forward on three lanes and switches lanes to dodge obstacles.</p>
+
+    <p>Then she put her story on top. The mother runs through the snow, collects wood and food to keep her daughter and their home warm, and dodges rocks, holes and wild animals. Three lives. A short level. In her words, typed by her into Claude, the prompt looked roughly like this:</p>
+
+    <div class="prompt-box">
+      <span class="prompt-label">Her prompt (lightly tidied)</span>
+      <button class="copy-btn" data-copy="herPrompt" type="button">Copy</button>
+<pre id="herPrompt">Build a mini-game that users of my study app can play every time
+they finish a 25-minute study session. It gives them a 5-minute game break.
+The goal: help a homeless mother and daughter stay warm during winter.
+The mum gathers money, wood and food to keep her daughter and her house warm,
+while avoiding obstacles like rocks, holes and wild animals.
+It's a 2D game, similar to Subway Surfers.
+I have 3 lives. Hitting an obstacle loses a life.</pre>
+    </div>
+
+    <p>A few minutes later, Claude handed back a game it named <strong>Warm Home Run</strong>. We exported it as a single HTML file, she double-clicked it, and she was playing.</p>
+
+    <figure class="post-figure">
+      <img class="tall" src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-runner-game.webp" width="732" height="1008" alt="Warm Home Run, a runner game a 13-year-old made with Claude: a mother in a red coat runs on three snowy lanes past wolves, coins and firewood" loading="lazy">
+      <figcaption>Warm Home Run: three lanes, coins, firewood and food to collect, wolves to dodge. Arrow keys on a laptop, swipe on a phone.</figcaption>
+    </figure>
+
+    <p>Her first reaction: "Oh, I can use the arrows on my keyboard?" Her second: playing again. That's the best test of any game.</p>
+
+    <figure class="post-figure">
+      <img src="/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai-game-over-study-break.webp" width="530" height="486" alt="Game over screen: you collected 10 coins, 5 food and 5 wood. Try again. Game break: 3:46 left" loading="lazy">
+      <figcaption>Look at the bottom line: "Game break: 3:46 left". The game knows it's a reward, and sends you back to studying when the break is over.</figcaption>
+    </figure>
+
+    <h2>The four rules of a good mini-game</h2>
+
+    <p>Before she built anything, we agreed on four rules that game designers use for short games. They make the prompt clearer and the game better:</p>
+
+    <ol>
+      <li><strong>One level lasts about a minute.</strong> Short enough to be a reward, not a new way to procrastinate.</li>
+      <li><strong>Simple controls.</strong> Arrow keys, a tap or a swipe.</li>
+      <li><strong>It starts easy and gets harder.</strong> The first seconds should feel like a win.</li>
+      <li><strong>It ends clearly.</strong> "Level complete!" or "Game over", never a game that just stops.</li>
+    </ol>
+
+    <h2>The best decision of the lesson was hers</h2>
+
+    <p>A game is also a set of rules, and she wrote those herself. Ten points for every flashcard she knows, a 50-point bonus for finishing a 25-minute focus session, and 150 points to unlock one level. A full study session earns about one level: study first, play second.</p>
+
+    <p>Then I asked a design question: when you get a card wrong and press "Again", should it cost you points? Her answer, almost word for word: no, because if it costs points, people will stop pressing "Again", and then they won't really learn their lessons. So "Again" earns zero, never a penalty.</p>
+
+    <p>That's product thinking. She spotted that a points system can reward the wrong behaviour, and fixed it before it shipped. No AI made that call.</p>
+
+    <h2>How to try it at home</h2>
+
+    <ol>
+      <li><strong>Start from something your child already loves.</strong> A game they play, a story they care about, a subject they find boring.</li>
+      <li><strong>Ask for the story in one sentence.</strong> "Who are we helping, and why?"</li>
+      <li><strong>Ask for the mechanics in one sentence.</strong> "What do your fingers do?" If they get stuck, borrow a mechanic from a game they know: lanes, catching, matching, tapping.</li>
+      <li><strong>Add the four rules</strong> and paste the prompt below into Claude or a similar assistant.</li>
+      <li><strong>Play, then change one thing at a time.</strong> "Make the start easier." "Add a sound when I collect wood." One change per message.</li>
+    </ol>
+
+    <div class="prompt-box">
+      <span class="prompt-label">Game prompt to copy</span>
+      <button class="copy-btn" data-copy="gamePrompt" type="button">Copy</button>
+<pre id="gamePrompt">Build a mini-game as a single web page called "[name]".
+STORY: [who we help and why, in one sentence].
+MECHANICS: [what the player does on the screen, in one sentence].
+Controls: arrow keys on a laptop, swipe on a phone.
+One level lasts about 60 seconds and gets a bit harder over time.
+I have 3 lives. End screens: "Level complete!" or "Game over".</pre>
+    </div>
+
+    <h2>Keep it safe</h2>
+
+    <p>The rules we use in every kids' lesson: no real names, photos or school names in prompts; nicknames only on any leaderboard; and nothing goes online without a parent saying yes. Her leaderboard will start on her own device, and a version shared with friends comes later, only with her parents' OK. Check the age rules of the AI tool you use, and use a parent's account where they apply.</p>
+
+    <h2>What's next for her</h2>
+
+    <p>Her homework is the real exam: invent two games of her own, story and mechanics, without me. Next lesson we add the leaderboard. And her original idea, coins that buy upgrades to make the family's home warmer, is still waiting to be built. Now she knows how to describe it.</p>
+
+    <h2>Questions parents ask</h2>
+    <div class="faq">
+      <details><summary>Can kids really build a game with AI without coding?</summary><p>Yes. With a tool like Claude, a child describes the game in plain words and gets a playable web page back in a few minutes. The skill they practise is describing clearly: the story, the mechanics and the rules.</p></details>
+      <details><summary>What age is right for building games with AI?</summary><p>From about 10, with a parent or teacher nearby. Teens of 13 to 15 can usually write and improve their own prompts after one guided session.</p></details>
+      <details><summary>Which AI tool should my child use?</summary><p>Any assistant that can create interactive pages works. In my lessons we use Claude, which shows the game next to the chat and can export it as a single HTML file the family can open in a browser.</p></details>
+      <details><summary>Is it safe for kids to build games with AI?</summary><p>It can be, with simple rules: no real names, photos or school names in prompts, nicknames only on leaderboards, and nothing shared online without a parent's OK. Check the AI tool's age rules and use a parent's account where needed.</p></details>
+      <details><summary>How long does it take to build a first game?</summary><p>The first playable version took about five minutes to generate. Most of the lesson went into the thinking: turning a story into clear mechanics, then testing and changing one thing at a time.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>Want your child to build their own game, or their own study app?</h3>
+      <p>One-to-one AI lessons for kids and teens aged 10 to 17: they think, AI helps, and every student leaves with a real project. Parents are copied on every lesson recap.</p>
+      <a href="/ai-lessons-for-kids/" data-cta="kids-games-2026-12-09-end-kids">See AI lessons for kids →</a>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="cta-secondary" data-cta="kids-games-2026-12-09-end-book">Book a call</a>
+    </div>
+
+    <p class="sources"><strong>Note:</strong> the student's name and some details are left out to protect her privacy. The game, the prompt and the point rules come from a real lesson on 9 Dec 2026.</p>
+
+    <div class="related">
+      <span class="related-label">Keep reading</span>
+      <a href="/ai-lessons-for-kids/school-subjects/">AI lessons for kids: school subjects and study systems →</a>
+      <a href="/ai-lessons-for-kids/teen-entrepreneurs/">AI lessons for teen entrepreneurs →</a>
+      <a href="/ai-lessons-for-kids/online-safety/">AI and online safety for kids →</a>
+    </div>
+
+  </div>
+</article>
