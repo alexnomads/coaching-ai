@@ -11,6 +11,8 @@ spec["slugs"] = {"en": slug, "es": local_slug, "it": local_slug} (required): fil
 _tools/seo_image_names.py, e.g. <slug>.webp (1600x900), <slug>-vertical.webp (1080x1350),
 <slug>-steps.webp / -steps-vertical.webp (if items), <slug>-guide.png (og, 1200x630); localized descriptors for ES/IT.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+from readable_type import make_readable  # readable text in every image (rule, 9 Dec 2026)
 import sys, json, base64, pathlib, html, io
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -137,6 +139,7 @@ def main(spec_path):
             pg = b.new_page(viewport={"width": w, "height": h})
             pg.set_content(f"<html><head><style>{css}</style></head><body>{markup}</body></html>")
             pg.wait_for_timeout(300)
+            for c in make_readable(pg, w): print(path, "readable:", c)
             png = pg.screenshot(clip={"x": 0, "y": 0, "width": w, "height": h})
             im = Image.open(io.BytesIO(png)).convert("RGB")
             if fmt == "webp":

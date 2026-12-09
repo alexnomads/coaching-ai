@@ -15,6 +15,8 @@ import datetime, json, os, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ENFORCE_FROM = datetime.date(2026, 11, 26)   # posts before this are a known backlog (listed, not failing)
 GRACE_DAYS = 1
+SLUG_RULE_FROM = datetime.date(2026, 12, 7)   # ES/IT posts from here on must have translated slugs
+slug_fail = []
 
 slugs = json.loads((ROOT / "_tools/blog_slugs.json").read_text())
 today = datetime.date.today()
@@ -29,8 +31,15 @@ for f in sorted((ROOT / "blog").glob("*.html")):
     miss = [l for l in ("es", "it") if not (ROOT / f"blog/{slugs.get(slug, {}).get(l, slug)}.{l}.html").exists()]
     if miss:
         rows.append((d, slug, miss))
+    # Rule (9 Dec 2026): every ES/IT version needs a translated keyword slug, never the English one.
+    if d and d >= SLUG_RULE_FROM:
+        for l in ("es", "it"):
+            if (ROOT / f"blog/{slug}.{l}.html").exists() and slugs.get(slug, {}).get(l, slug) == slug:
+                slug_fail.append(f"FAIL {d} {slug}: {l.upper()} version must use a translated slug (meta.json local_slug)")
 
-fail = 0
+fail = len(slug_fail)
+for line in slug_fail:
+    print(line)
 for d, slug, miss in sorted(rows, key=lambda r: (r[0] or datetime.date.min), reverse=True):
     enforced = sys.argv.count("--all") or (d and d >= ENFORCE_FROM and (today - d).days >= GRACE_DAYS)
     print(("FAIL " if enforced else "backlog ") + f"{d} {slug}: missing {', '.join(miss)}")

@@ -1,4 +1,6 @@
 """Shareable images for the 'AI agents are your next customers' post: horizontal (desktop) + vertical 4:5 (mobile/Instagram)."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+from readable_type import make_readable  # readable text in every image (rule, 9 Dec 2026)
 import base64, pathlib, sys
 from playwright.sync_api import sync_playwright
 
@@ -147,6 +149,7 @@ def main(out):
                 pg = b.new_page(viewport={"width": w, "height": h})
                 pg.set_content(f"<html><head><style>{FONTS}{CSS}</style></head><body>{fn(w, h)}</body></html>")
                 pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(250)
+                for c in make_readable(pg, w): print(name, "readable:", c)
                 ov = pg.evaluate("[...document.querySelectorAll('.c *')].filter(e=>{const r=e.getBoundingClientRect();return r.right>innerWidth+1||r.bottom>innerHeight+1}).length")
                 suffix = "" if name == "og" else ("-v" if h > w else "-h")
                 f = out / f"{name}{suffix}.png"
