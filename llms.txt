@@ -86,6 +86,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Best AI voice agent for small business (2026 comparison)](https://aicoachalex.com/blog/best-ai-voice-agent-small-business.html): Best AI voice agent for small business in 2026: Goodcall, Retell AI, Vapi, Bland, Smith.ai, RingCentral and Synthflow compared on price, setup time and fit.
 - [What is Meta Muse? How to use Meta's AI agent](https://aicoachalex.com/blog/what-is-meta-muse-ai-agent.html): Meta Muse explained: what the AI agent does, what it costs (free, $20, $100), privacy controls, the EU launch and 5 first tasks to try this week.
 - [How Your Kids Can Easily Build Games With AI](https://aicoachalex.com/blog/how-kids-can-build-games-with-ai.html): A 13-year-old built a playable game with Claude in one lesson. The trick: split story from mechanics. Steps, a prompt to copy and safety tips for parents.
 - [Cohere Transcribe 2: free AI call transcription](https://aicoachalex.com/blog/cohere-transcribe-2-free-meeting-transcription-small-business.html): Cohere released free, open Transcribe 2 and Nano on 7 Dec 2026: 14 languages, word timestamps, built for laptops. What it does and how to use it.

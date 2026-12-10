@@ -254,5 +254,9 @@
  "voice-ai-answer-your-phone-four-questions": {
   "es": "ia-contestar-telefono-negocio-cuatro-preguntas",
   "it": "ia-rispondere-telefono-attivita-quattro-domande"
+ },
+ "best-ai-voice-agent-small-business": {
+  "es": "mejor-agente-de-voz-ia-para-pymes",
+  "it": "miglior-agente-vocale-ai-per-pmi"
  }
 }
