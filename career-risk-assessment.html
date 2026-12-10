@@ -342,6 +342,44 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 <meta property="og:image" content="https://aicoachalex.com/ALEXAICOACH-SHAREv2.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Career Risk Assessment", "description": "Find out how exposed your role is to AI in 2 minutes. Get your personal risk score across 289 professions and 26 industries, plus a plan based on your result.", "url": "https://aicoachalex.com/career-risk-assessment.html", "author": {"@type": "Person", "@id": "https://aicoachalex.com/#alessandro", "name": "Alessandro Capezza", "url": "https://aicoachalex.com/about.html", "sameAs": ["https://www.linkedin.com/in/alessandrocapezza/", "https://www.instagram.com/alexislimitless/", "https://www.youtube.com/@alexislimitless", "https://www.superprof.es/asesoramiento-coaching-profesional-para-profesionales-desean-impulsar-carrera-automatizar-procesos-quedarse-atras.html", "https://www.superprof.es/clases-online-inteligencia-artificial-reemplazar-pero-alguien-use-mejor-aseguremonos.html", "https://medium.com/@Alexnomads", "https://about.me/alessandro.capezza", "https://maps.app.goo.gl/XujNNN2Rtkp3RoAt9", "https://preply.com/en/tutor/7763657"]}, "inLanguage": "en"}</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style id="risk-2d">
+/* 2D site style for the risk test */
+:root{--f-disp:'Fraunces',Georgia,serif;--f-body:'Instrument Sans',system-ui,sans-serif;--f-mono:'IBM Plex Mono',ui-monospace,monospace;--sh:4px 4px 0 #0d0c0a}
+body{font-family:var(--f-body)!important;font-weight:400!important;background:#f8f6f1!important}
+.quiz-title,.step-question,.exp-card h4,.ai-item h4,.results-header h2,.cta-result h3,.explore-courses h3,.loading-title,.score-num,.action-title{font-family:var(--f-disp)!important;letter-spacing:-.02em}
+.quiz-eyebrow,.quiz-meta span,.progress-labels span,.step-label,.score-type,.score-badge,.explore-label,.explore-tag,.cta-note,.loading-step-item,.ind-risk,.risk-pct,.risk-label{font-family:var(--f-mono)!important}
+.quiz-eyebrow{color:#3d6b22!important}
+.progress-track{height:10px!important;border:2px solid #0d0c0a;border-radius:999px;background:#fff!important;overflow:hidden}
+.progress-fill{background:#9fe870!important;border-radius:999px}
+.industry-card,.job-item,.exp-card,.ai-item,.explore-card,.job-search{border:2px solid #0d0c0a!important;border-radius:14px!important;background:#fff!important;box-shadow:var(--sh);transition:transform .15s,box-shadow .15s,background .15s!important}
+.industry-card:hover,.job-item:hover,.exp-card:hover,.ai-item:hover,.explore-card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #0d0c0a;background:#edf7e6!important}
+.industry-card.selected,.job-item.selected,.exp-card.selected,.ai-item.selected{background:#9fe870!important;color:#0d0c0a!important}
+.industry-card.selected *,.job-item.selected *,.exp-card.selected *,.ai-item.selected *{color:#0d0c0a!important}
+.industry-grid,.job-list,.exp-grid,.ai-list{gap:12px!important}
+.job-search{padding-left:2.6rem!important}
+.btn-next,.btn-cta-result{background:#0d0c0a!important;color:#f8f6f1!important;border:2px solid #0d0c0a!important;border-radius:999px!important;box-shadow:4px 4px 0 #9fe870;font-family:var(--f-body)!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important}
+.btn-next:disabled{opacity:.35;box-shadow:none}
+.btn-back-step,.btn-telegram{border:2px solid #0d0c0a!important;border-radius:999px!important;background:#fff!important;color:#0d0c0a!important;font-family:var(--f-body)!important;text-transform:none!important;letter-spacing:0!important}
+.score-card{border:2px solid #0d0c0a!important;border-radius:18px!important;box-shadow:var(--sh)}
+.score-card.displacement{background:#163300!important;color:#f8f6f1!important}
+.score-card.displacement *{color:#f8f6f1}
+.score-card.displacement .score-num{color:#9fe870!important}
+.score-card.replacement{background:#fff!important}
+.action-item{border:2px solid #0d0c0a!important;border-radius:14px!important;background:#fff!important}
+.cta-result{background:#0d0c0a!important;color:#f8f6f1!important;border-radius:22px!important;border:2px solid #0d0c0a}
+.cta-result h3{color:#f8f6f1!important}
+.cta-result .btn-cta-result{background:#9fe870!important;color:#0d0c0a!important;box-shadow:4px 4px 0 #f8f6f1}
+.explore-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))!important;gap:14px!important}
+.explore-card{position:relative;display:flex!important;flex-direction:column;gap:.4rem;padding:1.2rem 1.3rem 1.3rem!important;text-decoration:none;color:#0d0c0a!important}
+.explore-card strong{font-family:var(--f-disp);font-weight:900;font-size:1.25rem;line-height:1.1}
+.explore-card .d{color:#3a372f;font-size:.95rem;line-height:1.45}
+.explore-card .go{margin-top:auto;padding-top:.5rem;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.explore-tag{align-self:flex-start;background:#9fe870!important;color:#0d0c0a!important;border:1.5px solid #0d0c0a;border-radius:999px!important;padding:.2rem .6rem!important}
+.explore-card.rec{background:#edf7e6!important;outline:3px solid #9fe870;outline-offset:3px}
+.explore-card .rec-b{display:none;position:absolute;top:-12px;right:12px;background:#0d0c0a;color:#9fe870;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:.3rem .65rem}
+.explore-card.rec .rec-b{display:block}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -550,13 +588,15 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
     <div class="explore-courses">
       <div class="explore-label">Prefer to learn on your own first?</div>
       <h3>Explore the courses.</h3>
-      <p>Self-paced tracks built from real client work — pick the skill that closes the gap your report just showed.</p>
+      <p>Self-paced tracks built from real client work. The ones marked for you fit your industry best.</p>
       <div class="explore-grid">
-        <a class="explore-card" href="/ai-video-course-booking.html"><span class="explore-tag">Course</span><strong>AI VideoGen</strong><span>Direct AI video like a filmmaker: consistent characters, camera moves, a real pipeline.</span><em>Explore →</em></a>
-        <a class="explore-card" href="/voice-ai-agents.html"><span class="explore-tag">Course</span><strong>Voice AI Agents</strong><span>Design, evaluate and ship voice agents that hold up past the demo.</span><em>Explore →</em></a>
-        <a class="explore-card" href="/personal-ai-setup.html"><span class="explore-tag">Course</span><strong>Personal AI Setup</strong><span>Turn AI from a smarter Google into a working member of your team.</span><em>Explore →</em></a>
-        <a class="explore-card" href="/openclaw-ai-agent-setup.html"><span class="explore-tag">Free guide</span><strong>Configure an OpenClaw Agent</strong><span>Your own 24/7 AI assistant on Telegram or Discord, step by step.</span><em>Explore →</em></a>
-        <a class="explore-card" href="/120-prompts.html"><span class="explore-tag">Free</span><strong>120 AI Prompts</strong><span>Ready-to-use prompts for every career, sorted by role.</span><em>Explore →</em></a>
+        <a class="explore-card" data-course="life" href="/personal-ai-agent.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Course</span><strong>Your Own AI</strong><span class="d">Your own AI for your own life: it remembers your family, drafts your week and tracks the boring stuff, in the messaging app you already use.</span><span class="go">Explore →</span></a>
+        <a class="explore-card" data-course="video" href="/ai-video-course-booking.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Course</span><strong>AI VideoGen</strong><span class="d">Direct AI video like a filmmaker: camera movement, shot composition and a repeatable production workflow.</span><span class="go">Explore →</span></a>
+        <a class="explore-card" data-course="voice" href="/voice-ai-agents.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Course</span><strong>Voice AI Agents</strong><span class="d">Design, evaluate and ship voice AI agents that hold up past the demo.</span><span class="go">Explore →</span></a>
+        <a class="explore-card" data-course="setup" href="/personal-ai-setup.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Course</span><strong>Personal AI Setup</strong><span class="d">Stop using AI like a smarter Google. Set it up as a working member of your team.</span><span class="go">Explore →</span></a>
+        <a class="explore-card" data-course="prompts" href="/120-prompts.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Free</span><strong>120 AI Prompts</strong><span class="d">Copy-paste prompts for work in 6 career tracks: ops, marketing, sales, compliance, freelancing and career moves.</span><span class="go">Explore →</span></a>
+        <a class="explore-card" data-course="finance" href="/ai-for-your-finances.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Course</span><strong>AI for Your Finances</strong><span class="d">10 lessons on researching investments with AI: free data, a news dashboard, earnings calls, portfolio tracking.</span><span class="go">Explore →</span></a>
+        <a class="explore-card" data-course="watch" href="/use-cases/ai-competitor-market-watch.html"><span class="rec-b">Recommended for you</span><span class="explore-tag">Free guide</span><strong>AI Competitor Watch</strong><span class="d">Your competitors’ week on your desk every Monday at 8:00. A real case, step by step.</span><span class="go">Explore →</span></a>
       </div>
     </div>
 
@@ -1185,6 +1225,12 @@ if(t)t.addEventListener('click',function(e){if(window.matchMedia('(hover:hover)'
 document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+<script id="risk-courses-js">
+(function(){var MAP={office:['setup','prompts','life'],finance:['finance','setup','prompts'],retail:['voice','prompts','setup'],marketing:['video','prompts','watch'],tech:['voice','setup','watch'],law:['setup','prompts','life'],manufacturing:['setup','watch','prompts'],transport:['setup','voice','prompts'],business:['watch','setup','voice'],gig:['video','prompts','life'],gov:['setup','prompts','life'],seasonal:['prompts','life','setup'],hospitality:['voice','video','prompts'],agri:['setup','prompts','life'],safety:['setup','prompts','life'],military:['setup','prompts','life'],energy:['setup','watch','prompts'],education:['setup','video','prompts'],food:['voice','video','prompts'],health:['voice','setup','prompts'],social:['setup','prompts','life'],arts:['video','prompts','setup'],construction:['setup','voice','watch'],engineering:['setup','watch','prompts'],science:['setup','prompts','watch']};
+function mark(){try{var id=state&&state.industry&&state.industry.id;var recs=MAP[id]||['setup','prompts','life'];var g=document.querySelector('.explore-grid');if(!g)return;var cards=[].slice.call(g.querySelectorAll('.explore-card'));cards.forEach(function(c){c.classList.toggle('rec',recs.indexOf(c.dataset.course)>-1)});cards.sort(function(a,b){return recs.indexOf(b.dataset.course)>-1?1:recs.indexOf(a.dataset.course)>-1?-1:0}).forEach(function(c){g.appendChild(c)});}catch(e){}}
+if(typeof window.calculateResults==='function'){var o=window.calculateResults;window.calculateResults=function(){var r=o.apply(this,arguments);mark();setTimeout(mark,800);return r;};}
 })();
 </script>
 </body>
