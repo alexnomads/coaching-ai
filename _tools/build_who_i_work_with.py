@@ -146,13 +146,13 @@ def nav(lang, alts):
   <div class="sn-in">
     <a class="sn-logo" href="/" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
     <div class="sn-links">
-      <a href="/#method">Method</a>
+      <a href="/">For Business</a>
+      <a href="/ai-career-coach.html">Career</a>
       <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
       <a href="/blog/">Blog</a>
-      <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
-      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Courses <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m">{courses}</div></div>
-      <a href="{UI['en']['base']}" class="sn-cur">Who I Work With</a>
-      <a href="/ai-lessons-for-kids/">AI for Kids</a>
+      <a href="/ai-business-roadmap/">Business Roadmap</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Courses <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
+      <a href="/who-i-work-with/">Who I Work With</a><a href="/ai-lessons-for-kids/">AI for Kids</a>
       <a href="/about.html">About</a>
     </div>
     <div class="sn-right">
@@ -163,23 +163,16 @@ def nav(lang, alts):
     </div>
   </div>
   <div class="sn-mob">
-    <a href="/#method">Method</a>
+    <a href="/">For Business</a>
+    <a href="/ai-career-coach.html">Career</a>
     <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
     <a href="/blog/">Blog</a>
-    <a href="/openclaw-ai-agent-setup.html">Configure OpenClaw Agent</a>
+    <a href="/ai-business-roadmap/">Business Roadmap</a>
     <a class="sn-mob-sub" href="/courses.html">Courses →</a>
-    {mob}
-    <a href="{UI['en']['base']}" class="sn-cur">Who I Work With</a>
-    <a href="/ai-lessons-for-kids/">AI for Kids</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
+    <a href="/who-i-work-with/">Who I Work With</a><a href="/ai-lessons-for-kids/">AI for Kids</a>
     <a href="/about.html">About</a>
-    {sw}
-    <a class="sn-cta-m sn-cta" href="{BOOK}" target="_blank" rel="noopener">Book Diagnostic</a>
-  </div>
-</div>"""
-    t = NAV_TPL[lang].replace('class="sn sn-dark"', 'class="sn"').replace("/assets/aicoachalex-mark.png", "/assets/aicoachalex-mark-96.webp")
-    t = t.replace(f'href="{UI[lang]["old_page"]}" class="sn-cur"', f'href="{UI[lang]["base"]}" class="sn-cur"')
-    t = re.sub(r'(<a href="%s" class="sn-cur">[^<]+</a>)' % re.escape(UI[lang]["base"]), lambda m: m.group(1) + f'\n      <a href="{KIDS_LINK[lang][0]}">{KIDS_LINK[lang][1]}</a>\n      <a href="/about.{lang}.html">{ABOUT_LINK[lang]}</a>', t)
-    t = re.sub(r'<div class="sn-lang">.*?</div>', lambda m: sw, t, flags=re.S)
+    <div class="sn-lang">.*?</div>', lambda m: sw, t, flags=re.S)
     return t
 
 
