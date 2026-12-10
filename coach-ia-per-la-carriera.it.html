@@ -164,6 +164,16 @@ fbq('track', 'PageView');
 .cc-score li span{font-size:14.5px;color:#3a372f;text-align:right}
 .cc-score .m{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;margin-top:16px}
 .cc-score .tag{font-family:var(--f-display);font-style:italic;font-weight:900;font-size:22px;line-height:1.2;margin-top:14px;padding-top:14px;border-top:3px solid var(--lime);display:inline-block}
+.cc-phone{justify-self:center;position:relative;width:min(300px,78vw);border:3px solid var(--ink);border-radius:38px;padding:10px;background:var(--ink);box-shadow:10px 10px 0 var(--lime)}
+.cc-phone video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;background:#222}
+.cc-phone::before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:84px;height:8px;border-radius:4px;background:rgba(0,0,0,.7);z-index:2}
+.cc-snd{position:absolute;bottom:22px;right:22px;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:var(--lime);color:var(--ink);font-size:20px;cursor:pointer;display:grid;place-items:center;z-index:3}
+.cc-band{padding-top:0!important;border-top:0!important}
+.cc-band .cc-score ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cc-band .cc-score{display:grid;gap:4px}
+.cc-band .cc-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+@media (max-width:860px){.cc-band .cc-score ul{grid-template-columns:1fr}}
+.cc-road iframe{display:block;width:100%;border:0;height:1150px;background:transparent}
 .cc-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .cc-card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:22px;box-shadow:var(--sh)}
 .cc-card .n{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--muted)}
@@ -212,13 +222,12 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
     <a class="sn-logo" href="/index.it.html" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
     <div class="sn-links">
       <a href="/index.it.html">Per le Aziende</a>
-      <a href="/index.it.html#method">Metodo</a>
+      <a href="/coach-ia-per-la-carriera.it.html" class="sn-cur">Carriera</a>
       <a class="nav-quiz" href="/career-risk-assessment.html">Quiz sul Rischio</a>
       <a href="/blog/index.it.html">Blog</a>
       <a href="/it/roadmap-ai-per-il-business/">Roadmap per il business</a>
       <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Corsi <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
-      <a href="/it/con-chi-lavoro/" >Con Chi Lavoro</a>
-      <a href="/it/corsi-ai-per-ragazzi/">AI per Ragazzi</a>
+      <a href="/it/con-chi-lavoro/">Con Chi Lavoro</a><a href="/it/corsi-ai-per-ragazzi/">AI per Ragazzi</a>
       <a href="/about.it.html">Chi sono</a>
     </div>
     <div class="sn-right">
@@ -230,15 +239,14 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   </div>
   <div class="sn-mob">
     <a href="/index.it.html">Per le Aziende</a>
-    <a href="/index.it.html#method">Metodo</a>
+    <a href="/coach-ia-per-la-carriera.it.html" class="sn-cur">Carriera</a>
     <a class="nav-quiz" href="/career-risk-assessment.html">Quiz sul Rischio</a>
     <a href="/blog/index.it.html">Blog</a>
     <a href="/it/roadmap-ai-per-il-business/">Roadmap per il business</a>
     <a class="sn-mob-sub" href="/courses.html">Corsi →</a>
     <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
-    <a href="/it/con-chi-lavoro/" >Con Chi Lavoro</a>
-      <a href="/it/corsi-ai-per-ragazzi/">AI per Ragazzi</a>
-      <a href="/about.it.html">Chi sono</a>
+    <a href="/it/con-chi-lavoro/">Con Chi Lavoro</a><a href="/it/corsi-ai-per-ragazzi/">AI per Ragazzi</a>
+    <a href="/about.it.html">Chi sono</a>
     <div class="sn-lang"><a href="/ai-career-coach.html" hreflang="en" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/coach-ia-para-tu-carrera.es.html" hreflang="es" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/coach-ia-per-la-carriera.it.html" class="on" hreflang="it" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
     <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Prenota Diagnosi</a>
   </div>
@@ -255,12 +263,22 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
       <div class="cc-ctas"><a class="btn btn-lime" href="/career-risk-assessment.html">Fai il test di 2 min →</a><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Prenota la call diagnostica — 49€</a></div>
       <div class="cc-hi"><div class="cc-face"><canvas id="ccFace" width="16" height="16" aria-hidden="true"></canvas></div><div><b>Ciao, sono Alex.</b><span>Aiuto i professionisti a usare l'IA come leva invece di temerla.</span></div></div>
     </div>
+    <div class="cc-phone">
+      <video id="ccVideo" autoplay muted loop playsinline preload="metadata" poster="/assets/ai-career-coach-alessandro-capezza-poster.jpg"><source src="/assets/first_content_Ua09.5.mp4" type="video/mp4"></video>
+      <button type="button" class="cc-snd" id="ccSnd" aria-label="Sound on">&#128263;</button>
+    </div>
+  </section>
+
+  <section class="cc-band">
     <aside class="cc-score" aria-label="Il tuo livello di rischio">
       <div class="t">Il tuo livello di rischio</div>
       <ul><li><b>Il tuo ruolo</b><span>rischio misurato</span></li><li><b>Le tue competenze</b><span>confrontate col mercato</span></li><li><b>Il tuo piano</b><span>prossimo passo chiaro</span></li><li><b>Tempo</b><span>2 minuti</span></li></ul>
-      <div class="m">289 ruoli · 26 settori · gratis</div>
-      <div class="tag">Orchestra l'IA.<br>Non competere con lei.</div>
+      <div class="cc-foot"><div class="m">289 ruoli · 26 settori · gratis</div><div class="tag">Orchestra l'IA.<br>Non competere con lei.</div></div>
     </aside>
+  </section>
+
+  <section class="cc-road" id="roadmap">
+    <iframe src="/career-roadmap-embed.it.html" title="Il tuo lavoro è al sicuro dall'IA?" loading="lazy" scrolling="no"></iframe>
   </section>
 
   <section id="how">
@@ -617,6 +635,8 @@ var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEven
 <script>
 (function(){var PAL={H:'#2b1d14',h:'#4a3426',S:'#d9a27c',s:'#b98060',e:'#1a1a1a',m:'#7a2e22',w:'#ffffff',T:'#141414'};
 var F=['...hHhHHhHHh....','..hHHHHHHHHHHh..','.hHHhHHHHHHhHHh.','.HHHHHHHHHHHHHH.','.HHHSSSSSSSSHHH.','.HHSSSSSSSSSSHH.','.HSShhSSSShhSSH.','sSSSeSSSSSSeSSSs','.SSSSSSssSSSSSS.','.SSSSSSssSSSSSS.','.SSSmwwwwwwmSSS.','..SSSmmmmmmSSS..','..sSSSSSSSSSSs..','...sSSSSSSSSs...','.....SSSSSS.....','..TTTTTTTTTTTT..'];
+var v=document.getElementById('ccVideo'),b=document.getElementById('ccSnd');if(v&&b)b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.play();}b.innerHTML=v.muted?'&#128263;':'&#128266;';b.setAttribute('aria-label',v.muted?'Sound on':'Sound off');});
+window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.data||!e.data.rmEmbedHeight)return;var f=document.querySelector('.cc-road iframe');if(f)f.style.height=(e.data.rmEmbedHeight+4)+'px';});
 var c=document.getElementById('ccFace');if(!c)return;var x=c.getContext('2d');
 F.forEach(function(r,y){for(var i=0;i<r.length;i++){var k=PAL[r[i]];if(k){x.fillStyle=k;x.fillRect(i,y,1,1)}}});})();
 </script>

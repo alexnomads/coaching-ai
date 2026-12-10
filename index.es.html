@@ -472,6 +472,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .nav-mobile-links .nav-mobile-sublabel a{display:inline;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
 </style>
 <style id="site-nav-css">
+.sn-dd:focus-within .sn-dd-m{display:flex}
 /* ===== Shared site nav (same on every page) ===== */
 .nav-quiz{display:inline-flex;align-items:center;background:#9fe870;color:#0d0c0a!important;padding:5px 12px;border-radius:999px;font-weight:600;text-decoration:none!important;white-space:nowrap;line-height:1.25;animation:navQuizPulse 2.6s ease-out infinite}
 .nav-quiz:hover{background:#b3f08c}
@@ -653,86 +654,43 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 <!-- Custom Cursor -->
 <div class="cursor" id="cursor"></div>
 
-<!-- Navigation -->
-<nav>
-  <span class="nav-logo-spacer" aria-hidden="true"></span>
-  
-  <ul class="nav-links">
-    <li><a href="#method">Método</a></li>
-    <li><a href="#owners" class="idx-quiz-src">Para Negocios</a></li>
-    <li><a href="/coach-ia-para-tu-carrera.es.html">Carrera</a></li>
-    <li><a href="blog/index.es.html">Blog</a></li>
-        <li><a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a></li>
-    <li class="nav-dropdown">
-      <a href="/courses.html" class="nav-dropdown-toggle" id="coursesDropdownToggle" aria-haspopup="true">Cursos</a>
-    </li>
-    <li><a href="https://aicoachalex.com/es/con-quien-trabajo/">Con Quién Trabajo</a></li>
-    <li><a href="https://aicoachalex.com/es/clases-de-ia-para-ninos/">IA para Niños</a></li>
-    <li><a href="/about.es.html">Sobre mí</a></li>
-    <li class="nav-lang"><a href="/" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/index.es.html" class="active" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/index.it.html" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></li>
-        <li><a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="nav-cta">Reservar Diagnóstico</a></li>
-  </ul>
-  
-  <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-</nav>
-<a class="nav-quiz idx-quiz" id="idxQuiz" href="#owners">Para Negocios</a>
-
-<!-- Site logo: rendered OUTSIDE <nav> for the same reason as the Courses
-     dropdown below -- <nav> uses mix-blend-mode:difference, which would
-     make an opaque logo image blend/vanish against whatever's behind it
-     instead of staying solid. Also lets it animate independently: it
-     starts centered and larger near the top of the page, then shrinks
-     into the nav's top-left corner once the user scrolls. -->
-<a href="/" class="site-logo" id="siteLogo" aria-label="AI Coach Alex — home">
-  <img src="/assets/aicoachalex-mark.png" alt="AI Coach Alex">
-</a>
-
-<!-- Courses dropdown menu: rendered OUTSIDE <nav> on purpose. <nav> uses
-     mix-blend-mode:difference (for the white-text-over-video look), which
-     would blend this panel's solid background against whatever's behind
-     it and make it look transparent/unreadable. Positioned via JS instead
-     of CSS so it still visually sits under the "Courses" toggle. -->
-<ul class="nav-dropdown-menu" id="coursesDropdownMenu">
-  <li><a href="/personal-ai-agent.html">Your Own AI</a></li>
-  <li><a href="/ai-video-course-booking.html">AI VideoGen</a></li>
-  <li><a href="/voice-ai-agents.html">Voice AI Agents</a></li>
-  <li><a href="/personal-ai-setup.html">Personal AI Setup</a></li>
-  <li><a href="/120-prompts.html">120 Prompts</a></li><li><a href="/ai-for-your-finances.html">AI for Your Finances</a></li><li><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></li>
-  <li><a href="/graph-engineering.html">Graph Engineering</a></li>
-</ul>
-
-<!-- Mobile Menu -->
-<div class="nav-mobile-menu" id="navMobileMenu">
-  <button class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-      <path d="M18 6L6 18M6 6l12 12"/>
-    </svg>
-  </button>
-  <ul class="nav-mobile-links">
-    <li><a href="#method">Método</a></li>
-    <li><a href="#owners" class="nav-quiz">Para Negocios</a></li>
-    <li><a href="/coach-ia-para-tu-carrera.es.html">Carrera</a></li>
-    <li><a href="blog/index.es.html">Blog</a></li>
-        <li><a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a></li>
-    <li class="nav-mobile-sublabel"><a href="/courses.html">Cursos →</a></li>
-    <li class="nav-mobile-course"><a href="/personal-ai-agent.html">Your Own AI</a></li>
-    <li class="nav-mobile-course"><a href="/ai-video-course-booking.html">AI VideoGen</a></li>
-    <li class="nav-mobile-course"><a href="/voice-ai-agents.html">Voice AI Agents</a></li>
-    <li class="nav-mobile-course"><a href="/personal-ai-setup.html">Personal AI Setup</a></li>
-    <li class="nav-mobile-course"><a href="/120-prompts.html">120 Prompts</a></li><li class="nav-mobile-course"><a href="/ai-for-your-finances.html">AI for Your Finances</a></li><li class="nav-mobile-course"><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></li>
-    <li class="nav-mobile-course"><a href="/graph-engineering.html">Graph Engineering</a></li>
-    <li><a href="https://aicoachalex.com/es/con-quien-trabajo/">Con Quién Trabajo</a></li>
-    <li><a href="https://aicoachalex.com/es/clases-de-ia-para-ninos/">IA para Niños</a></li>
-    <li><a href="/about.es.html">Sobre mí</a></li>
-    <li><a href="#pricing">Precios</a></li>
-  </ul>
-  <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" class="nav-mobile-cta">Reservar Diagnóstico — 49€</a>
-  <div class="nav-mobile-lang"><a href="/" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/index.es.html" class="active" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/index.it.html" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+<!-- Navigation (shared site nav) -->
+<div class="sn" id="siteNav" role="navigation" aria-label="Menú">
+  <div class="sn-in">
+    <a class="sn-logo" href="/index.es.html" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
+    <div class="sn-links">
+      <a href="/index.es.html" class="sn-cur">Para Negocios</a>
+      <a href="/coach-ia-para-tu-carrera.es.html">Carrera</a>
+      <a class="nav-quiz" href="/career-risk-assessment.html">Test de Riesgo</a>
+      <a href="/blog/index.es.html">Blog</a>
+      <a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Cursos <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
+      <a href="/es/con-quien-trabajo/">Con Quién Trabajo</a><a href="/es/clases-de-ia-para-ninos/">IA para Niños</a>
+      <a href="/about.es.html">Sobre mí</a>
+    </div>
+    <div class="sn-right">
+      <div class="sn-lang"><a href="/" hreflang="en" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/index.es.html" class="on" hreflang="es" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/index.it.html" hreflang="it" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Test de Riesgo</a>
+      <a class="sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Reservar Diagnóstico</a>
+      <button class="sn-burger" type="button" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="sn-mob">
+    <a href="/index.es.html" class="sn-cur">Para Negocios</a>
+    <a href="/coach-ia-para-tu-carrera.es.html">Carrera</a>
+    <a class="nav-quiz" href="/career-risk-assessment.html">Test de Riesgo</a>
+    <a href="/blog/index.es.html">Blog</a>
+    <a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a>
+    <a class="sn-mob-sub" href="/courses.html">Cursos →</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
+    <a href="/es/con-quien-trabajo/">Con Quién Trabajo</a><a href="/es/clases-de-ia-para-ninos/">IA para Niños</a>
+    <a href="/about.es.html">Sobre mí</a>
+    <div class="sn-lang"><a href="/" hreflang="en" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/index.es.html" class="on" hreflang="es" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/index.it.html" hreflang="it" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+    <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Reservar Diagnóstico</a>
+  </div>
 </div>
+
+
 
 <!-- Hero Section -->
 <section class="scene s-hero" id="heroSection" style="--len:140" data-wall="ink" data-nav="dark">
@@ -747,7 +705,7 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.146.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.223-.548.223l.188-2.623 4.823-4.351c.192-.192-.043-.3-.297-.107L9.63 13.572l-2.55-.8c-.553-.176-.566-.553.1-.832l9.965-3.841c.46-.17.863.112.769.832z"/></svg>
           Escríbeme por Telegram
         </a>
-        <p class="hero-audience">Para dueños y fundadores · ¿Buscas crecer en tu carrera? <a href="#career">Empieza aquí →</a></p>
+        <p class="hero-audience">Para dueños y fundadores · ¿Buscas crecer en tu carrera? <a href="/coach-ia-para-tu-carrera.es.html">Empieza aquí →</a></p>
       </div>
     </div>
     <div class="hero-desk" aria-hidden="true">
@@ -1514,16 +1472,22 @@ document.body.style.overflow='';
 })();
 </script>
 
-<script id="idx-quiz-js">
-(function(){var src=document.querySelector('.idx-quiz-src'),q=document.getElementById('idxQuiz'),hb=document.getElementById('navHamburger');if(!src||!q)return;
-function place(){var r=src.getBoundingClientRect();q.style.display='inline-flex';
-if(r.width){src.style.visibility='hidden';q.classList.remove('idx-quiz-m');
-q.style.left=Math.round(r.left+r.width/2-q.offsetWidth/2)+'px';q.style.top=Math.round(r.top+r.height/2-q.offsetHeight/2)+'px';return;}
-src.style.visibility='';var h=hb&&hb.getBoundingClientRect();if(!h||!h.width){q.style.display='none';return;}
-q.classList.add('idx-quiz-m');q.style.left=Math.round(h.left-q.offsetWidth-8)+'px';q.style.top=Math.round(h.top+h.height/2-q.offsetHeight/2)+'px';}
-place();window.addEventListener('resize',place);window.addEventListener('scroll',place,{passive:true});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(place);setTimeout(place,700);})();
-</script>
 <script src="/assets/scenes.js?v=1" defer></script>
+<script id="site-nav-js">
+(function(){var n=document.getElementById('siteNav');if(!n)return;
+var b=n.querySelector('.sn-burger'),dd=n.querySelector('.sn-dd'),t=n.querySelector('.sn-dd-t');
+function closeDD(){if(dd){dd.classList.remove('open');t.setAttribute('aria-expanded','false');}}
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('sn-open');b.setAttribute('aria-expanded',o?'true':'false');});
+if(t)t.addEventListener('click',function(e){if(window.matchMedia('(hover:hover)').matches||dd.classList.contains('open'))return;e.preventDefault();e.stopPropagation();dd.classList.add('open');t.setAttribute('aria-expanded','true');});
+document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
+var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+<script id="sn-dark-sync">
+(function(){var n=document.getElementById('siteNav'),r=document.documentElement;if(!n)return;
+function s(){n.classList.toggle('sn-dark',r.getAttribute('data-nav')==='dark')}
+s();new MutationObserver(s).observe(r,{attributes:true,attributeFilter:['data-nav']});})();
+</script>
 </body>
 </html>
