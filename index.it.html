@@ -620,6 +620,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .hero-phone.floating .hero-phone-controls,.hero-phone.floating .hero-phone-controls-left{bottom:6px!important}
 .hero-phone.floating .telegram-btn,.hero-phone.floating .audio-toggle,.hero-phone.floating .phone-close{width:36px!important;height:36px!important;min-width:36px;min-height:36px!important;padding:0!important;display:flex;align-items:center;justify-content:center}
 .hero-phone.floating .hero-phone-controls,.hero-phone.floating .hero-phone-controls-left{align-items:center}
+.roadmap-embed{padding:4.5rem 1.5rem 3rem;background:#f8f6f1;position:relative;z-index:1}
+@media (min-width:640px){.roadmap-embed{padding:6rem 3.5rem 4rem}}
+.roadmap-embed iframe{display:block;width:100%;max-width:1240px;margin:0 auto;border:0;height:1150px;background:transparent}
 .hero-audience{margin-top:1rem;font-family:'IBM Plex Mono',monospace;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;opacity:0.8;line-height:1.6}
 .hero-audience a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .owners-head{max-width:1100px;margin:0 auto;padding:0 1.5rem 2rem}
@@ -804,63 +807,13 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
     <span>Barcellona e online <span class="dot">•</span></span>
   </div>
 </div>
-<!-- 3 · the week -->
-<section class="scene s-comfort" style="--len:260" data-wall="ink" data-nav="dark">
-  <div class="stage wall-ink">
-    <p class="say" data-words="0.02 0.3">Hai costruito un'azienda.</p>
-    <p class="say" data-words="0.32 0.45">Ora la settimana se ne va in</p>
-    <p class="giant" aria-label="scartoffie."><span data-letters="0.45 0.85">scartoffie</span><span class="dotmark" data-on="0.85 0.9"></span></p>
-  </div>
+<!-- 3 · business roadmap -->
+<section class="roadmap-embed flow" id="roadmap" data-wall="cream" data-nav="light">
+  <iframe src="/it/roadmap-ai-per-il-business/embed.html" title="Roadmap AI per il business: una strada, sette negozi" loading="lazy" scrolling="no"></iframe>
 </section>
-<!-- 4 · machines -->
-<section class="scene s-machines" style="--len:340" data-wall="lime" data-nav="light">
-  <div class="stage wall-lime">
-    <div class="floor floor-cloth"></div>
-    <p class="say say-row"><span data-words="0 0.1">e ora le</span> <span class="giant-mach" data-letters="0.1 0.3">macchine</span></p>
-    <p class="say" data-words="0.3 0.42">sanno farlo anche loro.</p>
-    <div class="laptop" data-type="0.4 0.97">
-        <div class="lap-lid"><div class="lap-screen">
-          <div class="lap-bar" aria-hidden="true"><i></i><i></i><i></i><span>terminale — le tue scartoffie, automatizzate</span></div>
-          <div class="lap-view"><div class="lap-scroll"><p class="ln c-cmd">&gt; prepara il preventivo dagli appunti del sopralluogo di oggi</p><p class="ln c-out">  fatto. pronto da controllare.</p><p class="ln c-cmd">&gt; riassumi i lavori della settimana per il report del lunedì</p><p class="ln c-out">  fatto. una pagina.</p><p class="ln c-cmd">&gt; trova le fatture non pagate da più di 30 giorni</p><p class="ln c-out">  fatto. solleciti preparati.</p><p class="ln c-cmd">&gt; rispondi alle nuove richieste su WhatsApp</p><p class="ln c-out">  fatto. risposte in attesa della tua approvazione.</p><p class="ln c-cmd">&gt; e allora cosa sistemo per primo?</p><p class="ln c-big">il processo, non lo strumento.</p></div></div>
-        </div></div>
-        <div class="lap-base" aria-hidden="true"><div class="lap-kb"></div></div>
-      </div>
-  </div>
-</section>
-<!-- 5 · where the week goes -->
-<section class="scene s-eras" style="--len:360" data-wall="ink" data-nav="dark" data-wall-steps="0:ink 0.34:forest 0.67:lime" data-nav-steps="0:dark 0.67:light">
-  <div class="stage">
-    <div class="walls" aria-hidden="true"><i class="w1"></i><i class="w2" data-on="0.30 0.38"></i><i class="w3" data-on="0.63 0.71"></i></div>
-    <div class="eras">
-      <div class="era era-1" data-swap="-1 0 0.28 0.34">
-        <span class="era-num" aria-hidden="true">01</span>
-        <h2 class="era-name">Preventivi<em></em></h2>
-        <p class="era-body">Rifatti da zero ogni volta e inviati con giorni di ritardo. L'IA li prepara dai tuoi appunti e dai lavori passati; tu controlli e invii.</p>
-        <span class="era-tag">In giornata</span>
-      </div>
-      <div class="era era-2" data-swap="0.34 0.40 0.61 0.67">
-        <span class="era-num" aria-hidden="true">02</span>
-        <h2 class="era-name">Report<em> e numeri</em></h2>
-        <p class="era-body">Copiati a mano nello stesso file ogni lunedì. L'IA prende i numeri dai file che hai già.</p>
-        <span class="era-tag">Dai tuoi file</span>
-      </div>
-      <div class="era era-3" data-show="0.67 0.73">
-        <span class="era-num" aria-hidden="true">03</span>
-        <h2 class="era-name">Follow-up<em> e amministrazione</em></h2>
-        <p class="era-body">Richieste e fatture non pagate ferme nella casella di posta, pratiche che nessuno segue. L'IA le tiene d'occhio e prepara il passo successivo; tu approvi.</p>
-        <span class="era-tag">Via dalla scrivania</span>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- 6 · process, not tool -->
-<section class="scene s-late" style="--len:280" data-wall="ink" data-nav="dark">
-  <div class="stage wall-ink">
-    <p class="late" data-swap="0 0.12 0.28 0.36">Troppo tardi?</p>
-    <p class="late late-no" data-swap="0.38 0.46 0.56 0.62">No.</p>
-    <div class="late-wrap" data-show="0.64 0.76"><h2 class="statement-text">Parti dal <em>processo,</em> non dallo strumento.</h2></div>
-  </div>
-</section>
+<script>
+window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.data||!e.data.rmEmbedHeight)return;var f=document.querySelector('.roadmap-embed iframe');if(f)f.style.height=(e.data.rmEmbedHeight+4)+'px';});
+</script>
 <section class="statement flow" data-wall="cream" data-nav="light">
   <div><span class="stmt-label">Il problema</span></div>
   <div>
