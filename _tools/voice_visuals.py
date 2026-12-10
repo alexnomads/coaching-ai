@@ -1,6 +1,7 @@
 """Brand illustrations for the Voice AI / AI receptionist series heroes (used as VISUAL_HTML, one per language).
 
 phone(lang)   a phone screen: the AI assistant answering a late call and booking it
+clinic(lang)  the same phone screen for a dental clinic: a patient books a check-up, no health details asked
 missed(lang)  a call log: missed calls that the AI answered instead
 cost(lang)    a worked cost example for one month of calls
 art(name)     one of Alessandro's illustrations in _content/voice-series/library/<name>.jpg, shown as a framed card
@@ -50,8 +51,31 @@ def _bubble(text, ai):
             f'padding:10px 14px;font-size:16px;line-height:1.28">{e(text)}</div>')
 
 
-def phone(lang):
-    t = T[lang]
+CLINIC = {
+ "en": dict(time="20:15", incoming="Incoming call", ai="AI assistant",
+            a1="Hi, you've reached the dental clinic. I'm the AI assistant. How can I help?",
+            c1="I need a check-up and a cleaning. Is next week possible?",
+            a2="Yes. Tuesday at 10:30 is free. Can I have your name and a phone number?",
+            ok="Appointment booked", okd="Tuesday, 10:30 · confirmation sent by SMS"),
+ "es": dict(time="20:15", incoming="Llamada entrante", ai="Asistente de IA",
+            a1="Hola, has llamado a la clínica dental. Soy el asistente de IA. ¿En qué te ayudo?",
+            c1="Necesito una revisión y una limpieza. ¿Puede ser la semana que viene?",
+            a2="Sí. El martes a las 10:30 está libre. ¿Me das tu nombre y un teléfono?",
+            ok="Cita reservada", okd="Martes, 10:30 · confirmación enviada por SMS"),
+ "it": dict(time="20:15", incoming="Chiamata in arrivo", ai="Assistente AI",
+            a1="Ciao, hai chiamato lo studio dentistico. Sono l'assistente AI. Come posso aiutarti?",
+            c1="Mi serve un controllo e una pulizia. Si può la settimana prossima?",
+            a2="Sì. Martedì alle 10:30 è libero. Mi dai nome e un numero di telefono?",
+            ok="Appuntamento prenotato", okd="Martedì, 10:30 · conferma inviata via SMS"),
+}
+
+
+def clinic(lang):
+    return phone(lang, CLINIC[lang])
+
+
+def phone(lang, t=None):
+    t = t or T[lang]
     screen = (f'<div style="display:flex;justify-content:space-between;font-size:15px;color:#a9a59e"><span>{t["time"]}</span><span>●●●</span></div>'
               f'<div style="text-align:center;margin-top:6px"><div class="lbl" style="font-size:13px;color:#9fe870">{e(t["incoming"])}</div>'
               f'<div class="f" style="font-size:30px;font-weight:700;margin-top:4px">{e(t["ai"])}</div>'

@@ -1,0 +1,152 @@
+{
+ "out": "assets/blog/voice-07-ai-receptionist-dental",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "AI receptionist for dental clinics",
+   "em": "Book patients, protect their data.",
+   "chips": [
+    [
+     "54%",
+     "healthcare calls answered"
+    ],
+    [
+     "$299+",
+     "a month, dental tools"
+    ],
+    [
+     "1st sentence",
+     "say it's an AI"
+    ],
+    [
+     "0",
+     "diagnoses by phone"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "What it does for",
+   "list_em": "a dental clinic.",
+   "items": [
+    [
+     "Book and reschedule",
+     "Check-ups, cleanings, follow-ups"
+    ],
+    [
+     "Answer routine questions",
+     "Hours, address, what to bring"
+    ],
+    [
+     "Route urgent pain",
+     "To the on-call dentist, by your rules"
+    ],
+    [
+     "Collect only what's needed",
+     "Name, phone, reason in a few words"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Recepcionista con IA para clínicas dentales",
+   "em": "Agenda pacientes, protege sus datos.",
+   "chips": [
+    [
+     "54%",
+     "llamadas de salud atendidas"
+    ],
+    [
+     "299 $+",
+     "al mes, herramientas dentales"
+    ],
+    [
+     "1.ª frase",
+     "decir que es una IA"
+    ],
+    [
+     "0",
+     "diagnósticos por teléfono"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Qué hace por",
+   "list_em": "una clínica dental.",
+   "items": [
+    [
+     "Agendar y cambiar citas",
+     "Revisiones, limpiezas, seguimientos"
+    ],
+    [
+     "Responder dudas habituales",
+     "Horario, dirección, qué traer"
+    ],
+    [
+     "Derivar urgencias",
+     "Al dentista de guardia, según tus reglas"
+    ],
+    [
+     "Pedir solo lo necesario",
+     "Nombre, teléfono, motivo en pocas palabras"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Segreteria AI per studi dentistici",
+   "em": "Prenota i pazienti, proteggi i loro dati.",
+   "chips": [
+    [
+     "54%",
+     "chiamate sanitarie con risposta"
+    ],
+    [
+     "299 $+",
+     "al mese, strumenti dentali"
+    ],
+    [
+     "1ª frase",
+     "dire che è un'AI"
+    ],
+    [
+     "0",
+     "diagnosi al telefono"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cosa fa per",
+   "list_em": "uno studio dentistico.",
+   "items": [
+    [
+     "Prenotare e spostare",
+     "Controlli, igiene, visite di follow-up"
+    ],
+    [
+     "Rispondere alle domande comuni",
+     "Orari, indirizzo, cosa portare"
+    ],
+    [
+     "Smistare le urgenze",
+     "Al dentista reperibile, secondo le tue regole"
+    ],
+    [
+     "Chiedere solo il necessario",
+     "Nome, telefono, motivo in poche parole"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-receptionist-dental-clinics",
+  "es": "recepcionista-ia-clinicas-dentales",
+  "it": "segreteria-ai-studi-dentistici"
+ },
+ "visual_html": {
+  "en": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vphone{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:400px;min-height:600px;max-height:860px;border-radius:52px;background:#0d0c0a;border:3px solid #3a3a34;box-shadow:0 0 90px rgba(159,232,112,.28);padding:24px 22px 26px;display:flex;flex-direction:column;color:#f8f6f1;overflow:hidden}@media (orientation:portrait){.vphone{left:50%;top:44%;transform:translate(-50%,-50%) scale(.82)}}</style><div class=\"vphone\"><div style=\"display:flex;justify-content:space-between;font-size:15px;color:#a9a59e\"><span>20:15</span><span>●●●</span></div><div style=\"text-align:center;margin-top:6px\"><div class=\"lbl\" style=\"font-size:13px;color:#9fe870\">Incoming call</div><div class=\"f\" style=\"font-size:30px;font-weight:700;margin-top:4px\">AI assistant</div><div style=\"margin:10px auto 0;width:150px;height:26px;display:flex;gap:5px;align-items:center;justify-content:center\"><span style=\"width:6px;height:8px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:18px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:26px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:14px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:22px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:10px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:24px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:16px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:9px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:20px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:12px;border-radius:3px;background:#9fe870\"></span></div></div><div style=\"display:flex;flex-direction:column;gap:8px;margin:12px 0 14px\"><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Hi, you've reached the dental clinic. I'm the AI assistant. How can I help?</div><div style=\"align-self:flex-end;max-width:82%;background:#9fe870;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">I need a check-up and a cleaning. Is next week possible?</div><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Yes. Tuesday at 10:30 is free. Can I have your name and a phone number?</div></div><div style=\"margin-top:auto;flex-shrink:0;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:18px;font-weight:600;color:#9fe870\">✓ Appointment booked</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Tuesday, 10:30 · confirmation sent by SMS</div></div></div>",
+  "es": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vphone{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:400px;min-height:600px;max-height:860px;border-radius:52px;background:#0d0c0a;border:3px solid #3a3a34;box-shadow:0 0 90px rgba(159,232,112,.28);padding:24px 22px 26px;display:flex;flex-direction:column;color:#f8f6f1;overflow:hidden}@media (orientation:portrait){.vphone{left:50%;top:44%;transform:translate(-50%,-50%) scale(.82)}}</style><div class=\"vphone\"><div style=\"display:flex;justify-content:space-between;font-size:15px;color:#a9a59e\"><span>20:15</span><span>●●●</span></div><div style=\"text-align:center;margin-top:6px\"><div class=\"lbl\" style=\"font-size:13px;color:#9fe870\">Llamada entrante</div><div class=\"f\" style=\"font-size:30px;font-weight:700;margin-top:4px\">Asistente de IA</div><div style=\"margin:10px auto 0;width:150px;height:26px;display:flex;gap:5px;align-items:center;justify-content:center\"><span style=\"width:6px;height:8px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:18px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:26px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:14px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:22px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:10px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:24px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:16px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:9px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:20px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:12px;border-radius:3px;background:#9fe870\"></span></div></div><div style=\"display:flex;flex-direction:column;gap:8px;margin:12px 0 14px\"><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Hola, has llamado a la clínica dental. Soy el asistente de IA. ¿En qué te ayudo?</div><div style=\"align-self:flex-end;max-width:82%;background:#9fe870;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Necesito una revisión y una limpieza. ¿Puede ser la semana que viene?</div><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Sí. El martes a las 10:30 está libre. ¿Me das tu nombre y un teléfono?</div></div><div style=\"margin-top:auto;flex-shrink:0;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:18px;font-weight:600;color:#9fe870\">✓ Cita reservada</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Martes, 10:30 · confirmación enviada por SMS</div></div></div>",
+  "it": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vphone{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:400px;min-height:600px;max-height:860px;border-radius:52px;background:#0d0c0a;border:3px solid #3a3a34;box-shadow:0 0 90px rgba(159,232,112,.28);padding:24px 22px 26px;display:flex;flex-direction:column;color:#f8f6f1;overflow:hidden}@media (orientation:portrait){.vphone{left:50%;top:44%;transform:translate(-50%,-50%) scale(.82)}}</style><div class=\"vphone\"><div style=\"display:flex;justify-content:space-between;font-size:15px;color:#a9a59e\"><span>20:15</span><span>●●●</span></div><div style=\"text-align:center;margin-top:6px\"><div class=\"lbl\" style=\"font-size:13px;color:#9fe870\">Chiamata in arrivo</div><div class=\"f\" style=\"font-size:30px;font-weight:700;margin-top:4px\">Assistente AI</div><div style=\"margin:10px auto 0;width:150px;height:26px;display:flex;gap:5px;align-items:center;justify-content:center\"><span style=\"width:6px;height:8px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:18px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:26px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:14px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:22px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:10px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:24px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:16px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:9px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:20px;border-radius:3px;background:#9fe870\"></span><span style=\"width:6px;height:12px;border-radius:3px;background:#9fe870\"></span></div></div><div style=\"display:flex;flex-direction:column;gap:8px;margin:12px 0 14px\"><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Ciao, hai chiamato lo studio dentistico. Sono l'assistente AI. Come posso aiutarti?</div><div style=\"align-self:flex-end;max-width:82%;background:#9fe870;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Mi serve un controllo e una pulizia. Si può la settimana prossima?</div><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Sì. Martedì alle 10:30 è libero. Mi dai nome e un numero di telefono?</div></div><div style=\"margin-top:auto;flex-shrink:0;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:18px;font-weight:600;color:#9fe870\">✓ Appuntamento prenotato</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Martedì, 10:30 · conferma inviata via SMS</div></div></div>"
+ }
+}

@@ -28,5 +28,10 @@
   "dir": "06-ai-answering-service-plumbers-electricians",
   "approved": true,
   "published": null
+ },
+ {
+  "dir": "07-ai-receptionist-dental-clinics",
+  "approved": false,
+  "published": null
  }
 ]
