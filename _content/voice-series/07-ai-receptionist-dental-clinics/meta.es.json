@@ -1,0 +1,35 @@
+{
+ "slug": "ai-receptionist-dental-clinics",
+ "title": "Recepcionista con IA para clínicas dentales: privacidad, reglas y precios (2026)",
+ "og_title": "Recepcionista con IA para clínicas dentales: privacidad, reglas y precios (2026)",
+ "description": "Recepcionista con IA para clínicas dentales y consultas: qué agenda, qué no debe decir, datos de pacientes y consentimiento (RGPD, Ley de IA) y precios 2026.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Cómo una recepcionista con IA agenda y cambia citas en clínicas dentales y consultas, las reglas de privacidad y consentimiento antes de la primera llamada y cuánto cuestan Dentina, Viva, Weave y las plataformas generales.",
+ "keywords": "recepcionista con IA para clínicas dentales, recepcionista IA dentistas, agente de voz IA clínica, atención telefónica IA consultas médicas, RGPD agente de voz IA salud",
+ "image": "/assets/blog/voice-07-ai-receptionist-dental/recepcionista-ia-clinicas-dentales-guia.png",
+ "faq": [
+  [
+   "¿Puede una recepcionista con IA agendar citas en una clínica dental?",
+   "Sí. Herramientas dentales como Dentina, Viva AI o Weave reservan directamente en software de gestión como Dentrix, Open Dental o Eaglesoft. Las plataformas generales reservan en una agenda compartida mediante una integración. Comprueba que tu software y tu versión están soportados antes de pagar."
+  ],
+  [
+   "¿Se puede usar en una clínica de la UE cumpliendo el RGPD?",
+   "Se puede, con cuidado. Los datos de salud son una categoría especial, así que necesitas un contrato de encargo del tratamiento con la plataforma, un aviso claro de que se habla con una IA, avisar antes de grabar, una conservación corta y, mejor, servidores en la UE. Consúltalo con tu delegado de protección de datos antes de empezar."
+  ],
+  [
+   "¿Es obligatorio decir que es una IA?",
+   "En la UE, sí: desde el 2 de agosto de 2026 la Ley de IA exige informar con claridad de que se habla con un sistema de IA, como tarde en la primera interacción. Basta con que el agente lo diga en su primera frase."
+  ],
+  [
+   "¿Cuánto cuesta una recepcionista con IA para dentistas?",
+   "Las herramientas dentales publican precios desde unos 299 $ al mes por clínica (Dentina) y 349 $ al mes (Viva AI); Weave empieza en 199 $ al mes con la IA pagada en créditos de llamadas. Un agente a medida en una plataforma como Retell AI empieza en 0,07 $ por minuto. La configuración y las pruebas son un coste aparte."
+  ],
+  [
+   "¿Qué debe hacer con una urgencia dental?",
+   "Seguir tus reglas: hinchazón, sangrado abundante o un diente que se ha salido pasan al dentista de guardia o generan un aviso inmediato, y si cuesta respirar o tragar le dice a quien llama que llame al 112. Nunca debe valorar la urgencia como lo haría un dentista."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "recepcionista-ia-clinicas-dentales"
+}

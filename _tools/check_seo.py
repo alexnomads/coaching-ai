@@ -42,10 +42,12 @@ SITEMAP = ROOT / "sitemap.xml"
 
 # Pages that are deliberately not indexed. Keep this list short.
 INTENTIONAL_NOINDEX = {"thank-you.html", "404.html", "index-old.html", "index-old.es.html"}  # pre-redesign homepage backups
-# Business Roadmap iframes embedded in the EN/ES/IT homepages: noindex on purpose, and no Ads tag
+# Roadmap iframes embedded in the EN/ES/IT homepages and career pages: noindex on purpose, and no Ads tag
 # (the parent page already loads it; loading it again inside the iframe would double-count).
 EMBED_PAGES = {"ai-business-roadmap/embed.html", "es/hoja-de-ruta-ia-para-negocios/embed.html",
-               "it/roadmap-ai-per-il-business/embed.html"}
+               "it/roadmap-ai-per-il-business/embed.html",
+               # career roadmap iframes on the EN/ES/IT career pages
+               "career-roadmap-embed.html", "career-roadmap-embed.es.html", "career-roadmap-embed.it.html"}
 INTENTIONAL_NOINDEX |= EMBED_PAGES
 
 

@@ -1,0 +1,34 @@
+{
+ "slug": "ai-receptionist-dental-clinics",
+ "title": "AI receptionist for dentists and clinics: privacy, rules, prices (2026)",
+ "og_title": "AI receptionist for dentists and clinics: privacy, rules, prices (2026)",
+ "description": "AI receptionist for dentists and clinics: what it books, what it must never say, patient data and consent (HIPAA, GDPR, AI Act) and 2026 prices.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "How an AI receptionist books and reschedules patient calls for dental practices and clinics, the privacy and consent rules to set before the first call, and what Dentina, Viva, Weave and the general platforms cost.",
+ "keywords": "AI receptionist for dentists, AI receptionist dental clinic, dental AI phone agent, AI answering service for clinics, HIPAA AI receptionist, GDPR AI voice agent healthcare",
+ "image": "/assets/blog/voice-07-ai-receptionist-dental/ai-receptionist-dental-clinics-guide.png",
+ "faq": [
+  [
+   "Can an AI receptionist book appointments for a dental practice?",
+   "Yes. Dental-specific tools such as Dentina, Viva AI and Weave book directly into practice software like Dentrix, Open Dental and Eaglesoft. General platforms book into a shared calendar through an integration. Check that your exact software and version are supported before you buy."
+  ],
+  [
+   "Is an AI receptionist HIPAA compliant?",
+   "No product is compliant on its own: it depends on how you set it up. In the US the vendor must sign a business associate agreement before any patient call, and you control what is stored and for how long. Ask your lawyer or compliance adviser to check the setup."
+  ],
+  [
+   "Can it be used in an EU clinic under GDPR?",
+   "It can, with care. Health details are special-category data, so you need a data processing agreement with the platform, a clear notice that the caller is talking to an AI, consent before recording, short retention and preferably EU hosting. Check with your data protection officer before going live."
+  ],
+  [
+   "How much does an AI receptionist for dentists cost?",
+   "Dental tools publish prices from about $299 a month per location (Dentina) and $349 a month (Viva AI); Weave starts at $199 a month with the AI billed in call credits. A custom agent on a platform like Retell AI starts at $0.07 a minute. Setup and testing are a separate cost."
+  ],
+  [
+   "Will patients know they're talking to an AI?",
+   "They should, and in the EU they must be told. Have the agent say it's an AI assistant in its first sentence and offer a person for anything clinical. In Invoca's 2026 survey, 83% of consumers said it matters that a brand's AI identifies itself."
+  ]
+ ],
+ "resource_title": "AI receptionist for dentists and clinics"
+}

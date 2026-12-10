@@ -1,0 +1,35 @@
+{
+ "slug": "ai-receptionist-dental-clinics",
+ "title": "Segreteria AI per studi dentistici: privacy, regole e prezzi (2026)",
+ "og_title": "Segreteria AI per studi dentistici: privacy, regole e prezzi (2026)",
+ "description": "Segreteria AI per studi dentistici e ambulatori: cosa prenota, cosa non deve dire, dati dei pazienti e consenso (GDPR, AI Act) e prezzi 2026.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Come una segreteria AI prenota e sposta gli appuntamenti in studi dentistici e ambulatori, le regole di privacy e consenso da fissare prima della prima chiamata e quanto costano Dentina, Viva, Weave e le piattaforme generali.",
+ "keywords": "segreteria AI per studi dentistici, receptionist AI dentista, agente vocale AI studio medico, risposta telefonica AI ambulatorio, GDPR agente vocale AI sanità",
+ "image": "/assets/blog/voice-07-ai-receptionist-dental/segreteria-ai-studi-dentistici-guida.png",
+ "faq": [
+  [
+   "Una segreteria AI può prenotare appuntamenti per uno studio dentistico?",
+   "Sì. Strumenti dentali come Dentina, Viva AI o Weave prenotano direttamente in gestionali come Dentrix, Open Dental o Eaglesoft. Le piattaforme generali prenotano in un'agenda condivisa tramite un'integrazione. Verifica che il tuo gestionale e la tua versione siano supportati prima di pagare."
+  ],
+  [
+   "Si può usare in uno studio nell'UE rispettando il GDPR?",
+   "Si può, con attenzione. I dati sanitari sono una categoria particolare, quindi servono un accordo sul trattamento con la piattaforma, un avviso chiaro che si parla con un'AI, un avviso prima di registrare, una conservazione breve e preferibilmente server nell'UE. Verifica con il tuo DPO prima di partire."
+  ],
+  [
+   "È obbligatorio dire che è un'AI?",
+   "Nell'UE sì: dal 2 agosto 2026 l'AI Act richiede di informare chiaramente che si sta parlando con un sistema di AI, al più tardi alla prima interazione. Basta che l'agente lo dica nella prima frase."
+  ],
+  [
+   "Quanto costa una segreteria AI per dentisti?",
+   "Gli strumenti dentali pubblicano prezzi da circa 299 $ al mese per studio (Dentina) e 349 $ al mese (Viva AI); Weave parte da 199 $ al mese con l'AI pagata a crediti di chiamata. Un agente su misura su una piattaforma come Retell AI parte da 0,07 $ al minuto. Configurazione e test sono un costo a parte."
+  ],
+  [
+   "Cosa deve fare con un'urgenza dentale?",
+   "Seguire le tue regole: gonfiore, sanguinamento abbondante o un dente caduto passano al dentista reperibile o generano un avviso immediato, e se si fatica a respirare o deglutire dice a chi chiama di chiamare il 112. Non deve mai valutare l'urgenza come farebbe un dentista."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "segreteria-ai-studi-dentistici"
+}
