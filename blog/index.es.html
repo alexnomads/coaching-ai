@@ -1588,12 +1588,13 @@ function filt(k){btns.forEach(function(b){b.classList.toggle('on',b.getAttribute
   cards.forEach(function(c){c.hidden=!(k==='all'||c.getAttribute('data-desk')===k)});}
 btns.forEach(function(b){b.addEventListener('click',function(){filt(b.getAttribute('data-filter'))})});
 document.querySelectorAll('.atm-desk-more').forEach(function(a){a.addEventListener('click',function(){filt(a.getAttribute('data-filter'))})});
-// video of the day: rotates daily through the list (unless pinned); click loads the player
+// video of the day: newest Short for its first 3 days, then rotates daily through the list (unless pinned); click loads the player
 var f=document.querySelector('.atm-vframe');
 if(f){var vids=[];try{vids=JSON.parse(f.getAttribute('data-videos'))}catch(e){}
   var p=f.querySelector('.atm-vplay');
   if(vids.length>1&&f.getAttribute('data-pin')!=='1'){
-    var day=Math.floor(Date.now()/864e5);var v=vids[day%vids.length];
+    var day=Math.floor(Date.now()/864e5);var n0=vids[0]&&vids[0].date?Date.parse(vids[0].date):0;
+    var v=(n0&&Date.now()-n0<3*864e5)?vids[0]:vids[day%vids.length];
     if(v&&v.id){p.setAttribute('data-vid',v.id);p.querySelector('img').src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';p.querySelector('img').alt=v.title;
       var tt=document.querySelector('.atm-vtitle');if(tt)tt.textContent=v.title;}}
   function play(id){f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
