@@ -42,6 +42,11 @@ SITEMAP = ROOT / "sitemap.xml"
 
 # Pages that are deliberately not indexed. Keep this list short.
 INTENTIONAL_NOINDEX = {"thank-you.html", "404.html", "index-old.html", "index-old.es.html"}  # pre-redesign homepage backups
+# Business Roadmap iframes embedded in the EN/ES/IT homepages: noindex on purpose, and no Ads tag
+# (the parent page already loads it; loading it again inside the iframe would double-count).
+EMBED_PAGES = {"ai-business-roadmap/embed.html", "es/hoja-de-ruta-ia-para-negocios/embed.html",
+               "it/roadmap-ai-per-il-business/embed.html"}
+INTENTIONAL_NOINDEX |= EMBED_PAGES
 
 
 def url_of(rel: str) -> str:
@@ -171,7 +176,7 @@ def main():
     indexable = {}
     for url, (rel, p, html) in sorted(pages.items()):
         head = head_of(html)
-        if "AW-18591414066" not in head and "</head>" in html:
+        if "AW-18591414066" not in head and "</head>" in html and rel not in EMBED_PAGES:
             problems.append(f"{rel}: Google Ads tag (AW-18591414066) missing from <head>")
         canon = canonical_of(head)
         noindex, redirect = is_noindex(head), is_redirect(head)
