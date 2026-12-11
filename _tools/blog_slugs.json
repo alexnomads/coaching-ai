@@ -270,5 +270,9 @@
  "cinematic-ai-video-github-repos-code": {
   "es": "video-cinematografico-ia-repos-github-codigo",
   "it": "video-cinematografici-ia-repo-github-codice"
+ },
+ "ai-appointment-booking-phone-agent": {
+  "es": "agente-de-voz-para-agendar-citas",
+  "it": "agente-vocale-prenotazione-appuntamenti"
  }
 }
