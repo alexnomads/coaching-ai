@@ -1,0 +1,152 @@
+{
+ "out": "assets/blog/voice-08-ai-lead-qualification",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "AI lead qualification calls",
+   "em": "Call every lead back while they still care.",
+   "chips": [
+    [
+     "37%",
+     "of firms replied within an hour"
+    ],
+    [
+     "≈7×",
+     "likelier to qualify within an hour"
+    ],
+    [
+     "23%",
+     "never replied at all"
+    ],
+    [
+     "36%",
+     "of businesses ask callers to book"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "What it does with",
+   "list_em": "every new lead.",
+   "items": [
+    [
+     "Call back in a minute",
+     "Right after the form or the missed call"
+    ],
+    [
+     "Ask your questions",
+     "Need, area, timing, budget range"
+    ],
+    [
+     "Book the good ones",
+     "A call or visit in your calendar"
+    ],
+    [
+     "Log everything",
+     "Answers and recording in your CRM"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Llamadas de calificación de leads con IA",
+   "em": "Llama a cada lead mientras aún le interesa.",
+   "chips": [
+    [
+     "37%",
+     "respondió en menos de una hora"
+    ],
+    [
+     "≈7×",
+     "más probable cualificar en una hora"
+    ],
+    [
+     "23%",
+     "no respondió nunca"
+    ],
+    [
+     "36%",
+     "de empresas pide reservar"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Qué hace con",
+   "list_em": "cada lead nuevo.",
+   "items": [
+    [
+     "Llamar en un minuto",
+     "Justo después del formulario o la llamada perdida"
+    ],
+    [
+     "Hacer tus preguntas",
+     "Necesidad, zona, plazo, rango de presupuesto"
+    ],
+    [
+     "Agendar a los buenos",
+     "Una llamada o visita en tu calendario"
+    ],
+    [
+     "Guardarlo todo",
+     "Respuestas y grabación en tu CRM"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Chiamate di qualificazione lead con l'AI",
+   "em": "Richiama ogni contatto finché è ancora interessato.",
+   "chips": [
+    [
+     "37%",
+     "ha risposto entro un'ora"
+    ],
+    [
+     "≈7×",
+     "più probabile qualificare in un'ora"
+    ],
+    [
+     "23%",
+     "non ha mai risposto"
+    ],
+    [
+     "36%",
+     "delle aziende chiede di prenotare"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cosa fa con",
+   "list_em": "ogni nuovo contatto.",
+   "items": [
+    [
+     "Richiamare in un minuto",
+     "Subito dopo il modulo o la chiamata persa"
+    ],
+    [
+     "Fare le tue domande",
+     "Esigenza, zona, tempi, fascia di budget"
+    ],
+    [
+     "Prenotare quelli buoni",
+     "Una call o un sopralluogo in calendario"
+    ],
+    [
+     "Salvare tutto",
+     "Risposte e registrazione nel CRM"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-lead-qualification-calls",
+  "es": "llamadas-calificacion-leads-ia",
+  "it": "chiamate-qualificazione-lead-ai"
+ },
+ "visual_html": {
+  "en": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vlead{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:26px 30px;color:#f8f6f1}@media (orientation:portrait){.vlead{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style><div class=\"vlead\"><div style=\"display:flex;justify-content:space-between;font-size:15px\"><span class=\"lbl\" style=\"color:#9fe870\">✉ New web form lead</span><span style=\"color:#a9a59e\">14:02</span></div><div class=\"f\" style=\"font-size:26px;font-weight:700;margin-top:6px\">Kitchen renovation · Valencia</div><div style=\"display:flex;align-items:center;gap:10px;margin:14px 0 6px;padding:10px 14px;border-radius:14px;background:rgba(248,246,241,.07)\"><span style=\"font-size:20px\">☎</span><span style=\"font-size:17px;font-weight:600\">AI called back</span><span style=\"font-size:15px;color:#a9a59e;margin-left:auto\">14:03 · 1 minute later</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Need</span><span style=\"font-size:17px;color:#f8f6f1\">Full kitchen, new layout</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Area</span><span style=\"font-size:17px;color:#f8f6f1\">Inside the service area</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Timing</span><span style=\"font-size:17px;color:#f8f6f1\">Wants to start in spring</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Budget</span><span style=\"font-size:17px;color:#f8f6f1\">Range fits the job</span></div><div style=\"margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:19px;font-weight:600;color:#9fe870\">✓ Qualified</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Site visit booked · summary sent to the owner</div></div></div>",
+  "es": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vlead{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:26px 30px;color:#f8f6f1}@media (orientation:portrait){.vlead{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style><div class=\"vlead\"><div style=\"display:flex;justify-content:space-between;font-size:15px\"><span class=\"lbl\" style=\"color:#9fe870\">✉ Nuevo lead del formulario</span><span style=\"color:#a9a59e\">14:02</span></div><div class=\"f\" style=\"font-size:26px;font-weight:700;margin-top:6px\">Reforma de cocina · Valencia</div><div style=\"display:flex;align-items:center;gap:10px;margin:14px 0 6px;padding:10px 14px;border-radius:14px;background:rgba(248,246,241,.07)\"><span style=\"font-size:20px\">☎</span><span style=\"font-size:17px;font-weight:600\">La IA le ha llamado</span><span style=\"font-size:15px;color:#a9a59e;margin-left:auto\">14:03 · 1 minuto después</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Necesidad</span><span style=\"font-size:17px;color:#f8f6f1\">Cocina completa, nueva distribución</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Zona</span><span style=\"font-size:17px;color:#f8f6f1\">Dentro de la zona de trabajo</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Plazo</span><span style=\"font-size:17px;color:#f8f6f1\">Quiere empezar en primavera</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Presupuesto</span><span style=\"font-size:17px;color:#f8f6f1\">El rango encaja</span></div><div style=\"margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:19px;font-weight:600;color:#9fe870\">✓ Cualificado</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Visita reservada · resumen enviado al dueño</div></div></div>",
+  "it": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vlead{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:26px 30px;color:#f8f6f1}@media (orientation:portrait){.vlead{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style><div class=\"vlead\"><div style=\"display:flex;justify-content:space-between;font-size:15px\"><span class=\"lbl\" style=\"color:#9fe870\">✉ Nuovo contatto dal modulo</span><span style=\"color:#a9a59e\">14:02</span></div><div class=\"f\" style=\"font-size:26px;font-weight:700;margin-top:6px\">Ristrutturazione cucina · Valencia</div><div style=\"display:flex;align-items:center;gap:10px;margin:14px 0 6px;padding:10px 14px;border-radius:14px;background:rgba(248,246,241,.07)\"><span style=\"font-size:20px\">☎</span><span style=\"font-size:17px;font-weight:600\">L'AI l'ha richiamato</span><span style=\"font-size:15px;color:#a9a59e;margin-left:auto\">14:03 · 1 minuto dopo</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Esigenza</span><span style=\"font-size:17px;color:#f8f6f1\">Cucina completa, nuova disposizione</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Zona</span><span style=\"font-size:17px;color:#f8f6f1\">Dentro l'area servita</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Tempi</span><span style=\"font-size:17px;color:#f8f6f1\">Vuole iniziare in primavera</span></div><div style=\"display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)\"><span style=\"color:#9fe870;font-size:17px\">✓</span><span style=\"width:120px;flex-shrink:0;font-size:15px;color:#a9a59e\">Budget</span><span style=\"font-size:17px;color:#f8f6f1\">La fascia è adeguata</span></div><div style=\"margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:19px;font-weight:600;color:#9fe870\">✓ Qualificato</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Sopralluogo prenotato · riepilogo inviato al titolare</div></div></div>"
+ }
+}

@@ -4,6 +4,7 @@ phone(lang)   a phone screen: the AI assistant answering a late call and booking
 clinic(lang)  the same phone screen for a dental clinic: a patient books a check-up, no health details asked
 missed(lang)  a call log: missed calls that the AI answered instead
 cost(lang)    a worked cost example for one month of calls
+lead(lang)    a lead card: web form lead, AI call-back a minute later, qualifying answers, visit booked
 art(name)     one of Alessandro's illustrations in _content/voice-series/library/<name>.jpg, shown as a framed card
 """
 import html
@@ -118,6 +119,41 @@ def cost(lang):
             f'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:16px"><span class="f" style="font-size:22px;font-weight:700">{e(t["tot"])}</span>'
             f'<span class="f" style="font-size:34px;font-weight:900;color:#163300">{e(t["totv"])}</span></div>'
             f'<div style="font-size:14px;color:#7a7670;margin-top:8px">{e(t["note"])}</div></div>')
+
+
+LEAD = {
+ "en": dict(src="New web form lead", time="14:02", who="Kitchen renovation · Valencia", call="AI called back", callt="14:03 · 1 minute later",
+            qs=[("Need", "Full kitchen, new layout"), ("Area", "Inside the service area"), ("Timing", "Wants to start in spring"), ("Budget", "Range fits the job")],
+            ok="Qualified", okd="Site visit booked · summary sent to the owner"),
+ "es": dict(src="Nuevo lead del formulario", time="14:02", who="Reforma de cocina · Valencia", call="La IA le ha llamado", callt="14:03 · 1 minuto después",
+            qs=[("Necesidad", "Cocina completa, nueva distribución"), ("Zona", "Dentro de la zona de trabajo"), ("Plazo", "Quiere empezar en primavera"), ("Presupuesto", "El rango encaja")],
+            ok="Cualificado", okd="Visita reservada · resumen enviado al dueño"),
+ "it": dict(src="Nuovo contatto dal modulo", time="14:02", who="Ristrutturazione cucina · Valencia", call="L'AI l'ha richiamato", callt="14:03 · 1 minuto dopo",
+            qs=[("Esigenza", "Cucina completa, nuova disposizione"), ("Zona", "Dentro l'area servita"), ("Tempi", "Vuole iniziare in primavera"), ("Budget", "La fascia è adeguata")],
+            ok="Qualificato", okd="Sopralluogo prenotato · riepilogo inviato al titolare"),
+}
+
+
+def lead(lang):
+    """A lead card: a web form lead, the AI calls back a minute later, asks the qualifying questions, books a visit."""
+    t = LEAD[lang]
+    qs = "".join(f'<div style="display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(248,246,241,.12)">'
+                 f'<span style="color:#9fe870;font-size:17px">✓</span><span style="width:120px;flex-shrink:0;font-size:15px;color:#a9a59e">{e(a)}</span>'
+                 f'<span style="font-size:17px;color:#f8f6f1">{e(b)}</span></div>' for a, b in t["qs"])
+    return (BG + RINGS +
+            '<style>.vlead{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);'
+            'border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:26px 30px;color:#f8f6f1}'
+            '@media (orientation:portrait){.vlead{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style>'
+            '<div class="vlead">'
+            f'<div style="display:flex;justify-content:space-between;font-size:15px"><span class="lbl" style="color:#9fe870">✉ {e(t["src"])}</span><span style="color:#a9a59e">{t["time"]}</span></div>'
+            f'<div class="f" style="font-size:26px;font-weight:700;margin-top:6px">{e(t["who"])}</div>'
+            f'<div style="display:flex;align-items:center;gap:10px;margin:14px 0 6px;padding:10px 14px;border-radius:14px;background:rgba(248,246,241,.07)">'
+            f'<span style="font-size:20px">☎</span><span style="font-size:17px;font-weight:600">{e(t["call"])}</span>'
+            f'<span style="font-size:15px;color:#a9a59e;margin-left:auto">{e(t["callt"])}</span></div>'
+            f'{qs}'
+            f'<div style="margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)">'
+            f'<div style="font-size:19px;font-weight:600;color:#9fe870">✓ {e(t["ok"])}</div><div style="font-size:14px;color:#d8d4cc;margin-top:3px">{e(t["okd"])}</div></div>'
+            '</div>')
 
 
 def art(name):

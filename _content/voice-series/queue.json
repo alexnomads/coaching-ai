@@ -33,5 +33,10 @@
   "dir": "07-ai-receptionist-dental-clinics",
   "approved": false,
   "published": null
+ },
+ {
+  "dir": "08-ai-lead-qualification-calls",
+  "approved": false,
+  "published": null
  }
 ]

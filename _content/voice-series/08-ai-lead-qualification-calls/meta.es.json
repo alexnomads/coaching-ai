@@ -1,0 +1,35 @@
+{
+ "slug": "ai-lead-qualification-calls",
+ "title": "Llamadas de calificación de leads con IA: llama a cada lead en un minuto (2026)",
+ "og_title": "Llamadas de calificación de leads con IA: llama a cada lead en un minuto (2026)",
+ "description": "Llamadas de calificación de leads con IA: cómo un agente de voz llama en un minuto, hace tus preguntas y agenda a los buenos. Consentimiento y precios 2026.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Cómo un agente de voz con IA llama a los leads nuevos en menos de un minuto, hace las preguntas que harías tú, agenda a los cualificados y qué pasa con el consentimiento y el coste en 2026.",
+ "keywords": "llamadas de calificación de leads con IA, cualificación de leads con IA, agente de voz IA para leads, llamar a leads del formulario con IA, velocidad de respuesta a leads, llamadas comerciales con IA para pymes",
+ "image": "/assets/blog/voice-08-ai-lead-qualification/llamadas-calificacion-leads-ia-guia.png",
+ "faq": [
+  [
+   "¿Qué es una llamada de calificación de leads con IA?",
+   "Una llamada que hace o atiende un agente de voz con IA y que le hace a un lead nuevo unas pocas preguntas (necesidad, zona, plazo, rango de presupuesto) y reserva una llamada o visita contigo si las respuestas encajan. Recibes las respuestas y un resumen en tu CRM o tu email."
+  ],
+  [
+   "¿Con qué rapidez hay que llamar a un lead?",
+   "Lo antes posible, idealmente en minutos. En el estudio de Harvard Business Review de 2011, según el resumen de Retell AI, las empresas que contactaron en menos de una hora tuvieron casi 7 veces más probabilidades de cualificar el lead que las que esperaron una hora más. Un agente de IA puede llamar un minuto después del formulario."
+  ],
+  [
+   "¿Es legal usar IA para llamar a leads?",
+   "Depende de dónde estéis tú y tus leads. En Estados Unidos, la FCC decidió en 2024 que las voces generadas por IA cuentan como \"artificiales\" según la TCPA, así que se aplican las normas de consentimiento previo. En Europa se aplican la protección de datos y las normas nacionales sobre llamadas comerciales. Llama solo a quien lo pidió, di que es una IA y revisa tu caso con un experto local."
+  ],
+  [
+   "¿Cuánto cuestan las llamadas de calificación con IA?",
+   "El coste de plataforma empieza en unos 0,07 $ por minuto en Retell AI, entre 0,08 y 0,13 $ en total en Vapi y 0,14 $ en el plan gratuito de Bland, más unos 2 $ al mes por número. Una llamada de tres minutos cuesta mucho menos de un dólar en minutos. La configuración y las pruebas son un coste aparte: tu tiempo o un precio cerrado."
+  ],
+  [
+   "¿Colgarán los leads al oír una IA?",
+   "Algunos sí, por eso el agente debe ser breve, educado y sincero. Haz que diga que es un asistente de IA que llama por el formulario que acaban de rellenar, y que ofrezca una llamada con una persona si lo prefieren. En la encuesta de Invoca de 2026, al 83% le importa que la IA de una marca se identifique."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "llamadas-calificacion-leads-ia"
+}
