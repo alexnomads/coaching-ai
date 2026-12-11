@@ -1,0 +1,35 @@
+{
+ "slug": "cinematic-ai-video-github-repos-code",
+ "title": "Vídeo cinematográfico con IA sin quemar créditos: 8 repos",
+ "og_title": "Vídeo cinematográfico con IA sin quemar créditos: 8 repos",
+ "description": "Ocho repos abiertos de GitHub permiten que un agente de IA cree vídeos cinematográficos con código, sin quemar créditos. La pila que adopté y qué significa.",
+ "tag": "AI Video",
+ "read_min": 9,
+ "excerpt": "Ocho repos abiertos de GitHub permiten que un agente de IA cree películas cinematográficas con código, renderizadas en tu ordenador. Qué hace cada uno y mi pila.",
+ "keywords": "vídeo cinematográfico con IA, vídeo con IA sin créditos, vídeo IA GitHub, Remotion, video-shotcraft, vídeo con código, agente de IA vídeo, película de lanzamiento",
+ "image": "/assets/blog/video-09-cinematic-code/video-cinematografico-ia-repos-github-codigo-guia.png",
+ "faq": [
+  [
+   "¿De verdad puedo hacer vídeos cinematográficos con IA sin créditos de vídeo?",
+   "Sí, en las partes dibujadas con código: gráficos en movimiento, películas de producto, explicaciones e historias guiadas por tipografía se renderizan en tu propio ordenador. El metraje generado sigue usando créditos, y por eso importa el orden de imágenes fijas primero: apruebas la imagen barato y animas una vez."
+  ],
+  [
+   "¿Con qué repo debería empezar un principiante?",
+   "Empieza con video-shotcraft si quieres películas terminadas, porque las tarjetas de planos llevan el oficio por ti. Lee every-frame-is-code a su lado para entender por qué funciona el movimiento."
+  ],
+  [
+   "¿Necesito saber programar?",
+   "No. Diriges en lenguaje sencillo y el agente de IA escribe el código. Lo que necesitas es un brief claro: la historia, los planos, las palabras en pantalla y el resultado que quieres."
+  ],
+  [
+   "¿Esto puede sustituir a Higgsfield u otras herramientas de vídeo con IA?",
+   "Las complementa. El código maneja la estructura, la tipografía, la edición y la consistencia de marca. Higgsfield y herramientas similares aportan el metraje cinematográfico dentro de esa estructura. Juntos cuestan mucho menos que cualquiera por separado."
+  ],
+  [
+   "¿Cuánto tarda una primera película?",
+   "Cuenta unas horas para tu primera película de 30 a 60 segundos, la mayor parte en la historia y en las decisiones de planos. Con el sistema montado, las películas siguientes son sobre todo ediciones y un render."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "video-cinematografico-ia-repos-github-codigo"
+}

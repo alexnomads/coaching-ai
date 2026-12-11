@@ -44,5 +44,11 @@
   "approved": true,
   "published": null,
   "not_before": "2026-12-20"
+ },
+ {
+  "dir": "09-cinematic-ai-video-github-repos",
+  "approved": true,
+  "published": "2026-12-11",
+  "not_before": "2026-12-11"
  }
 ]

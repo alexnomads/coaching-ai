@@ -1,0 +1,106 @@
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Torna al blog</a>
+    <div class="article-meta">
+      <span class="article-tag">AI Video</span>
+      <span>9 min di lettura</span>
+      <span>{{DATE}}</span>
+      <span>Di <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">Video cinematografici con l'IA senza bruciare crediti: 8 repo GitHub che creano film in <em>codice</em></h1>
+    <p class="article-dek">Otto repository aperti su GitHub permettono a un agente di IA di scrivere un film come codice e di renderizzarlo sul tuo computer. Cosa fa ciascuno, lo stack che ho adottato e cosa significa per la tua attività.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/video-09-cinematic-code/video-cinematografici-ia-repo-github-codice-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/video-09-cinematic-code/video-cinematografici-ia-repo-github-codice.webp" width="1600" height="900" alt="Video cinematografici con l&#x27;IA senza bruciare crediti: 8 repo GitHub che creano film in codice" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Risposta breve</span>
+      <p><strong>Non devi più bruciare crediti video a ogni tentativo di creare un video cinematografico con l'IA.</strong> Otto repository aperti su GitHub permettono a un agente di IA di scrivere un film come codice: movimenti di camera, tipografia, sound design e montaggio inclusi, renderizzati sul tuo computer. Li ho controllati tutti e otto, li ho raggruppati per il lavoro che fa ciascuno e ho adottato uno stack con <a href="https://github.com/Vincentwei1021/video-shotcraft" target="_blank" rel="noopener">video-shotcraft</a> come motore e il metodo di <a href="https://github.com/sub-level/marketing-videos" target="_blank" rel="noopener">marketing-videos</a> come processo. Il risultato è un film di lancio che puoi ripetere e modificare, invece di una generazione che paghi di nuovo ogni volta che qualcosa non va.</p>
+    </div>
+
+    <p>Ecco il problema che ogni creator conosce. Scrivi un prompt, spendi crediti e il modello ti restituisce un'inquadratura con un personaggio che cambia, un movimento piatto o un testo nel posto sbagliato. Riprovi. Altri crediti. Un cliente chiede di cambiare una parola e l'intera scena va generata di nuovo. Il contatore gira a ogni tentativo, anche sui fallimenti, e il video finito è un file che non puoi aprire e sistemare.</p>
+    <p>Il codice cambia questo patto. Quando un film è codice, una parola è una riga che modifichi. Un movimento di camera è un insieme di numeri che regoli. Un colore è un token che cambi una volta e si aggiorna ovunque. Il render costa il tempo del tuo computer, e lo stesso film può uscire in 16:9 per YouTube e in 9:16 per Instagram da un'unica build. Questa settimana un post su X ha raccolto otto repository costruiti su questa idea. Li ho letti tutti. Ecco a cosa serve ciascuno, e lo stack che uso adesso.</p>
+    <h2>Cosa sono questi 8 repo video di GitHub, raggruppati per lavoro?</h2>
+    <p>Gli otto si dividono in quattro lavori: motori che renderizzano il film, metodi che guidano la produzione, regole di mestiere che evitano l'effetto IA economico e materiale di studio che mostra cosa è possibile.</p>
+    <table class="risk-table">
+      <thead><tr><th>Repo</th><th>Lavoro</th><th>Cosa ti dà</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://github.com/Vincentwei1021/video-shotcraft" target="_blank" rel="noopener">video-shotcraft</a></td><td>Motore</td><td>124 schede di inquadrature e 150 anteprime di movimento su Remotion, con sincronizzazione sul ritmo, metodo di sound design, controlli sui fotogrammi e un banco di lavoro nel browser per continuare a modificare dopo la consegna. 26.421 stelle al mio controllo.</td></tr>
+        <tr><td><a href="https://github.com/sarpstar/cinecode" target="_blank" rel="noopener">CineCode</a></td><td>Motore</td><td>Un sistema completo per il cinema: regole di sceneggiatura, un vocabolario di camera con nomi, sound design fin dalla prima versione, passaggi di approvazione e una revisione indipendente a occhi freschi. 3.439 stelle.</td></tr>
+        <tr><td><a href="https://github.com/sub-level/marketing-videos" target="_blank" rel="noopener">marketing-videos</a></td><td>Metodo</td><td>Il processo di produzione dietro film di lancio reali: prima si fissano storia e look, si approvano immagini fisse economiche e poi si anima. Le versioni 16:9 e 9:16 escono da un unico albero di scene. 90 stelle, repo piccolo, film veri.</td></tr>
+        <tr><td><a href="https://github.com/mylxsw/cinematic-video-skill" target="_blank" rel="noopener">cinematic-video-skill</a></td><td>Metodo e controllo qualità</td><td>Un flusso dal brief al render, più una sonda di layout che deve segnalare zero testi sovrapposti o tagliati prima che un film venga renderizzato. 48 stelle.</td></tr>
+        <tr><td><a href="https://github.com/kiselas/every-frame-is-code" target="_blank" rel="noopener">every-frame-is-code</a></td><td>Regole di mestiere</td><td>Un kit di conoscenza costruito su un'idea: un fotogramma è una funzione pura del tempo. Tipografia cinetica, sincronizzazione audio, transizioni come dati e revisione per provini. 118 stelle.</td></tr>
+        <tr><td><a href="https://github.com/vibegameengine/video-motion-craft" target="_blank" rel="noopener">video-motion-craft</a></td><td>Regole di mestiere</td><td>Un catalogo di errori da produzioni reali: vuoti scuri tra le scene, contatori bloccati, titoli illeggibili, e la regola pratica renderizza, estrai fotogrammi, guarda, correggi e renderizza di nuovo. 52 stelle.</td></tr>
+        <tr><td><a href="https://github.com/berlinify/motion-lab" target="_blank" rel="noopener">motion-lab</a></td><td>Utilità</td><td>Un laboratorio con tre pipeline. Le parti utili: tracciamento di loghi in percorsi animabili e skill per analizzare, trascrivere e tagliare il tuo materiale girato. 39 stelle.</td></tr>
+        <tr><td><a href="https://github.com/Leonxlnx/escapement" target="_blank" rel="noopener">ESCAPEMENT</a></td><td>Materiale di studio</td><td>Un cortometraggio 3D finito di 36 secondi, costruito con Blender pilotato da Python. Vale la pena studiarlo per i match cut e il montaggio a ritmo. Il render ha richiesto ore su un portatile, quindi prendilo come ispirazione. 257 stelle.</td></tr>
+      </tbody>
+    </table>
+    <div class="article-cta inline">
+      <h3>Vuoi qualcuno che ti guidi tra gli strumenti?</h3>
+      <p>Nelle lezioni individuali scegliamo lo strumento giusto per il tuo obiettivo, creiamo insieme il primo risultato e ti risparmi mesi di crediti sprecati.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="video-09-it-early-book">Prenota la prima lezione da 49 € →</a>
+    </div>
+    <h2>Lo stack che ho adottato, e perché</h2>
+    <p>Sottopongo i miei video a un test duro: font del brand al posto giusto, sottotitoli leggibili su un telefono, un logo che non si scontra mai con il testo, una voce con energia e un linguaggio di camera che sembri diretto, non generato. Le mie build precedenti non hanno passato quel test, così ho ricostruito la pipeline su questi repo. Quattro pezzi:</p>
+    <figure class="post-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/video-09-cinematic-code/video-cinematografici-ia-repo-github-codice-passaggi-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/video-09-cinematic-code/video-cinematografici-ia-repo-github-codice-passaggi.webp" width="1600" height="900" alt="Lo stack che ho adottato: motore video-shotcraft, metodo marketing-videos, Higgsfield con immagini fisse prima, controllo qualità senza sovrapposizioni" loading="lazy">
+      </picture>
+    </figure>
+    <ol>
+      <li><strong>Motore: video-shotcraft su Remotion.</strong> Invece di inventare il movimento, scelgo inquadrature con un nome dalle sue schede: una carrellata in avanti, una rivelazione con faro, una transizione a frattura. Ogni scheda ha tempi e accelerazioni già calibrati, così il film taglia a ritmo e la tipografia si muove come se fosse diretta. Le pagine reali del mio sito diventano materiale di partenza, il che mantiene oneste le inquadrature di prodotto.</li>
+      <li><strong>Processo: il metodo di marketing-videos.</strong> Storia e look si fissano prima di generare qualsiasi cosa. Un film di riferimento si misura fotogramma per fotogramma invece di copiarlo a impressione. La voce fuori campo si scrive come battute con tempi e si renderizza come sottotitoli cinetici, così il film si legge anche senza audio.</li>
+      <li><strong>Riprese: Higgsfield, prima le immagini fisse.</strong> Per le scene che hanno bisogno di un mondo reale, una sala riunioni o una scrivania, genero immagini fisse con un riferimento del personaggio, approvo le immagini economiche e solo dopo le animo. È in questo ordine che si risparmia: scarti un'immagine fissa per pochi centesimi, non un clip finito per crediti. La mia <a href="/blog/come-usare-higgsfield-guadagnare-video-ia.it.html">guida a Higgsfield per guadagnare</a> copre il lato dei guadagni dello stesso strumento.</li>
+      <li><strong>Controllo qualità: zero sovrapposizioni, poi occhi umani.</strong> Una sonda di layout deve segnalare zero testi tagliati o sovrapposti prima del render. Poi si estraggono i fotogrammi e si controllano a dimensione telefono, il volume si attesta vicino a meno 14 LUFS e niente viene consegnato senza verifica. Questo solo controllo avrebbe intercettato ogni errore della mia build precedente.</li>
+    </ol>
+    <p>Sopra lo stack ci sono le mie regole fisse: una struttura narrativa in cinque battute in ogni video, i colori e i font del brand come token, sottotitoli centrati con spazio libero intorno e la mia chiusura con il logo alla fine di ogni film. Se sei nuovo ai video con l'IA, parti da <a href="/blog/come-creare-video-con-ia.it.html">come creare un video con l'IA</a> per i tre tipi di video IA e gli strumenti gratuiti, poi torna qui per il livello cinematografico.</p>
+    <div class="deal">
+      <div class="deal-text">
+        <span class="deal-label">Prova Higgsfield</span>
+        <p>Parti dal piano gratuito per imparare gli studi e passa a un piano a pagamento quando ti servono diritti commerciali o più crediti.</p>
+      </div>
+      <a class="deal-btn" href="https://higgsfield.ai?fpr=alessandro-8c0b05" target="_blank" rel="noopener sponsored" data-cta="video-09-it-higgsfield-ref">Apri Higgsfield →</a>
+    </div>
+    <p class="disclosure">Link di affiliazione: se ti iscrivi tramite questo link potrei ricevere una commissione, senza costi in più per te.</p>
+    <h2>Cosa significa per chi ha una piccola impresa</h2>
+    <p>Pensa al tuo film di lancio. Oggi la maggior parte degli imprenditori lo compra come un acquisto unico: un freelance o un'agenzia consegna un file, e ogni modifica successiva è una nuova fattura e una nuova attesa. Con una pipeline basata sul codice, il film è un sistema di tua proprietà. Il mese prossimo cambi il titolo, aggiorni il prezzo, modifichi la call to action e renderizzi di nuovo. La versione in italiano è la stessa build con il testo tradotto, non una seconda produzione. Il taglio verticale per Instagram esce dalle stesse scene.</p>
+    <p>Questo cambia cosa può fare il video per la tua attività. Una demo di prodotto si può aggiornare quando il prodotto cambia. Un'offerta stagionale diventa un pomeriggio di modifiche. Il tuo brand resta coerente perché colori e font vivono in un unico posto. E poiché la parte costosa, le riprese, viene approvata come immagini fisse prima dell'animazione, un piccolo team può permettersi una qualità cinematografica senza pagare dieci generazioni fallite per inquadratura.</p>
+    <p>Chi cambia carriera ottiene la stessa leva dall'altro lato. Un film da portfolio costruito così dimostra regia, non solo prompt: storia, scelte di camera, suono, sottotitoli e un controllo qualità che sai spiegare. È la competenza per cui pagano clienti e datori di lavoro, ed è esattamente ciò che insegna il mio <a href="/ai-video-course-booking.html">corso AI VideoGen</a> sessione dopo sessione.</p>
+    <h2>I limiti onesti</h2>
+    <ul>
+      <li><strong>I film disegnati in codice sono adatti a storie di prodotto, dati e spiegazioni.</strong> Interfacce, grafici, tipografia, dispositivi e mondi astratti in codice sono splendidi. Un volto umano che vende fiducia vince ancora con riprese reali o un avatar ben fatto.</li>
+      <li><strong>Qualcuno deve comunque fare la regia.</strong> I repo eliminano il contatore dei crediti, non il gusto. La scelta delle inquadrature, il ritmo e la disciplina di scartare i fotogrammi deboli restano il tuo lavoro, o quello del tuo coach.</li>
+      <li><strong>Il render è locale, quindi lavora il tuo computer.</strong> Un film di 60 secondi può richiedere minuti di render. È uno scambio equo rispetto al costo dei crediti, ma mettilo in conto.</li>
+      <li><strong>Controlla le licenze prima dell'uso commerciale.</strong> I repo che uso hanno licenze aperte, e Remotion ha condizioni di licenza proprie per le aziende più grandi. Musica e riprese mantengono i propri diritti, come sempre.</li>
+    </ul>
+
+    <h2>Domande frequenti</h2>
+    <div class="faq">
+      <details><summary>Posso davvero fare video cinematografici con l'IA senza crediti video?</summary><p>Sì, per le parti disegnate in codice: motion graphics, film di prodotto, video esplicativi e storie guidate dalla tipografia si renderizzano sul tuo computer. Le riprese generate usano ancora crediti, ed è per questo che conta l'ordine immagini fisse prima: approvi l'immagine a basso costo e animi una volta sola.</p></details>
+      <details><summary>Da quale repo dovrebbe partire un principiante?</summary><p>Parti da video-shotcraft se vuoi film finiti, perché le schede delle inquadrature portano il mestiere al posto tuo. Leggi every-frame-is-code accanto per capire perché il movimento funziona.</p></details>
+      <details><summary>Devo saper programmare?</summary><p>No. Dirigi in linguaggio semplice e l'agente di IA scrive il codice. Ti serve un brief chiaro: la storia, le inquadrature, le parole a schermo e il risultato che vuoi.</p></details>
+      <details><summary>Può sostituire Higgsfield o altri strumenti video IA?</summary><p>Li completa. Il codice gestisce struttura, tipografia, montaggio e coerenza del brand. Higgsfield e strumenti simili forniscono le riprese cinematografiche dentro quella struttura. Insieme costano molto meno di ciascuno da solo.</p></details>
+      <details><summary>Quanto ci vuole per un primo film?</summary><p>Conta qualche ora per il tuo primo film da 30 a 60 secondi, quasi tutta su storia e scelta delle inquadrature. Con il sistema impostato, i film successivi sono soprattutto modifiche e un render.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>Crea il tuo primo video cinematografico con l'IA insieme a un coach.</h3>
+      <p>Prenota una prima lezione da 49 € e mappiamo il tuo primo film: la storia, lo stack, le inquadrature e il budget, prima che tu spenda un solo credito.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="video-09-it-end-book">Prenota la prima lezione da 49 € →</a>
+      <a href="/ai-video-course-booking.html" class="cta-secondary" data-cta="video-09-it-end-course">Corso AI VideoGen</a>
+    </div>
+
+    <p class="sources"><strong>Fonti:</strong> gli otto repository linkati sopra, controllati su GitHub l'11 dicembre 2026, con le stelle mostrate quel giorno. Lo stack, il controllo qualità e la lettura di business vengono dal mio lavoro di produzione video per AI Coach Alex. Licenze dei repo: video-shotcraft Apache 2.0; gli altri MIT al mio controllo. La licenza di Remotion è separata e vale la pena leggerla prima dell'uso commerciale su larga scala.</p>
+
+    <div class="related" data-series="ai-video"></div>
+
+  </div>
+</article>

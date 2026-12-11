@@ -1,0 +1,106 @@
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Back to Blog</a>
+    <div class="article-meta">
+      <span class="article-tag">AI Video</span>
+      <span>9 min read</span>
+      <span>{{DATE}}</span>
+      <span>By <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">Cinematic AI video without burning credits: 8 GitHub repos that build films in <em>code</em></h1>
+    <p class="article-dek">Eight open GitHub repositories let an AI coding agent write a film as code and render it on your own machine. What each one does, the stack I adopted, and what it means for your business.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/video-09-cinematic-code/cinematic-ai-video-github-repos-code-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/video-09-cinematic-code/cinematic-ai-video-github-repos-code.webp" width="1600" height="900" alt="Cinematic AI video without burning credits: 8 GitHub repos that build films in code" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Short answer</span>
+      <p><strong>You no longer need to burn video credits for every attempt at a cinematic AI video.</strong> Eight open GitHub repositories now let an AI coding agent write a film as code: camera moves, typography, sound design and editing included, rendered on your own machine. I checked all eight, grouped them by the job each one does, and adopted a stack built on <a href="https://github.com/Vincentwei1021/video-shotcraft" target="_blank" rel="noopener">video-shotcraft</a> as the engine and the <a href="https://github.com/sub-level/marketing-videos" target="_blank" rel="noopener">marketing-videos</a> method as the process. The result is a launch film you can repeat and edit, instead of a generation you pay for again every time something looks wrong.</p>
+    </div>
+
+    <p>Here is the problem every creator knows. You write a prompt, spend credits, and the model gives you a shot with a drifting character, flat motion or text in the wrong place. You prompt again. More credits. A client asks for one word changed and the whole scene has to be generated again. The meter runs on every attempt, including the failures, and the finished video is a file you cannot open and adjust.</p>
+    <p>Code changes that bargain. When a film is code, a word is a line you edit. A camera move is a set of numbers you tune. A colour is a token you swap once and it updates everywhere. Rendering costs your own computer time, and the same film can come out in 16:9 for YouTube and 9:16 for Instagram from one build. This week a post on X collected eight repositories built on that idea. I read every one of them. Here is what each is for, and the stack I now use.</p>
+    <h2>What are these 8 GitHub video repos, grouped by job?</h2>
+    <p>The eight split into four jobs: engines that render the film, methods that run the production, craft rules that stop the cheap AI look, and study material that shows what is possible.</p>
+    <table class="risk-table">
+      <thead><tr><th>Repo</th><th>Job</th><th>What it gives you</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://github.com/Vincentwei1021/video-shotcraft" target="_blank" rel="noopener">video-shotcraft</a></td><td>Engine</td><td>124 shot recipe cards and 150 motion previews on Remotion, with beat sync, sound design method, frame checks and a browser workbench to keep editing after delivery. 26,421 stars at my check.</td></tr>
+        <tr><td><a href="https://github.com/sarpstar/cinecode" target="_blank" rel="noopener">CineCode</a></td><td>Engine</td><td>A complete film system: script rules, a named camera vocabulary, designed sound from the first version, approval gates and an independent cold viewer pass. 3,439 stars.</td></tr>
+        <tr><td><a href="https://github.com/sub-level/marketing-videos" target="_blank" rel="noopener">marketing-videos</a></td><td>Method</td><td>The production process behind real launch films: lock the story and look first, approve cheap stills, then animate. Editions in 16:9 and 9:16 come from one scene tree. 90 stars, small repo, real films.</td></tr>
+        <tr><td><a href="https://github.com/mylxsw/cinematic-video-skill" target="_blank" rel="noopener">cinematic-video-skill</a></td><td>Method and quality gate</td><td>A workflow from brief to render, plus a layout probe that must report zero overlapping or clipped text before a film renders. 48 stars.</td></tr>
+        <tr><td><a href="https://github.com/kiselas/every-frame-is-code" target="_blank" rel="noopener">every-frame-is-code</a></td><td>Craft rules</td><td>A knowledge kit built on one idea, a frame is a pure function of time. Kinetic typography, audio sync, transitions as data and contact sheet review. 118 stars.</td></tr>
+        <tr><td><a href="https://github.com/vibegameengine/video-motion-craft" target="_blank" rel="noopener">video-motion-craft</a></td><td>Craft rules</td><td>A failure catalogue from real productions: dark gaps at scene seams, frozen counters, unreadable headlines, and the working rule render, extract frames, look, fix, re render. 52 stars.</td></tr>
+        <tr><td><a href="https://github.com/berlinify/motion-lab" target="_blank" rel="noopener">motion-lab</a></td><td>Utilities</td><td>A lab with three pipelines. The useful parts: logo tracing into animatable paths, and footage skills for analysing, transcribing and cutting your own filmed material. 39 stars.</td></tr>
+        <tr><td><a href="https://github.com/Leonxlnx/escapement" target="_blank" rel="noopener">ESCAPEMENT</a></td><td>Study material</td><td>A finished 36 second 3D short film built with Blender driven from Python. Worth studying for match cuts and beat locked editing. Rendering took hours on one laptop, so treat it as inspiration. 257 stars.</td></tr>
+      </tbody>
+    </table>
+    <div class="article-cta inline">
+      <h3>Want a guide through the tools?</h3>
+      <p>In one-to-one lessons we pick the right tool for your goal, build your first result together and skip months of wasted credits.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="video-09-en-early-book">Book a 49€ first lesson →</a>
+    </div>
+    <h2>The stack I adopted, and why</h2>
+    <p>I run my own videos through a hard test: brand fonts in the right place, captions a viewer can read on a phone, a logo that never collides with text, a voice with energy, and camera language that feels directed rather than generated. My earlier builds failed that test, so I rebuilt the pipeline on these repos. Four pieces:</p>
+    <figure class="post-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/video-09-cinematic-code/cinematic-ai-video-github-repos-code-steps-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/video-09-cinematic-code/cinematic-ai-video-github-repos-code-steps.webp" width="1600" height="900" alt="The stack I adopted: video-shotcraft engine, marketing-videos method, Higgsfield stills first, zero-overlap quality gate" loading="lazy">
+      </picture>
+    </figure>
+    <ol>
+      <li><strong>Engine: video-shotcraft on Remotion.</strong> Instead of inventing motion, I pick named shots from its cards: a dolly in, a spotlight reveal, a fracture transition. Each card carries tuned timing and easing, so the film cuts to the beat and the typography moves like it was directed. Real pages from my own site become source material, which keeps product shots honest.</li>
+      <li><strong>Process: the marketing-videos method.</strong> Story and look are locked before anything is generated. A reference film gets measured frame by frame instead of copied by impression. Voiceover is written as timed cues and rendered as kinetic captions, so the film reads with the sound off.</li>
+      <li><strong>Footage: Higgsfield, stills first.</strong> For scenes that need a real world, a boardroom or a desk, I generate stills with a character reference, approve the cheap stills, and only then animate them. That order is where the money is saved: you reject a still for cents, not a finished clip for credits. My <a href="/blog/how-to-use-higgsfield-make-money-ai-videos.html">Higgsfield money guide</a> covers the earning side of the same tool.</li>
+      <li><strong>Quality gate: zero overlaps, then human eyes.</strong> A layout probe must report zero clipped or overlapping text before render. Then frames get extracted and checked at phone size, loudness sits near minus 14 LUFS, and nothing delivers unverified. That single gate would have caught every fault in my earlier build.</li>
+    </ol>
+    <p>On top of the stack sit my standing rules: a five beat story structure on every video, my brand colours and fonts as tokens, centred captions with clear space around them, and my logo sting closing every film. If you are new to AI video entirely, start with <a href="/blog/how-to-create-video-using-ai.html">how to create a video using AI</a> for the three kinds of AI video and the free tools, then come back here for the cinematic layer.</p>
+    <div class="deal">
+      <div class="deal-text">
+        <span class="deal-label">Try Higgsfield</span>
+        <p>Start on the free plan to learn the studios, then upgrade when you need commercial rights or more credits.</p>
+      </div>
+      <a class="deal-btn" href="https://higgsfield.ai?fpr=alessandro-8c0b05" target="_blank" rel="noopener sponsored" data-cta="video-09-en-higgsfield-ref">Open Higgsfield →</a>
+    </div>
+    <p class="disclosure">Affiliate link: if you sign up through it I may earn a commission, at no extra cost to you.</p>
+    <h2>What this means for a small business owner</h2>
+    <p>Picture your launch film. Today most owners buy it as a one time purchase: a freelancer or an agency delivers a file, and every change after that is a new invoice and a new wait. With a code based pipeline, the film is a system you own. Next month you swap the headline, update the price, change the call to action, and render again. The Spanish edition is the same build with translated copy, not a second production. The vertical cut for Instagram comes from the same scenes.</p>
+    <p>That changes what video can do for your business. A product demo can be refreshed when the product changes. A seasonal offer becomes an afternoon of edits. Your brand stays consistent because colours and fonts live in one place. And because the expensive part, the footage, is approved as stills before animation, a small team can afford cinematic quality without paying for ten failed generations per shot.</p>
+    <p>Career changers get the same leverage from the other side. A portfolio film built this way proves direction, not just prompting: story, camera choices, sound, captions and a quality check you can explain. That is the skill clients and employers pay for, and it is exactly what my <a href="/ai-video-course-booking.html">AI VideoGen course</a> teaches session by session.</p>
+    <h2>The honest limits</h2>
+    <ul>
+      <li><strong>Code drawn films suit product, data and explainer stories.</strong> Interfaces, charts, typography, devices and abstract worlds look superb in code. A human face selling trust still wins with real footage or a well made avatar.</li>
+      <li><strong>Somebody still has to direct.</strong> The repos remove the credit meter, not the taste. Shot choice, pacing and the discipline to throw away weak frames remain your job, or your coach's job.</li>
+      <li><strong>Rendering is local, so your machine does the work.</strong> A 60 second film can take minutes to render. That is a fair trade against credit costs, but plan for it.</li>
+      <li><strong>Check licences before commercial use.</strong> The repos I use are open licensed, and Remotion has its own licence terms for larger companies. Music and footage keep their own rights, as always.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details><summary>Can I really make cinematic AI videos without video credits?</summary><p>Yes, for the code drawn parts: motion graphics, product films, explainers and typography led stories render on your own machine. Generated footage still uses credits, which is why the stills first order matters: approve the image cheaply, animate once.</p></details>
+      <details><summary>Which repo should a beginner start with?</summary><p>Start with video-shotcraft if you want finished films, because the shot cards carry the craft for you. Read every-frame-is-code alongside it to understand why the motion works.</p></details>
+      <details><summary>Do I need to code?</summary><p>No. You direct in plain language and the AI coding agent writes the code. What you need is a clear brief: the story, the shots, the words on screen and the result you want.</p></details>
+      <details><summary>Can this replace Higgsfield or other AI video tools?</summary><p>It complements them. Code handles structure, typography, editing and brand consistency. Higgsfield and similar tools supply the cinematic footage inside that structure. Together they cost far less than either alone.</p></details>
+      <details><summary>How long does a first film take?</summary><p>Expect a few hours for your first 30 to 60 second film, most of it on story and shot choices. With the system set up, later films are mostly edits and a render.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>Make your first cinematic AI video with a coach.</h3>
+      <p>Book a 49€ first lesson and we will map your first film: the story, the stack, the shots and the budget, before you spend a single credit.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="video-09-en-end-book">Book a 49€ first lesson →</a>
+      <a href="/ai-video-course-booking.html" class="cta-secondary" data-cta="video-09-en-end-course">AI VideoGen course</a>
+    </div>
+
+    <p class="sources"><strong>Sources:</strong> the eight repositories linked above, checked on GitHub on 11 December 2026, star counts as shown that day. The stack, the quality gate and the business reading are from my own video production work for AI Coach Alex. Repo licences: video-shotcraft Apache 2.0; the rest MIT at my check. Remotion licensing is separate and worth reading before commercial use at scale.</p>
+
+    <div class="related" data-series="ai-video"></div>
+
+  </div>
+</article>

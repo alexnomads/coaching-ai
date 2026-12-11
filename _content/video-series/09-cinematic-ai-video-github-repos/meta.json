@@ -1,0 +1,34 @@
+{
+ "slug": "cinematic-ai-video-github-repos-code",
+ "title": "Cinematic AI video without burning credits: 8 GitHub repos",
+ "og_title": "Cinematic AI video without burning credits: 8 GitHub repos",
+ "description": "Eight open GitHub repos let an AI agent build cinematic videos in code, with no video credits burned per attempt. The stack I adopted and what it means for you.",
+ "tag": "AI Video",
+ "read_min": 9,
+ "excerpt": "Eight open GitHub repos let an AI coding agent build cinematic films in code, rendered on your own machine. What each does, and the stack I adopted.",
+ "keywords": "cinematic AI video, AI video without credits, AI video GitHub, Remotion AI video, video-shotcraft, code-based video, AI coding agent video, launch film, AI video workflow",
+ "image": "/assets/blog/video-09-cinematic-code/cinematic-ai-video-github-repos-code-guide.png",
+ "faq": [
+  [
+   "Can I really make cinematic AI videos without video credits?",
+   "Yes, for the code drawn parts: motion graphics, product films, explainers and typography led stories render on your own machine. Generated footage still uses credits, which is why the stills first order matters: approve the image cheaply, animate once."
+  ],
+  [
+   "Which repo should a beginner start with?",
+   "Start with video-shotcraft if you want finished films, because the shot cards carry the craft for you. Read every-frame-is-code alongside it to understand why the motion works."
+  ],
+  [
+   "Do I need to code?",
+   "No. You direct in plain language and the AI coding agent writes the code. What you need is a clear brief: the story, the shots, the words on screen and the result you want."
+  ],
+  [
+   "Can this replace Higgsfield or other AI video tools?",
+   "It complements them. Code handles structure, typography, editing and brand consistency. Higgsfield and similar tools supply the cinematic footage inside that structure. Together they cost far less than either alone."
+  ],
+  [
+   "How long does a first film take?",
+   "Expect a few hours for your first 30 to 60 second film, most of it on story and shot choices. With the system set up, later films are mostly edits and a render."
+  ]
+ ],
+ "resource_title": "Cinematic AI video without burning credits: 8 GitHub repos that build films in code"
+}

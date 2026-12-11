@@ -1,0 +1,164 @@
+{
+ "out": "assets/blog/video-09-cinematic-code",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {
+  "higgsfield": "assets/blog/logos/higgsfield.webp"
+ },
+ "langs": {
+  "en": {
+   "label": "AI Video",
+   "title": "Cinematic AI video, built in",
+   "em": "code.",
+   "chips": [
+    [
+     "8 repos",
+     "checked"
+    ],
+    [
+     "0 credits",
+     "per render"
+    ],
+    [
+     "16:9 + 9:16",
+     "from one build"
+    ],
+    [
+     "4 pieces",
+     "in my stack"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [
+    "GitHub",
+    "Remotion"
+   ],
+   "list_title": "The stack",
+   "list_em": "I adopted.",
+   "items": [
+    [
+     "Engine: video-shotcraft",
+     "Named shots on Remotion, timed to the beat"
+    ],
+    [
+     "Process: marketing-videos",
+     "Lock story and look, approve stills, then animate"
+    ],
+    [
+     "Footage: Higgsfield, stills first",
+     "Reject a still for cents, not a clip for credits"
+    ],
+    [
+     "Quality gate",
+     "Zero overlapping text, then human eyes"
+    ]
+   ]
+  },
+  "es": {
+   "label": "AI Video",
+   "title": "Vídeo cinematográfico con IA, hecho con",
+   "em": "código.",
+   "chips": [
+    [
+     "8 repos",
+     "revisados"
+    ],
+    [
+     "0 créditos",
+     "por render"
+    ],
+    [
+     "16:9 + 9:16",
+     "de una construcción"
+    ],
+    [
+     "4 piezas",
+     "en mi pila"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [
+    "GitHub",
+    "Remotion"
+   ],
+   "list_title": "La pila",
+   "list_em": "que adopté.",
+   "items": [
+    [
+     "Motor: video-shotcraft",
+     "Planos con nombre sobre Remotion, al ritmo"
+    ],
+    [
+     "Proceso: marketing-videos",
+     "Historia y aspecto fijados, imágenes fijas, luego animar"
+    ],
+    [
+     "Metraje: Higgsfield, fijas primero",
+     "Rechaza una imagen por céntimos, no un clip por créditos"
+    ],
+    [
+     "Control de calidad",
+     "Cero textos solapados, después ojos humanos"
+    ]
+   ]
+  },
+  "it": {
+   "label": "AI Video",
+   "title": "Video cinematografici con l'IA, fatti in",
+   "em": "codice.",
+   "chips": [
+    [
+     "8 repo",
+     "controllati"
+    ],
+    [
+     "0 crediti",
+     "per render"
+    ],
+    [
+     "16:9 + 9:16",
+     "da un'unica build"
+    ],
+    [
+     "4 pezzi",
+     "nel mio stack"
+    ]
+   ],
+   "logos": [
+    "higgsfield"
+   ],
+   "badges": [
+    "GitHub",
+    "Remotion"
+   ],
+   "list_title": "Lo stack",
+   "list_em": "che ho adottato.",
+   "items": [
+    [
+     "Motore: video-shotcraft",
+     "Inquadrature con nome su Remotion, a ritmo"
+    ],
+    [
+     "Processo: marketing-videos",
+     "Storia e look fissati, immagini fisse, poi animare"
+    ],
+    [
+     "Riprese: Higgsfield, prima le fisse",
+     "Scarti un'immagine per centesimi, non un clip per crediti"
+    ],
+    [
+     "Controllo qualità",
+     "Zero testi sovrapposti, poi occhi umani"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "cinematic-ai-video-github-repos-code",
+  "es": "video-cinematografico-ia-repos-github-codigo",
+  "it": "video-cinematografici-ia-repo-github-codice"
+ }
+}

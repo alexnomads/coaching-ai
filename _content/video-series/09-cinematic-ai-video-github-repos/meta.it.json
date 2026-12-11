@@ -1,0 +1,35 @@
+{
+ "slug": "cinematic-ai-video-github-repos-code",
+ "title": "Video cinematografici IA senza bruciare crediti: 8 repo",
+ "og_title": "Video cinematografici IA senza bruciare crediti: 8 repo",
+ "description": "Otto repo aperti su GitHub fanno creare a un agente di IA video cinematografici in codice, senza bruciare crediti. Lo stack che ho adottato e cosa significa.",
+ "tag": "AI Video",
+ "read_min": 9,
+ "excerpt": "Otto repo aperti su GitHub permettono a un agente di IA di creare film cinematografici in codice, renderizzati sul tuo computer. Cosa fa ciascuno, e il mio stack.",
+ "keywords": "video cinematografici IA, video IA senza crediti, video IA GitHub, Remotion, video-shotcraft, video in codice, agente IA video, film di lancio",
+ "image": "/assets/blog/video-09-cinematic-code/video-cinematografici-ia-repo-github-codice-guida.png",
+ "faq": [
+  [
+   "Posso davvero fare video cinematografici con l'IA senza crediti video?",
+   "Sì, per le parti disegnate in codice: motion graphics, film di prodotto, video esplicativi e storie guidate dalla tipografia si renderizzano sul tuo computer. Le riprese generate usano ancora crediti, ed è per questo che conta l'ordine immagini fisse prima: approvi l'immagine a basso costo e animi una volta sola."
+  ],
+  [
+   "Da quale repo dovrebbe partire un principiante?",
+   "Parti da video-shotcraft se vuoi film finiti, perché le schede delle inquadrature portano il mestiere al posto tuo. Leggi every-frame-is-code accanto per capire perché il movimento funziona."
+  ],
+  [
+   "Devo saper programmare?",
+   "No. Dirigi in linguaggio semplice e l'agente di IA scrive il codice. Ti serve un brief chiaro: la storia, le inquadrature, le parole a schermo e il risultato che vuoi."
+  ],
+  [
+   "Può sostituire Higgsfield o altri strumenti video IA?",
+   "Li completa. Il codice gestisce struttura, tipografia, montaggio e coerenza del brand. Higgsfield e strumenti simili forniscono le riprese cinematografiche dentro quella struttura. Insieme costano molto meno di ciascuno da solo."
+  ],
+  [
+   "Quanto ci vuole per un primo film?",
+   "Conta qualche ora per il tuo primo film da 30 a 60 secondi, quasi tutta su storia e scelta delle inquadrature. Con il sistema impostato, i film successivi sono soprattutto modifiche e un render."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "video-cinematografici-ia-repo-github-codice"
+}
