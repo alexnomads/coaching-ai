@@ -49,6 +49,10 @@ C = {
  speed=[("30 seconds, live", "The Higgsfield avatar explainer below went from brief to published Short in one production pass."),
         ("14 films, one week", "My current test week ships two films a day, English and Spanish, from one build each."),
         ("Change a word, render again", "Motion lives in code, so edits take minutes. A new price or headline never means a new production.")],
+ film_eyebrow="The owner film · Competitor watch", film_h2='Monday, 08:00. The report is already <em>there</em>.',
+ film_iframe="Monday 08:00: an AI competitor watch for business owners",
+ film_p="A short film for owners who learn about competitors from their customers. Three 2D characters tell it: the Employee who researches by hand, the Boss who wants answers, and AI Coach Alex who hands over the system.",
+ film_link="See the real engagement behind it",
  work_eyebrow="Start here · The avatar film", work_h2='One face, every <em>shot</em>.',
  work_iframe="Clone Yourself in Higgsfield AI. 30 seconds explainer",
  work_p=["<strong>The problem.</strong> Ask an AI video tool for your presenter twice and you get two different people. Brands cannot ship that.",
@@ -110,6 +114,10 @@ C = {
  speed=[("30 segundos, publicado", "El vídeo explicativo con avatar de Higgsfield de abajo pasó del brief a un Short publicado en una sola pasada de producción."),
         ("14 películas, una semana", "Mi semana de prueba actual saca dos películas al día, en inglés y en español, cada una desde una sola construcción."),
         ("Cambia una palabra, renderiza otra vez", "El movimiento vive en código, así que los cambios llevan minutos. Un precio o un titular nuevo nunca significa una producción nueva.")],
+ film_eyebrow="La película para dueños · Vigilancia de competidores", film_h2='Lunes, 08:00. El informe ya está <em>ahí</em>.',
+ film_iframe="Lunes 08:00: vigilancia de competidores con IA para dueños de negocio",
+ film_p="Una película corta para dueños que se enteran de lo que hace la competencia por sus clientes. La cuentan tres personajes 2D: el Empleado que investiga a mano, el Jefe que quiere respuestas y AI Coach Alex, que entrega el sistema.",
+ film_link="Ver el caso real detrás (en inglés)",
  work_eyebrow="Empieza aquí · La película con avatar", work_h2='Una cara, en cada <em>plano</em>.',
  work_iframe="Clónate en Higgsfield AI. Explicación de 30 segundos",
  work_p=["<strong>El problema.</strong> Pide dos veces tu presentador a una herramienta de vídeo con IA y obtienes dos personas distintas. Una marca no puede publicar eso.",
@@ -171,6 +179,10 @@ C = {
  speed=[("30 secondi, online", "Il video esplicativo con avatar di Higgsfield qui sotto è passato dal brief a uno Short pubblicato in un solo passaggio di produzione."),
         ("14 film, una settimana", "La mia settimana di test attuale produce due film al giorno, in inglese e spagnolo, ciascuno da un'unica build."),
         ("Cambi una parola, renderizzi di nuovo", "Il movimento vive nel codice, quindi le modifiche richiedono minuti. Un nuovo prezzo o un nuovo titolo non significano mai una nuova produzione.")],
+ film_eyebrow="Il film per imprenditori · Monitoraggio dei concorrenti", film_h2='Lunedì, 08:00. Il report è già <em>lì</em>.',
+ film_iframe="Lunedì 08:00: monitoraggio dei concorrenti con l'IA per imprenditori",
+ film_p="Un film breve per imprenditori che scoprono cosa fanno i concorrenti dai propri clienti. Lo raccontano tre personaggi 2D: il Dipendente che cerca a mano, il Capo che vuole risposte e AI Coach Alex, che consegna il sistema.",
+ film_link="Guarda il caso reale dietro al film (in inglese)",
  work_eyebrow="Inizia da qui · Il film con avatar", work_h2='Un volto, in ogni <em>inquadratura</em>.',
  work_iframe="Clonati in Higgsfield AI. Spiegazione in 30 secondi",
  work_p=["<strong>Il problema.</strong> Chiedi due volte il tuo presentatore a uno strumento video IA e ottieni due persone diverse. Un brand non può pubblicarlo.",
@@ -370,6 +382,14 @@ def body(lang):
 <p><a href="{HIGGS[lang]}">{c['work_link']}</a></p>
 <p class="vp-src">{c['work_src']}</p>
 </div></div></div></section>
+
+<section class="vp-sec" id="film"><div class="vp-wrap">
+<p class="vp-eyebrow">{c['film_eyebrow']}</p>
+<h2>{c['film_h2']}</h2>
+<div class="vp-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/HuETAYYIsig" title="{e(c['film_iframe'])}" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p style="margin-top:16px">{c['film_p']}</p>
+<p><a href="/use-cases/ai-competitor-market-watch.html">{c['film_link']}</a></p>
+</div></section>
 
 <section class="vp-sec"><div class="vp-wrap">
 <p class="vp-eyebrow">{c['proof_eyebrow']}</p>
