@@ -14,6 +14,7 @@ WINS = {
     "11": ("first", {"en": "Patient-safe AI plan", "es": "Plan de IA seguro para pacientes", "it": "Piano AI sicuro per i pazienti"}),
     "12": ("first", {"en": "Off no-code, on its own stack", "es": "Fuera del no-code, en su propio stack", "it": "Fuori dal no-code, su stack proprio"}),
     "14": ("first", {"en": "4-shortcut office assistant"}),
+    "15": ("goal", {"en": "Tip-to-tool video plan", "es": "Plan de vídeo del tip a la herramienta", "it": "Piano video dal pronostico allo strumento"}),
     "13": ("first", {"en": "Audit tool MVP scoped", "es": "MVP de auditoría definido", "it": "MVP di revisione definito"}),
 }
 WIN_LABEL = {

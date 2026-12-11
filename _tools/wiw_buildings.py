@@ -210,6 +210,20 @@ def b_site():
     return o
 
 
+def b_film():
+    """Video production: a soundstage with a yellow roof, a roller door playing a film, a VIDEO sign and a rooftop clapperboard and spotlight."""
+    o = plot()
+    o += box(1.0, 1.2, .35, 5.0, 4.4, 3.0, DEEP, top=WARM)
+    o += box(.95, 1.15, 3.35, 5.1, 4.5, .3, WARM, top=WARM)
+    o += poly([(1.4, 5.6, .35), (4.6, 5.6, .35), (4.6, 5.6, 2.9), (1.4, 5.6, 2.9)], INK)
+    o += onY(1.7, 5.6, 2.65, f'<rect class="k" width="44" height="28" rx="2" fill="{CREAM}"/><g transform="translate(12,4)">{icon("play")}</g>')
+    o += sign_x(6, 4.9, 2.0, 3.2, .7, "VIDEO", size=8)
+    # rooftop clapperboard and spotlight
+    o += box(1.6, 2.0, 3.65, 1.8, .25, 1.0, INK) + box(1.6, 2.0, 4.65, 1.8, .25, .3, LIME)
+    o += box(4.4, 2.6, 3.65, .2, .2, 1.1, INK) + box(4.1, 2.4, 4.75, .8, .7, .6, WARM)
+    return o
+
+
 def b_bar():
     o = plot()
     o += box(1, 1.2, .35, 5, 4.2, 3.3, DEEP)
@@ -445,7 +459,7 @@ def b_lighthouse():
 
 
 BUILDERS = {
-    "stage": b_stage, "trades": b_trades, "site": b_site, "facade": b_facade, "bar": b_bar, "tower": b_tower,
+    "stage": b_stage, "trades": b_trades, "site": b_site, "film": b_film, "facade": b_facade, "bar": b_bar, "tower": b_tower,
     "crane": b_crane, "clinic": b_clinic, "bank": b_bank, "studio": b_studio, "cottage": b_cottage,
     "kiosk": b_kiosk, "agency": b_agency, "station": b_station,
     "lab": b_lab, "market": b_market, "court": b_court, "clocktower": b_clocktower, "lighthouse": b_lighthouse,

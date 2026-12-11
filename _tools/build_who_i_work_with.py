@@ -23,9 +23,15 @@ BOOK = "https://alessandrocapezza.youcanbook.me/"
 SHARE = SITE + "/ALEXAICOACH-SHAREv2.png"
 TODAY = "2026-10-19"
 RELEASE = "2026-11-30"  # EN pages changed in the construction release
+VIDEO_RELEASE = "2026-12-11"  # video production release: hubs (all languages) and workshop 15
+CHANGED_ALL = {"hub", "15"}
+VIDEO = {"03", "15"}  # workshops that link to the AI video production page
+VIDEO_LINE = {"en": (("Want the videos made for you?", "AI video production in 48 hours →"), "/ai-video-production.html"),
+              "es": (("¿Quieres que te hagan los vídeos?", "Producción de vídeo con IA en 48 horas →"), "/produccion-video-ia.es.html"),
+              "it": (("Vuoi che i video li facciamo noi?", "Produzione video con IA in 48 ore →"), "/produzione-video-ia.it.html")}
 CHANGED_EN = {"hub", "02", "03", "07", "08", "09", "10", "14"}
 CONSTRUCTION = {"02", "03", "07", "08", "09", "10", "14"}  # workshops with a construction or property angle (EN only)
-CSS_V = "7"
+CSS_V = "9"
 LANGS = ["en", "es", "it"]
 ORDER = EN.ORDER
 BBOX = json.load(open(os.path.join(TOOLS, "bboxes.json")))
@@ -120,7 +126,7 @@ PERSON = {"@type": "Person", "@id": SITE + "/#alessandro", "name": "Alessandro C
                      "https://maps.app.goo.gl/XujNNN2Rtkp3RoAt9", "https://preply.com/en/tutor/7763657"]}
 BOOKING = {"en": read("_booking_block.html"), "es": read("_booking_block_es.html"), "it": read("_booking_block_it.html")}
 NAVJS = read("_navjs_block.html")
-NAV_TPL = {"es": read("_nav_es.html"), "it": read("_nav_it.html")}
+NAV_TPL = {"en": read("_nav_en.html"), "es": read("_nav_es.html"), "it": read("_nav_it.html")}
 ABOUT_LINK = {"en": "About", "es": "Sobre mí", "it": "Chi sono"}
 KIDS_LINK = {"en": ("/ai-lessons-for-kids/", "AI for Kids"), "es": ("/es/clases-de-ia-para-ninos/", "IA para Niños"), "it": ("/it/corsi-ai-per-ragazzi/", "AI per Ragazzi")}
 
@@ -136,44 +142,12 @@ def lang_switch(lang, alts):
 
 
 def nav(lang, alts):
+    """Shared site menu (from _tools/_nav_<lang>.html) with the current page marked and this page's language switcher."""
     sw = lang_switch(lang, alts)
-    if lang == "en":
-        courses = ('<a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a>'
-                   '<a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a>'
-                   '<a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>')
-        mob = courses.replace('<a href=', '<a class="sn-mob-course" href=')
-        return f"""<div class="sn" id="siteNav" role="navigation" aria-label="Menu">
-  <div class="sn-in">
-    <a class="sn-logo" href="/" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark-96.webp" alt="AI Coach Alex" width="38" height="38"></a>
-    <div class="sn-links">
-      <a href="/">For Business</a>
-      <a href="/ai-career-coach.html">Career</a>
-      <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
-      <a href="/blog/">Blog</a>
-      <a href="/ai-business-roadmap/">Business Roadmap</a>
-      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Courses <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
-      <a href="/who-i-work-with/">Who I Work With</a><a href="/ai-lessons-for-kids/">AI for Kids</a>
-      <a href="/about.html">About</a>
-    </div>
-    <div class="sn-right">
-      {sw}
-      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Risk Quiz</a>
-      <a class="sn-cta" href="{BOOK}" target="_blank" rel="noopener">Book Diagnostic</a>
-      <button class="sn-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    </div>
-  </div>
-  <div class="sn-mob">
-    <a href="/">For Business</a>
-    <a href="/ai-career-coach.html">Career</a>
-    <a class="nav-quiz" href="/career-risk-assessment.html">Risk Quiz</a>
-    <a href="/blog/">Blog</a>
-    <a href="/ai-business-roadmap/">Business Roadmap</a>
-    <a class="sn-mob-sub" href="/courses.html">Courses →</a>
-    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
-    <a href="/who-i-work-with/">Who I Work With</a><a href="/ai-lessons-for-kids/">AI for Kids</a>
-    <a href="/about.html">About</a>
-    <div class="sn-lang">.*?</div>', lambda m: sw, t, flags=re.S)
-    return t
+    t = NAV_TPL[lang].replace('class="sn sn-dark"', 'class="sn"').replace("/assets/aicoachalex-mark.png", "/assets/aicoachalex-mark-96.webp")
+    t = t.replace(f'<a href="{UI[lang]["base"]}">', f'<a href="{UI[lang]["base"]}" class="sn-cur">')
+    t = re.sub(r'<div class="sn-lang">.*?</div>', lambda m: sw, t, flags=re.S)
+    return t.rstrip("\n")
 
 
 def footer(lang):
@@ -297,7 +271,7 @@ def shop_card(lang, p):
 POS = {"01": (0, 0), "07": (2.1, 0), "08": (0, 2.1), "12": (2.1, 2.1),
        "09": (4.3, 0), "02": (6.4, 0), "11": (4.3, 2.1), "13": (6.4, 2.1),
        "03": (0, 4.3), "04": (2.1, 4.3), "05": (0, 6.4), "10": (2.1, 6.4),
-       "hq": (4.4, 4.4), "06": (6.4, 5.4), "14": (4.3, 6.4)}
+       "hq": (4.4, 4.4), "06": (6.4, 5.4), "14": (4.3, 6.4), "15": (6.4, 7.5)}
 CELL, CX, CY, SCALE = 70, 520, 215, .84
 W_SYM, H_SYM = 240 * SCALE, 300 * SCALE
 LO, HI, R0, R1 = -1.2, 7.9, 3.15, 3.95
@@ -363,7 +337,7 @@ def city_svg(lang, symbols):
     o.append('<g class="traffic">' + "".join(traffic) + "</g>")
     # buildings and street trees, back to front
     tops = {}
-    trees = [t for t in TREES if not ("14" in D and t == (4.3, 6.9))]  # keep the new building clear
+    trees = [t for t in TREES if not ("14" in D and t == (4.3, 6.9)) and not ("15" in D and t in ((5.6, 7.6), (7.7, 7.5)))]  # keep new buildings clear
     items = [(k, v) for k, v in POS.items() if k == "hq" or k in D] + [(f"t{i}", t) for i, t in enumerate(trees)]
     for key, (gx, gy) in sorted(items, key=lambda kv: kv[1][0] + kv[1][1]):
         if key.startswith("t"):
@@ -432,7 +406,7 @@ def city_svg(lang, symbols):
                       f'<path d="M{X-6:.1f},{ly+29:.1f} l6,7 l6,-7z"/>'
                       f'<text x="{lx+14:.1f}" y="{ly+19.5:.1f}">{num}{esc(text)}</text></g>')
     o.append('<g class="labels" aria-hidden="true">' + "".join(labels) + "</g>")
-    return (f'<svg id="cityMap" viewBox="0 0 1040 780" role="img" aria-labelledby="cityTitle">'
+    return (f'<svg id="cityMap" viewBox="0 0 1040 840" role="img" aria-labelledby="cityTitle">'
             f'<title id="cityTitle">{esc(U["city_title"])}</title><defs>{symbols}</defs>{"".join(o)}</svg>')
 
 
@@ -533,6 +507,9 @@ def build_workshop(lang, p):
     rlink = f'<p><a href="{p["result_link"][0]}">{esc(p["result_link"][1])}</a></p>' if p.get("result_link") else ""
     cpline = ('<div class="wrap"><p class="cpline">Work in construction or property? <a href="/AI-for-construction-companies.html" data-cta="wiw-construction-backlink">'
               'See how five firms use AI on site →</a></p></div>\n\n') if lang == "en" and p["num"] in CONSTRUCTION else ""
+    if p["num"] in VIDEO:
+        vtxt, vurl = VIDEO_LINE[lang]
+        cpline += f'<div class="wrap"><p class="cpline">{vtxt[0]} <a href="{vurl}" data-cta="wiw-video-production-backlink">{vtxt[1]}</a></p></div>\n\n'
     body = f"""<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>{symbols}</defs></svg>
 <main>
 <div class="wrap">
@@ -614,12 +591,10 @@ def main():
     old = TODAY
     write("/assets/wiw.css", read("_navcss.css") + "\n" + read("_page.css"))
     for lang in LANGS:
-        TODAY = RELEASE if lang == "en" else old
-        if lang == "en" and "hub" not in CHANGED_EN:
-            TODAY = old
+        TODAY = VIDEO_RELEASE
         write(UI[lang]["base"] + "index.html", build_hub(lang))
         for p in DATA[lang].values():
-            TODAY = RELEASE if lang == "en" and p["num"] in CHANGED_EN else old
+            TODAY = VIDEO_RELEASE if p["num"] in CHANGED_ALL else RELEASE if lang == "en" and p["num"] in CHANGED_EN else old
             write(path(lang, p) + "index.html", build_workshop(lang, p))
     print("built", len(LANGS), "languages;", {l: len(ORDERS[l]) for l in LANGS}, "workshops")
 

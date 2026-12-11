@@ -592,4 +592,47 @@ P.append(dict(
     next=["07", "08", "01"],
 ))
 
-ORDER = ["01", "07", "08", "12", "14", "09", "02", "11", "13", "03", "04", "05", "10", "06"]
+P.append(dict(
+    num="15", slug="video-for-apps-and-media", district="market-square", building="film",
+    persona="The App With a Big <em>Audience</em>", persona_plain="The App With a Big Audience",
+    sector="Sports analytics app", country="Europe", status="In progress",
+    h1="AI video for apps and media brands: from viewers to subscribers",
+    title="AI Video for Apps and Media Brands: Viewers to Subscribers",
+    desc="How a sports analytics app with a 100K+ YouTube channel plans AI video to turn viewers into subscribers who stay: tip to tool, onboarding and Shorts from data.",
+    roles=["Founder", "Marketing lead", "Content lead"],
+    answer="An app with a big channel and few paying users can use AI video to show the product doing the work: short videos that go from the tip to the tool, an onboarding series for the first 30 days, and Shorts built from the app's own data in several languages, without anyone on the team having to be on camera.",
+    story=[
+        "You built an audience before you built a habit. The channel has more than 100,000 subscribers, yet views per subscriber are low and only a small share of accounts ever pay. A competitor channel with fewer subscribers gets more than three times the views per subscriber with one face, the tool always on screen and a fixed weekly appointment.",
+        "<strong>The answer is not more videos. It's videos that move people from the tip to the tool.</strong> The users who learn the tools stay for months; the ones who only want a tip leave after the first. So every video shows the filter or scanner that found the tip, and a new account gets its own video series in the first 30 days, when the decision to subscribe is made.",
+        "The method comes from earlier work for a football prediction market: creator partnerships across the UK, Spain and Italy, a database of every published video with its views, and a weekly report on retention by cohort at 1, 7 and 30 days. One month of that program produced 28 creator posts on TikTok and Instagram.",
+    ],
+    result="The engagement opens with an analysis month: a YouTube Studio audit matched to app data, retention by cohort, a tracking link and code for every video and creator, a pilot AI avatar with four test Shorts, a teardown of the competitor channel and a shortlist of creators in the UK and Latin America. Production follows from January.",
+    day=[
+        ("08:00", "A new user signs up and gets a generic welcome.", "A 60-second onboarding video shows the one tool worth opening first."),
+        ("11:00", "Someone picks a match and writes a tip by hand.", "A Short builds itself from the app's data: open games, high xG, trends."),
+        ("14:00", "A video gets views, but nobody knows if it brought a subscriber.", "Every video and every creator has its own link and code, tracked in the app."),
+        ("17:00", "The channel speaks one language to a global audience.", "One build, with audio in Spanish, English and Italian."),
+        ("20:00", "Matchday comes and goes without a plan.", "Videos follow the fixture calendar and peak around the big tournaments."),
+    ],
+    signals=[
+        "We have a big channel but few paying users",
+        "Our videos get views, but we can't tell what they bring in",
+        "Nobody on the team wants to be on camera",
+        "We publish when we can, not on a schedule",
+    ],
+    outcomes=[
+        "A 'from tip to tool' video format",
+        "A 30-day onboarding video series for new accounts",
+        "Shorts built from your own data, in several languages",
+        "A tracked link and code for every video and creator",
+    ],
+    tools=["Higgsfield", "Remotion", "YouTube Studio", "App analytics"],
+    faq=[
+        ("Can an app make videos without anyone on camera?", "Yes. An AI avatar presents, the app's screen does the showing, and affiliate creators add real faces where they help. This engagement was planned that way from the start."),
+        ("What should app videos show to turn viewers into subscribers?", "The product doing the work. A tip gets attention; showing the filter or scanner that found it is what turns a viewer into a user who stays."),
+        ("Can Shorts be generated from an app's data?", "Yes, with a template and the app's API: the same layout every day, filled with that day's numbers, in more than one language."),
+    ],
+    next=["03", "12", "01"],
+))
+
+ORDER = ["01", "07", "08", "12", "14", "09", "02", "11", "13", "03", "04", "05", "10", "15", "06"]

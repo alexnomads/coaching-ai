@@ -514,3 +514,43 @@ T["13"] = dict(
         ("Cos'è un MVP per uno strumento di revisione?", "La versione più piccola che esegue un controllo dall'inizio alla fine su file reali, per esempio la quadratura del mastro con gli estratti conto."),
     ],
 )
+
+T["15"] = dict(
+    slug="video-per-app-e-media", persona="L'App con Tanto <em>Pubblico</em>", persona_plain="L'App con Tanto Pubblico",
+    sector="App di analisi sportiva", country="Europa",
+    h1="Video con IA per app e media: da spettatori ad abbonati",
+    title="Video con IA per App e Media: da Spettatori ad Abbonati",
+    desc="Come un'app di analisi sportiva con oltre 100.000 iscritti su YouTube pianifica video con IA per trasformare gli spettatori in abbonati che restano.",
+    roles=["Fondatore", "Responsabile marketing", "Responsabile contenuti"],
+    answer="Un'app con un canale grande e pochi utenti paganti può usare i video con IA per mostrare il prodotto al lavoro: video brevi che vanno dal pronostico allo strumento, una serie di benvenuto per i primi 30 giorni e Short costruiti con i dati dell'app in più lingue, senza che nessuno del team debba metterci la faccia.",
+    story=[
+        "Hai costruito un pubblico prima di un'abitudine. Il canale ha oltre 100.000 iscritti, ma le visualizzazioni per iscritto sono basse e solo una piccola parte degli account arriva a pagare. Un canale concorrente con meno iscritti ottiene più del triplo delle visualizzazioni per iscritto con un volto, lo strumento sempre a schermo e un appuntamento fisso ogni settimana.",
+        "<strong>La risposta non sono più video. Sono video che portano le persone dal pronostico allo strumento.</strong> Chi impara a usare gli strumenti resta per mesi; chi cerca solo un pronostico se ne va dopo il primo. Per questo ogni video mostra il filtro o lo scanner che ha trovato il pronostico, e un nuovo account riceve la sua serie di video nei primi 30 giorni, quando si decide l'abbonamento.",
+        "Il metodo viene da un lavoro precedente per un prediction market sul calcio: partnership con creator in Regno Unito, Spagna e Italia, un database di ogni video pubblicato con le sue visualizzazioni e un report settimanale sulla retention per coorte a 1, 7 e 30 giorni. Un mese di quel programma ha prodotto 28 contenuti dei creator su TikTok e Instagram.",
+    ],
+    result="Il lavoro parte con un mese di analisi: audit di YouTube Studio incrociato con i dati dell'app, retention per coorte, un link e un codice tracciati per ogni video e ogni creator, un avatar IA pilota con quattro Short di prova, un'analisi del canale concorrente e una lista di creator nel Regno Unito e in America Latina. La produzione segue da gennaio.",
+    day=[
+        ("08:00", "Un nuovo utente si iscrive e riceve un benvenuto generico.", "Un video di benvenuto di 60 secondi gli mostra lo strumento da aprire per primo."),
+        ("11:00", "Qualcuno sceglie una partita e scrive un pronostico a mano.", "Uno Short si costruisce da solo con i dati dell'app: partite aperte, xG alti, tendenze."),
+        ("14:00", "Un video fa visualizzazioni, ma nessuno sa se ha portato un abbonato.", "Ogni video e ogni creator hanno il proprio link e codice, tracciati nell'app."),
+        ("17:00", "Il canale parla una sola lingua a un pubblico globale.", "Un'unica build, con audio in spagnolo, inglese e italiano."),
+        ("20:00", "Arriva la giornata e passa senza un piano.", "I video seguono il calendario delle partite e salgono con i grandi tornei."),
+    ],
+    signals=[
+        "Abbiamo un canale grande ma pochi utenti paganti",
+        "I nostri video fanno visualizzazioni, ma non sappiamo cosa ci portano",
+        "Nessuno nel team vuole metterci la faccia",
+        "Pubblichiamo quando possiamo, non con un calendario",
+    ],
+    outcomes=[
+        "Un formato video «dal pronostico allo strumento»",
+        "Una serie video di benvenuto per i primi 30 giorni",
+        "Short costruiti con i tuoi dati, in più lingue",
+        "Un link e un codice tracciati per ogni video e ogni creator",
+    ],
+    faq=[
+        ("Un'app può fare video senza che nessuno ci metta la faccia?", "Sì. Un avatar IA presenta, lo schermo dell'app mostra il prodotto e i creator in affiliazione aggiungono volti reali dove servono. Questo lavoro è stato impostato così fin dall'inizio."),
+        ("Cosa devono mostrare i video di un'app per trasformare spettatori in abbonati?", "Il prodotto al lavoro. Un pronostico attira l'attenzione; mostrare il filtro o lo scanner che l'ha trovato è ciò che trasforma uno spettatore in un utente che resta."),
+        ("Si possono generare Short con i dati di un'app?", "Sì, con un template e l'API dell'app: lo stesso layout ogni giorno, riempito con i numeri del giorno, in più di una lingua."),
+    ],
+)

@@ -514,3 +514,43 @@ T["13"] = dict(
         ("¿Qué es un MVP para una herramienta de auditoría?", "La versión más pequeña que hace una comprobación de principio a fin con archivos reales, como cuadrar el mayor con los extractos bancarios."),
     ],
 )
+
+T["15"] = dict(
+    slug="video-para-apps-y-medios", persona="La App con Mucha <em>Audiencia</em>", persona_plain="La App con Mucha Audiencia",
+    sector="App de análisis deportivo", country="Europa",
+    h1="Vídeo con IA para apps y medios: de espectadores a suscriptores",
+    title="Vídeo con IA para Apps y Medios: de Espectadores a Suscriptores",
+    desc="Cómo una app de análisis deportivo con más de 100.000 suscriptores en YouTube planifica vídeo con IA para convertir espectadores en suscriptores que se quedan.",
+    roles=["Fundador", "Responsable de marketing", "Responsable de contenidos"],
+    answer="Una app con un canal grande y pocos usuarios de pago puede usar el vídeo con IA para enseñar el producto trabajando: vídeos cortos que van del tip a la herramienta, una serie de bienvenida para los primeros 30 días y Shorts creados con los propios datos de la app en varios idiomas, sin que nadie del equipo tenga que salir en cámara.",
+    story=[
+        "Construiste una audiencia antes que un hábito. El canal tiene más de 100.000 suscriptores, pero las visualizaciones por suscriptor son bajas y solo una pequeña parte de las cuentas llega a pagar. Un canal competidor con menos suscriptores consigue más del triple de visualizaciones por suscriptor con una cara, la herramienta siempre en pantalla y una cita fija cada semana.",
+        "<strong>La respuesta no son más vídeos. Son vídeos que llevan a la gente del tip a la herramienta.</strong> Quien aprende a usar las herramientas se queda meses; quien solo quiere un tip se va después del primero. Por eso cada vídeo enseña el filtro o el escáner que encontró el tip, y una cuenta nueva recibe su propia serie de vídeos en los primeros 30 días, cuando se decide la suscripción.",
+        "El método viene de un trabajo anterior para un mercado de predicciones de fútbol: alianzas con creadores en Reino Unido, España e Italia, una base de datos de cada vídeo publicado con sus visualizaciones y un informe semanal de retención por cohortes a 1, 7 y 30 días. Un mes de ese programa produjo 28 publicaciones de creadores en TikTok e Instagram.",
+    ],
+    result="El trabajo empieza con un mes de análisis: auditoría de YouTube Studio cruzada con los datos de la app, retención por cohortes, un enlace y un código de seguimiento para cada vídeo y cada creador, un avatar de IA piloto con cuatro Shorts de prueba, un análisis del canal competidor y una lista de creadores en Reino Unido y Latinoamérica. La producción sigue desde enero.",
+    day=[
+        ("08:00", "Un usuario nuevo se registra y recibe una bienvenida genérica.", "Un vídeo de bienvenida de 60 segundos le enseña la herramienta que vale la pena abrir primero."),
+        ("11:00", "Alguien elige un partido y escribe un tip a mano.", "Un Short se construye solo con los datos de la app: partidos abiertos, xG alto, tendencias."),
+        ("14:00", "Un vídeo suma visualizaciones, pero nadie sabe si trajo un suscriptor.", "Cada vídeo y cada creador tienen su propio enlace y código, medidos en la app."),
+        ("17:00", "El canal habla un solo idioma a una audiencia global.", "Una sola construcción, con audio en español, inglés e italiano."),
+        ("20:00", "Llega la jornada y pasa sin un plan.", "Los vídeos siguen el calendario de partidos y suben en los grandes torneos."),
+    ],
+    signals=[
+        "Tenemos un canal grande pero pocos usuarios de pago",
+        "Nuestros vídeos tienen visualizaciones, pero no sabemos qué nos traen",
+        "Nadie del equipo quiere salir en cámara",
+        "Publicamos cuando podemos, no con un calendario",
+    ],
+    outcomes=[
+        "Un formato de vídeo «del tip a la herramienta»",
+        "Una serie de bienvenida en vídeo para los primeros 30 días",
+        "Shorts creados con tus propios datos, en varios idiomas",
+        "Un enlace y un código de seguimiento para cada vídeo y cada creador",
+    ],
+    faq=[
+        ("¿Puede una app hacer vídeos sin que nadie salga en cámara?", "Sí. Un avatar de IA presenta, la pantalla de la app enseña el producto y los creadores afiliados ponen caras reales donde ayudan. Este trabajo se planteó así desde el principio."),
+        ("¿Qué deben enseñar los vídeos de una app para convertir espectadores en suscriptores?", "El producto trabajando. Un tip atrae la atención; enseñar el filtro o el escáner que lo encontró es lo que convierte a un espectador en un usuario que se queda."),
+        ("¿Se pueden generar Shorts con los datos de una app?", "Sí, con una plantilla y la API de la app: el mismo diseño cada día, con los números de ese día, en más de un idioma."),
+    ],
+)
