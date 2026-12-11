@@ -75,7 +75,8 @@ C = {
  show_eyebrow="Showcase", show_h2='Watch the <em>work</em>.',
  show=[("YouTube Shorts", "Six vertical films from my channel: avatars, career risk, owner systems. Built with the same workflow on this page.", SHORTS, "Watch on YouTube"),
        ("The carousel", "Nine animated slides on cinematic video without burning credits. The full repo breakdown lives on the blog.", IG, "Open on Instagram"),
-       ("The course gallery", "Prompts you can watch before you copy, plus the model ranking I refresh every month.", COURSE, "Open the course page")],
+       ("The course gallery", "Prompts you can watch before you copy, plus the model ranking I refresh every month.", COURSE, "Open the course page"),
+       ("The full story", "How the 48 hour system grew my own channels: the numbers, where the growth leaked, and five moves to copy. With the video.", "/blog/grow-with-video-ai-video-production-48-hours.html", "Read the article")],
  client_eyebrow="Client proof", client_h2='Built for real <em>teams</em>.',
  clients=[("9s", "A split screen sponsor film for Terra Solida, a sustainable building materials company, shown to the CEO and approved in nine seconds. Two tools tested head to head.", "Terra Solida sponsor film"),
           ("550k", "Organic views for a GenLayer explainer built on an AI assisted video pipeline, with zero ad spend.", "GenLayer video"),
@@ -140,7 +141,8 @@ C = {
  show_eyebrow="Escaparate", show_h2='Mira el <em>trabajo</em>.',
  show=[("YouTube Shorts", "Seis películas verticales de mi canal: avatares, riesgo profesional, sistemas para dueños. Hechas con el mismo flujo de esta página.", SHORTS, "Ver en YouTube"),
        ("El carrusel", "Nueve diapositivas animadas sobre vídeo cinematográfico sin quemar créditos. El desglose completo de los repos está en el blog.", IG, "Abrir en Instagram"),
-       ("La galería del curso", "Prompts que puedes ver antes de copiar, más la clasificación de modelos que actualizo cada mes.", COURSE, "Abrir la página del curso")],
+       ("La galería del curso", "Prompts que puedes ver antes de copiar, más la clasificación de modelos que actualizo cada mes.", COURSE, "Abrir la página del curso"),
+       ("La historia completa", "Cómo el sistema de 48 horas hizo crecer mis canales: los números, dónde se perdió el crecimiento y cinco movimientos para copiar. Con el vídeo.", "/blog/crecer-con-video-produccion-video-ia-48-horas.es.html", "Leer el artículo")],
  client_eyebrow="Pruebas con clientes", client_h2='Hecho para equipos <em>reales</em>.',
  clients=[("9s", "Una película de patrocinio en pantalla dividida para Terra Solida, empresa de materiales de construcción sostenibles, mostrada al CEO y aprobada en nueve segundos. Dos herramientas probadas cara a cara.", "Película de patrocinio de Terra Solida"),
           ("550k", "Visualizaciones orgánicas para un vídeo explicativo de GenLayer hecho con un pipeline de vídeo asistido por IA, sin gasto en anuncios.", "Vídeo de GenLayer"),
@@ -205,7 +207,8 @@ C = {
  show_eyebrow="Vetrina", show_h2='Guarda il <em>lavoro</em>.',
  show=[("YouTube Shorts", "Sei film verticali dal mio canale: avatar, rischio di carriera, sistemi per imprenditori. Fatti con lo stesso flusso di questa pagina.", SHORTS, "Guarda su YouTube"),
        ("Il carosello", "Nove slide animate sui video cinematografici senza bruciare crediti. L'analisi completa dei repo è sul blog.", IG, "Apri su Instagram"),
-       ("La galleria del corso", "Prompt che puoi guardare prima di copiarli, più la classifica dei modelli che aggiorno ogni mese.", COURSE, "Apri la pagina del corso")],
+       ("La galleria del corso", "Prompt che puoi guardare prima di copiarli, più la classifica dei modelli che aggiorno ogni mese.", COURSE, "Apri la pagina del corso"),
+       ("La storia completa", "Come il sistema da 48 ore ha fatto crescere i miei canali: i numeri, dove la crescita si è persa e cinque mosse da copiare. Con il video.", "/blog/crescere-con-i-video-produzione-video-ia-48-ore.it.html", "Leggi l'articolo")],
  client_eyebrow="Prove con i clienti", client_h2='Fatto per team <em>veri</em>.',
  clients=[("9s", "Un film sponsor in split screen per Terra Solida, azienda di materiali edili sostenibili, mostrato al CEO e approvato in nove secondi. Due strumenti testati a confronto.", "Film sponsor di Terra Solida"),
           ("550k", "Visualizzazioni organiche per un video esplicativo di GenLayer costruito con una pipeline video assistita dall'IA, senza spesa pubblicitaria.", "Video di GenLayer"),
@@ -413,7 +416,7 @@ def body(lang):
 <section class="vp-sec"><div class="vp-wrap">
 <p class="vp-eyebrow">{c['show_eyebrow']}</p>
 <h2>{c['show_h2']}</h2>
-<div class="vp-grid vp-cols3">{show}</div>
+<div class="vp-grid vp-cols4">{show}</div>
 </div></section>
 
 <section class="vp-sec"><div class="vp-wrap">
