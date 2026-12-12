@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Tu producto cambia de forma en cada plano? Referencias, prompts y sonido en Seedance 2.5, parte 2</title>
+<meta name="description" content="Mantén la misma cara, el mismo producto y el mismo espacio en cada plano de vídeo con IA. Referencias de Seedance 2.5, Elements, hojas de referencia, dirección de cámara, marcadores de sonido y plantillas de prompt listas para copiar.">
+<link rel="canonical" href="https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html">
+<link rel="alternate" hreflang="en" href="https://aicoachalex.com/blog/seedance-2-5-prompts-references-sound.html">
+<link rel="alternate" hreflang="es" href="https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html">
+<link rel="alternate" hreflang="it" href="https://aicoachalex.com/blog/seedance-2-5-riferimenti-prompt-audio.html">
+<link rel="alternate" hreflang="x-default" href="https://aicoachalex.com/blog/seedance-2-5-prompts-references-sound.html">
+<meta property="og:title" content="¿Tu producto cambia de forma en cada plano?">
+<meta property="og:description" content="Seedance 2.5, parte 2: referencias, Elements, dirección y sonido para propietarios y profesionales.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://aicoachalex.com/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f6f1;--paper:#fffdf8;--ink:#0d0c0a;--muted:#5c554d;--lime:#9fe870;--green:#3d6b22;--deep:#12351f;--line:#ddd5c5}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.65}
+main{max-width:760px;margin:0 auto;padding:2.4rem 1.1rem 4rem}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12}h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:900}h1 em,h2 em{color:var(--green)}
+h2{font-size:1.65rem;margin-top:2.4rem}h3{font-size:1.2rem;margin-top:1.6rem}a{color:var(--green)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-weight:600}
+.short,.cta,.series{border:1px solid var(--ink);border-radius:16px;padding:1.1rem 1.25rem;background:var(--paper);margin:1.5rem 0}
+.cta.dark{background:var(--deep);color:#fff}.cta.dark a{color:var(--lime)}
+.button{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:.6rem 1.05rem;border-radius:999px;text-decoration:none;font-weight:700;margin:.35rem.4rem.35rem 0;border:1px solid var(--ink)}
+.button.ghost{background:transparent;color:inherit!important;border-color:currentColor}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}th,td{border:1px solid var(--line);padding:.55rem.65rem;text-align:left;vertical-align:top;background:var(--paper)}
+pre{background:var(--ink);color:#f3efe4;border-radius:14px;padding:1rem;overflow:auto;font-size:.88rem;line-height:1.55;white-space:pre-wrap}
+.small{font-size:.9rem;color:var(--muted)}.series ol{margin:.4rem 0;padding-left:1.3rem}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"¿Tu producto cambia de forma en cada plano? Referencias, prompts y sonido en Seedance 2.5","author":{"@type":"Person","name":"Alessandro Capezza"},"publisher":{"@type":"Organization","name":"AI Coach Alex"},"about":["prompts de Seedance 2.5","consistencia en vídeo con IA","Elements de Higgsfield","Venice.ai"],"inLanguage":"es"}
+</script>
+</head>
+<body>
+<main>
+<p class="eyebrow">Vídeo con IA · Guía Seedance 2.5 · Parte 2 de 3</p>
+<h1>¿Tu producto cambia de forma en cada <em>plano?</em></h1>
+<p><img class="header-img" src="/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg" alt="¿Tu producto cambia de forma en cada plano? Referencias, prompts y sonido en Seedance 2.5, parte 2" width="1200" height="630" style="width:100%;height:auto;border:1px solid #0d0c0a;border-radius:16px"></p>
+
+<div class="series">
+<p><strong>La guía Seedance 2.5 para propietarios y profesionales que quieren avanzar</strong></p>
+<ol>
+<li><a href="part-1-seedance-2-5-para-pequenas-empresas-es.html">Primero el coste:</a> qué hace el modelo y cómo el modo Draft protege tus créditos.</li>
+<li><strong>Control:</strong> referencias, Elements, dirección de cámara y sonido. Estás aquí.</li>
+<li><a href="part-3-seedance-2-5-editar-extender-vender-video-es.html">Trabajo con clientes:</a> Edit, Extend, seis flujos de producción, soluciones y cómo convertir la habilidad en trabajo pagado.</li>
+</ol>
+</div>
+
+<div class="short">
+<p><strong>Respuesta corta</strong></p>
+<p><strong>La consistencia viene de referencias con trabajo asignado, no de descripciones más largas.</strong> Seedance 2.5 acepta hasta 50 archivos en una petición: 30 imágenes, 10 clips de vídeo y 10 clips de audio. Da a cada archivo un nombre, un rol y un alcance. Guarda caras, productos y espacios aprobados como Elements para que cada plano posterior los herede. Después escribe el prompt como una lista de planos: una acción principal y un movimiento de cámara por plano, cada corte escrito, el sonido en capas y con límites.</p>
+</div>
+
+<p>Esta es la parte que separa una demo de un activo de negocio. Una panadería necesita la misma hogaza, el mismo mostrador y la misma panadera en el plano uno y en el plano seis. Un profesional que construye su portfolio necesita el mismo presentador en cada episodio. El texto solo se desviará. Las referencias aguantan.</p>
+<p>Si tu avatar todavía no está construido, lee antes <a href="https://aicoachalex.com/blog/how-to-create-ai-avatar-higgsfield.html">cómo crear un avatar con IA en Higgsfield</a>. Soul ID entrena una cara. Esta parte mantiene esa cara, tu producto y tu espacio estables dentro de las escenas de Seedance 2.5.</p>
+
+<h2>Da a cada referencia un nombre, un rol y un alcance</h2>
+<p>Los límites duros son generosos. El rango estable es más estrecho, y ese es el rango para planificar: de 1 a 8 sujetos distintos desde imágenes, de 1 a 5 sujetos desde vídeo, y solo la voz o la música que la tarea necesita desde audio. Un conjunto pequeño y deliberado gana a una bandeja llena.</p>
+<ol>
+<li><strong>Nombra y asigna.</strong> Una línea por archivo. Di qué aporta el archivo y qué ignorar de él: el fondo de una foto, otras personas en ella, la ropa en un clip de movimiento.</li>
+<li><strong>Agrupa por tipo.</strong> Lista imágenes, vídeo y audio por separado para que sus roles no se mezclen.</li>
+<li><strong>Construye un perfil.</strong> Para un presentador principal o un producto héroe, reúne sus archivos y rasgos fijos en un bloque.</li>
+<li><strong>Selecciona por escena.</strong> Di qué referencias usa cada escena. No todos los archivos pertenecen a cada momento.</li>
+</ol>
+<p>Escribe la asignación en el prompt. Una etiqueta dentro de una imagen no es una asignación, y el modelo nunca debería adivinar qué persona o producto representa un archivo. Para varias vistas de un sujeto, di que todas las vistas muestran el mismo sujeto y que el resultado contiene una sola instancia. Las exclusiones previenen más fallos que la descripción extra.</p>
+
+<h3>Fotograma inicial, referencia, fotograma final: tres trabajos distintos</h3>
+<table>
+<tr><th>Rol</th><th>Trabajo</th><th>Cuidado con</th></tr>
+<tr><td>Fotograma inicial</td><td>Dónde empieza el plano: composición, ángulo de cámara, luz, estado inicial.</td><td>La proporción del resultado se bloquea a esta imagen.</td></tr>
+<tr><td>Referencia</td><td>Qué es el sujeto: forma, proporciones, bordes, acabado. Aquí van las hojas de producto y personaje.</td><td>Mezclar este trabajo con el fotograma inicial es la razón más común de que un producto se desvíe.</td></tr>
+<tr><td>Fotograma final</td><td>Dónde debe aterrizar el plano, solo cuando la composición final está fijada.</td><td>Dale la misma proporción que al fotograma inicial o puede estirarse.</td></tr>
+</table>
+
+<h2>Elements: referencias que guardas para todo el proyecto</h2>
+<p>Una referencia adjunta a una petición mantiene una cara en esa generación. Un Element la mantiene en todo el proyecto. Guarda una vez un presentador, un producto o un espacio aprobado y llámalo por su etiqueta en cualquier prompt.</p>
+<ul>
+<li>Nombra las etiquetas con prefijos para que los prompts largos se lean bien: char_ para personas, prop_ para objetos, loc_ para lugares.</li>
+<li>Da etiquetas separadas a estados separados de un objeto, como una bolsa abierta y una bolsa cerrada, y di en el prompt que son el mismo artículo.</li>
+<li>Después de pegar un prompt, comprueba que cada etiqueta se convirtió en un Element activo. Una etiqueta que queda como texto plano no está enlazada.</li>
+<li>Para una persona real, entrena primero un Soul ID y construye el Element desde sus retratos. Usa una cara o una voz solo con permiso escrito.</li>
+</ul>
+
+<h2>Hojas de referencia: el seguro más barato del proyecto</h2>
+<p>Construye las hojas una vez en un modelo de imagen, apruébalas, y cada plano posterior hereda el mismo objeto.</p>
+<ul>
+<li><strong>Hoja de producto:</strong> un objeto desde cuatro ángulos sobre fondo gris neutro, luz suave y uniforme, poca distorsión, una sola escala. Antes de aprobar, compara silueta, proporciones, grosor, perfil del borde, posición del logo y acabado contra tu encargo.</li>
+<li><strong>Hoja de personaje:</strong> cuerpo entero de frente y de espaldas más un primer plano sobre gris liso. Recorta la cabeza de los fotogramas de cuerpo entero y añade los recortes como bloqueo de cara.</li>
+<li><strong>Referencia de escala:</strong> cuando dos sujetos deben mantener sus proporciones, construye una imagen que los muestre juntos a los tamaños correctos.</li>
+</ul>
+<p>Si los detalles se desvían en vídeo, revisa la hoja antes de tocar el prompt de movimiento. La mayoría de desvíos empiezan ahí. Es la estación uno de mi <a href="https://aicoachalex.com/ai-video-course-booking.html">curso AI VideoGen</a>, y es el hábito que separa el trabajo vendible de una demo.</p>
+
+<h2>Escribe dirección que el modelo pueda seguir</h2>
+<p>Seedance 2.5 sigue un prompt como un equipo sigue una lista de planos, siempre que cada decisión esté en su propio bloque. No necesitas todos los bloques cada vez. Rellena los bloques de los que depende la escena, y siempre los que fallaron en la última toma.</p>
+<table>
+<tr><th>Bloque</th><th>Qué va dentro</th><th>Fallo que previene</th></tr>
+<tr><td>Estilo global</td><td>Género, color, proporción, lo que nunca debe aparecer.</td><td>Un aspecto que cambia de plano en plano.</td></tr>
+<tr><td>Escena, personajes, lugar</td><td>Qué pasa, quién está, dónde, descritos por separado.</td><td>Caras que se desvían y un decorado que se recoloca solo.</td></tr>
+<tr><td>Primer fotograma y posiciones</td><td>Quién está dónde al abrir el clip, mirando hacia dónde.</td><td>Posiciones iniciales equivocadas y miradas cruzadas.</td></tr>
+<tr><td>Planos con rangos de tiempo</td><td>Tamaño de plano, una acción principal, segundos que suman la duración del clip.</td><td>Acciones que se mezclan y ritmo dejado al azar.</td></tr>
+<tr><td>Corte seco</td><td>Una línea entre planos.</td><td>Planos que se funden en un movimiento continuo.</td></tr>
+<tr><td>Óptica y cámara</td><td>Una focal y un movimiento por plano. Cámara estática cuando no debe moverse.</td><td>Zooms aleatorios, órbitas y derivas inquietas.</td></tr>
+<tr><td>Física y luz</td><td>Material, peso, fuerza, estado final. Una fuente de luz motivada con dirección.</td><td>Movimiento flotante y luz plana.</td></tr>
+<tr><td>Audio</td><td>Ambiente, efectos concretos, lo que debe estar ausente.</td><td>Música no deseada y diálogo inventado.</td></tr>
+<tr><td>Bloqueos</td><td>Tiempos, formato, quietud, identidad, número de personas, textura.</td><td>Figuras extra, objetos que vagan, piel de plástico.</td></tr>
+</table>
+
+<p>Doce reglas previenen la mayoría de fallos: una acción principal por plano, un movimiento de cámara por plano, escribe el corte, pon el primer fotograma en palabras, mantén la focal, di qué se queda quieto, declara velocidad en tiempo real, cuenta personas y objetos, ilumina desde una fuente, excluye a propósito, deja que las referencias lleven la identidad y cambia una sola cosa por toma.</p>
+<p>La emoción funciona igual. El nombre de un sentimiento da poco que renderizar. Describe lo que una cámara puede grabar: adónde van los ojos, qué hace la respiración, la mandíbula, las manos. Para un cambio de sentimiento, escribe detonante, primera reacción, cambio gradual y expresión final sostenida.</p>
+
+<h3>Plantilla lista para copiar: una película de propietario de 15 segundos</h3>
+<p>Nota: el prompt se queda en inglés a propósito, porque los modelos siguen mejor las instrucciones en inglés. Cambia tu negocio, tu producto y tu espacio. Previsualízalo primero, como mostró la parte 1.</p>
+<pre>[GLOBAL STYLE] Warm observational commercial film. Natural morning light, true colour, fine grain. No text on screen.
+[CHARACTERS] &lt;Marta&gt;, bakery owner in her 40s, flour dusted apron. One person until shot 3.
+[LOCATION] A small corner bakery before opening: steel counter, brick oven at the back, front window.
+@image1 is the Reference for &lt;Marta&gt;: face, hair and apron only. Ignore its background.
+@image2 is the Reference for the loaf: shape, crust colour and scoring. One loaf only.
+
+SHOT 1, 0s to 5s. Wide, static camera. The dark shopfront at dawn. One window lights up.
+HARD CUT.
+SHOT 2, 5s to 10s. Medium shot, slow push in. &lt;Marta&gt; slides a tray from the oven and sets the loaf on the counter.
+HARD CUT.
+SHOT 3, 10s to 15s. Close up, static camera. Steam rises from the loaf. A first customer waits at the glass door, soft in the background. Hold.
+
+[OPTICS] 35mm for shots 1 and 2. 85mm for shot 3.
+[PHYSICS] Steam rises straight up. Flour dust hangs, then settles.
+[LIGHTING] Warm oven light in shots 1 and 2. Cool daylight joins in shot 3.
+[AUDIO] &lt;oven door, tray on steel, door bell&gt; No music. No dialogue.
+[FORMAT MODE] Three shots, two hard cuts, 15 seconds. Real time motion.
+[POSITIVE LOCKS] Same baker, same apron, same loaf, same bakery layout in all shots.</pre>
+
+<h2>El sonido es parte del plano</h2>
+<p>Voces, efectos, ambiente y música se generan con la imagen, y el sonido suena en las previsualizaciones, así que juzgas una frase antes de pagar un final. Cuatro marcadores dicen al modelo qué tipo de sonido es cada línea.</p>
+<table>
+<tr><th>Marcador</th><th>Uso</th><th>Ejemplo</th></tr>
+<tr><td>{}</td><td>Diálogo</td><td>Marta dice en español: {La primera hogaza está fuera.}</td></tr>
+<tr><td>&lt; &gt;</td><td>Efectos de sonido</td><td>&lt;puerta del horno se cierra, bandeja sobre acero&gt;</td></tr>
+<tr><td>()</td><td>Música</td><td>(guitarra acústica suave, baja en la mezcla)</td></tr>
+<tr><td></td><td>Subtítulos</td><td></td></tr>
+</table>
+<p>Para el diálogo, mantén un orden: idioma, variedad, interpretación, hablante y después la frase. Cada parte estrecha la lectura antes de que llegue la frase. Piensa en capas: diálogo, efectos sincronizados con la acción, ambiente, música y lo que debe quedarse fuera. Un simple "sin música" o "ningún otro diálogo" previene más problemas que cualquier descripción del sonido que quieres.</p>
+<p>Para la sincronización de labios, une una pista de voz limpia a un personaje, declara que los labios coinciden exactamente con ella, hazla el único diálogo del plano y mantén cada frase en una o dos oraciones. De dos a tres palabras por segundo es un ritmo natural, así que un clip de 5 segundos contiene una frase corta. Deja el texto exacto en pantalla, los precios y los subtítulos para la edición, donde se quedan perfectos letra a letra.</p>
+
+<div class="cta">
+<p><strong>Dónde practicar esto sin quemar el presupuesto de un cliente</strong></p>
+<p>Aprende el método de referencias en Venice, donde varios modelos viven en un solo lugar y mi enlace te da 10 dólares en créditos al pasar a Pro. Ejecuta escenas de Seedance 2.5, Elements y modo Draft en Higgsfield, donde vive este sistema de producción.</p>
+<p>
+<a class="button" href="https://venice.ai/chat?ref=05rQoP" rel="sponsored nofollow" target="_blank">Reclama 10 dólares en Venice</a>
+<a class="button ghost" href="https://higgsfield.ai/?fpr=alessandro-8c0b05" rel="sponsored nofollow" target="_blank">Abre Higgsfield</a>
+</p>
+<p class="small">Enlaces de referido y afiliado: puedo recibir crédito o una comisión si pasas a un plan superior o te suscribes, sin coste extra para ti.</p>
+</div>
+
+<h2>Tu ejercicio de práctica</h2>
+<p><strong>Propietarios:</strong> construye una hoja de producto y una referencia de espacio, después previsualiza la plantilla de arriba con tu propio producto. Juzga solo tres cosas en la previsualización: mismo producto, mismo espacio, sonido limpio. Corrige una cosa por ronda.</p>
+<p><strong>Profesionales:</strong> construye un Element de presentador y un Element de lugar, después produce la misma escena de 15 segundos en dos nichos, por ejemplo una clínica y una panadería. Mismo sistema, dos mercados. Ese par muestra a una empresa o a un cliente que diriges, no que apuestas. Para las vías de ingreso, lee <a href="https://aicoachalex.com/blog/how-to-use-higgsfield-make-money-ai-videos.html">cómo usar Higgsfield para ganar dinero con vídeos con IA</a>.</p>
+
+<div class="cta dark">
+<p><strong>¿Quieres tus hojas y tu primera escena construidas con un coach?</strong></p>
+<p>En sesiones individuales construimos tu hoja de personaje, tu hoja de producto y tu primera escena de Seedance 2.5 sobre tu proyecto real, y la previsualizamos hasta que la toma aguante. Empieza con la llamada de diagnóstico por 49€, o mira las seis estaciones del <a href="https://aicoachalex.com/ai-video-course-booking.html">curso AI VideoGen</a>.</p>
+<p><a class="button" href="https://alessandrocapezza.youcanbook.me/" target="_blank">Reserva la llamada de diagnóstico por 49€</a>
+<a class="button ghost" href="https://aicoachalex.com/ai-video-production.html">Que te lo hagan en 48 horas</a></p>
+</div>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántas referencias debería usar de verdad?</h3>
+<p>Planifica de 1 a 8 sujetos distintos. El límite es 50 archivos, pero menos referencias y mejores aguantan con más fiabilidad, y las escenas con muchas caras son las más difíciles de mantener.</p>
+<h3>¿Por qué se desvía mi producto?</h3>
+<p>Normalmente la identidad descansa en texto, o una imagen hace dos trabajos. Usa la hoja como Referencia y la imagen de apertura como fotograma inicial, después revisa la propia hoja.</p>
+<h3>¿Cómo mantengo el mismo presentador entre episodios?</h3>
+<p>Entrena un Soul ID para la cara, guarda el presentador aprobado como Element y llama la misma etiqueta en cada prompt. Revisa cada resultado de todos modos. Los Elements reducen el desvío, no eliminan la revisión.</p>
+<h3>¿Por qué aparece música cuando nunca la pedí?</h3>
+<p>No fue excluida. Escribe "sin música" en el prompt, o elimínala después con Edit en la parte 3.</p>
+<h3>¿Qué sigue?</h3>
+<p><a href="part-3-seedance-2-5-editar-extender-vender-video-es.html">Parte 3: trabajo con clientes.</a> Edita un detalle, extiende una toma, seis flujos desde producto bloqueado hasta avatar hablante, y las soluciones para 28 fallos comunes.</p>
+
+<p class="small"><strong>Fuentes:</strong> guía de producción de Seedance 2.5, actualizada el 11 de diciembre de 2026: límites de referencias, Elements, hojas, bloques de prompt, marcadores de sonido y reglas de sincronización de labios. Las plantillas, los ejercicios y la división entre Venice y Higgsfield vienen de mi trabajo de coaching en AI Coach Alex, Barcelona.</p>
+</main>
+</body>
+</html>

@@ -151,3 +151,13 @@ united-airlines-bans-ai-agents-booking-policy.html
 united-airlines-prohibe-agentes-ia-reservas-politica.es.html
 united-airlines-vieta-agenti-ia-prenotazioni-policy.it.html
 vigilancia-competidores-ia.es.html
+# Seedance 2.5 series (12 Dec 2026): header images keep the exact file names Alessandro supplied (named after the article titles).
+seedance-2-5-for-small-business.html
+seedance-2-5-prompts-references-sound.html
+seedance-2-5-edit-extend-sell-video.html
+seedance-2-5-para-pequenas-empresas.html
+seedance-2-5-referencias-prompts-sonido.html
+seedance-2-5-editar-extender-vender-video.html
+seedance-2-5-per-piccole-imprese.html
+seedance-2-5-riferimenti-prompt-audio.html
+seedance-2-5-modificare-estendere-vendere-video.html

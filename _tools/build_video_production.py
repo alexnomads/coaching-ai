@@ -72,6 +72,7 @@ C = {
       ("3 · Motion in code", "Camera moves, captions and cuts render from code. Change one word, render again. English, Spanish, Italian, vertical and horizontal come from one build."),
       ("4 · The quality gate", "A layout check must report zero overlapping or clipped text before render. Frames get checked at phone size. Nothing ships unverified.")],
  how_link="Read the full stack breakdown: 8 GitHub repos",
+ how_link2='Selling video to clients? <a href="/blog/seedance-2-5-edit-extend-sell-video.html">Part 3 of my Seedance 2.5 guide: Edit, Extend and six client pipelines</a>.',
  show_eyebrow="Showcase", show_h2='Watch the <em>work</em>.',
  show=[("YouTube Shorts", "Six vertical films from my channel: avatars, career risk, owner systems. Built with the same workflow on this page.", SHORTS, "Watch on YouTube"),
        ("The carousel", "Nine animated slides on cinematic video without burning credits. The full repo breakdown lives on the blog.", IG, "Open on Instagram"),
@@ -410,7 +411,7 @@ def body(lang):
 <p class="vp-eyebrow">{c['how_eyebrow']}</p>
 <h2>{c['how_h2']}</h2>
 <div class="vp-grid vp-cols2">{how}</div>
-<p style="margin-top:16px"><a href="{REPOS[lang]}">{c['how_link']}</a></p>
+<p style="margin-top:16px"><a href="{REPOS[lang]}">{c['how_link']}</a></p>{('<p>' + c['how_link2'] + '</p>') if c.get('how_link2') else ''}
 </div></section>
 
 <section class="vp-sec"><div class="vp-wrap">

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One good take, one wrong detail, whole video ruined? Seedance 2.5 Edit, Extend and client pipelines, part 3</title>
+<meta name="description" content="Fix one detail without regenerating the take, extend a clip in either direction, and run six Seedance 2.5 pipelines for product ads, talking avatars and client films. Troubleshooting and preflight included.">
+<link rel="canonical" href="https://aicoachalex.com/blog/seedance-2-5-edit-extend-sell-video.html">
+<link rel="alternate" hreflang="en" href="https://aicoachalex.com/blog/seedance-2-5-edit-extend-sell-video.html">
+<link rel="alternate" hreflang="es" href="https://aicoachalex.com/blog/seedance-2-5-editar-extender-vender-video.html">
+<link rel="alternate" hreflang="it" href="https://aicoachalex.com/blog/seedance-2-5-modificare-estendere-vendere-video.html">
+<link rel="alternate" hreflang="x-default" href="https://aicoachalex.com/blog/seedance-2-5-edit-extend-sell-video.html">
+<meta property="og:title" content="One good take, one wrong detail, whole video ruined?">
+<meta property="og:description" content="Seedance 2.5, part 3: Edit, Extend, six client pipelines, fixes and preflight.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://aicoachalex.com/assets/blog/seedance-2-5/one-good-take-one-wrong-detail-whole-video-ruined.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f6f1;--paper:#fffdf8;--ink:#0d0c0a;--muted:#5c554d;--lime:#9fe870;--green:#3d6b22;--deep:#12351f;--line:#ddd5c5}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.65}
+main{max-width:760px;margin:0 auto;padding:2.4rem 1.1rem 4rem}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12}h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:900}h1 em,h2 em{color:var(--green)}
+h2{font-size:1.65rem;margin-top:2.4rem}h3{font-size:1.2rem;margin-top:1.6rem}a{color:var(--green)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-weight:600}
+.short,.cta,.series{border:1px solid var(--ink);border-radius:16px;padding:1.1rem 1.25rem;background:var(--paper);margin:1.5rem 0}
+.cta.dark{background:var(--deep);color:#fff}.cta.dark a{color:var(--lime)}
+.button{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:.6rem 1.05rem;border-radius:999px;text-decoration:none;font-weight:700;margin:.35rem .4rem .35rem 0;border:1px solid var(--ink)}
+.button.ghost{background:transparent;color:inherit!important;border-color:currentColor}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}th,td{border:1px solid var(--line);padding:.55rem .65rem;text-align:left;vertical-align:top;background:var(--paper)}
+pre{background:var(--ink);color:#f3efe4;border-radius:14px;padding:1rem;overflow:auto;font-size:.88rem;line-height:1.55;white-space:pre-wrap}
+.small{font-size:.9rem;color:var(--muted)}.series ol{margin:.4rem 0;padding-left:1.3rem}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"One good take, one wrong detail, whole video ruined? Seedance 2.5 Edit, Extend and client pipelines","author":{"@type":"Person","name":"Alessandro Capezza"},"publisher":{"@type":"Organization","name":"AI Coach Alex"},"about":["Seedance 2.5 Edit","Seedance 2.5 Extend","AI video pipelines","Higgsfield","Venice.ai"]}
+</script>
+</head>
+<body>
+<main>
+<p class="eyebrow">AI Video · Seedance 2.5 guide · Part 3 of 3</p>
+<h1>One good take, one wrong detail, whole video <em>ruined?</em></h1>
+<p><img class="header-img" src="/assets/blog/seedance-2-5/one-good-take-one-wrong-detail-whole-video-ruined.jpg" alt="One good take, one wrong detail, whole video ruined? Seedance 2.5 Edit, Extend and client pipelines, part 3" width="1200" height="630" style="width:100%;height:auto;border:1px solid #0d0c0a;border-radius:16px"></p>
+
+<div class="series">
+<p><strong>The Seedance 2.5 guide for owners and career advancers</strong></p>
+<ol>
+<li><a href="part-1-seedance-2-5-for-small-business.html">Cost first:</a> what the model does and how Draft mode protects your credits.</li>
+<li><a href="part-2-seedance-2-5-prompts-references-sound.html">Control:</a> references, Elements, camera direction and sound.</li>
+<li><strong>Client work:</strong> Edit, Extend, six pipelines, fixes and preflight. You are here.</li>
+</ol>
+</div>
+
+<div class="short">
+<p><strong>Short answer</strong></p>
+<p><strong>Stop regenerating good takes for one wrong detail.</strong> Seedance 2.5 Edit changes a label, a background, a wardrobe colour or even the spoken language while keeping performance, camera, timing and sound. Extend adds 5 to 30 seconds before or after a clip you already like. Put those two jobs together with Draft mode and you have a production system a small business can afford and a professional can sell.</p>
+</div>
+
+<p>Parts 1 and 2 got you a take that holds, at draft prices, with your product and presenter intact. This part is where the work becomes client ready: fix the detail, lengthen the scene, run a repeatable pipeline, and check the film before it carries your name.</p>
+
+<h2>Edit: change one thing, keep the take</h2>
+<p>Edit takes a source clip of up to 30 seconds and returns the same aspect ratio and the same length, to within about 0.3 seconds. It works on filmed footage the same way it works on generated clips. Three ways in: describe the change in a prompt, draw over the region on the frame, or use clean up to remove dust, wires or one specific object.</p>
+<table>
+<tr><th>Edit it</th><th>Regenerate it</th></tr>
+<tr><td>A label, prop or product of similar size and shape</td><td>The action or the performance itself</td></tr>
+<tr><td>Wardrobe, colour, material or finish</td><td>Duration, pacing or shot structure</td></tr>
+<tr><td>A background behind an unchanged presenter</td><td>An object replaced by one of a very different size</td></tr>
+<tr><td>A stray person, wire or object</td><td>New contact or movement between elements</td></tr>
+<tr><td>Music removal, or the language of a line with lip sync kept</td><td>Several connected elements across the whole frame</td></tr>
+</table>
+<p>An edit prompt is short, and most of it protects what must stay. Six lines do the job: the goal in one sentence, the source clip as the only master, the role of any reference, the scope in frames or seconds, a preserve list, and a timeline line so the new element follows the path and timing of the one it replaces. Keep the source under 20 seconds where you can, with one to five reference images. Edit early, on the take you plan to keep, before you extend it or build other shots on top.</p>
+
+<pre>Edit @video1. Goal: replace the label on the bottle with the design in @image1.
+@video1 is the only master for composition, camera, timing, lighting and sound.
+@image1 defines the new label only: artwork, colours and proportions. Ignore its background.
+Scope: the label area of the bottle, in every frame where the bottle is visible.
+Preserve: bottle shape, reflections in the glass, the hand holding it, background, all motion, all audio.
+Timeline: the new label follows the rotation of the bottle and leaves the frame with it.</pre>
+
+<p>For owners selling in two languages, one edit matters most: change the spoken line from English to Spanish, same voice, same delivery, same speaking times, lip sync kept. I produce in English, Spanish and Italian from one build, and this is how a second market stops meaning a second shoot.</p>
+
+<h2>Extend: grow a clip in either direction</h2>
+<p>Extend adds 5 to 30 seconds at a time, before the clip or after it, priced like a new generation of the same length. A 10 second extension in 1080p costs 160 credits. The source stays untouched. Each new segment anchors to the frame where it meets the source.</p>
+<ul>
+<li><strong>Forward:</strong> open with the state of the last frame, who is where, the light, the framing. Then the new action. Close with a continuity line for people, wardrobe, light and lens.</li>
+<li><strong>Backward:</strong> state that the new segment ends on the first frame of the source and describe that frame. Then write what happens before it, finishing in the same pose.</li>
+<li>Extra references can add a character, prop or scenery. They cannot override the boundary frame.</li>
+<li>Listen to the join. An extended segment can come back slightly louder or quieter. Level the two parts in the edit.</li>
+</ul>
+
+<h2>Choose length, ratio and quality like a producer</h2>
+<table>
+<tr><th>Length</th><th>What it holds</th><th>Typical use</th></tr>
+<tr><td>4 to 6 seconds</td><td>One action, one camera move</td><td>Product beat, one spoken line</td></tr>
+<tr><td>8 to 10 seconds</td><td>One scene, one or two lines</td><td>Social ad, talking head, hero shot</td></tr>
+<tr><td>12 to 15 seconds</td><td>Three or four shots</td><td>Product film, teaser, short dialogue</td></tr>
+<tr><td>20 to 30 seconds</td><td>A full scene, five to eight shots</td><td>Story scene, ad cut, montage</td></tr>
+</table>
+<p>Decide the ratio before the first draft: 9:16 for Reels, TikTok and Shorts, 16:9 for YouTube and web, 21:9 for a cinematic frame, 1:1 and 3:4 for feed posts. For vertical ads, compose for the safe area from the start. Leave the top 14 percent and the bottom 35 percent clear of faces, product and text, because platform interface covers them. Add price, captions and call to action in the editor, where exact text stays exact. Use 1080p for most delivery and 4K for large screens, reframing and hero product shots. Fix the take before you raise quality. A flaw in 480p is still there in 4K.</p>
+
+<h2>Six pipelines you can repeat and sell</h2>
+<table>
+<tr><th>Pipeline</th><th>You bring</th><th>Typical clip</th><th>Who it serves</th></tr>
+<tr><td>1. Product lock</td><td>Product sheet, start frame</td><td>15 seconds, 16:9</td><td>Shops and brands whose product must stay exact while liquid, fabric or light moves around it. Identity from the sheet, motion from the prompt, one rule for the effect, clean hold at the end.</td></tr>
+<tr><td>2. Performance ad</td><td>Product, presenter, room</td><td>10 seconds, 9:16</td><td>Local businesses that need creator style ads. Three references, fixed selfie framing, face in the upper half, product at chest height, two short lines, avoid list written down.</td></tr>
+<tr><td>3. Talking avatar</td><td>Avatar image, voice track</td><td>5 seconds per line</td><td>Owners who will not film weekly, and professionals selling explainer series. One line per clip: hook, problem, product, proof, offer, call to action. Six clips make a 30 second script.</td></tr>
+<tr><td>4. Script to film</td><td>Script, Elements</td><td>30 seconds per request</td><td>Recurring characters and short series. Break the script down, build sheets and Elements, draft each request, fix single shots with Edit, extend where a scene needs time, render finals for selects.</td></tr>
+<tr><td>5. VFX over a plate</td><td>Source clip, character sheet, size reference</td><td>4 to 6 second segments, 4K</td><td>Filmed footage that needs one change inside it. The plate is the only master. Keep segments short and supervise composites more than any other shot.</td></tr>
+<tr><td>6. Generated cinematic</td><td>Elements for people and places</td><td>12 second single takes, 21:9</td><td>Brand films. One continuous shot, one idea, one camera path, stable final frame. Cuts, music and titles happen in the edit, where you control them exactly.</td></tr>
+</table>
+<p>Before any ad runs, four checks: an AI disclosure label where the platform asks for one, the product shown accurately, the price in the ad matching the listing, and rights for any likeness or brand asset. Label realistic AI content. Your audience will trust you more, not less.</p>
+
+<h2>When a take goes wrong: symptom, cause, fix</h2>
+<table>
+<tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr>
+<tr><td>Face or product drifts between shots</td><td>Identity rests on text or one image</td><td>Add a sheet as Reference, save it as an Element, add a positive locks line.</td></tr>
+<tr><td>A second copy of the subject appears</td><td>Several views read as several subjects</td><td>State that all views show one subject and the output holds one instance.</td></tr>
+<tr><td>Shots blend into one long move</td><td>No cut marker</td><td>Hard cut between shots, with a time range on each.</td></tr>
+<tr><td>Unwanted slow motion</td><td>Speed was not stated</td><td>Real time motion in the format line.</td></tr>
+<tr><td>Motion breaks partway through</td><td>Long or complex shot</td><td>Review the 5 to 8 second mark. Shorten or split the shot.</td></tr>
+<tr><td>Floaty, weightless motion</td><td>No physical description</td><td>Material, weight, force and end state for each loose object.</td></tr>
+<tr><td>Lips out of sync</td><td>Noisy track or more than one voice</td><td>One clean track, lip sync stated, only speech in the shot.</td></tr>
+<tr><td>A line is cut off</td><td>Too many words for the clip</td><td>One or two sentences per clip, or split the line across clips.</td></tr>
+<tr><td>Garbled on screen text</td><td>Exact text asked of the model</td><td>Add text from prepared assets in the edit.</td></tr>
+<tr><td>An edit changes too much</td><td>Scope was not defined</td><td>Source as only master, scope line, preserve list.</td></tr>
+<tr><td>Credits run out early</td><td>Iterating at final quality</td><td>Draft first, test the action on 5 seconds, render selects only.</td></tr>
+</table>
+<p>Most failures trace back to something the prompt left open. Find the symptom, close the gap, draft again with that one change.</p>
+
+<h2>Preflight: fourteen checks before you press Generate</h2>
+<ol>
+<li>Every reference has a name, a role and a scope, one line per file.</li>
+<li>Exclusions are written: backgrounds, other people, clothing from a motion clip.</li>
+<li>Each image has the right role: start frame, reference, end frame only when needed.</li>
+<li>First and last frames share one ratio.</li>
+<li>The subject count is stated, groups have a headcount.</li>
+<li>Element tags are active, none left as plain text.</li>
+<li>Each shot has one main action and one camera move. Locked shots say static camera.</li>
+<li>Time ranges are consecutive and add up to the clip length.</li>
+<li>Every cut is written as a hard cut.</li>
+<li>Lens, light source and real time speed are stated.</li>
+<li>Sound is layered and bounded, with no other speech.</li>
+<li>No exact on screen text is expected from the model.</li>
+<li>Length and ratio fit the platform and its safe area.</li>
+<li>The first run is a draft. Render the final only for the take you keep.</li>
+</ol>
+
+<div class="cta">
+<p><strong>The two tools behind this system</strong></p>
+<p>Learn and test the method on Venice, with $10 in credits from my link when you upgrade to Pro. Produce Seedance 2.5 client work on Higgsfield, where Edit, Extend, Elements and Draft mode live in one subscription.</p>
+<p>
+<a class="button" href="https://venice.ai/chat?ref=05rQoP" rel="sponsored nofollow" target="_blank">Claim $10 on Venice</a>
+<a class="button ghost" href="https://higgsfield.ai/?fpr=alessandro-8c0b05" rel="sponsored nofollow" target="_blank">Open Higgsfield</a>
+</p>
+<p class="small">Referral and affiliate links: I may receive credit or a commission if you upgrade or subscribe, at no extra cost to you. Commercial use needs a paid plan, and prices change, so check the plan before you sell.</p>
+</div>
+
+<h2>Turn the system into income or a career move</h2>
+<p><strong>Owners:</strong> one pipeline, run weekly, beats one perfect film. A performance ad for the offer, a talking avatar for the weekly answer, a product lock film for the hero product. Brief Monday morning, video online Wednesday is the rhythm I sell through <a href="https://aicoachalex.com/ai-video-production.html">AI video production in 48 hours</a>, built on the same stations: story first, stills before animation, quality gate before delivery.</p>
+<p><strong>Career advancers:</strong> pick one niche, build three sample videos for real businesses, and sell a small fixed price package. Price the outcome, and include retries, editing and revisions in the price, because Draft mode now lets you quote those costs honestly. The four earning routes and a 30 day plan are in <a href="https://aicoachalex.com/blog/how-to-use-higgsfield-make-money-ai-videos.html">how to use Higgsfield to make money with AI videos</a>. If your next step is a role change rather than client work, start with my <a href="https://aicoachalex.com/ai-career-coach.html">AI career coach</a> page and the free risk test there.</p>
+
+<div class="cta dark">
+<p><strong>Have it built, or learn to build it</strong></p>
+<p>Owners: book the 49€ diagnostic call and we map your first film, the stack and the credit budget before you spend on generation. Professionals: the <a href="https://aicoachalex.com/ai-video-course-booking.html">AI VideoGen course</a> walks six stations on your own project, one session at a time, from character sheets to a finished cut a client can approve.</p>
+<p><a class="button" href="https://alessandrocapezza.youcanbook.me/" target="_blank">Book the 49€ Diagnostic Call</a>
+<a class="button ghost" href="https://aicoachalex.com/ai-video-course-booking.html">See the AI VideoGen course</a></p>
+</div>
+
+<h2>FAQ</h2>
+<h3>Can Edit fix a real filmed clip?</h3>
+<p>Yes. Edit works on filmed footage the same way it works on generated clips, keeping aspect ratio and length while changing one contained detail.</p>
+<h3>How much time can Extend add?</h3>
+<p>From 5 to 30 seconds at a time, before or after the source clip, priced like a new generation of that length.</p>
+<h3>Which pipeline should a small business start with?</h3>
+<p>Performance ad if you sell a product, talking avatar if you sell expertise, product lock if one hero product carries the brand. Draft all three cheaply, then keep the one your customers answer.</p>
+<h3>What quality should I deliver?</h3>
+<p>1080p for most web and social delivery. 4K for large screens, reframing and hero product shots. Drafts stay at 480p until the take holds.</p>
+<h3>Where do I go after this guide?</h3>
+<p>Back to <a href="part-1-seedance-2-5-for-small-business.html">part 1</a> for costs, <a href="part-2-seedance-2-5-prompts-references-sound.html">part 2</a> for control, then one real project. A finished video for a real business teaches more than ten tests for nobody.</p>
+
+<p class="small"><strong>Sources:</strong> Seedance 2.5 production guide, updated 11 December 2026: Edit and Extend rules, pipelines, troubleshooting and preflight. Pipeline choices, pricing advice and career routes are from my coaching and client work at AI Coach Alex, Barcelona.</p>
+</main>
+</body>
+</html>

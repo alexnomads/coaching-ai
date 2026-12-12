@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T93CHX6Z');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2696345404134131');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18591414066"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18591414066');
+</script>
+<!-- End Google Ads tag -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="alternate" hreflang="en" href="https://aicoachalex.com/blog/seedance-2-5-prompts-references-sound.html">
+<link rel="alternate" hreflang="es" href="https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html">
+<link rel="alternate" hreflang="it" href="https://aicoachalex.com/blog/seedance-2-5-riferimenti-prompt-audio.html">
+<link rel="alternate" hreflang="x-default" href="https://aicoachalex.com/blog/seedance-2-5-prompts-references-sound.html">
+<title>Seedance 2.5: referencias, prompts y sonido, parte 2 — AI Coach Alex</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="description" content="Mantén la misma cara, producto y espacio en cada plano de vídeo con IA. Referencias de Seedance 2.5, Elements, dirección de cámara, sonido y plantillas.">
+<link rel="canonical" href="https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Alessandro Capezza">
+<link rel="author" href="https://www.linkedin.com/in/alessandrocapezza/">
+<meta property="og:title" content="¿Tu producto cambia de forma en cada plano?">
+<meta property="og:description" content="Seedance 2.5, parte 2: referencias, Elements, dirección y sonido para propietarios y profesionales.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html">
+<meta property="og:image" content="https://aicoachalex.com/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg">
+<meta property="article:published_time" content="2026-12-12">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Tu producto cambia de forma en cada plano?">
+<meta name="twitter:description" content="Seedance 2.5, parte 2: referencias, Elements, dirección y sonido para propietarios y profesionales.">
+<meta name="twitter:image" content="https://aicoachalex.com/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KL6X6FVDWQ"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','G-KL6X6FVDWQ');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--white:#f8f6f1;--black:#0d0c0a;--green:#9fe870;--green-deep:#163300;--muted:#7a7670;--border:rgba(13,12,10,0.1);}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--black);font-family:'Instrument Sans',sans-serif;font-weight:400;overflow-x:hidden;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem;background:var(--white);border-bottom:1px solid var(--border);}
+@media (min-width:768px){nav{padding:1.5rem 3.5rem;}}
+.nav-logo{font-family:'Fraunces',serif;font-size:1rem;font-weight:700;color:var(--black);text-decoration:none;letter-spacing:-0.02em;}
+.nav-links{display:none;gap:2rem;list-style:none;}
+@media (min-width:768px){.nav-links{display:flex;}}
+.nav-links a{font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;color:var(--black);padding:12px 0;display:inline-block;}
+.nav-links a:hover{color:var(--green-deep);}
+.article-header{padding:8rem 1.5rem 3rem;max-width:720px;margin:0 auto;}
+@media (min-width:768px){.article-header{padding:10rem 3.5rem 4rem;}}
+.article-meta{display:flex;gap:1rem;align-items:center;font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem;}
+.article-tag{background:var(--green);color:var(--black);padding:0.2rem 0.6rem;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;}
+.article-title{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:900;line-height:1.05;letter-spacing:-0.03em;margin-bottom:1.5rem;}
+.article-title em{font-style:italic;color:var(--green-deep);}
+.article-body{max-width:720px;margin:0 auto;padding:0 1.5rem 6rem;}
+@media (min-width:768px){.article-body{padding:0 3.5rem 8rem;}}
+.article-body h2{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;line-height:1.2;letter-spacing:-0.02em;margin:3rem 0 1rem;}
+.article-body h3{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;line-height:1.3;margin:2rem 0 0.75rem;}
+.article-body p{font-size:1.1rem;line-height:1.8;color:var(--muted);margin-bottom:1.25rem;}
+.article-body strong{color:var(--black);font-weight:600;}
+.article-body em{font-style:italic;color:var(--green-deep);}
+.article-body ul,.article-body ol{margin:1rem 0 1.5rem 1.5rem;font-size:1.1rem;line-height:1.8;color:var(--muted);}
+.article-body li{margin-bottom:0.5rem;}
+.article-body blockquote{border-left:3px solid var(--green);padding:1rem 1.5rem;margin:2rem 0;background:rgba(159,232,112,0.05);font-style:italic;color:var(--muted);font-size:1.1rem;line-height:1.7;}
+.risk-table{width:100%;border-collapse:collapse;margin:2rem 0;font-size:0.95rem;}
+.risk-table th{text-align:left;padding:0.75rem 1rem;border-bottom:2px solid var(--black);font-family:'Fraunces',serif;font-size:0.85rem;font-weight:700;letter-spacing:-0.01em;}
+.risk-table td{padding:0.75rem 1rem;border-bottom:1px solid var(--border);color:var(--muted);font-size:0.95rem;}
+.risk-table tr:hover{background:rgba(159,232,112,0.03);}
+.risk-high{color:#c0392b;font-weight:600;}
+.risk-med{color:#e67e22;font-weight:600;}
+.risk-low{color:var(--green-deep);font-weight:600;}
+.article-cta{background:var(--green-deep);color:var(--white);padding:3rem 1.5rem;margin:3rem 0;border-radius:8px;text-align:center;}
+@media (min-width:768px){.article-cta{padding:4rem 3rem;}}
+.article-cta h3{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:700;margin-bottom:0.75rem;}
+.article-cta p{color:rgba(159,232,112,0.7);margin-bottom:1.5rem;font-size:1rem;}
+.article-cta a{display:inline-flex;align-items:center;gap:0.5rem;background:var(--green);color:var(--black);padding:1rem 2rem;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;font-weight:500;border-radius:4px;}
+.article-back{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-bottom:2rem;transition:color 0.2s;}
+.article-back:hover{color:var(--green-deep);}
+.footer{background:var(--black);color:var(--white);padding:3rem 1.5rem;border-top:1px solid rgba(255,255,255,0.1);}
+@media (min-width:768px){.footer{padding:4rem 3.5rem;}}
+.footer-grid{display:flex;flex-direction:column;gap:2rem;max-width:1200px;margin:0 auto;align-items:center;text-align:center;}
+@media (min-width:768px){.footer-grid{flex-direction:row;justify-content:space-between;align-items:center;text-align:left;}}
+.footer-brand{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;}
+.footer-tagline{font-size:0.85rem;color:var(--muted);margin-top:0.25rem;}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;}
+.footer-link{color:var(--white);text-decoration:none;font-size:0.9rem;transition:color 0.2s;}
+.footer-link:hover{color:var(--green);}
+.nav-lang{display:inline-flex;align-items:center;gap:0.15rem;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;list-style:none;}
+.nav-lang a{color:rgba(13,12,10,0.45);text-decoration:none;padding:0.35rem 0.5rem;transition:color 0.15s;display:inline-block;}
+.nav-lang a.active{color:var(--green);}
+.nav-lang a:hover{color:var(--black);}
+.nav-lang .sep{color:rgba(13,12,10,0.2);padding:0 0.1rem;}
+.nav-mobile-lang{display:flex;align-items:center;gap:0.5rem;margin-top:1.5rem;font-size:0.85rem;letter-spacing:0.08em;text-transform:uppercase;justify-content:center;}
+.nav-mobile-lang a{color:rgba(248,246,241,0.5);text-decoration:none;padding:0.5rem 0.75rem;}
+.nav-mobile-lang a.active{color:var(--green);}
+.nav-mobile-lang .sep{color:rgba(13,12,10,0.2);}
+</style>
+<style id="site-footer-css">
+.footer{background:#0d0c0a;color:#f8f6f1;padding:3rem 1.5rem;border-top:1px solid rgba(255,255,255,0.1);display:block;font-size:inherit;margin:0}
+@media (min-width:768px){.footer{padding:4rem 3.5rem;}}
+.footer-grid{display:flex;flex-direction:column;gap:2rem;max-width:1200px;margin:0 auto;align-items:center;text-align:center;}
+@media (min-width:768px){.footer-grid{flex-direction:row;justify-content:space-between;align-items:center;text-align:left;}}
+.footer-brand{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:700;color:#f8f6f1}
+.footer-tagline{font-size:0.85rem;color:#7a7670;margin-top:0.25rem;}
+.footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;}
+@media (min-width:768px){.footer-links{gap:2rem;}}
+.footer-link{display:flex;align-items:center;gap:0.5rem;color:#f8f6f1;text-decoration:none;font-size:0.9rem;transition:color 0.2s;min-height:44px;}
+.footer-link:hover{color:#9fe870;}
+.footer-link svg{width:20px;height:20px;}
+.footer-email{display:inline-flex;align-items:center;gap:0.5rem;color:#9fe870;text-decoration:none;font-size:0.9rem;min-height:44px;}
+.footer-email:hover{text-decoration:underline;}
+</style>
+<style id="page-nav-fix">.blog-header,.article-header{padding-top:3.5rem}@media(min-width:768px){.blog-header,.article-header{padding-top:5rem}}.risk-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}</style>
+<style id="site-nav-css">
+/* ===== Shared site nav (same on every page) ===== */
+.nav-quiz{display:inline-flex;align-items:center;background:#9fe870;color:#0d0c0a!important;padding:5px 12px;border-radius:999px;font-weight:600;text-decoration:none!important;white-space:nowrap;line-height:1.25;animation:navQuizPulse 2.6s ease-out infinite}
+.nav-quiz:hover{background:#b3f08c}
+@keyframes navQuizPulse{0%{box-shadow:0 0 0 0 rgba(159,232,112,.6)}70%{box-shadow:0 0 0 9px rgba(159,232,112,0)}100%{box-shadow:0 0 0 0 rgba(159,232,112,0)}}
+@media (prefers-reduced-motion:reduce){.nav-quiz{animation:none}}
+.sn{position:sticky;top:0;z-index:900;background:rgba(248,246,241,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(13,12,10,.1);font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;line-height:1.4;text-align:left;mix-blend-mode:normal}
+.sn *{box-sizing:border-box}
+.sn-in{max-width:1400px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:18px}
+.sn-logo{display:block;flex:0 0 auto;line-height:0}
+.sn-logo img{width:38px;height:38px;display:block}
+.sn-links{display:flex;align-items:center;gap:20px;margin-left:6px;flex:1 1 auto;min-width:0}
+.sn .sn-links>a,.sn .sn-dd-t{font-size:13.5px;font-weight:500;color:#5e5a52;text-decoration:none;white-space:nowrap;background:none;border:0;padding:0;margin:0;cursor:pointer;font-family:inherit;letter-spacing:0;text-transform:none}
+.sn .sn-links>a:hover,.sn .sn-dd-t:hover{color:#0d0c0a}
+.sn .sn-links>a.sn-cur{color:#0d0c0a;font-weight:700}
+.sn a.nav-quiz,.sn-dark a.nav-quiz{background:#9fe870;color:#0d0c0a!important;padding:5px 12px;font-weight:600}
+.sn a.nav-quiz:hover,.sn-dark a.nav-quiz:hover{background:#b3f08c}
+.sn-dd{position:relative}
+.sn-dd-m{position:absolute;top:calc(100% + 12px);left:-14px;min-width:210px;background:#fff;border:1px solid rgba(13,12,10,.12);border-radius:10px;box-shadow:0 12px 30px rgba(13,12,10,.14);padding:6px;display:none;flex-direction:column;z-index:2}
+.sn-dd-m::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.sn-dd.open .sn-dd-m{display:flex}
+@media (hover:hover){.sn-dd:hover .sn-dd-m{display:flex}}
+.sn .sn-dd-m a{padding:9px 12px;border-radius:7px;font-size:13.5px;color:#0d0c0a;text-decoration:none;white-space:nowrap}
+.sn .sn-dd-m a:hover{background:#eef7e6}
+.sn-right{display:flex;align-items:center;gap:14px;margin-left:auto;flex:0 0 auto}
+.sn-lang{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.sn .sn-lang a{color:#8a8577;text-decoration:none;padding:2px 3px}
+.sn .sn-lang a.on{color:#0d0c0a;font-weight:600}
+.sn .sn-lang .sep{color:rgba(13,12,10,.25)}
+.sn a.sn-cta{display:inline-block;background:#0d0c0a;color:#f8f6f1!important;text-decoration:none;font-size:12.5px;font-weight:600;padding:9px 15px;border-radius:999px;white-space:nowrap;letter-spacing:0;text-transform:none;border:0;line-height:1.3}
+.sn a.sn-cta:hover{background:#163300}
+.sn-quiz-m{display:none!important}
+.sn-burger{display:none;flex-direction:column;gap:4px;background:none;border:0;cursor:pointer;padding:10px 6px;margin:0}
+.sn-burger span{display:block;width:22px;height:2px;background:#0d0c0a;transition:transform .2s,opacity .2s}
+.sn.sn-open .sn-burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.sn.sn-open .sn-burger span:nth-child(2){opacity:0}
+.sn.sn-open .sn-burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.sn-mob{display:none;border-top:1px solid rgba(13,12,10,.1);padding:6px 20px 20px;max-height:calc(100vh - 60px);overflow-y:auto}
+.sn .sn-mob a{display:block;padding:12px 0;border-bottom:1px solid rgba(13,12,10,.08);color:#0d0c0a;text-decoration:none;font-size:15px;font-weight:500}
+.sn .sn-mob a.nav-quiz{display:inline-flex;border-bottom:0;margin:12px 0 4px;padding:7px 16px}
+.sn .sn-mob a.sn-cur{font-weight:700}
+.sn-mob-sub{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8a8577;padding:16px 0 2px}
+.sn .sn-mob .sn-mob-course{padding-left:14px}
+.sn .sn-mob .sn-lang{padding:16px 0 4px}
+.sn .sn-mob .sn-lang a{display:inline;border:0;padding:2px 4px;font-size:12px}
+.sn .sn-mob a.sn-cta{display:inline-block;margin-top:14px;border:0;font-size:14px;padding:11px 18px}
+@media (max-width:1280px){.sn-links,.sn-right>.sn-lang{display:none!important}.sn-burger{display:flex}.sn-quiz-m{display:inline-flex!important}.sn.sn-open .sn-mob{display:block}}
+.sn-video-m,.sn-book-m{display:none!important}@media (max-width:1280px){.sn .sn-right>a.sn-video-m{display:inline-flex!important}}@media (max-width:560px){.sn-right>.sn-cta{display:none!important}.sn-in{gap:8px;padding:8px 12px}.sn .sn-right{gap:7px}.sn .sn-right>.sn-quiz-m{display:none!important}.sn .sn-right>a.sn-book-m{display:inline-flex!important;align-items:center;font-size:12.5px;padding:6px 12px;margin:0}.sn .sn-right>a.sn-video-m{font-size:12.5px;padding:6px 12px}.sn-logo img{width:34px;height:34px}}
+/* dark variant */
+.sn.sn-dark{background:rgba(13,12,10,.94);border-bottom-color:rgba(248,246,241,.1)}
+.sn-dark .sn-links>a,.sn-dark .sn-dd-t{color:rgba(248,246,241,.68)!important}
+.sn-dark .sn-links>a:hover,.sn-dark .sn-dd-t:hover,.sn-dark .sn-links>a.sn-cur{color:#f8f6f1!important}
+.sn-dark .sn-dd-m{background:#1a1917;border-color:rgba(248,246,241,.12)}
+.sn-dark .sn-dd-m a{color:#f8f6f1!important}
+.sn-dark .sn-dd-m a:hover{background:rgba(159,232,112,.12)}
+.sn-dark .sn-lang a{color:rgba(248,246,241,.45)!important}
+.sn-dark .sn-lang a.on{color:#9fe870!important}
+.sn-dark .sn-lang .sep{color:rgba(248,246,241,.25)}
+.sn-dark a.sn-cta{background:#9fe870;color:#0d0c0a!important}
+.sn-dark a.sn-cta:hover{background:#b3f08c}
+.sn-dark .sn-burger span{background:#f8f6f1}
+.sn-dark .sn-mob{border-top-color:rgba(248,246,241,.1)}
+.sn-dark .sn-mob a{color:#f8f6f1!important;border-bottom-color:rgba(248,246,241,.08)}
+.sn-dark .sn-mob a.nav-quiz,.sn-dark .sn-mob a.sn-cta{color:#0d0c0a!important}
+.sn-dark .sn-links>a.nav-quiz,.sn-dark .sn-right>a.nav-quiz{color:#0d0c0a!important}
+@media (max-width:1460px){.sn-links{gap:13px}}
+.nav-video{display:inline-flex;align-items:center;background:#e8b04b;color:#0d0c0a!important;padding:5px 12px;border-radius:999px;font-weight:600;text-decoration:none!important;white-space:nowrap;line-height:1.25}
+.nav-video:hover{background:#f0c46a}
+.sn a.nav-video,.sn-dark a.nav-video{background:#e8b04b;color:#0d0c0a!important;padding:5px 12px;font-weight:600}
+.sn a.nav-video:hover,.sn-dark a.nav-video:hover{background:#f0c46a}
+.sn .sn-mob a.nav-video{display:inline-flex;border-bottom:0;margin:12px 8px 4px 0;padding:7px 16px}
+.sn-dark .sn-links>a.nav-video,.sn-dark .sn-mob a.nav-video{color:#0d0c0a!important}
+@media (max-width:1400px){.sn .sn-links{gap:8px}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "¿Tu producto cambia de forma en cada plano? Referencias, prompts y sonido en Seedance 2.5",
+   "author": {
+    "@type": "Person",
+    "name": "Alessandro Capezza",
+    "url": "https://www.linkedin.com/in/alessandrocapezza/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "AI Coach Alex",
+    "url": "https://aicoachalex.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://aicoachalex.com/assets/aicoachalex-mark.png"
+    }
+   },
+   "about": [
+    "prompts de Seedance 2.5",
+    "consistencia en vídeo con IA",
+    "Elements de Higgsfield",
+    "Venice.ai"
+   ],
+   "inLanguage": "es",
+   "@id": "https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html#article",
+   "image": "https://aicoachalex.com/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "mainEntityOfPage": "https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html",
+   "description": "Mantén la misma cara, producto y espacio en cada plano de vídeo con IA. Referencias de Seedance 2.5, Elements, dirección de cámara, sonido y plantillas."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "AI Coach Alex",
+     "item": "https://aicoachalex.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://aicoachalex.com/blog/index.es.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "¿Tu producto cambia de forma en cada plano?",
+     "item": "https://aicoachalex.com/blog/seedance-2-5-referencias-prompts-sonido.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style id="article-extra">
+.article-dek{font-size:1.2rem;line-height:1.6;color:var(--muted);max-width:640px;}
+.article-meta{flex-wrap:wrap;}
+.tldr{border:1px solid var(--black);border-left:6px solid var(--green);background:#fff;padding:1.25rem 1.5rem;margin:0 0 2.5rem;border-radius:4px;}
+.tldr-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green-deep);font-weight:600;margin-bottom:0.5rem;}
+.tldr p{margin:0;color:var(--black);font-size:1.05rem;line-height:1.7;}
+.article-body a{color:var(--green-deep);text-decoration:underline;text-underline-offset:3px;}
+.article-body .article-cta a,.article-body .deal a,.article-body .related a{text-decoration:none;}
+.article-cta.inline{padding:2.25rem 1.5rem;text-align:left;}
+.article-cta .cta-secondary{background:transparent;color:var(--green);border:1px solid rgba(159,232,112,0.5);margin-left:0.5rem;margin-top:0.5rem;}
+.prompt-box{position:relative;background:var(--black);color:var(--white);border-radius:8px;padding:1.5rem;margin:1.5rem 0 2rem;}
+.prompt-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--green);margin-bottom:0.75rem;}
+.prompt-box pre{white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.85rem;line-height:1.65;color:var(--white);}
+.copy-btn{position:absolute;top:1rem;right:1rem;background:var(--green);color:var(--black);border:0;border-radius:999px;padding:0.35rem 0.85rem;font-size:0.7rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;cursor:pointer;}
+.compare{display:grid;grid-template-columns:1fr;gap:0.75rem;margin:1.5rem 0 2rem;}
+@media (min-width:640px){.compare{grid-template-columns:1fr 2fr;}}
+.compare-bad,.compare-good{padding:1rem 1.25rem;border-radius:6px;border:1px solid var(--border);}
+.compare-bad{background:#fbeceb;}
+.compare-good{background:rgba(159,232,112,0.18);border-color:rgba(22,51,0,0.25);}
+.compare-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:600;margin-bottom:0.35rem;}
+.compare-bad .compare-label{color:#c0392b;}
+.compare-good .compare-label{color:var(--green-deep);}
+.compare p{margin:0;color:var(--black);font-size:1rem;line-height:1.6;}
+.deal{display:flex;flex-direction:column;gap:1rem;align-items:flex-start;background:var(--green);color:var(--black);padding:1.5rem;border-radius:8px;margin:2rem 0 0.5rem;}
+@media (min-width:640px){.deal{flex-direction:row;align-items:center;justify-content:space-between;}}
+.deal-label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;font-weight:700;color:var(--green-deep);margin-bottom:0.35rem;}
+.deal p{margin:0;color:var(--black);font-size:1rem;line-height:1.6;}
+.deal-btn{flex-shrink:0;background:var(--black);color:var(--white)!important;padding:0.85rem 1.4rem;border-radius:999px;font-size:0.85rem;font-weight:600;white-space:nowrap;}
+.disclosure{font-size:0.8rem!important;color:var(--muted);margin-bottom:2rem!important;}
+.faq{margin:1rem 0 2rem;border-top:1px solid var(--black);}
+.faq details{border-bottom:1px solid var(--border);padding:1rem 0;}
+.faq summary{cursor:pointer;font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:'+';color:var(--green-deep);}
+.faq details[open] summary::after{content:'–';}
+.faq details p{margin:0.75rem 0 0;font-size:1rem;}
+.sources{font-size:0.85rem!important;line-height:1.6!important;}
+.related{margin-top:2.5rem;border-top:1px solid var(--black);padding-top:1.25rem;display:flex;flex-direction:column;gap:0.75rem;}
+.related-label{font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);}
+.related a{font-family:'Fraunces',serif;font-size:1.15rem;font-weight:700;color:var(--black);}
+.related a:hover{color:var(--green-deep);}
+</style>
+<style id="news-extra">
+.byline{color:var(--black);text-decoration:underline;text-underline-offset:3px;}
+.byline:hover{color:var(--green-deep);}
+.post-figure{margin:0 0 2.5rem;}
+.post-figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--border);}
+.post-figure figcaption{font-size:0.85rem;color:var(--muted);margin-top:0.6rem;line-height:1.5;}
+.hero-figure{margin-top:-1rem;}
+.post-figure picture{display:block;}
+.post-figure img.tall{max-width:460px;margin:0 auto;}
+@media (max-width:640px){.post-figure img.tall{max-width:100%;}}
+</style>
+<style id="seedance-css">
+.article-body.sd{--sd-paper:#fffdf8;--sd-line:#ddd5c5;--sd-deep:#12351f;--sd-lime:#9fe870}
+.sd h1,.sd h2,.sd h3{font-family:'Fraunces',Georgia,serif}
+.sd h3{font-size:1.2rem;font-weight:700;line-height:1.25;margin:1.6rem 0 .5rem}
+.sd .post-figure{margin:0 0 2rem}
+.sd ul,.sd ol{margin:0 0 1.25rem;padding-left:1.4rem;color:var(--muted);font-size:1.1rem;line-height:1.7}
+.sd .short,.sd .cta,.sd .series{border:1px solid var(--black);border-radius:14px;padding:1.1rem 1.25rem;background:var(--sd-paper);margin:1.5rem 0}
+.sd .short p:last-child,.sd .cta p:last-child,.sd .series p:last-child{margin-bottom:0}
+.sd .short p,.sd .series p,.sd .series li,.sd .cta p{color:var(--black)}
+.sd .series ol{margin:.4rem 0 0}
+.sd .cta.dark{background:var(--sd-deep);border-color:var(--sd-deep)}
+.sd .cta.dark,.sd .cta.dark p{color:#fff}
+.sd .cta .small,.sd .cta p.small{color:var(--muted)}
+.sd .cta.dark p.small{color:rgba(255,255,255,.75)}
+.sd .cta.dark a:not(.button){color:var(--sd-lime)}
+.sd .button{display:inline-block;background:var(--sd-lime);color:var(--black)!important;padding:.6rem 1.05rem;border-radius:999px;text-decoration:none!important;font-weight:700;font-size:.95rem;margin:.35rem .4rem .35rem 0;border:1px solid var(--black)}
+.sd .button.ghost{background:transparent;color:inherit!important;border-color:currentColor}
+.sd .cta.dark .button:not(.ghost){border-color:var(--sd-lime)}
+.sd .small,.sd p.small{font-size:.9rem;line-height:1.6;color:var(--muted)}
+.sd .sd-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0 1.5rem}
+.sd table{border-collapse:collapse;width:100%;min-width:520px;font-size:.95rem}
+.sd th,.sd td{border:1px solid var(--sd-line);padding:.55rem .65rem;text-align:left;vertical-align:top;background:var(--sd-paper);color:var(--black);line-height:1.5}
+.sd th{font-weight:700}
+.sd pre{background:var(--black);color:#f3efe4;border-radius:12px;padding:1rem;overflow:auto;font-size:.88rem;line-height:1.55;white-space:pre-wrap;word-break:break-word;margin:1rem 0 1.5rem}
+.sd code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em}
+.sd p code,.sd li code,.sd td code{background:rgba(13,12,10,.07);padding:.05em .3em;border-radius:4px}
+.sd .button,.sd .cta .button{white-space:normal}
+@media (max-width:520px){.sd .button{display:block;text-align:center;margin-right:0}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="sn" id="siteNav" role="navigation" aria-label="Menú">
+  <div class="sn-in">
+    <a class="sn-logo" href="/index.es.html" aria-label="AI Coach Alex"><img src="/assets/aicoachalex-mark.png" alt="AI Coach Alex" width="38" height="38"></a>
+    <div class="sn-links">
+      <a href="/index.es.html">Para Negocios</a>
+      <a href="/coach-ia-para-tu-carrera.es.html">Carrera</a>
+      <a class="nav-video" href="/produccion-video-ia.es.html">Vídeo IA</a>
+      <a class="nav-quiz" href="/career-risk-assessment.html">Test de Riesgo</a>
+      <a href="/blog/index.es.html" class="sn-cur">Blog</a>
+      <a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a>
+      <div class="sn-dd"><a class="sn-dd-t" href="/courses.html" aria-haspopup="true" aria-expanded="false">Cursos <span aria-hidden="true">&#9662;</span></a><div class="sn-dd-m"><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/produccion-video-ia.es.html">Producción de vídeo IA</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/ai-for-your-finances.html">AI for Your Finances</a><a href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a></div></div>
+      <a href="/es/con-quien-trabajo/">Con Quién Trabajo</a><a href="/es/clases-de-ia-para-ninos/">IA para Niños</a>
+      <a href="/about.es.html">Sobre mí</a>
+    </div>
+    <div class="sn-right">
+      <div class="sn-lang"><a href="/blog/seedance-2-5-prompts-references-sound.html" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/blog/seedance-2-5-referencias-prompts-sonido.html" class="on" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/blog/seedance-2-5-riferimenti-prompt-audio.html" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+      <a class="nav-quiz sn-quiz-m" href="/career-risk-assessment.html">Test de Riesgo</a>
+      <a class="nav-video sn-video-m" href="/produccion-video-ia.es.html">Vídeo IA</a>
+      <a class="sn-cta sn-book-m" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="nav-mobile-book">Reservar</a>
+      <a class="sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Reservar Diagnóstico</a>
+      <button class="sn-burger" type="button" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="sn-mob">
+    <a href="/index.es.html">Para Negocios</a>
+    <a href="/coach-ia-para-tu-carrera.es.html">Carrera</a>
+    <a class="nav-video" href="/produccion-video-ia.es.html">Vídeo IA</a>
+    <a class="nav-quiz" href="/career-risk-assessment.html">Test de Riesgo</a>
+    <a href="/blog/index.es.html" class="sn-cur">Blog</a>
+    <a href="/es/hoja-de-ruta-ia-para-negocios/">Roadmap para negocios</a>
+    <a class="sn-mob-sub" href="/courses.html">Cursos →</a>
+    <a class="sn-mob-course" href="/personal-ai-agent.html">Your Own AI</a><a class="sn-mob-course" href="/ai-video-course-booking.html">AI VideoGen</a><a class="sn-mob-course" href="/produccion-video-ia.es.html">Producción de vídeo IA</a><a class="sn-mob-course" href="/voice-ai-agents.html">Voice AI Agents</a><a class="sn-mob-course" href="/personal-ai-setup.html">Personal AI Setup</a><a class="sn-mob-course" href="/120-prompts.html">120 Prompts</a><a class="sn-mob-course" href="/ai-for-your-finances.html">AI for Your Finances</a><a class="sn-mob-course" href="/use-cases/ai-competitor-market-watch.html">How To Build An AI Competitor Watch</a>
+    <a href="/es/con-quien-trabajo/">Con Quién Trabajo</a><a href="/es/clases-de-ia-para-ninos/">IA para Niños</a>
+    <a href="/about.es.html">Sobre mí</a>
+    <div class="sn-lang"><a href="/blog/seedance-2-5-prompts-references-sound.html" onclick="try{localStorage.setItem('preferred-lang','en')}catch(e){}">EN</a><span class="sep">·</span><a href="/blog/seedance-2-5-referencias-prompts-sonido.html" class="on" onclick="try{localStorage.setItem('preferred-lang','es')}catch(e){}">ES</a><span class="sep">·</span><a href="/blog/seedance-2-5-riferimenti-prompt-audio.html" onclick="try{localStorage.setItem('preferred-lang','it')}catch(e){}">IT</a></div>
+    <a class="sn-cta-m sn-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Reservar Diagnóstico</a>
+  </div>
+</div>
+
+<article>
+  <header class="article-header">
+    <a href="/blog/index.es.html" class="article-back">← Volver al Blog</a>
+    <div class="article-meta">
+      <span class="article-tag">Vídeo con IA · Guía Seedance 2.5 · Parte 2 de 3</span>
+      <span>11 min de lectura</span>
+      <span>12 dic 2026</span>
+      <span>Por <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">¿Tu producto cambia de forma en cada <em>plano?</em></h1>
+  </header>
+  <div class="article-body sd">
+
+    <figure class="post-figure hero-figure">
+      <img src="/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg" width="1200" height="630" alt="¿Tu producto cambia de forma en cada plano? Referencias, prompts y sonido en Seedance 2.5, parte 2" fetchpriority="high" decoding="async">
+    </figure>
+
+<div class="series">
+<p><strong>La guía Seedance 2.5 para propietarios y profesionales que quieren avanzar</strong></p>
+<ol>
+<li><a href="/blog/seedance-2-5-para-pequenas-empresas.html">Primero el coste:</a> qué hace el modelo y cómo el modo Draft protege tus créditos.</li>
+<li><strong>Control:</strong> referencias, Elements, dirección de cámara y sonido. Estás aquí.</li>
+<li><a href="/blog/seedance-2-5-editar-extender-vender-video.html">Trabajo con clientes:</a> Edit, Extend, seis flujos de producción, soluciones y cómo convertir la habilidad en trabajo pagado.</li>
+</ol>
+</div>
+
+<div class="short">
+<p><strong>Respuesta corta</strong></p>
+<p><strong>La consistencia viene de referencias con trabajo asignado, no de descripciones más largas.</strong> Seedance 2.5 acepta hasta 50 archivos en una petición: 30 imágenes, 10 clips de vídeo y 10 clips de audio. Da a cada archivo un nombre, un rol y un alcance. Guarda caras, productos y espacios aprobados como Elements para que cada plano posterior los herede. Después escribe el prompt como una lista de planos: una acción principal y un movimiento de cámara por plano, cada corte escrito, el sonido en capas y con límites.</p>
+</div>
+
+<p>Esta es la parte que separa una demo de un activo de negocio. Una panadería necesita la misma hogaza, el mismo mostrador y la misma panadera en el plano uno y en el plano seis. Un profesional que construye su portfolio necesita el mismo presentador en cada episodio. El texto solo se desviará. Las referencias aguantan.</p>
+<p>Si tu avatar todavía no está construido, lee antes <a href="https://aicoachalex.com/blog/how-to-create-ai-avatar-higgsfield.html">cómo crear un avatar con IA en Higgsfield</a>. Soul ID entrena una cara. Esta parte mantiene esa cara, tu producto y tu espacio estables dentro de las escenas de Seedance 2.5.</p>
+
+<h2>Da a cada referencia un nombre, un rol y un alcance</h2>
+<p>Los límites duros son generosos. El rango estable es más estrecho, y ese es el rango para planificar: de 1 a 8 sujetos distintos desde imágenes, de 1 a 5 sujetos desde vídeo, y solo la voz o la música que la tarea necesita desde audio. Un conjunto pequeño y deliberado gana a una bandeja llena.</p>
+<ol>
+<li><strong>Nombra y asigna.</strong> Una línea por archivo. Di qué aporta el archivo y qué ignorar de él: el fondo de una foto, otras personas en ella, la ropa en un clip de movimiento.</li>
+<li><strong>Agrupa por tipo.</strong> Lista imágenes, vídeo y audio por separado para que sus roles no se mezclen.</li>
+<li><strong>Construye un perfil.</strong> Para un presentador principal o un producto héroe, reúne sus archivos y rasgos fijos en un bloque.</li>
+<li><strong>Selecciona por escena.</strong> Di qué referencias usa cada escena. No todos los archivos pertenecen a cada momento.</li>
+</ol>
+<p>Escribe la asignación en el prompt. Una etiqueta dentro de una imagen no es una asignación, y el modelo nunca debería adivinar qué persona o producto representa un archivo. Para varias vistas de un sujeto, di que todas las vistas muestran el mismo sujeto y que el resultado contiene una sola instancia. Las exclusiones previenen más fallos que la descripción extra.</p>
+
+<h3>Fotograma inicial, referencia, fotograma final: tres trabajos distintos</h3>
+<div class="sd-scroll"><table>
+<tr><th>Rol</th><th>Trabajo</th><th>Cuidado con</th></tr>
+<tr><td>Fotograma inicial</td><td>Dónde empieza el plano: composición, ángulo de cámara, luz, estado inicial.</td><td>La proporción del resultado se bloquea a esta imagen.</td></tr>
+<tr><td>Referencia</td><td>Qué es el sujeto: forma, proporciones, bordes, acabado. Aquí van las hojas de producto y personaje.</td><td>Mezclar este trabajo con el fotograma inicial es la razón más común de que un producto se desvíe.</td></tr>
+<tr><td>Fotograma final</td><td>Dónde debe aterrizar el plano, solo cuando la composición final está fijada.</td><td>Dale la misma proporción que al fotograma inicial o puede estirarse.</td></tr>
+</table></div>
+
+<h2>Elements: referencias que guardas para todo el proyecto</h2>
+<p>Una referencia adjunta a una petición mantiene una cara en esa generación. Un Element la mantiene en todo el proyecto. Guarda una vez un presentador, un producto o un espacio aprobado y llámalo por su etiqueta en cualquier prompt.</p>
+<ul>
+<li>Nombra las etiquetas con prefijos para que los prompts largos se lean bien: char_ para personas, prop_ para objetos, loc_ para lugares.</li>
+<li>Da etiquetas separadas a estados separados de un objeto, como una bolsa abierta y una bolsa cerrada, y di en el prompt que son el mismo artículo.</li>
+<li>Después de pegar un prompt, comprueba que cada etiqueta se convirtió en un Element activo. Una etiqueta que queda como texto plano no está enlazada.</li>
+<li>Para una persona real, entrena primero un Soul ID y construye el Element desde sus retratos. Usa una cara o una voz solo con permiso escrito.</li>
+</ul>
+
+<h2>Hojas de referencia: el seguro más barato del proyecto</h2>
+<p>Construye las hojas una vez en un modelo de imagen, apruébalas, y cada plano posterior hereda el mismo objeto.</p>
+<ul>
+<li><strong>Hoja de producto:</strong> un objeto desde cuatro ángulos sobre fondo gris neutro, luz suave y uniforme, poca distorsión, una sola escala. Antes de aprobar, compara silueta, proporciones, grosor, perfil del borde, posición del logo y acabado contra tu encargo.</li>
+<li><strong>Hoja de personaje:</strong> cuerpo entero de frente y de espaldas más un primer plano sobre gris liso. Recorta la cabeza de los fotogramas de cuerpo entero y añade los recortes como bloqueo de cara.</li>
+<li><strong>Referencia de escala:</strong> cuando dos sujetos deben mantener sus proporciones, construye una imagen que los muestre juntos a los tamaños correctos.</li>
+</ul>
+<p>Si los detalles se desvían en vídeo, revisa la hoja antes de tocar el prompt de movimiento. La mayoría de desvíos empiezan ahí. Es la estación uno de mi <a href="https://aicoachalex.com/ai-video-course-booking.html">curso AI VideoGen</a>, y es el hábito que separa el trabajo vendible de una demo.</p>
+
+<h2>Escribe dirección que el modelo pueda seguir</h2>
+<p>Seedance 2.5 sigue un prompt como un equipo sigue una lista de planos, siempre que cada decisión esté en su propio bloque. No necesitas todos los bloques cada vez. Rellena los bloques de los que depende la escena, y siempre los que fallaron en la última toma.</p>
+<div class="sd-scroll"><table>
+<tr><th>Bloque</th><th>Qué va dentro</th><th>Fallo que previene</th></tr>
+<tr><td>Estilo global</td><td>Género, color, proporción, lo que nunca debe aparecer.</td><td>Un aspecto que cambia de plano en plano.</td></tr>
+<tr><td>Escena, personajes, lugar</td><td>Qué pasa, quién está, dónde, descritos por separado.</td><td>Caras que se desvían y un decorado que se recoloca solo.</td></tr>
+<tr><td>Primer fotograma y posiciones</td><td>Quién está dónde al abrir el clip, mirando hacia dónde.</td><td>Posiciones iniciales equivocadas y miradas cruzadas.</td></tr>
+<tr><td>Planos con rangos de tiempo</td><td>Tamaño de plano, una acción principal, segundos que suman la duración del clip.</td><td>Acciones que se mezclan y ritmo dejado al azar.</td></tr>
+<tr><td>Corte seco</td><td>Una línea entre planos.</td><td>Planos que se funden en un movimiento continuo.</td></tr>
+<tr><td>Óptica y cámara</td><td>Una focal y un movimiento por plano. Cámara estática cuando no debe moverse.</td><td>Zooms aleatorios, órbitas y derivas inquietas.</td></tr>
+<tr><td>Física y luz</td><td>Material, peso, fuerza, estado final. Una fuente de luz motivada con dirección.</td><td>Movimiento flotante y luz plana.</td></tr>
+<tr><td>Audio</td><td>Ambiente, efectos concretos, lo que debe estar ausente.</td><td>Música no deseada y diálogo inventado.</td></tr>
+<tr><td>Bloqueos</td><td>Tiempos, formato, quietud, identidad, número de personas, textura.</td><td>Figuras extra, objetos que vagan, piel de plástico.</td></tr>
+</table></div>
+
+<p>Doce reglas previenen la mayoría de fallos: una acción principal por plano, un movimiento de cámara por plano, escribe el corte, pon el primer fotograma en palabras, mantén la focal, di qué se queda quieto, declara velocidad en tiempo real, cuenta personas y objetos, ilumina desde una fuente, excluye a propósito, deja que las referencias lleven la identidad y cambia una sola cosa por toma.</p>
+<p>La emoción funciona igual. El nombre de un sentimiento da poco que renderizar. Describe lo que una cámara puede grabar: adónde van los ojos, qué hace la respiración, la mandíbula, las manos. Para un cambio de sentimiento, escribe detonante, primera reacción, cambio gradual y expresión final sostenida.</p>
+
+<h3>Plantilla lista para copiar: una película de propietario de 15 segundos</h3>
+<p>Nota: el prompt se queda en inglés a propósito, porque los modelos siguen mejor las instrucciones en inglés. Cambia tu negocio, tu producto y tu espacio. Previsualízalo primero, como mostró la parte 1.</p>
+<pre>[GLOBAL STYLE] Warm observational commercial film. Natural morning light, true colour, fine grain. No text on screen.
+[CHARACTERS] &lt;Marta&gt;, bakery owner in her 40s, flour dusted apron. One person until shot 3.
+[LOCATION] A small corner bakery before opening: steel counter, brick oven at the back, front window.
+@image1 is the Reference for &lt;Marta&gt;: face, hair and apron only. Ignore its background.
+@image2 is the Reference for the loaf: shape, crust colour and scoring. One loaf only.
+
+SHOT 1, 0s to 5s. Wide, static camera. The dark shopfront at dawn. One window lights up.
+HARD CUT.
+SHOT 2, 5s to 10s. Medium shot, slow push in. &lt;Marta&gt; slides a tray from the oven and sets the loaf on the counter.
+HARD CUT.
+SHOT 3, 10s to 15s. Close up, static camera. Steam rises from the loaf. A first customer waits at the glass door, soft in the background. Hold.
+
+[OPTICS] 35mm for shots 1 and 2. 85mm for shot 3.
+[PHYSICS] Steam rises straight up. Flour dust hangs, then settles.
+[LIGHTING] Warm oven light in shots 1 and 2. Cool daylight joins in shot 3.
+[AUDIO] &lt;oven door, tray on steel, door bell&gt; No music. No dialogue.
+[FORMAT MODE] Three shots, two hard cuts, 15 seconds. Real time motion.
+[POSITIVE LOCKS] Same baker, same apron, same loaf, same bakery layout in all shots.</pre>
+
+<h2>El sonido es parte del plano</h2>
+<p>Voces, efectos, ambiente y música se generan con la imagen, y el sonido suena en las previsualizaciones, así que juzgas una frase antes de pagar un final. Cuatro marcadores dicen al modelo qué tipo de sonido es cada línea.</p>
+<div class="sd-scroll"><table>
+<tr><th>Marcador</th><th>Uso</th><th>Ejemplo</th></tr>
+<tr><td>{}</td><td>Diálogo</td><td>Marta dice en español: {La primera hogaza está fuera.}</td></tr>
+<tr><td>&lt; &gt;</td><td>Efectos de sonido</td><td>&lt;puerta del horno se cierra, bandeja sobre acero&gt;</td></tr>
+<tr><td>()</td><td>Música</td><td>(guitarra acústica suave, baja en la mezcla)</td></tr>
+<tr><td></td><td>Subtítulos</td><td></td></tr>
+</table></div>
+<p>Para el diálogo, mantén un orden: idioma, variedad, interpretación, hablante y después la frase. Cada parte estrecha la lectura antes de que llegue la frase. Piensa en capas: diálogo, efectos sincronizados con la acción, ambiente, música y lo que debe quedarse fuera. Un simple "sin música" o "ningún otro diálogo" previene más problemas que cualquier descripción del sonido que quieres.</p>
+<p>Para la sincronización de labios, une una pista de voz limpia a un personaje, declara que los labios coinciden exactamente con ella, hazla el único diálogo del plano y mantén cada frase en una o dos oraciones. De dos a tres palabras por segundo es un ritmo natural, así que un clip de 5 segundos contiene una frase corta. Deja el texto exacto en pantalla, los precios y los subtítulos para la edición, donde se quedan perfectos letra a letra.</p>
+
+<div class="cta">
+<p><strong>Dónde practicar esto sin quemar el presupuesto de un cliente</strong></p>
+<p>Aprende el método de referencias en Venice, donde varios modelos viven en un solo lugar y mi enlace te da 10 dólares en créditos al pasar a Pro. Ejecuta escenas de Seedance 2.5, Elements y modo Draft en Higgsfield, donde vive este sistema de producción.</p>
+<p>
+<a class="button" href="https://venice.ai/chat?ref=05rQoP" rel="sponsored nofollow" target="_blank">Reclama 10 dólares en Venice</a>
+<a class="button ghost" href="https://higgsfield.ai/?fpr=alessandro-8c0b05" rel="sponsored nofollow" target="_blank">Abre Higgsfield</a>
+</p>
+<p class="small">Enlaces de referido y afiliado: puedo recibir crédito o una comisión si pasas a un plan superior o te suscribes, sin coste extra para ti.</p>
+</div>
+
+<h2>Tu ejercicio de práctica</h2>
+<p><strong>Propietarios:</strong> construye una hoja de producto y una referencia de espacio, después previsualiza la plantilla de arriba con tu propio producto. Juzga solo tres cosas en la previsualización: mismo producto, mismo espacio, sonido limpio. Corrige una cosa por ronda.</p>
+<p><strong>Profesionales:</strong> construye un Element de presentador y un Element de lugar, después produce la misma escena de 15 segundos en dos nichos, por ejemplo una clínica y una panadería. Mismo sistema, dos mercados. Ese par muestra a una empresa o a un cliente que diriges, no que apuestas. Para las vías de ingreso, lee <a href="https://aicoachalex.com/blog/how-to-use-higgsfield-make-money-ai-videos.html">cómo usar Higgsfield para ganar dinero con vídeos con IA</a>.</p>
+
+<div class="cta dark">
+<p><strong>¿Quieres tus hojas y tu primera escena construidas con un coach?</strong></p>
+<p>En sesiones individuales construimos tu hoja de personaje, tu hoja de producto y tu primera escena de Seedance 2.5 sobre tu proyecto real, y la previsualizamos hasta que la toma aguante. Empieza con la llamada de diagnóstico por 49€, o mira las seis estaciones del <a href="https://aicoachalex.com/ai-video-course-booking.html">curso AI VideoGen</a>.</p>
+<p><a class="button" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="seedance-es-part2-book">Reserva la llamada de diagnóstico por 49€</a>
+<a class="button ghost" href="https://aicoachalex.com/ai-video-production.html">Que te lo hagan en 48 horas</a></p>
+</div>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántas referencias debería usar de verdad?</h3>
+<p>Planifica de 1 a 8 sujetos distintos. El límite es 50 archivos, pero menos referencias y mejores aguantan con más fiabilidad, y las escenas con muchas caras son las más difíciles de mantener.</p>
+<h3>¿Por qué se desvía mi producto?</h3>
+<p>Normalmente la identidad descansa en texto, o una imagen hace dos trabajos. Usa la hoja como Referencia y la imagen de apertura como fotograma inicial, después revisa la propia hoja.</p>
+<h3>¿Cómo mantengo el mismo presentador entre episodios?</h3>
+<p>Entrena un Soul ID para la cara, guarda el presentador aprobado como Element y llama la misma etiqueta en cada prompt. Revisa cada resultado de todos modos. Los Elements reducen el desvío, no eliminan la revisión.</p>
+<h3>¿Por qué aparece música cuando nunca la pedí?</h3>
+<p>No fue excluida. Escribe "sin música" en el prompt, o elimínala después con Edit en la parte 3.</p>
+<h3>¿Qué sigue?</h3>
+<p><a href="/blog/seedance-2-5-editar-extender-vender-video.html">Parte 3: trabajo con clientes.</a> Edita un detalle, extiende una toma, seis flujos desde producto bloqueado hasta avatar hablante, y las soluciones para 28 fallos comunes.</p>
+
+<p class="small"><strong>Fuentes:</strong> guía de producción de Seedance 2.5, actualizada el 11 de diciembre de 2026: límites de referencias, Elements, hojas, bloques de prompt, marcadores de sonido y reglas de sincronización de labios. Las plantillas, los ejercicios y la división entre Venice y Higgsfield vienen de mi trabajo de coaching en AI Coach Alex, Barcelona.</p>
+
+  </div>
+</article>
+
+<footer class="footer">
+<!-- ATM:SUB:START -->
+<style id="atm-sub-css">
+.atm-subband{max-width:1200px;margin:0 auto 3rem;padding:0 0 2.5rem;border-bottom:1px solid rgba(255,255,255,.12);display:grid;gap:1.25rem;align-items:center;text-align:left}
+@media(min-width:860px){.atm-subband{grid-template-columns:1.1fr 1fr;gap:3rem}}
+.atm-subband .atm-sub-kick{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#9fe870}
+.atm-subband h3{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.08;letter-spacing:-.03em;margin:.4rem 0 .5rem;color:#f8f6f1}
+.atm-subband h3 em{font-style:italic;color:#9fe870}
+.atm-subband p{color:rgba(248,246,241,.7);line-height:1.55;font-size:.95rem}
+.atm-sub-row{display:flex;gap:.4rem}
+.atm-sub-row input{flex:1;min-width:0;border:1.5px solid #0d0c0a;background:#f8f6f1;color:#0d0c0a;padding:.7rem .75rem;font:inherit;font-size:.92rem;border-radius:3px}
+.atm-sub-row button{border:0;background:#0d0c0a;color:#f8f6f1;padding:.7rem 1rem;font:inherit;font-size:.82rem;font-weight:500;letter-spacing:.04em;cursor:pointer;border-radius:3px;white-space:nowrap}
+.atm-subband .atm-sub-row input{border-color:#f8f6f1}
+.atm-subband .atm-sub-row button{background:#9fe870;color:#0d0c0a}
+.atm-sub-msg{font-size:.82rem;margin-top:.5rem;min-height:1em}
+.atm-subband .atm-sub-msg{color:#9fe870}
+.atm-sub-done .atm-sub-row{display:none}
+.atm-toast{position:fixed;z-index:150;right:1rem;bottom:1rem;left:1rem;max-width:380px;margin-left:auto;background:#9fe870;color:#0d0c0a;padding:1.1rem 1.1rem 1rem;border-radius:6px;box-shadow:0 18px 50px -12px rgba(13,12,10,.5);transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.8,.2,1);text-align:left}
+.atm-toast.show{transform:none}
+.atm-toast-x{position:absolute;top:.35rem;right:.45rem;background:none;border:0;font-size:1.4rem;line-height:1;cursor:pointer;color:#0d0c0a;padding:.25rem .45rem}
+.atm-toast b{display:block;font-family:'Fraunces',serif;font-weight:900;font-size:1.15rem;letter-spacing:-.02em;margin-bottom:.3rem;padding-right:1.5rem}
+.atm-toast p{font-size:.86rem;line-height:1.45;margin-bottom:.7rem}
+@media(prefers-reduced-motion:reduce){.atm-toast{transition:none}}
+</style>
+<div class="atm-subband">
+  <div><span class="atm-sub-kick">Ask the Machine · correo semanal gratis</span><h3>Recibe <em>AI Superpowers</em> cada semana</h3><p>Las noticias de IA que importan para tu trabajo y tu negocio, y qué hacer exactamente. Un correo a la semana, sin spam.</p></div>
+  <form class="atm-sub-form " data-loc="footer_band" novalidate><div class="atm-sub-row"><input type="email" name="email" required placeholder="tu@email.com" aria-label="Email"><button type="submit">Suscribirme</button></div><p class="atm-sub-msg" data-ok="¡Listo! El primer correo llega la semana que viene." data-bad="Ese correo no parece correcto." aria-live="polite"></p></form>
+</div>
+<div class="atm-toast" id="atmToast" hidden role="dialog" aria-label="AI Superpowers">
+  <button class="atm-toast-x" type="button" aria-label="Cerrar">&times;</button>
+  <b>Recibe AI Superpowers cada semana</b><p>¿Te está gustando? Recibe las noticias de IA de la semana en un solo correo.</p>
+  <form class="atm-sub-form " data-loc="slide_in" novalidate><div class="atm-sub-row"><input type="email" name="email" required placeholder="tu@email.com" aria-label="Email"><button type="submit">Suscribirme</button></div><p class="atm-sub-msg" data-ok="¡Listo! El primer correo llega la semana que viene." data-bad="Ese correo no parece correcto." aria-live="polite"></p></form>
+</div>
+<script id="atm-sub-js">
+(function(){
+var FORM='https://docs.google.com/forms/d/e/1FAIpQLSfH0CszjE1gNCxj6CSMX4WQsIQpt6AoHvbGvXo2LheBm6HNoQ/formResponse',ENTRY='entry.1582122762';
+var SUBK='atm_subscribed',DISK='atm_sub_dismissed_at';
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function done(f){f.classList.add('atm-sub-done');var m=f.querySelector('.atm-sub-msg');if(m)m.textContent=m.getAttribute('data-ok');}
+document.addEventListener('submit',function(e){
+  var f=e.target;if(!f.classList||!f.classList.contains('atm-sub-form'))return;e.preventDefault();
+  var i=f.querySelector('input[type=email]'),m=f.querySelector('.atm-sub-msg'),v=(i.value||'').trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){if(m)m.textContent=m.getAttribute('data-bad');i.focus();return;}
+  fetch(FORM,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:ENTRY+'='+encodeURIComponent(v)}).catch(function(){});
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'newsletter_signup',signup_location:f.getAttribute('data-loc')||'blog',page_language:document.documentElement.lang||''});
+  ls(SUBK,'1');document.querySelectorAll('.atm-sub-form').forEach(done);
+  var t=document.getElementById('atmToast');if(t)setTimeout(function(){t.classList.remove('show')},2200);
+});
+if(ls(SUBK)){document.querySelectorAll('.atm-sub-form').forEach(function(f){f.classList.add('atm-sub-done')});return;}
+var t=document.getElementById('atmToast');if(!t)return;
+var dis=parseInt(ls(DISK)||'0',10);if(dis&&Date.now()-dis<7*864e5)return;
+var shown=false,home=!!document.querySelector('.atm-mast');
+function show(){if(shown)return;shown=true;t.hidden=false;requestAnimationFrame(function(){t.classList.add('show')});
+  window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'newsletter_prompt_shown'});}
+function onScroll(){var h=document.documentElement,p=(h.scrollTop+innerHeight)/h.scrollHeight;if(p>(home?0.4:0.5)){show();removeEventListener('scroll',onScroll);}}
+addEventListener('scroll',onScroll,{passive:true});
+if(home)setTimeout(show,30000);
+t.querySelector('.atm-toast-x').addEventListener('click',function(){t.classList.remove('show');ls(DISK,String(Date.now()));});
+})();
+</script>
+<!-- ATM:SUB:END -->
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Alessandro Capezza</div>
+      <div class="footer-tagline">Coach de Carrera de la Era de la IA</div>
+    </div>
+
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/alessandrocapezza/" class="footer-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+
+      <a href="https://x.com/alexNomads" class="footer-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L3.99 21.75H.69l7.73-8.835L.03 2.25h6.164l4.715 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        X/Twitter
+      </a>
+
+      <a href="https://chatgpt.com/b/aicoachalex-com?utm_source=aicoachalex.com&amp;utm_medium=referral&amp;utm_campaign=footer" class="footer-link" target="_blank" rel="noopener" title="AI Coach Alex: verified business profile on ChatGPT">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5l2.6 1.9 3.2-.1 1 3 2.6 1.9-1 3.1 1 3.1-2.6 1.9-1 3-3.2-.1L12 22.5l-2.6-1.9-3.2.1-1-3-2.6-1.9 1-3.1-1-3.1 2.6-1.9 1-3 3.2.1zm-1.3 13.9l6-6-1.4-1.4-4.6 4.6-2.3-2.3-1.4 1.4z"/></svg>
+        Verificado en ChatGPT
+      </a>
+
+      <a href="https://www.instagram.com/alexislimitless/" class="footer-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Instagram
+      </a>
+
+      <a href="mailto:aicoachalex@gmail.com" class="footer-email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        aicoachalex@gmail.com
+      </a>
+      <a href="/es/con-quien-trabajo/" class="footer-link">Who I Work With</a><a href="/es/clases-de-ia-para-ninos/" class="footer-link">IA para Niños</a>
+      <a href="/personal-ai-agent.html" class="footer-link">Your Own AI</a>
+      <a href="/ai-video-course-booking.html" class="footer-link">AI VideoGen</a>
+      <a href="/voice-ai-agents.html" class="footer-link">Voice AI Agents</a>
+      <a href="/personal-ai-setup.html" class="footer-link">Personal AI Setup</a>
+      <a href="/120-prompts.html" class="footer-link">120 Prompts</a>
+      <a href="/ai-for-your-finances.html" class="footer-link">AI for Your Finances</a>
+      <a href="/ai-for-business-owners.es.html" class="footer-link">AI for Business Owners</a>
+      <a href="/openclaw-ai-agent-setup.es.html" class="footer-link">OpenClaw Agent Setup</a>
+    </div>
+  </div>
+</footer>
+
+<script id="site-nav-js">
+(function(){var n=document.getElementById('siteNav');if(!n)return;
+var b=n.querySelector('.sn-burger'),dd=n.querySelector('.sn-dd'),t=n.querySelector('.sn-dd-t');
+function closeDD(){if(dd){dd.classList.remove('open');t.setAttribute('aria-expanded','false');}}
+if(b)b.addEventListener('click',function(){var o=n.classList.toggle('sn-open');b.setAttribute('aria-expanded',o?'true':'false');});
+if(t)t.addEventListener('click',function(e){e.stopPropagation();var o=dd.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});
+document.addEventListener('click',function(e){if(dd&&!dd.contains(e.target))closeDD();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n.classList.remove('sn-open');if(b)b.setAttribute('aria-expanded','false');}});
+var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
+})();
+</script>
+<script id="article-copy-js">
+document.querySelectorAll('.copy-btn').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.copy).textContent;var ok=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1600)};if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok)}if(window.dataLayer){dataLayer.push({event:'blog_prompt_copied',page:location.pathname})}})});
+</script>
+</body>
+</html>

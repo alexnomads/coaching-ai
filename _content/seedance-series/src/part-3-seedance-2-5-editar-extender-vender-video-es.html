@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Una buena toma, un detalle mal, todo el vídeo arruinado? Edit, Extend y flujos para clientes en Seedance 2.5, parte 3</title>
+<meta name="description" content="Corrige un detalle sin regenerar la toma, extiende un clip en cualquier dirección y ejecuta seis flujos de Seedance 2.5 para anuncios de producto, avatares hablantes y películas para clientes. Soluciones y revisión previa incluidas.">
+<link rel="canonical" href="https://aicoachalex.com/blog/seedance-2-5-editar-extender-vender-video.html">
+<link rel="alternate" hreflang="en" href="https://aicoachalex.com/blog/seedance-2-5-edit-extend-sell-video.html">
+<link rel="alternate" hreflang="es" href="https://aicoachalex.com/blog/seedance-2-5-editar-extender-vender-video.html">
+<link rel="alternate" hreflang="it" href="https://aicoachalex.com/blog/seedance-2-5-modificare-estendere-vendere-video.html">
+<link rel="alternate" hreflang="x-default" href="https://aicoachalex.com/blog/seedance-2-5-edit-extend-sell-video.html">
+<meta property="og:title" content="¿Una buena toma, un detalle mal, todo el vídeo arruinado?">
+<meta property="og:description" content="Seedance 2.5, parte 3: Edit, Extend, seis flujos para clientes, soluciones y revisión previa.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://aicoachalex.com/assets/blog/seedance-2-5/una-toma-buena-un-detalle-mal-todo-el-video-arruinado.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f6f1;--paper:#fffdf8;--ink:#0d0c0a;--muted:#5c554d;--lime:#9fe870;--green:#3d6b22;--deep:#12351f;--line:#ddd5c5}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.65}
+main{max-width:760px;margin:0 auto;padding:2.4rem 1.1rem 4rem}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12}h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:900}h1 em,h2 em{color:var(--green)}
+h2{font-size:1.65rem;margin-top:2.4rem}h3{font-size:1.2rem;margin-top:1.6rem}a{color:var(--green)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-weight:600}
+.short,.cta,.series{border:1px solid var(--ink);border-radius:16px;padding:1.1rem 1.25rem;background:var(--paper);margin:1.5rem 0}
+.cta.dark{background:var(--deep);color:#fff}.cta.dark a{color:var(--lime)}
+.button{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:.6rem 1.05rem;border-radius:999px;text-decoration:none;font-weight:700;margin:.35rem .4rem .35rem 0;border:1px solid var(--ink)}
+.button.ghost{background:transparent;color:inherit!important;border-color:currentColor}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}th,td{border:1px solid var(--line);padding:.55rem .65rem;text-align:left;vertical-align:top;background:var(--paper)}
+pre{background:var(--ink);color:#f3efe4;border-radius:14px;padding:1rem;overflow:auto;font-size:.88rem;line-height:1.55;white-space:pre-wrap}
+.small{font-size:.9rem;color:var(--muted)}.series ol{margin:.4rem 0;padding-left:1.3rem}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"¿Una buena toma, un detalle mal, todo el vídeo arruinado? Edit, Extend y flujos para clientes en Seedance 2.5","author":{"@type":"Person","name":"Alessandro Capezza"},"publisher":{"@type":"Organization","name":"AI Coach Alex"},"about":["Edit de Seedance 2.5","Extend de Seedance 2.5","flujos de vídeo con IA","Higgsfield","Venice.ai"],"inLanguage":"es"}
+</script>
+</head>
+<body>
+<main>
+<p class="eyebrow">Vídeo con IA · Guía Seedance 2.5 · Parte 3 de 3</p>
+<h1>¿Una buena toma, un detalle mal, todo el vídeo <em>arruinado?</em></h1>
+<p><img class="header-img" src="/assets/blog/seedance-2-5/una-toma-buena-un-detalle-mal-todo-el-video-arruinado.jpg" alt="¿Una buena toma, un detalle mal, todo el vídeo arruinado? Edit, Extend y flujos para clientes en Seedance 2.5, parte 3" width="1200" height="630" style="width:100%;height:auto;border:1px solid #0d0c0a;border-radius:16px"></p>
+
+<div class="series">
+<p><strong>La guía Seedance 2.5 para propietarios y profesionales que quieren avanzar</strong></p>
+<ol>
+<li><a href="part-1-seedance-2-5-para-pequenas-empresas-es.html">Primero el coste:</a> qué hace el modelo y cómo el modo Draft protege tus créditos.</li>
+<li><a href="part-2-seedance-2-5-referencias-prompts-sonido-es.html">Control:</a> referencias, Elements, dirección de cámara y sonido.</li>
+<li><strong>Trabajo con clientes:</strong> Edit, Extend, seis flujos, soluciones y revisión previa. Estás aquí.</li>
+</ol>
+</div>
+
+<div class="short">
+<p><strong>Respuesta corta</strong></p>
+<p><strong>Deja de regenerar buenas tomas por un detalle mal.</strong> Edit de Seedance 2.5 cambia una etiqueta, un fondo, un color de ropa o incluso el idioma hablado, manteniendo actuación, cámara, tiempos y sonido. Extend añade de 5 a 30 segundos antes o después de un clip que ya te gusta. Junta esos dos trabajos con el modo Draft y tienes un sistema de producción que una pequeña empresa puede pagar y un profesional puede vender.</p>
+</div>
+
+<p>Las partes 1 y 2 te dieron una toma que aguanta, a precios de previsualización, con tu producto y tu presentador intactos. Esta parte es donde el trabajo queda listo para clientes: corrige el detalle, alarga la escena, ejecuta un flujo repetible y revisa la película antes de que lleve tu nombre.</p>
+
+<h2>Edit: cambia una cosa, conserva la toma</h2>
+<p>Edit toma un clip de origen de hasta 30 segundos y devuelve la misma proporción y la misma duración, con un margen de cerca de 0,3 segundos. Funciona en material filmado igual que en clips generados. Tres vías de entrada: describe el cambio en un prompt, dibuja sobre la zona en el fotograma, o usa la limpieza para eliminar polvo, cables o un objeto concreto.</p>
+<table>
+<tr><th>Edítalo</th><th>Regenéralo</th></tr>
+<tr><td>Una etiqueta, un objeto o un producto de tamaño y forma parecidos</td><td>La propia acción o actuación</td></tr>
+<tr><td>Ropa, color, material o acabado</td><td>Duración, ritmo o estructura de planos</td></tr>
+<tr><td>Un fondo detrás de un presentador sin cambios</td><td>Un objeto sustituido por otro de tamaño muy distinto</td></tr>
+<tr><td>Una persona, un cable o un objeto que sobra</td><td>Contacto o movimiento nuevo entre elementos</td></tr>
+<tr><td>Eliminar la música, o el idioma de una frase manteniendo la sincronización de labios</td><td>Varios elementos conectados en todo el encuadre</td></tr>
+</table>
+<p>Un prompt de edición es corto, y la mayor parte protege lo que debe quedarse. Seis líneas hacen el trabajo: el objetivo en una frase, el clip de origen como único maestro, el rol de cualquier referencia, el alcance en fotogramas o segundos, una lista de conservación y una línea de tiempos para que el elemento nuevo siga el camino y el ritmo del que sustituye. Mantén el origen por debajo de 20 segundos cuando puedas, con de una a cinco imágenes de referencia. Edita pronto, en la toma que piensas conservar, antes de extenderla o construir otros planos encima.</p>
+<p>Nota: la plantilla se queda en inglés a propósito, porque los modelos siguen mejor las instrucciones en inglés.</p>
+
+<pre>Edit @video1. Goal: replace the label on the bottle with the design in @image1.
+@video1 is the only master for composition, camera, timing, lighting and sound.
+@image1 defines the new label only: artwork, colours and proportions. Ignore its background.
+Scope: the label area of the bottle, in every frame where the bottle is visible.
+Preserve: bottle shape, reflections in the glass, the hand holding it, background, all motion, all audio.
+Timeline: the new label follows the rotation of the bottle and leaves the frame with it.</pre>
+
+<p>Para propietarios que venden en dos idiomas, una edición importa más que ninguna: cambia la frase hablada del inglés al español, misma voz, misma interpretación, mismos tiempos de habla, sincronización de labios conservada. Produzco en inglés, español e italiano desde una sola construcción, y así un segundo mercado deja de significar una segunda grabación.</p>
+
+<h2>Extend: haz crecer un clip en cualquier dirección</h2>
+<p>Extend añade de 5 a 30 segundos cada vez, antes del clip o después, con precio como una generación nueva de la misma duración. Una extensión de 10 segundos en 1080p cuesta 160 créditos. El origen queda intacto. Cada segmento nuevo se ancla al fotograma donde se encuentra con el origen.</p>
+<ul>
+<li><strong>Hacia adelante:</strong> abre con el estado del último fotograma, quién está dónde, la luz, el encuadre. Después la acción nueva. Cierra con una línea de continuidad para personas, ropa, luz y focal.</li>
+<li><strong>Hacia atrás:</strong> declara que el segmento nuevo termina en el primer fotograma del origen y describe ese fotograma. Después escribe lo que pasa antes, terminando en la misma pose.</li>
+<li>Las referencias extra pueden añadir un personaje, un objeto o un decorado. No pueden imponerse al fotograma de frontera.</li>
+<li>Escucha la unión. Un segmento extendido puede volver un poco más alto o más bajo. Iguala las dos partes en la edición.</li>
+</ul>
+
+<h2>Elige duración, proporción y calidad como un productor</h2>
+<table>
+<tr><th>Duración</th><th>Qué contiene</th><th>Uso típico</th></tr>
+<tr><td>De 4 a 6 segundos</td><td>Una acción, un movimiento de cámara</td><td>Momento de producto, una frase hablada</td></tr>
+<tr><td>De 8 a 10 segundos</td><td>Una escena, una o dos frases</td><td>Anuncio social, presentador, plano héroe</td></tr>
+<tr><td>De 12 a 15 segundos</td><td>Tres o cuatro planos</td><td>Película de producto, avance, diálogo corto</td></tr>
+<tr><td>De 20 a 30 segundos</td><td>Una escena completa, de cinco a ocho planos</td><td>Escena de historia, anuncio, montaje</td></tr>
+</table>
+<p>Decide la proporción antes de la primera previsualización: 9:16 para Reels, TikTok y Shorts, 16:9 para YouTube y web, 21:9 para un encuadre de cine, 1:1 y 3:4 para publicaciones en el feed. Para anuncios verticales, compón desde el inicio para la zona segura. Deja libre de caras, producto y texto el 14 por ciento superior y el 35 por ciento inferior, porque la interfaz de la plataforma los cubre. Añade precio, subtítulos y llamada a la acción en el editor, donde el texto exacto se queda exacto. Usa 1080p para la mayoría de entregas y 4K para pantallas grandes, reencuadres y planos héroe de producto. Corrige la toma antes de subir la calidad. Un fallo en 480p sigue ahí en 4K.</p>
+
+<h2>Seis flujos que puedes repetir y vender</h2>
+<table>
+<tr><th>Flujo</th><th>Qué traes</th><th>Clip típico</th><th>A quién sirve</th></tr>
+<tr><td>1. Producto bloqueado</td><td>Hoja de producto, fotograma inicial</td><td>15 segundos, 16:9</td><td>Tiendas y marcas cuyo producto debe quedarse exacto mientras líquido, tela o luz se mueven alrededor. Identidad desde la hoja, movimiento desde el prompt, una regla para el efecto, cierre limpio al final.</td></tr>
+<tr><td>2. Anuncio con presentador</td><td>Producto, presentador, espacio</td><td>10 segundos, 9:16</td><td>Negocios locales que necesitan anuncios estilo creador. Tres referencias, encuadre selfie fijo, cara en la mitad superior, producto a la altura del pecho, dos frases cortas, lista de evitar escrita.</td></tr>
+<tr><td>3. Avatar hablante</td><td>Imagen de avatar, pista de voz</td><td>5 segundos por frase</td><td>Propietarios que no grabarán cada semana y profesionales que venden series explicativas. Una frase por clip: gancho, problema, producto, prueba, oferta, llamada a la acción. Seis clips hacen un guion de 30 segundos.</td></tr>
+<tr><td>4. Del guion a la película</td><td>Guion, Elements</td><td>30 segundos por petición</td><td>Personajes recurrentes y series cortas. Desglosa el guion, construye hojas y Elements, previsualiza cada petición, corrige planos sueltos con Edit, extiende donde una escena necesita tiempo, renderiza finales de las seleccionadas.</td></tr>
+<tr><td>5. Efectos sobre material filmado</td><td>Clip de origen, hoja de personaje, referencia de escala</td><td>Segmentos de 4 a 6 segundos, 4K</td><td>Material filmado que necesita un cambio dentro. El material es el único maestro. Mantén los segmentos cortos y supervisa las composiciones más que cualquier otro plano.</td></tr>
+<tr><td>6. Cine generado</td><td>Elements de personas y lugares</td><td>Tomas únicas de 12 segundos, 21:9</td><td>Películas de marca. Un plano continuo, una idea, un camino de cámara, fotograma final estable. Cortes, música y títulos pasan en la edición, donde los controlas exactamente.</td></tr>
+</table>
+<p>Antes de que cualquier anuncio se publique, cuatro comprobaciones: una etiqueta de divulgación de IA donde la plataforma la pida, el producto mostrado con precisión, el precio del anuncio coincidiendo con la ficha y derechos para cualquier imagen o activo de marca. Etiqueta el contenido realista con IA. Tu audiencia confiará más en ti, no menos.</p>
+
+<h2>Cuando una toma sale mal: síntoma, causa, solución</h2>
+<table>
+<tr><th>Qué ves</th><th>Causa probable</th><th>Qué hacer</th></tr>
+<tr><td>La cara o el producto se desvía entre planos</td><td>La identidad descansa en texto o en una imagen</td><td>Añade una hoja como Referencia, guárdala como Element, añade una línea de bloqueos positivos.</td></tr>
+<tr><td>Aparece una segunda copia del sujeto</td><td>Varias vistas se leen como varios sujetos</td><td>Declara que todas las vistas muestran un sujeto y el resultado contiene una instancia.</td></tr>
+<tr><td>Los planos se funden en un movimiento largo</td><td>Sin marcador de corte</td><td>Corte seco entre planos, con rango de tiempo en cada uno.</td></tr>
+<tr><td>Cámara lenta no deseada</td><td>La velocidad no fue declarada</td><td>Movimiento en tiempo real en la línea de formato.</td></tr>
+<tr><td>El movimiento se rompe a mitad</td><td>Plano largo o complejo</td><td>Revisa el tramo de 5 a 8 segundos. Acorta o divide el plano.</td></tr>
+<tr><td>Movimiento flotante, sin peso</td><td>Sin descripción física</td><td>Material, peso, fuerza y estado final para cada objeto suelto.</td></tr>
+<tr><td>Labios fuera de sincronía</td><td>Pista con ruido o más de una voz</td><td>Una pista limpia, sincronización declarada, único diálogo del plano.</td></tr>
+<tr><td>Una frase se corta</td><td>Demasiadas palabras para el clip</td><td>Una o dos oraciones por clip, o divide la frase entre clips.</td></tr>
+<tr><td>Texto en pantalla ilegible</td><td>Texto exacto pedido al modelo</td><td>Añade el texto desde activos preparados en la edición.</td></tr>
+<tr><td>Una edición cambia demasiado</td><td>El alcance no fue definido</td><td>Origen como único maestro, línea de alcance, lista de conservación.</td></tr>
+<tr><td>Los créditos se acaban pronto</td><td>Iterar a calidad final</td><td>Previsualiza primero, prueba la acción en 5 segundos, renderiza solo seleccionadas.</td></tr>
+</table>
+<p>La mayoría de fallos vienen de algo que el prompt dejó abierto. Encuentra el síntoma, cierra el hueco y previsualiza otra vez con ese único cambio.</p>
+
+<h2>Revisión previa: catorce comprobaciones antes de generar</h2>
+<ol>
+<li>Cada referencia tiene nombre, rol y alcance, una línea por archivo.</li>
+<li>Las exclusiones están escritas: fondos, otras personas, ropa de un clip de movimiento.</li>
+<li>Cada imagen tiene el rol correcto: fotograma inicial, referencia, fotograma final solo cuando hace falta.</li>
+<li>Primer y último fotograma comparten proporción.</li>
+<li>El número de sujetos está declarado, los grupos tienen recuento.</li>
+<li>Las etiquetas de Element están activas, ninguna como texto plano.</li>
+<li>Cada plano tiene una acción principal y un movimiento de cámara. Los planos fijos dicen cámara estática.</li>
+<li>Los rangos de tiempo son consecutivos y suman la duración del clip.</li>
+<li>Cada corte está escrito como corte seco.</li>
+<li>Focal, fuente de luz y velocidad en tiempo real están declaradas.</li>
+<li>El sonido está en capas y con límites, sin otro diálogo.</li>
+<li>No se espera texto exacto en pantalla desde el modelo.</li>
+<li>Duración y proporción encajan con la plataforma y su zona segura.</li>
+<li>La primera pasada es una previsualización. Renderiza el final solo para la toma que conservas.</li>
+</ol>
+
+<div class="cta">
+<p><strong>Las dos herramientas detrás de este sistema</strong></p>
+<p>Aprende y prueba el método en Venice, con 10 dólares en créditos desde mi enlace al pasar a Pro. Produce trabajo con clientes en Seedance 2.5 en Higgsfield, donde Edit, Extend, Elements y el modo Draft viven en una sola suscripción.</p>
+<p>
+<a class="button" href="https://venice.ai/chat?ref=05rQoP" rel="sponsored nofollow" target="_blank">Reclama 10 dólares en Venice</a>
+<a class="button ghost" href="https://higgsfield.ai/?fpr=alessandro-8c0b05" rel="sponsored nofollow" target="_blank">Abre Higgsfield</a>
+</p>
+<p class="small">Enlaces de referido y afiliado: puedo recibir crédito o una comisión si pasas a un plan superior o te suscribes, sin coste extra para ti. El uso comercial necesita un plan de pago y los precios cambian, así que revisa el plan antes de vender.</p>
+</div>
+
+<h2>Convierte el sistema en ingresos o en un paso de carrera</h2>
+<p><strong>Propietarios:</strong> un flujo, ejecutado cada semana, gana a una película perfecta. Un anuncio con presentador para la oferta, un avatar hablante para la respuesta semanal, una película de producto bloqueado para el producto héroe. Encargo el lunes por la mañana, vídeo en línea el miércoles es el ritmo que vendo con <a href="https://aicoachalex.com/ai-video-production.html">producción de vídeo con IA en 48 horas</a>, construido sobre las mismas estaciones: historia primero, imágenes fijas antes de animar, puerta de calidad antes de entregar.</p>
+<p><strong>Profesionales:</strong> elige un nicho, construye tres vídeos de muestra para negocios reales y vende un paquete pequeño a precio fijo. Pon precio al resultado e incluye reintentos, edición y revisiones en el precio, porque el modo Draft ahora te deja presupuestar esos costes con honestidad. Las cuatro vías de ingreso y un plan de 30 días están en <a href="https://aicoachalex.com/blog/how-to-use-higgsfield-make-money-ai-videos.html">cómo usar Higgsfield para ganar dinero con vídeos con IA</a>. Si tu siguiente paso es un cambio de rol y no trabajo con clientes, empieza con mi página de <a href="https://aicoachalex.com/ai-career-coach.html">coach de carrera con IA</a> y la prueba gratuita de riesgo que hay allí.</p>
+
+<div class="cta dark">
+<p><strong>Que te lo hagan, o aprende a hacerlo</strong></p>
+<p>Propietarios: reservad la llamada de diagnóstico por 49€ y trazamos vuestra primera película, el conjunto de herramientas y el presupuesto en créditos antes de gastar en generación. Profesionales: el <a href="https://aicoachalex.com/ai-video-course-booking.html">curso AI VideoGen</a> recorre seis estaciones sobre vuestro propio proyecto, sesión a sesión, desde hojas de personaje hasta un montaje terminado que un cliente puede aprobar.</p>
+<p><a class="button" href="https://alessandrocapezza.youcanbook.me/" target="_blank">Reserva la llamada de diagnóstico por 49€</a>
+<a class="button ghost" href="https://aicoachalex.com/ai-video-course-booking.html">Ver el curso AI VideoGen</a></p>
+</div>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Puede Edit corregir un clip filmado real?</h3>
+<p>Sí. Edit funciona en material filmado igual que en clips generados, manteniendo proporción y duración mientras cambia un detalle contenido.</p>
+<h3>¿Cuánto tiempo puede añadir Extend?</h3>
+<p>De 5 a 30 segundos cada vez, antes o después del clip de origen, con precio como una generación nueva de esa duración.</p>
+<h3>¿Con qué flujo debería empezar una pequeña empresa?</h3>
+<p>Anuncio con presentador si vendes un producto, avatar hablante si vendes experiencia, producto bloqueado si un producto héroe lleva la marca. Previsualiza los tres barato y conserva el que tus clientes respondan.</p>
+<h3>¿Qué calidad debería entregar?</h3>
+<p>1080p para la mayoría de entregas web y sociales. 4K para pantallas grandes, reencuadres y planos héroe de producto. Las previsualizaciones se quedan en 480p hasta que la toma aguante.</p>
+<h3>¿Adónde voy después de esta guía?</h3>
+<p>Vuelve a la <a href="part-1-seedance-2-5-para-pequenas-empresas-es.html">parte 1</a> para costes, a la <a href="part-2-seedance-2-5-referencias-prompts-sonido-es.html">parte 2</a> para control, y después a un proyecto real. Un vídeo terminado para un negocio real enseña más que diez pruebas para nadie.</p>
+
+<p class="small"><strong>Fuentes:</strong> guía de producción de Seedance 2.5, actualizada el 11 de diciembre de 2026: reglas de Edit y Extend, flujos, soluciones y revisión previa. Las elecciones de flujo, los consejos de precio y las rutas de carrera vienen de mi trabajo de coaching y con clientes en AI Coach Alex, Barcelona.</p>
+</main>
+</body>
+</html>

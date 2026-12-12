@@ -19,16 +19,20 @@ SLUG_RULE_FROM = datetime.date(2026, 12, 7)   # ES/IT posts from here on must ha
 slug_fail = []
 
 slugs = json.loads((ROOT / "_tools/blog_slugs.json").read_text())
+# Series published at their own plain slug (no .es/.it suffix), see _tools/build_seedance_series.py
+series = json.loads((ROOT / "_tools/blog_series_pages.json").read_text()) if (ROOT / "_tools/blog_series_pages.json").exists() else {}
+series_pages = {f"{v}.html" for d in series.values() for v in d.values()}
 today = datetime.date.today()
 rows = []
 for f in sorted((ROOT / "blog").glob("*.html")):
     n = f.name
-    if re.search(r"\.(es|it)\.html$", n) or n.startswith("index"):
+    if re.search(r"\.(es|it)\.html$", n) or n.startswith("index") or n in series_pages:
         continue
     slug = f.stem
     m = re.search(r'article:published_time" content="(\d{4}-\d{2}-\d{2})', f.read_text())
     d = datetime.date.fromisoformat(m.group(1)) if m else None
-    miss = [l for l in ("es", "it") if not (ROOT / f"blog/{slugs.get(slug, {}).get(l, slug)}.{l}.html").exists()]
+    miss = [l for l in ("es", "it") if not (ROOT / f"blog/{slugs.get(slug, {}).get(l, slug)}.{l}.html").exists()
+            and not (slug in series and (ROOT / f"blog/{series[slug].get(l, '')}.html").exists())]
     if miss:
         rows.append((d, slug, miss))
     # Rule (9 Dec 2026): every ES/IT version needs a translated keyword slug, never the English one.
