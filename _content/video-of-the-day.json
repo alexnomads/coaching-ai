@@ -96,6 +96,11 @@
   "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
   "latest_videos": [
     {
+      "id": "TX41LLeqQVU",
+      "title": "How I grew my channel in 28 days with AI video",
+      "date": "2026-12-11"
+    },
+    {
       "id": "HuETAYYIsig",
       "title": "Why you're missing competitor launches (and how to fix it)",
       "date": "2026-12-11"
@@ -104,11 +109,6 @@
       "id": "U9ciKhokysc",
       "title": "WARNING If Quantum Breaks Bitcoin, Your Bank Is Next.",
       "date": "2026-12-09"
-    },
-    {
-      "id": "U9m6L8mdzf0",
-      "title": "I Am Begging You To Stop Letting AI Pick Your Stocks",
-      "date": "2026-11-24"
     }
   ]
 }
