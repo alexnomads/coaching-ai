@@ -1,0 +1,34 @@
+{
+ "slug": "replace-ivr-with-conversational-ai",
+ "title": "Replace your IVR with conversational AI (2026 guide)",
+ "og_title": "Replace your IVR with conversational AI (2026 guide)",
+ "description": "Replace your IVR phone menu with conversational AI: why callers hate \"press 1\", how a voice agent routes and books calls, 2026 prices and how to switch.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Why \"press 1, press 2\" menus lose callers, how a conversational AI agent replaces them in a small business, what it costs in 2026 and how to switch safely.",
+ "keywords": "replace IVR with conversational AI, conversational IVR, AI IVR replacement, automated phone system for small business, AI auto attendant, phone menu alternative, IVR vs AI voice agent",
+ "image": "/assets/blog/voice-09-replace-ivr/replace-ivr-with-conversational-ai-guide.png",
+ "faq": [
+  [
+   "Can conversational AI replace an IVR?",
+   "Yes, for most small businesses. Instead of a menu, an AI voice agent asks how it can help, understands the answer in full sentences, then answers, books, takes a message or transfers to the right person. Keep a human option available and start with one part of the menu or after-hours calls."
+  ],
+  [
+   "What is conversational IVR?",
+   "It's a phone system where callers speak naturally instead of pressing keys or saying single keywords. The AI understands the request and acts on it. For a small business, conversational IVR, AI auto attendant and AI receptionist describe the same thing."
+  ],
+  [
+   "Why do customers hate phone menus?",
+   "They waste time and rarely fit the reason for calling. In a Clutch survey of 501 US consumers, 69% were frustrated by irrelevant options and 67% by not being able to describe their issue; 88% preferred a live agent. In Parloa's 2026 survey, 93% said IVR fails to consistently resolve their issue."
+  ],
+  [
+   "How much does it cost to replace an IVR with AI?",
+   "Platform costs start around $0.07 a minute on Retell AI plus about $2 a month per number, or $0.08 to $0.13 all-in on Vapi. 300 two-minute calls a month is roughly $42 in minutes on a $0.07 platform. Setup and testing are extra: your time or a fixed fee. Check live prices, they change often."
+  ],
+  [
+   "Can I keep my phone number?",
+   "Usually yes. Most setups forward your existing number, or a single menu branch, to the AI agent, so customers keep calling the same number. You can roll back to the old menu by changing the forwarding."
+  ]
+ ],
+ "resource_title": "Replace your IVR with conversational AI"
+}

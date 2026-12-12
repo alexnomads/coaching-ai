@@ -1,0 +1,35 @@
+{
+ "slug": "replace-ivr-with-conversational-ai",
+ "title": "Sostituire l'IVR con un centralino AI (guida 2026)",
+ "og_title": "Sostituire l'IVR con un centralino AI (guida 2026)",
+ "description": "Sostituisci il menu IVR con un centralino AI conversazionale: perché nessuno vuole \"premi 1\", come smista e prenota le chiamate, prezzi 2026 e come passare.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Perché i menu \"premi 1, premi 2\" fanno perdere chiamate, come un agente AI conversazionale li sostituisce in una piccola impresa, quanto costa nel 2026 e come passare in sicurezza.",
+ "keywords": "centralino automatizzato AI, sostituire IVR, IVR conversazionale, centralino virtuale con intelligenza artificiale, sistema telefonico automatico per PMI, alternativa al menu telefonico, IVR vs agente vocale AI",
+ "image": "/assets/blog/voice-09-replace-ivr/centralino-automatizzato-ai-sostituire-ivr-guida.png",
+ "faq": [
+  [
+   "L'AI conversazionale può sostituire un IVR?",
+   "Sì, per la maggior parte delle piccole imprese. Al posto del menu, un agente vocale AI chiede come può aiutare, capisce la risposta in frasi complete e poi risponde, prenota, prende un messaggio o passa la chiamata alla persona giusta. Lascia la possibilità di parlare con una persona e parti da una parte del menu o dalle chiamate fuori orario."
+  ],
+  [
+   "Cos'è un IVR conversazionale?",
+   "È un sistema telefonico in cui chi chiama parla normalmente invece di premere tasti o dire parole singole. L'AI capisce la richiesta e agisce. Per una piccola impresa, IVR conversazionale, centralino virtuale AI e receptionist AI descrivono la stessa cosa."
+  ],
+  [
+   "Perché i clienti odiano i menu telefonici?",
+   "Fanno perdere tempo e quasi mai corrispondono al motivo della chiamata. In un sondaggio di Clutch su 501 consumatori statunitensi, il 69% era infastidito dalle opzioni che non c'entrano e il 67% dal non poter spiegare il problema; l'88% preferiva un operatore in diretta. Nel sondaggio di Parloa del 2026, il 93% ha detto che l'IVR non risolve il problema in modo costante."
+  ],
+  [
+   "Quanto costa sostituire un IVR con l'AI?",
+   "Il costo della piattaforma parte da circa 0,07 $ al minuto su Retell AI più circa 2 $ al mese per numero, oppure 0,08-0,13 $ in tutto su Vapi. 300 chiamate da due minuti al mese sono circa 42 $ di minuti su una piattaforma a 0,07 $. Configurazione e test sono a parte: il tuo tempo o un prezzo fisso. Controlla i prezzi aggiornati, cambiano spesso."
+  ],
+  [
+   "Posso tenere il mio numero di telefono?",
+   "Di solito sì. La maggior parte delle configurazioni inoltra il numero attuale, o un solo ramo del menu, all'agente AI, così i clienti continuano a chiamare lo stesso numero. Puoi tornare al vecchio menu cambiando l'inoltro."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "centralino-automatizzato-ai-sostituire-ivr"
+}
