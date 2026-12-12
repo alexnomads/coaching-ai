@@ -38,5 +38,10 @@
   "dir": "08-ai-lead-qualification-calls",
   "approved": false,
   "published": null
+ },
+ {
+  "dir": "09-replace-ivr-with-conversational-ai",
+  "approved": false,
+  "published": null
  }
 ]

@@ -5,6 +5,7 @@ clinic(lang)  the same phone screen for a dental clinic: a patient books a check
 missed(lang)  a call log: missed calls that the AI answered instead
 cost(lang)    a worked cost example for one month of calls
 lead(lang)    a lead card: web form lead, AI call-back a minute later, qualifying answers, visit booked
+ivr(lang)     an old "press 1" phone menu crossed out, replaced by one AI conversation
 art(name)     one of Alessandro's illustrations in _content/voice-series/library/<name>.jpg, shown as a framed card
 """
 import html
@@ -165,3 +166,37 @@ def art(name):
             'left:62%;top:50%;max-width:66%;max-height:76%}'
             '@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style>'
             f'<img class="vart" src="{{{{IMG:_content/voice-series/library/{name}.jpg}}}}">')
+
+
+IVR = {
+ "en": dict(old="Old phone menu", opts=["Press 1 for sales", "Press 2 for bookings", "Press 3 for invoices", "Press 0 to wait for an operator"],
+            new="Conversational AI", a1="Hi, I'm the AI assistant. Tell me in your own words what you need.",
+            c1="I need to move my appointment and ask about my last invoice.",
+            ok="Both handled in one call", okd="Appointment moved · invoice question sent to the office"),
+ "es": dict(old="Menú telefónico de siempre", opts=["Pulse 1 para ventas", "Pulse 2 para citas", "Pulse 3 para facturas", "Pulse 0 para esperar a un operador"],
+            new="IA conversacional", a1="Hola, soy el asistente de IA. Cuéntame con tus palabras qué necesitas.",
+            c1="Quiero cambiar mi cita y preguntar por mi última factura.",
+            ok="Las dos cosas en una llamada", okd="Cita cambiada · consulta de la factura enviada a la oficina"),
+ "it": dict(old="Il vecchio menu telefonico", opts=["Premi 1 per le vendite", "Premi 2 per gli appuntamenti", "Premi 3 per le fatture", "Premi 0 per attendere un operatore"],
+            new="AI conversazionale", a1="Ciao, sono l'assistente AI. Dimmi con parole tue di cosa hai bisogno.",
+            c1="Devo spostare l'appuntamento e chiedere dell'ultima fattura.",
+            ok="Tutte e due in una chiamata", okd="Appuntamento spostato · domanda sulla fattura inviata all'ufficio"),
+}
+
+
+def ivr(lang):
+    """An old 'press 1, press 2' menu crossed out, replaced by one conversational AI exchange that handles two requests."""
+    t = IVR[lang]
+    opts = "".join(f'<div style="font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0">{e(o)}</div>' for o in t["opts"])
+    return (BG + RINGS +
+            '<style>.vivr{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);'
+            'border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:24px 30px;color:#f8f6f1}'
+            '@media (orientation:portrait){.vivr{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style>'
+            '<div class="vivr">'
+            f'<div style="border-radius:14px;background:rgba(248,246,241,.06);padding:12px 16px">'
+            f'<div class="lbl" style="font-size:14px;color:#e0786b">✕ {e(t["old"])}</div>{opts}</div>'
+            f'<div class="lbl" style="font-size:15px;color:#9fe870;margin:16px 0 10px">☎ {e(t["new"])}</div>'
+            f'<div style="display:flex;flex-direction:column;gap:8px">{_bubble(t["a1"], True)}{_bubble(t["c1"], False)}</div>'
+            f'<div style="margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)">'
+            f'<div style="font-size:19px;font-weight:600;color:#9fe870">✓ {e(t["ok"])}</div><div style="font-size:14px;color:#d8d4cc;margin-top:3px">{e(t["okd"])}</div></div>'
+            '</div>')

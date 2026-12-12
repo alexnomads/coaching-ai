@@ -1,0 +1,152 @@
+{
+ "out": "assets/blog/voice-09-replace-ivr",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "Replace your IVR with conversational AI",
+   "em": "An automated phone system callers don't hate.",
+   "chips": [
+    [
+     "93%",
+     "say IVR doesn't reliably solve it"
+    ],
+    [
+     "88%",
+     "prefer a person to a menu"
+    ],
+    [
+     "70%",
+     "have pressed zero to escape"
+    ],
+    [
+     "$0.07",
+     "a minute, entry platform price"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "What it does instead of",
+   "list_em": "a phone menu.",
+   "items": [
+    [
+     "Listens",
+     "The caller says what they need, in their words"
+    ],
+    [
+     "Answers",
+     "Hours, prices you allow, directions, status"
+    ],
+    [
+     "Books or routes",
+     "Calendar slot, or the right person"
+    ],
+    [
+     "Hands over",
+     "To a human whenever the caller asks"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Sustituir el IVR por una centralita con IA",
+   "em": "Un sistema telefónico automático que tus clientes no odian.",
+   "chips": [
+    [
+     "93%",
+     "dice que el IVR no lo resuelve"
+    ],
+    [
+     "88%",
+     "prefiere una persona a un menú"
+    ],
+    [
+     "70%",
+     "ha pulsado el cero para salir"
+    ],
+    [
+     "0,07 $",
+     "por minuto, precio de entrada"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Qué hace en lugar de",
+   "list_em": "un menú telefónico.",
+   "items": [
+    [
+     "Escucha",
+     "Quien llama dice qué necesita, con sus palabras"
+    ],
+    [
+     "Responde",
+     "Horarios, precios que autorices, cómo llegar, estado"
+    ],
+    [
+     "Agenda o transfiere",
+     "Un hueco en el calendario o la persona adecuada"
+    ],
+    [
+     "Pasa a una persona",
+     "Siempre que quien llama lo pida"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Sostituire l'IVR con un centralino AI",
+   "em": "Un sistema telefonico automatico che i clienti non odiano.",
+   "chips": [
+    [
+     "93%",
+     "dice che l'IVR non lo risolve"
+    ],
+    [
+     "88%",
+     "preferisce una persona a un menu"
+    ],
+    [
+     "70%",
+     "ha premuto lo zero per uscire"
+    ],
+    [
+     "0,07 $",
+     "al minuto, prezzo d'ingresso"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cosa fa al posto di",
+   "list_em": "un menu telefonico.",
+   "items": [
+    [
+     "Ascolta",
+     "Chi chiama dice cosa gli serve, con parole sue"
+    ],
+    [
+     "Risponde",
+     "Orari, prezzi che autorizzi, indicazioni, stato"
+    ],
+    [
+     "Prenota o smista",
+     "Uno slot in calendario o la persona giusta"
+    ],
+    [
+     "Passa a una persona",
+     "Ogni volta che chi chiama lo chiede"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "replace-ivr-with-conversational-ai",
+  "es": "centralita-automatizada-ia-sustituir-ivr",
+  "it": "centralino-automatizzato-ai-sostituire-ivr"
+ },
+ "visual_html": {
+  "en": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vivr{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:24px 30px;color:#f8f6f1}@media (orientation:portrait){.vivr{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style><div class=\"vivr\"><div style=\"border-radius:14px;background:rgba(248,246,241,.06);padding:12px 16px\"><div class=\"lbl\" style=\"font-size:14px;color:#e0786b\">✕ Old phone menu</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Press 1 for sales</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Press 2 for bookings</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Press 3 for invoices</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Press 0 to wait for an operator</div></div><div class=\"lbl\" style=\"font-size:15px;color:#9fe870;margin:16px 0 10px\">☎ Conversational AI</div><div style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Hi, I'm the AI assistant. Tell me in your own words what you need.</div><div style=\"align-self:flex-end;max-width:82%;background:#9fe870;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">I need to move my appointment and ask about my last invoice.</div></div><div style=\"margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:19px;font-weight:600;color:#9fe870\">✓ Both handled in one call</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Appointment moved · invoice question sent to the office</div></div></div>",
+  "es": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vivr{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:24px 30px;color:#f8f6f1}@media (orientation:portrait){.vivr{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style><div class=\"vivr\"><div style=\"border-radius:14px;background:rgba(248,246,241,.06);padding:12px 16px\"><div class=\"lbl\" style=\"font-size:14px;color:#e0786b\">✕ Menú telefónico de siempre</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Pulse 1 para ventas</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Pulse 2 para citas</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Pulse 3 para facturas</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Pulse 0 para esperar a un operador</div></div><div class=\"lbl\" style=\"font-size:15px;color:#9fe870;margin:16px 0 10px\">☎ IA conversacional</div><div style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Hola, soy el asistente de IA. Cuéntame con tus palabras qué necesitas.</div><div style=\"align-self:flex-end;max-width:82%;background:#9fe870;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Quiero cambiar mi cita y preguntar por mi última factura.</div></div><div style=\"margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:19px;font-weight:600;color:#9fe870\">✓ Las dos cosas en una llamada</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Cita cambiada · consulta de la factura enviada a la oficina</div></div></div>",
+  "it": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vivr{position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:540px;border-radius:24px;background:rgba(13,12,10,.92);border:2px solid rgba(159,232,112,.35);box-shadow:0 0 80px rgba(159,232,112,.22);padding:24px 30px;color:#f8f6f1}@media (orientation:portrait){.vivr{left:50%;top:46%;transform:translate(-50%,-50%) scale(.9)}}</style><div class=\"vivr\"><div style=\"border-radius:14px;background:rgba(248,246,241,.06);padding:12px 16px\"><div class=\"lbl\" style=\"font-size:14px;color:#e0786b\">✕ Il vecchio menu telefonico</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Premi 1 per le vendite</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Premi 2 per gli appuntamenti</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Premi 3 per le fatture</div><div style=\"font-size:16px;color:#a9a59e;text-decoration:line-through;padding:5px 0\">Premi 0 per attendere un operatore</div></div><div class=\"lbl\" style=\"font-size:15px;color:#9fe870;margin:16px 0 10px\">☎ AI conversazionale</div><div style=\"display:flex;flex-direction:column;gap:8px\"><div style=\"align-self:flex-start;max-width:82%;background:#f8f6f1;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Ciao, sono l'assistente AI. Dimmi con parole tue di cosa hai bisogno.</div><div style=\"align-self:flex-end;max-width:82%;background:#9fe870;color:#0d0c0a;border-radius:18px;padding:10px 14px;font-size:16px;line-height:1.28\">Devo spostare l'appuntamento e chiedere dell'ultima fattura.</div></div><div style=\"margin-top:16px;border:2px solid #9fe870;border-radius:16px;padding:10px 14px;background:rgba(159,232,112,.1)\"><div style=\"font-size:19px;font-weight:600;color:#9fe870\">✓ Tutte e due in una chiamata</div><div style=\"font-size:14px;color:#d8d4cc;margin-top:3px\">Appuntamento spostato · domanda sulla fattura inviata all'ufficio</div></div></div>"
+ }
+}
