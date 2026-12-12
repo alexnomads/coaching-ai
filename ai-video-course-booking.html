@@ -842,23 +842,40 @@ document.querySelectorAll('.sc-play').forEach(function(b){b.addEventListener('cl
   </div>
 </section>
 
+<style id="vc-css">
+.vc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0 0}
+@media(max-width:900px){.vc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.vc-grid{grid-template-columns:1fr}}
+.vc-card{display:flex;flex-direction:column;background:var(--bg-card,#fffdf8);border:1px solid var(--line,rgba(13,12,10,.14));border-radius:14px;overflow:hidden;text-decoration:none!important;color:var(--text,#0d0c0a)!important;transition:transform .15s ease,border-color .15s ease}
+.vc-card:hover{transform:translateY(-3px);border-color:var(--accent,#3d6b22)}
+.vc-img{display:block;aspect-ratio:1200/630;background:#e9e4d6;overflow:hidden}
+.vc-img img{display:block;width:100%;height:100%;object-fit:cover}
+.vc-body{display:flex;flex-direction:column;gap:10px;padding:16px 18px 20px;flex:1}
+.vc-tag{align-self:flex-start;font-family:var(--font-mono,"IBM Plex Mono",monospace);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent,#3d6b22);border:1px solid rgba(61,107,34,.4);padding:3px 9px;border-radius:20px}
+.vc-tag.start{background:#9fe870;color:#0d0c0a;border-color:#0d0c0a}
+.vc-title{font-family:var(--font-display,Fraunces,Georgia,serif);font-weight:700;font-size:18px;line-height:1.25}
+</style>
 <section id="resources">
   <div class="wrap">
     <div class="sec-label">Learn more</div>
     <h2>Free guides on AI video and <em>AI avatars.</em></h2>
     <div class="sec-sub">A new guide lands here every day. Start with the beginner's guide, then pick the tool you want to learn.</div>
-    <ol class="res-list">
+    <div class="vc-grid">
       <!-- RESOURCES:START -->
-      <li><a href="/blog/how-to-make-ai-videos-beginners.html">How to make AI videos: the beginner's guide</a> <span class="res-tag">Start here</span></li>
-      <li><a href="/blog/how-to-use-higgsfield-make-money-ai-videos.html">How to use Higgsfield to make money with AI videos</a> <span class="res-tag">AI Video</span></li>
-      <li><a href="/blog/how-to-create-ai-avatar.html">How to create an AI avatar (free and paid)</a> <span class="res-tag">AI Avatar</span></li>
-      <li><a href="/blog/how-to-create-ai-avatar-higgsfield.html">How to create an AI avatar in Higgsfield</a> <span class="res-tag">AI Avatar</span></li>
-      <li><a href="/blog/how-to-create-ai-avatar-for-free.html">How to create an AI avatar for free</a> <span class="res-tag">AI Avatar</span></li>
-      <li><a href="/blog/how-to-create-ai-avatar-from-photo.html">How to create an AI avatar from a photo</a> <span class="res-tag">AI Avatar</span></li>
-      <li><a href="/blog/how-to-create-video-using-ai.html">How to create a video using AI (free options first)</a> <span class="res-tag">AI Video</span></li>
-      <li><a href="/blog/cinematic-ai-video-github-repos-code.html">Cinematic AI video without burning credits: 8 GitHub repos that build films in code</a> <span class="res-tag">AI Video</span></li>
+      <a class="vc-card" href="/blog/how-to-make-ai-videos-beginners.html"><span class="vc-img"><img src="/ALEXAICOACH-SHAREv2.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag start">Start here</span><span class="vc-title">How to make AI videos: the beginner's guide</span></span></a>
+      <a class="vc-card" href="/blog/seedance-2-5-for-small-business.html"><span class="vc-img"><img src="/assets/blog/seedance-2-5/still-paying-full-price-for-every-failed-ai-video-take.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Seedance guide · 1 of 3</span><span class="vc-title">Seedance 2.5 for small business: real costs and Draft mode</span></span></a>
+      <a class="vc-card" href="/blog/seedance-2-5-prompts-references-sound.html"><span class="vc-img"><img src="/assets/blog/seedance-2-5/your-product-changes-shape-in-every-shot.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Seedance guide · 2 of 3</span><span class="vc-title">Seedance 2.5 references, prompts and sound</span></span></a>
+      <a class="vc-card" href="/blog/seedance-2-5-edit-extend-sell-video.html"><span class="vc-img"><img src="/assets/blog/seedance-2-5/one-good-take-one-wrong-detail-whole-video-ruined.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Seedance guide · 3 of 3</span><span class="vc-title">Seedance 2.5 Edit, Extend and client pipelines</span></span></a>
+      <a class="vc-card" href="/blog/grow-with-video-ai-video-production-48-hours.html"><span class="vc-img"><img src="/assets/blog/2026-12-11-video-growth/grow-with-video-ai-video-production-48-hours-cover.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">Grow with video: AI video production in 48 hours</span></span></a>
+      <a class="vc-card" href="/blog/how-to-use-higgsfield-make-money-ai-videos.html"><span class="vc-img"><img src="/assets/blog/video-01-higgsfield/how-to-use-higgsfield-make-money-ai-videos-guide.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">How to use Higgsfield to make money with AI videos</span></span></a>
+      <a class="vc-card" href="/blog/how-to-create-ai-avatar.html"><span class="vc-img"><img src="/assets/blog/video-02-ai-avatar/how-to-create-ai-avatar-guide.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">How to create an AI avatar (free and paid)</span></span></a>
+      <a class="vc-card" href="/blog/how-to-create-ai-avatar-higgsfield.html"><span class="vc-img"><img src="/assets/blog/video-03-avatar-higgsfield/how-to-create-ai-avatar-higgsfield-guide.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">How to create an AI avatar in Higgsfield</span></span></a>
+      <a class="vc-card" href="/blog/how-to-create-ai-avatar-for-free.html"><span class="vc-img"><img src="/assets/blog/video-04-avatar-free/how-to-create-ai-avatar-for-free-guide.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">How to create an AI avatar for free</span></span></a>
+      <a class="vc-card" href="/blog/how-to-create-ai-avatar-from-photo.html"><span class="vc-img"><img src="/assets/blog/video-05-avatar-photo/how-to-create-ai-avatar-from-photo.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">How to create an AI avatar from a photo</span></span></a>
+      <a class="vc-card" href="/blog/how-to-create-video-using-ai.html"><span class="vc-img"><img src="/assets/blog/video-06-create-video-ai/how-to-create-video-using-ai.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">How to create a video using AI (free options first)</span></span></a>
+      <a class="vc-card" href="/blog/cinematic-ai-video-github-repos-code.html"><span class="vc-img"><img src="/assets/blog/video-09-cinematic-code/cinematic-ai-video-github-repos-code.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">Cinematic AI video without burning credits: 8 GitHub repos that build films in code</span></span></a>
       <!-- RESOURCES:END -->
-    </ol>
+    </div>
   </div>
 </section>
 

@@ -26,6 +26,7 @@ Usage: python3 _tools/publish_video_series.py [YYYY-MM-DD] [--dry-run] [--series
 Exit 0 = published (URLs on stdout, one per line after "URLS:"), 3 = nothing to do.
 """
 import json, re, sys, html, pathlib, datetime, subprocess, tempfile
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -89,18 +90,25 @@ def refresh_related(published_dirs):
 
 
 def update_hub(published_dirs):
-    """Refresh the RESOURCES list on every hub page (one per language the series has a hub in)."""
+    """Refresh the RESOURCES block on every hub page (one per language the series has a hub in).
+
+    AI Video hub: square cards (cover image + tag + title) built by video_cards.py, which also carries the
+    one-off video posts (Seedance guide, grow-with-video). Other series (Voice AI) keep the plain list."""
     for lang, hub in CFG["hubs"].items():
         items = []
-        if CFG["guide"].get(lang):
-            g = CFG["guide"][lang]
-            sh = CFG["start_here"][lang] if isinstance(CFG["start_here"], dict) else CFG["start_here"]
-            items.append(f'      <li><a href="{g[0]}">{html.escape(g[1], quote=False)}</a> <span class="res-tag">{sh}</span></li>')
-        for d in published_dirs:
-            u, m = url_for(d, lang)
-            title = (m.get("resource_title") if lang == "en" else None) or m["og_title"]
-            items.append(f'      <li><a href="{u}">{html.escape(title, quote=False)}</a>'
-                         f' <span class="res-tag">{html.escape(m["tag"])}</span></li>')
+        if CFG["data_series"] == "ai-video":
+            import video_cards
+            items = video_cards.cards_html(lang, published_dirs).split("\n")
+        else:
+            if CFG["guide"].get(lang):
+                g = CFG["guide"][lang]
+                sh = CFG["start_here"][lang] if isinstance(CFG["start_here"], dict) else CFG["start_here"]
+                items.append(f'      <li><a href="{g[0]}">{html.escape(g[1], quote=False)}</a> <span class="res-tag">{sh}</span></li>')
+            for d in published_dirs:
+                u, m = url_for(d, lang)
+                title = (m.get("resource_title") if lang == "en" else None) or m["og_title"]
+                items.append(f'      <li><a href="{u}">{html.escape(title, quote=False)}</a>'
+                             f' <span class="res-tag">{html.escape(m["tag"])}</span></li>')
         path = ROOT / hub
         s = path.read_text()
         block = "<!-- RESOURCES:START -->\n" + "\n".join(items) + "\n      <!-- RESOURCES:END -->"

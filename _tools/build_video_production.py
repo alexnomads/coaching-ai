@@ -232,6 +232,7 @@ C = {
  crumb="Produzione video con IA", home="Home"),
 }
 
+import video_cards  # noqa: E402
 CSS = """<style id="vp-css">
 .vp{--cream:#f8f6f1;--ink:#0d0c0a;--lime:#9fe870;--deep:#163300;--moss:#3d6b22;--line:#e3ded2;--card:#fffdf8;background:var(--cream);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.55}
 .vp *{box-sizing:border-box}
@@ -258,6 +259,8 @@ CSS = """<style id="vp-css">
 @media(min-width:1000px){.vp .vp-cols4{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:820px){.vp .vp-cols2,.vp .vp-cols3,.vp .vp-cols4{grid-template-columns:1fr}}
 .vp .vp-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.vp .vc-grid{margin-top:24px}
+.vp .vc-title{font-size:17px}
 .vp .vp-deep{background:var(--deep);color:#f2f7e9;border-radius:14px;padding:28px}
 .vp .vp-deep em{color:var(--lime)}
 .vp .vp-video{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
@@ -295,7 +298,7 @@ CSS = """<style id="vp-css">
 .vp .vp-client .vp-video{margin-bottom:14px;border-radius:10px}
 .vp .vp-note{margin-top:22px}
 @media(prefers-reduced-motion:reduce){.vp .vp-fill,.vp .vp-ticker div,.vp .vp-stage-live i{animation:none}.vp .vp-fill{width:100%}}
-</style>"""
+"""+video_cards.CSS+"""</style>"""
 
 JS = """<script id="vp-js">
 (function(){var loc=document.documentElement.getAttribute('data-locale')||'en-GB';
@@ -320,6 +323,13 @@ CLIENT_MEDIA = [
     '<video muted loop playsinline preload="none" data-src="/assets/gametv-video.mp4" aria-label="{t}"></video>',
     '<video muted loop playsinline preload="none" poster="/assets/ai-crypto-gtm/qubit-video-poster.webp" data-src="/assets/qubit-video.mp4" aria-label="{t}"></video>',
 ]
+
+
+GUIDES = {
+ "en": ("Learn the system", 'Everything I have written on AI <em>video</em>.', "The tools, the costs and the workflow behind the 48 hour promise. Free to read."),
+ "es": ("Aprende el sistema", 'Todo lo que he escrito sobre vídeo con <em>IA</em>.', "Las herramientas, los costes y el flujo detrás de la promesa de 48 horas. Gratis."),
+ "it": ("Impara il sistema", "Tutto ciò che ho scritto sul video con l'<em>IA</em>.", "Gli strumenti, i costi e il flusso dietro la promessa delle 48 ore. Gratis."),
+}
 
 
 def e(s):
@@ -433,6 +443,15 @@ def body(lang):
 <h2>{c['two_h2']}</h2>
 {two}
 <p>{book('close')} <a class="vp-light" href="{COURSE}">{c['two_course']}</a></p>
+</div>
+</div></section>
+
+<section class="vp-sec" id="guides"><div class="vp-wrap">
+<p class="vp-eyebrow">{GUIDES[lang][0]}</p>
+<h2>{GUIDES[lang][1]}</h2>
+<p>{GUIDES[lang][2]}</p>
+<div class="vc-grid">
+{video_cards.cards_html(lang)}
 </div>
 </div></section>
 

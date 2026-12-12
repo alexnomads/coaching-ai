@@ -326,6 +326,8 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 @media(min-width:1000px){.vp .vp-cols4{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:820px){.vp .vp-cols2,.vp .vp-cols3,.vp .vp-cols4{grid-template-columns:1fr}}
 .vp .vp-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.vp .vc-grid{margin-top:24px}
+.vp .vc-title{font-size:17px}
 .vp .vp-deep{background:var(--deep);color:#f2f7e9;border-radius:14px;padding:28px}
 .vp .vp-deep em{color:var(--lime)}
 .vp .vp-video{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
@@ -363,6 +365,18 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
 .vp .vp-client .vp-video{margin-bottom:14px;border-radius:10px}
 .vp .vp-note{margin-top:22px}
 @media(prefers-reduced-motion:reduce){.vp .vp-fill,.vp .vp-ticker div,.vp .vp-stage-live i{animation:none}.vp .vp-fill{width:100%}}
+
+.vc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0 0}
+@media(max-width:900px){.vc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.vc-grid{grid-template-columns:1fr}}
+.vc-card{display:flex;flex-direction:column;background:var(--bg-card,#fffdf8);border:1px solid var(--line,rgba(13,12,10,.14));border-radius:14px;overflow:hidden;text-decoration:none!important;color:var(--text,#0d0c0a)!important;transition:transform .15s ease,border-color .15s ease}
+.vc-card:hover{transform:translateY(-3px);border-color:var(--accent,#3d6b22)}
+.vc-img{display:block;aspect-ratio:1200/630;background:#e9e4d6;overflow:hidden}
+.vc-img img{display:block;width:100%;height:100%;object-fit:cover}
+.vc-body{display:flex;flex-direction:column;gap:10px;padding:16px 18px 20px;flex:1}
+.vc-tag{align-self:flex-start;font-family:var(--font-mono,"IBM Plex Mono",monospace);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent,#3d6b22);border:1px solid rgba(61,107,34,.4);padding:3px 9px;border-radius:20px}
+.vc-tag.start{background:#9fe870;color:#0d0c0a;border-color:#0d0c0a}
+.vc-title{font-family:var(--font-display,Fraunces,Georgia,serif);font-weight:700;font-size:18px;line-height:1.25}
 </style>
 
 </head>
@@ -499,6 +513,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h2>Que te lo construya, o aprende a <em>hacerlo</em>.</h2>
 <p><strong>Hecho contigo.</strong> Monto el sistema de vídeo dentro de tus cuentas: historia, personajes, movimiento, control de calidad, ritmo de publicación. El sistema se queda en tu equipo.</p><p><strong>Apréndelo.</strong> El curso AI VideoGen recorre las seis estaciones sobre tu propio proyecto, una sesión cada vez.</p>
 <p><a class="vp-cta" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="video-production-close-book">Reservar la llamada de diagnóstico</a> <a class="vp-light" href="/ai-video-course-booking.html">Ver el curso</a></p>
+</div>
+</div></section>
+
+<section class="vp-sec" id="guides"><div class="vp-wrap">
+<p class="vp-eyebrow">Aprende el sistema</p>
+<h2>Todo lo que he escrito sobre vídeo con <em>IA</em>.</h2>
+<p>Las herramientas, los costes y el flujo detrás de la promesa de 48 horas. Gratis.</p>
+<div class="vc-grid">
+      <a class="vc-card" href="/blog/how-to-make-ai-videos-beginners.es.html"><span class="vc-img"><img src="/ALEXAICOACH-SHAREv2.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag start">Empieza aquí</span><span class="vc-title">Cómo hacer vídeos con IA: guía para principiantes</span></span></a>
+      <a class="vc-card" href="/blog/seedance-2-5-para-pequenas-empresas.html"><span class="vc-img"><img src="/assets/blog/seedance-2-5/sigues-pagando-el-precio-completo-por-cada-toma-fallida.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Guía Seedance · 1 de 3</span><span class="vc-title">Seedance 2.5 para pequeñas empresas: costes reales y modo Draft</span></span></a>
+      <a class="vc-card" href="/blog/seedance-2-5-referencias-prompts-sonido.html"><span class="vc-img"><img src="/assets/blog/seedance-2-5/tu-producto-cambia-de-forma-en-cada-plano.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Guía Seedance · 2 de 3</span><span class="vc-title">Seedance 2.5: referencias, prompts y sonido</span></span></a>
+      <a class="vc-card" href="/blog/seedance-2-5-editar-extender-vender-video.html"><span class="vc-img"><img src="/assets/blog/seedance-2-5/una-toma-buena-un-detalle-mal-todo-el-video-arruinado.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Guía Seedance · 3 de 3</span><span class="vc-title">Seedance 2.5: Edit, Extend y flujos para clientes</span></span></a>
+      <a class="vc-card" href="/blog/crecer-con-video-produccion-video-ia-48-horas.es.html"><span class="vc-img"><img src="/assets/blog/2026-12-11-video-growth/grow-with-video-ai-video-production-48-hours-cover.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">Vídeo con IA</span><span class="vc-title">Crecer con vídeo: producción de vídeo IA en 48 horas</span></span></a>
+      <a class="vc-card" href="/blog/como-usar-higgsfield-ganar-dinero-videos-ia.es.html"><span class="vc-img"><img src="/assets/blog/video-01-higgsfield/como-usar-higgsfield-ganar-dinero-videos-ia-guia.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">Cómo usar Higgsfield para ganar dinero con vídeos de IA</span></span></a>
+      <a class="vc-card" href="/blog/como-crear-avatar-ia.es.html"><span class="vc-img"><img src="/assets/blog/video-02-ai-avatar/como-crear-avatar-ia-guia.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">Cómo crear un avatar con IA: gratis y de pago, paso a paso</span></span></a>
+      <a class="vc-card" href="/blog/como-crear-avatar-ia-higgsfield.es.html"><span class="vc-img"><img src="/assets/blog/video-03-avatar-higgsfield/como-crear-avatar-ia-higgsfield-guia.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">Cómo crear un avatar con IA en Higgsfield (guía de Soul ID)</span></span></a>
+      <a class="vc-card" href="/blog/como-crear-avatar-ia-gratis.es.html"><span class="vc-img"><img src="/assets/blog/video-04-avatar-free/como-crear-avatar-ia-gratis-guia.png" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">Cómo crear un avatar con IA gratis (foto y vídeo)</span></span></a>
+      <a class="vc-card" href="/blog/como-crear-avatar-ia-desde-foto.es.html"><span class="vc-img"><img src="/assets/blog/video-05-avatar-photo/como-crear-avatar-ia-desde-foto.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Avatar</span><span class="vc-title">Cómo crear un avatar con IA desde una foto (4 métodos)</span></span></a>
+      <a class="vc-card" href="/blog/como-crear-video-con-ia.es.html"><span class="vc-img"><img src="/assets/blog/video-06-create-video-ai/como-crear-video-con-ia.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">Cómo crear un vídeo con IA (primero las opciones gratis)</span></span></a>
+      <a class="vc-card" href="/blog/video-cinematografico-ia-repos-github-codigo.es.html"><span class="vc-img"><img src="/assets/blog/video-09-cinematic-code/video-cinematografico-ia-repos-github-codigo.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></span><span class="vc-body"><span class="vc-tag">AI Video</span><span class="vc-title">Vídeo cinematográfico con IA sin quemar créditos: 8 repos</span></span></a>
 </div>
 </div></section>
 
