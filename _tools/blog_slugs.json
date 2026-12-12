@@ -282,5 +282,9 @@
  "meta-muse-video-content-reels": {
   "es": "muse-de-meta-crear-videos-reels-ia",
   "it": "muse-di-meta-creare-video-reels-ia"
+ },
+ "ai-answering-service-plumbers-electricians": {
+  "es": "recepcionista-ia-fontaneros-electricistas",
+  "it": "segreteria-ai-idraulici-elettricisti"
  }
 }
