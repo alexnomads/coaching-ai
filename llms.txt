@@ -87,6 +87,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [AI answering service for plumbers, electricians and HVAC (2026)](https://aicoachalex.com/blog/ai-answering-service-plumbers-electricians.html): AI answering service for plumbers, electricians and HVAC: how it triages emergencies, books jobs and texts you, the rules it needs, and 2026 prices.
 - [Meta Muse for video: what it can do for your Reels](https://aicoachalex.com/blog/meta-muse-video-content-reels.html): Can Meta Muse make videos? What the agent does for Reels today (planning, Edits rough cuts, briefs), what Muse Video is, and where to generate the footage.
 - [Grow with video: AI video production in 48 hours](https://aicoachalex.com/blog/grow-with-video-ai-video-production-48-hours.html): How to grow with video content: a 48-hour AI video system, real numbers from my channels (2,212 YouTube and 14,150 Instagram views in 28 days) and 5 moves.
 - [AI appointment booking phone agent: how it works (2026)](https://aicoachalex.com/blog/ai-appointment-booking-phone-agent.html): How an AI appointment booking phone agent works: live calendar checks, booking during the call, Cal.com, Calendly and Google Calendar, setup steps and pitfalls.
