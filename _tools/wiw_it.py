@@ -13,12 +13,13 @@ T["01"] = dict(
     sector="Eventi e produzione live", country="Italia",
     h1="AI per aziende di eventi e produzione live",
     title="AI per Aziende di Eventi: Preventivi e Brief in Automatico",
-    desc="Come un'azienda di eventi ha automatizzato l'85–90% di preventivi e brief con l'AI: una giornata tipo, cosa è stato costruito e come iniziare.",
+    desc="Come un'azienda di eventi ha automatizzato l'85–90% di preventivi e brief con Claude: una giornata tipo, cosa è stato costruito e come iniziare.",
     roles=["Titolare", "Responsabile operativo", "Coordinatore del team"],
     answer="Un'azienda di eventi può usare l'AI per trasformare la trascrizione di un sopralluogo in tre documenti insieme: un brief logistico, uno tecnico e il preventivo per il cliente. Il segreto è un prezzario e delle regole di sconto scritte che l'AI può leggere, non un prompt più lungo.",
     story=[
         "Gestisci un'azienda di servizi dove ogni lavoro è un preventivo nuovo, un brief nuovo e mille pezzi in movimento: specifiche tecniche per il team e una versione curata per il cliente. Hai provato a passare tutto all'AI e si rompeva appena la richiesta non era semplice: impaginazione sbagliata, voci mancanti, documenti che il team non poteva usare.",
         "<strong>Il problema non è mai stato lo strumento. Era trattare un'azienda da 400 eventi l'anno come un singolo prompt.</strong> Quando il lavoro è stato diviso nei documenti giusti per le persone giuste, con un prezzario vero e regole di sconto scritte, il risultato è cambiato completamente.",
+        "<strong>Claude e ChatGPT Codex costruiscono e gestiscono il sistema.</strong> Entra la trascrizione di un sopralluogo ed escono il brief logistico, quello tecnico e il preventivo per il cliente. Claude è configurato con <a href=\"/configura-chatgpt-claude-con-i-tuoi-file.it.html\">i tuoi file e le tue regole</a>. Prezzi e fatture stanno in Xero, clienti ed eventi nel CRM del cliente, e messaggi e approvazioni dei clienti passano da WhatsApp Business.",
     ],
     result="Preventivi e brief ora sono automatizzati per circa l'85–90%. Il titolare interviene solo sulla strategia e sui casi davvero particolari.",
     day=[
@@ -42,7 +43,7 @@ T["01"] = dict(
     ],
     faq=[
         ("L'AI può fare preventivi per un'azienda di eventi?", "Sì, se ha il tuo prezzario reale, le tue regole di sconto e due o tre preventivi di esempio. Senza, tira a indovinare, ed è proprio questo che si rompe sui lavori complessi."),
-        ("Devo cambiare software?", "No. In questo caso si è usato il Google Drive che il titolare aveva già e un progetto Claude. La novità è stata mettere per iscritto regole che esistevano solo nella sua testa."),
+        ("Devo cambiare software?", "No. La configurazione di questo caso poggia sugli strumenti che il titolare aveva già: Xero, il CRM del cliente e WhatsApp Business. Claude e ChatGPT Codex sono la novità, insieme al mettere per iscritto regole che esistevano solo nella sua testa."),
         ("Quanto ci vuole per risparmiare tempo?", "Il primo test con una trascrizione reale ha prodotto un brief e un preventivo utilizzabili nelle prime lezioni. Dopo, quasi tutto il lavoro è colmare i vuoti che l'AI mette in luce, come un listino artisti mancante."),
     ],
 )
@@ -52,12 +53,13 @@ T["02"] = dict(
     sector="Permessi e conformità nei progetti infrastrutturali", country="Progetti internazionali",
     h1="AI per ingegneria e conformità nei progetti infrastrutturali",
     title="AI per Ingegneria e Infrastrutture: Sistemi Verificabili, non Chatbot",
-    desc="Come un coordinatore dei permessi di lavoro su progetti internazionali ha costruito sottosistemi AI verificabili, senza perdita di dati tra i cantieri.",
+    desc="Come un coordinatore dei permessi di lavoro in progetti internazionali ha costruito con Claude Code sottosistemi verificabili, senza perdita di dati tra siti.",
     roles=["Compliance", "Responsabile tecnico", "Auditor"],
     answer="Nell'ingegneria regolamentata l'AI è utile quando è costruita come piccoli agenti verificabili, con input e regole definiti, non come un'unica finestra di chat. Ogni agente fa un lavoro e una persona può controllare ogni passaggio.",
     story=[
         "Lavori dove un errore ha conseguenze reali: documentazione di sicurezza, permessi, coordinamento tra più cantieri, tutto sotto controllo. Non vuoi un chatbot. Vuoi un sistema che puoi verificare.",
         "<strong>Non si tratta di scrivere prompt migliori. Si tratta di costruire un sistema a più passaggi</strong>: agenti che gestiscono parti definite del lavoro, con regole controllabili e nessuna perdita silenziosa di dati tra un passaggio e l'altro.",
+        "<strong>Claude Code costruisce gli agenti, che girano sul tuo server.</strong> Ogni passaggio scrive in un log strutturato, così vedi cosa è girato, quale regola è stata applicata e chi ha firmato.",
     ],
     result="Sottosistemi verificati senza perdita di dati tra i cantieri, ora in crescita verso un sistema di coordinamento completo. Il cliente ha poi ampliato il progetto di sua iniziativa.",
     day=[
@@ -91,12 +93,13 @@ T["03"] = dict(
     sector="Marketing aziendale e produzione creativa", country="Italia",
     h1="Produzione video con l'AI per i team marketing aziendali",
     title="Video con l'AI per i Team Marketing: una Pipeline di Produzione Vera",
-    desc="Come un responsabile marketing ha costruito una pipeline video AI coerente: schede personaggi e location, piano di regia e consegna reale.",
+    desc="Come un responsabile marketing ha costruito una pipeline video AI coerente con Seedance 2.5: schede personaggi e location, piano di regia e consegna reale.",
     roles=["Direttore creativo", "Responsabile contenuti", "Campaign manager"],
     answer="Il video AI sembra professionale quando blocchi personaggi e location prima di generare qualsiasi cosa e segui un piano di regia scritto. Le schede di coerenza e il piano delle inquadrature contano più dello strumento video che scegli.",
     story=[
         "Sei responsabile di ciò che la tua azienda pubblica, e oggi questo include il video. Hai provato gli strumenti video AI e hai sbattuto subito contro il problema: personaggi e luoghi cambiano da un'inquadratura all'altra e niente è all'altezza del marchio.",
         "<strong>La soluzione non è uno strumento migliore. È la disciplina di una produzione vera</strong>: bloccare prima la coerenza di personaggi e location, poi girare con un piano di regia invece che con prompt isolati.",
+        "<strong>Venice è dove si producono i video, con Kling e <a href=\"/blog/seedance-2-5-per-piccole-imprese.html\">Seedance 2.5</a> come modelli video.</strong> Ogni inquadratura nasce dalle schede bloccate di personaggi e location, e il piano di regia decide se la prende Kling o Seedance 2.5. Claude scrive la sceneggiatura e la divide in inquadrature, e CapCut tiene insieme il montaggio.",
     ],
     result="Pipeline di produzione completa: sistema di coerenza, piano di regia e un contenuto reale usato in una campagna aziendale a un grande evento di settore.",
     day=[
@@ -130,12 +133,13 @@ T["04"] = dict(
     sector="Servizi freelance", country="Svizzera e altri paesi",
     h1="AI per freelance che lavorano con più clienti",
     title="AI per Freelance con Più Clienti: Report e Amministrazione",
-    desc="Come i freelance con più clienti usano l'AI per smettere di rifare a mano report e amministrazione: report dal vivo, fatture e liste clienti.",
+    desc="Come i freelance con più clienti usano Claude per smettere di rifare a mano report e amministrazione: report dal vivo, fatture e liste clienti.",
     roles=["Consulente", "Freelance", "Assistente virtuale"],
     answer="Un freelance con più clienti ottiene il massimo dall'AI costruendo un unico sistema riutilizzabile attorno al lavoro che ripete ogni mese, come report, fatture e liste clienti, collegato a dati reali invece che al copia e incolla.",
     story=[
         "Segui più clienti insieme e buona parte della settimana se ne va in lavoro che non fa crescere nessuno: lo stesso report rifatto a mano, fatture, liste clienti. Sai che l'AI dovrebbe occuparsene. Non hai avuto il tempo di costruirlo bene.",
         "<strong>La svolta non è uno strumento AI generico. È un sistema costruito sul tuo modo reale di lavorare</strong>, collegato a dati veri e riutilizzato per ogni cliente invece di ripartire da zero ogni mese.",
+        "Claude costruisce il sistema di report, comprese le dashboard HTML interattive che hanno sostituito il deck mensile fatto a mano, e Google Sheets fa parte dello stack per i dati e le liste clienti.",
     ],
     result="Un freelance è passato da un report mensile fatto a mano a un sistema di report interattivo su dati dal vivo, e ha acquisito un nuovo cliente anche grazie a quello. Un altro, in Svizzera, sta trasformando uno strumento di fatturazione fatto da sé per un'attività fitness in agenti che collaborano.",
     day=[
@@ -169,12 +173,13 @@ T["05"] = dict(
     sector="Vendite e business development", country="Europa",
     h1="AI per professionisti delle vendite e del business development",
     title="AI per Venditori: Prospecting e Ricerca senza Sembrare un Robot",
-    desc="Un flusso AI per account executive, SDR e consulenti: prospecting più mirato, messaggi personalizzati e ricerca prima della call in pochi minuti.",
+    desc="Un flusso con Claude per account executive, SDR e consulenti: prospecting più mirato, messaggi personalizzati e ricerca prima della call in pochi minuti.",
     roles=["Account executive", "SDR", "Consulente"],
     answer="Chi vende ottiene il massimo dall'AI nella ricerca e nella preparazione: studio degli account, preparazione delle call e prime bozze dei messaggi. La parte umana resta la relazione e il giudizio su cosa dire.",
     story=[
         "Sei bravo nel tuo lavoro. Ma i migliori intorno a te usano l'AI per fare prospecting meglio, personalizzare più in fretta e approfondire di più, e il distacco cresce ogni trimestre.",
         "<strong>Hai l'istinto e le relazioni. Ti mancano gli strumenti giusti sopra.</strong> Non prompt generici: un flusso costruito su come vendi tu.",
+        "Claude fa la ricerca sugli account e le prime bozze, LinkedIn è dove si ricercano prospect e account, e il tuo CRM e i registratori di chiamate raccolgono il riassunto della call e i prossimi passi.",
     ],
     result="Obiettivo fissato nel percorso: ridurre la ricerca prima di ogni call da 45 minuti a 5.",
     day=[
@@ -208,12 +213,13 @@ T["06"] = dict(
     sector="Passaggio tra settori", country="Spagna",
     h1="Coaching di carriera con l'AI per chi cambia settore",
     title="Coaching di Carriera con l'AI per Cambiare Settore",
-    desc="Come una persona che cambia carriera usa l'AI per una ricerca di lavoro basata sui dati: stipendi, aziende target e posizionamento su tre categorie di ruolo.",
+    desc="Come una persona che cambia carriera usa Claude per una ricerca di lavoro basata sui dati: stipendi, aziende target e posizionamento su tre categorie di ruolo.",
     roles=["Cambio di carriera", "Più settori", "Riposizionamento"],
     answer="Chi cambia carriera può usare l'AI per capire quanto pagano e cosa chiedono i ruoli target, preparare una lista di aziende e riscrivere un percorso vario come un'unica storia chiara. Il valore sta nei dati, non in un CV più bello.",
     story=[
         "Hai fatto un lavoro vero in più di un mondo, e questa varietà è un valore. Nessuno ti ha insegnato a raccontarla, così sembra dispersione invece che una scelta.",
         "<strong>Non è una ritoccata al CV. È costruire una proposta basata sui dati</strong>: cosa pagano e cosa chiedono quei ruoli, e un posizionamento che trasforma il tuo percorso nel tuo vantaggio.",
+        "Tutta la tua storia professionale sta in un unico progetto Claude, così la ricerca, il CV per ogni categoria di ruolo e la preparazione ai colloqui attingono alla stessa fonte.",
     ],
     result="Una proposta basata sui dati su tre categorie di ruolo, con stipendi reali di riferimento, liste di aziende target, un sito personale e un posizionamento per ciascuna.",
     day=[
@@ -247,12 +253,13 @@ T["07"] = dict(
     sector="Impianti elettrici", country="Australia",
     h1="AI per elettricisti e imprese artigiane",
     title="AI per Elettricisti e Artigiani: Trova i Soldi Persi",
-    desc="Come un'impresa elettrica in Australia ha collegato l'AI a gestionale e contabilità per scovare lavori non incassati e contatti mai richiamati.",
+    desc="Come un'impresa elettrica in Australia ha collegato HubSpot e Xero a Claude per scovare lavori non incassati e contatti mai richiamati.",
     roles=["Titolare", "Direttore generale", "Ufficio"],
-    answer="Un'impresa artigiana può collegare l'AI al gestionale dei lavori e alla contabilità per individuare lavori finiti ma non incassati, contatti che nessuno ha seguito e lavori senza note. Il valore sta nel trovare le perdite, non nel contare i lavori.",
+    answer="Un'impresa artigiana può collegare Claude al CRM (HubSpot) e alla contabilità (Xero) per individuare lavori finiti ma non incassati, contatti che nessuno ha seguito e lavori senza note. Il valore sta nel trovare le perdite, non nel contare i lavori.",
     story=[
         "Hai una squadra di tecnici sul campo e un ufficio. I contatti arrivano da email, modulo web e WhatsApp; i lavori stanno nel gestionale, i soldi nella contabilità. Ti accorgi che qualcosa è sfuggito solo quando un cliente si lamenta o manca liquidità.",
         "<strong>Un lavoro può valere più di dieci. Quindi la domanda non è quanti lavori hai fatto.</strong> È quali soldi sono bloccati, quale contatto nessuno ha richiamato e chi nel team ha bisogno di aiuto.",
+        "<strong>In questo caso il CRM è HubSpot, lo strumento di contabilità è Xero e Claude è collegato a entrambi.</strong> Al primo test, Claude ha letto HubSpot e Xero insieme e ha trovato un pagamento scaduto che il titolare non conosceva; l'esecuzione successiva ha trovato un contatto che nessuno aveva seguito. È la stessa idea di <a href=\"/blog/chatgpt-contabilita-quickbooks-xero-piccole-imprese.it.html\">collegare un assistente AI a Xero</a>, qui con connettori ufficiali.",
     ],
     result="Al primo test lo spazio di lavoro AI ha scovato un pagamento scaduto che il titolare non conosceva; il successivo ha trovato un contatto mai lavorato. Un report settimanale dei lavori per le agenzie immobiliari è passato da circa cinque minuti a uno.",
     day=[
@@ -275,7 +282,7 @@ T["07"] = dict(
         "Una dashboard visiva per titolare e direttore, pensata per il telefono",
     ],
     faq=[
-        ("Si può collegare l'AI a ServiceM8 e Xero?", "Sì. In questo caso entrambi sono stati collegati a Claude con connettori ufficiali, quindi i report leggono dati di lavori e contabilità dal vivo invece di esportazioni."),
+        ("Si può collegare l'AI a HubSpot e Xero?", "Sì. In questo caso entrambi sono stati collegati a Claude con connettori ufficiali, quindi i report leggono dati del CRM e della contabilità dal vivo invece di esportazioni."),
         ("Cosa dovrebbe tenere d'occhio con l'AI un'impresa artigiana?", "I soldi fermi tra «lavoro fatto» e «incassato», i contatti senza seguito, i lavori senza note e quelli senza tipo di cliente. Il numero di lavori conta meno."),
         ("Mi serve uno sviluppatore?", "Non per iniziare. Connettori e un progetto scritto bene coprono i primi mesi. Automazioni e API arrivano dopo, quando sai quali report usi davvero."),
     ],
@@ -286,12 +293,13 @@ T["08"] = dict(
     sector="Facciate e rivestimenti", country="Regno Unito",
     h1="AI per l'operatività edile e i report su salute e sicurezza",
     title="AI per Imprese Edili: Report al CdA, Mancati Infortuni e Sopralluoghi",
-    desc="Come il direttore operativo di un'impresa di facciate usa l'AI per report al consiglio, mancati infortuni, sicurezza e verbali di sopralluogo.",
+    desc="Come il direttore operativo di un'impresa di facciate usa Claude Code per report al consiglio, mancati infortuni, sicurezza e verbali di sopralluogo.",
     roles=["Direttore operativo", "Responsabile sicurezza", "Capocantiere"],
     answer="Le imprese edili possono usare l'AI per trasformare vocali di cantiere e registri di sicurezza in report scritti, liste di azioni e sintesi per il consiglio. Funziona quando l'AI ha le regole e i modelli dell'azienda, impostati una volta in uno spazio condiviso.",
     story=[
         "Un gruppo più grande è entrato nel capitale della tua azienda e con lui è arrivata la reportistica aziendale: il pacchetto mensile per il consiglio, i registri dei mancati infortuni, i toolbox talk, i report di cantiere. Hai provato a sistemare un solo modulo di mancato infortunio con l'AI e hai perso undici ore e duecento prompt.",
         "<strong>Il problema non era l'impegno. Era ripartire da zero in ogni chat.</strong> Uno spazio di lavoro che conosce già la tua azienda, i tuoi modelli e le tue regole di sicurezza trasforma ogni report in una revisione veloce invece che in una battaglia.",
+        "<strong>La scrittura è automatizzata con Claude Code.</strong> Insegno all'azienda a usare insieme Claude Code e Claude Cowork per automatizzare i pacchetti per il consiglio, i registri dei mancati infortuni e i report di cantiere, così il team può gestirlo da solo.",
     ],
     result="Uno spazio AI aziendale è impostato con istruzioni e materiale dei toolbox talk; report al consiglio e sintesi dei thread email sono già operativi. Prossimo passo: il registro mensile di salute e sicurezza trasformato in una sintesi pronta per il consiglio.",
     day=[
@@ -325,12 +333,13 @@ T["09"] = dict(
     sector="Direzione aziendale", country="Africa",
     h1="Un assistente AI per CEO",
     title="Assistente AI per CEO: Report, Slide e Briefing Quotidiano",
-    desc="Come il CEO di un'azienda di 60 persone usa l'AI come capo di gabinetto: slide da schizzi a mano, report vendite e monitoraggio dei concorrenti.",
+    desc="Come il CEO di un'azienda di 60 persone usa Claude come capo di gabinetto: slide da schizzi a mano, report vendite e monitoraggio dei concorrenti.",
     roles=["CEO", "Amministratore delegato", "Fondatore"],
     answer="Un CEO ottiene il massimo dall'AI come capo di gabinetto personale: uno spazio di lavoro che conosce l'azienda, trasforma schizzi in scalette di slide, sintetizza le vendite e osserva i concorrenti. Il CEO continua a prendere ogni decisione.",
     story=[
         "Guidi un'azienda di circa sessanta persone con una rete commerciale che si muove ogni giorno. Le presentazioni ti mangiano le serate. I numeri di vendita che ricevi dicono cosa è successo, non chi rende né quali prodotti si muovono.",
         "<strong>Non devi imparare a programmare. Ti serve l'AI al centro del modo in cui guidi l'azienda.</strong> Due assistenti, impostati una volta, portano con sé il contesto aziendale così ogni richiesta parte da ciò che sai già.",
+        "<strong>Il monitoraggio dei concorrenti è dove si vedono gli strumenti.</strong> Grok legge X. Claude legge la stampa e, tramite un connettore Apify, le pagine LinkedIn pubbliche dei concorrenti. Tutto confluisce in un unico Google Sheet e Claude lo trasforma nel report del lunedì. È la configurazione dietro <a href=\"/blog/monitoraggio-concorrenti-ia.it.html\">un monitoraggio dei concorrenti con l'IA fatto con Claude, Grok e Apify</a>.",
     ],
     result="Alla prima lezione il CEO ha creato due assistenti: uno per le presentazioni, che trasforma schizzi di slide fatti a mano in scalette, e un Assistente CEO con il profilo aziendale, il report vendite e la brochure. Prossimo passo: un report vendite quotidiano per venditore e un monitoraggio regionale dei concorrenti.",
     day=[
@@ -364,12 +373,13 @@ T["10"] = dict(
     sector="Immobiliare residenziale", country="Emirati Arabi Uniti",
     h1="AI per agenti immobiliari",
     title="AI per Agenti Immobiliari: Sistema i Dati, poi Attiva i Tuoi Contatti",
-    desc="Come un agente immobiliare negli Emirati ha sincronizzato contatti e immobili tra fogli di calcolo e AI, e trasformato 5.000 contatti in un piano.",
+    desc="Come un agente immobiliare negli Emirati ha sincronizzato contatti e immobili tra Google Sheets e ChatGPT, e trasformato 5.000 contatti in un piano.",
     roles=["Agente", "Team leader", "Gestione immobili"],
     answer="Gli agenti immobiliari ottengono il massimo dall'AI quando contatti e immobili sono puliti. Con un CRM leggero su fogli di calcolo collegato a uno spazio AI, il passo successivo è il marketing ai contatti esistenti: brand book, landing page e campagne di messaggi.",
     story=[
         "Il tuo piccolo team lavora con fogli di calcolo e uno spazio AI invece di un CRM. Contatti, immobili e dashboard per la direzione hanno smesso di coincidere e nessuno si fidava più dei numeri.",
         "<strong>Fare marketing a 5.000 contatti non funziona con dati rotti.</strong> Quindi la prima cosa è stata sistemare la sincronizzazione. La seconda è trasformare quei contatti in una campagna che la gente voglia leggere.",
+        "Il team lavora con Google Sheets e uno spazio di lavoro ChatGPT; Apps Script sincronizza contatti e immobili tra i due, e Canva serve per il brand book.",
     ],
     result="Dopo la prima sessione la sincronizzazione tra contatti, immobili e dashboard era in gran parte sistemata. L'attenzione si è spostata sul marketing a circa 5.000 contatti esistenti: brand book, landing page e un canale social.",
     day=[
@@ -403,12 +413,13 @@ T["11"] = dict(
     sector="Studio dentistico", country="Stati Uniti",
     h1="AI per titolari di studi dentistici",
     title="AI per Studi Dentistici: Assicurazioni, Procedure, Riunioni",
-    desc="Come il titolare di uno studio dentistico pianifica l'AI per assicurazioni, rettifiche, procedure e riunioni, con pazienti fittizi e privacy.",
+    desc="Come il titolare di uno studio dentistico pianifica Claude per assicurazioni, rettifiche, procedure e riunioni, con pazienti fittizi e privacy.",
     roles=["Titolare dello studio", "Office manager", "Team leader"],
     answer="Gli studi dentistici possono usare subito l'AI per sintesi delle riunioni, procedure e manuali di formazione. Scrivere nel gestionale, per pagamenti assicurativi o rettifiche, richiede prima un'impostazione sicura: un accordo che copra i dati dei pazienti e test su pazienti fittizi.",
     story=[
         "Hai uno studio di dodici persone che funziona già con un sistema di gestione chiaro: riunioni settimanali, scorecard, obiettivi. Usi l'AI in chat. Vuoi che entri nel gestionale dello studio per registrare pagamenti assicurativi e rettifiche, senza rischiare i dati dei pazienti né il sistema stesso.",
         "<strong>La regola è semplice: niente tocca pazienti reali finché non funziona su quelli fittizi.</strong> Per questo il primo progetto è una prova con dati inventati, e l'accordo sui dati dei pazienti arriva prima di qualsiasi messa in funzione.",
+        "Claude è lo strumento che usi già in chat e quello che scrive agende e riassunti dalle trascrizioni delle riunioni; l'API del gestionale dello studio si prova su pazienti fittizi.",
     ],
     result="Primo progetto concordato: una dashboard di prova con pazienti fittizi per testare in sicurezza l'API del gestionale, mentre lo studio ottiene un accordo sui dati dei pazienti per i suoi strumenti AI.",
     day=[
@@ -442,12 +453,13 @@ T["12"] = dict(
     sector="Software gestionale per l'ospitalità", country="Spagna",
     h1="AI per chi lavora nell'ospitalità e costruisce il proprio software",
     title="AI per l'Ospitalità: Costruisci e Possiedi il Tuo Gestionale per Bar",
-    desc="Come un'imprenditrice dell'ospitalità in Spagna porta la sua app per bar fuori da una costosa piattaforma no-code e la trasforma in un SaaS.",
+    desc="Come un'imprenditrice dell'ospitalità in Spagna porta la sua app per bar fuori da Base44, costosa piattaforma no-code, e la trasforma in un SaaS.",
     roles=["Gestione", "Consulente", "Fondatrice"],
     answer="Chi lavora nell'ospitalità può costruire il proprio gestionale con l'AI, ma le piattaforme no-code diventano care man mano che l'uso cresce. La strada tipica è ricostruire un modulo alla volta su uno stack proprio, poi impacchettarlo per altri locali.",
     story=[
         "Gestisci operatività e contabilità di diversi bar e hai costruito un'app per gestirli: finanza, budget, personale, aspetti legali, ordini ai fornitori. Funziona e la usano ogni giorno. Ma la piattaforma no-code su cui gira costa di più ogni mese e la logica si è ingarbugliata.",
         "<strong>L'obiettivo non è solo un hosting più economico. È possedere il prodotto</strong>, perché possa diventare un software che altri bar pagano, insieme all'esperienza che c'è dietro.",
+        "<strong>Lo stack cambia in tre punti.</strong> La prima app gira già fuori da Base44, con Vercel per l'hosting e Supabase per il database. Claude Code ricostruisce i moduli uno alla volta.",
     ],
     result="Una prima app gira già su hosting e database propri, fuori dalla piattaforma no-code. Il piano: dimezzare i costi mensili, ricostruire i moduli uno alla volta e impacchettare un piano base per altri bar.",
     day=[
@@ -481,12 +493,13 @@ T["13"] = dict(
     sector="Contabilità e revisione", country="Europa",
     h1="AI per commercialisti che costruiscono i propri strumenti di revisione",
     title="AI per Commercialisti: il Tuo Software di Revisione",
-    desc="Come una commercialista europea sta passando dall'incollare prompt tra strumenti AI a costruire un MVP strutturato del proprio software di revisione contabile.",
+    desc="Come una commercialista europea passa dall'incollare prompt tra strumenti AI a costruire con Claude Code un MVP del proprio software di revisione contabile.",
     roles=["Commercialista", "Revisore", "Titolare di studio"],
     answer="I commercialisti possono usare l'AI per costruire i propri strumenti, come checklist di revisione e controlli sulle anomalie, senza essere programmatori. Il passo decisivo è passare dal copiare prompt tra chat a un progetto strutturato con un MVP chiaro.",
     story=[
         "Vuoi passare meno tempo sulla routine e più sui nuovi clienti. Hai già costruito uno strumento desktop funzionante per la revisione contabile scrivendo prompt in un'AI e incollandoli in un'altra.",
         "<strong>Funziona, ma non scala.</strong> Il passo successivo è la struttura: un unico posto per la logica, un MVP definito e un'AI che segnala le anomalie mentre tu firmi la revisione.",
+        "<strong>Claude Code è dove va la struttura.</strong> Un unico progetto contiene logica, versioni e test, invece di prompt che viaggiano tra Claude e ChatGPT.",
     ],
     result="Le prime lezioni definiscono l'obiettivo del software e la struttura dell'MVP, così lo strumento cresce con un disegno invece che a forza di copia e incolla.",
     day=[
@@ -520,13 +533,14 @@ T["15"] = dict(
     sector="App di analisi sportiva", country="Europa",
     h1="Video con IA per app e media: da spettatori ad abbonati",
     title="Video con IA per App e Media: da Spettatori ad Abbonati",
-    desc="Come un'app di analisi sportiva con oltre 100.000 iscritti su YouTube pianifica video con IA per trasformare gli spettatori in abbonati che restano.",
+    desc="Come un'app di analisi sportiva con oltre 100.000 iscritti su YouTube pianifica video con Higgsfield per trasformare gli spettatori in abbonati che restano.",
     roles=["Fondatore", "Responsabile marketing", "Responsabile contenuti"],
     answer="Un'app con un canale grande e pochi utenti paganti può usare i video con IA per mostrare il prodotto al lavoro: video brevi che vanno dal pronostico allo strumento, una serie di benvenuto per i primi 30 giorni e Short costruiti con i dati dell'app in più lingue, senza che nessuno del team debba metterci la faccia.",
     story=[
         "Hai costruito un pubblico prima di un'abitudine. Il canale ha oltre 100.000 iscritti, ma le visualizzazioni per iscritto sono basse e solo una piccola parte degli account arriva a pagare. Un canale concorrente con meno iscritti ottiene più del triplo delle visualizzazioni per iscritto con un volto, lo strumento sempre a schermo e un appuntamento fisso ogni settimana.",
         "<strong>La risposta non sono più video. Sono video che portano le persone dal pronostico allo strumento.</strong> Chi impara a usare gli strumenti resta per mesi; chi cerca solo un pronostico se ne va dopo il primo. Per questo ogni video mostra il filtro o lo scanner che ha trovato il pronostico, e un nuovo account riceve la sua serie di video nei primi 30 giorni, quando si decide l'abbonamento.",
         "Il metodo viene da un lavoro precedente per un prediction market sul calcio: partnership con creator in Regno Unito, Spagna e Italia, un database di ogni video pubblicato con le sue visualizzazioni e un report settimanale sulla retention per coorte a 1, 7 e 30 giorni. Un mese di quel programma ha prodotto 28 contenuti dei creator su TikTok e Instagram.",
+        "<strong>Lo stack di questo incarico:</strong> Higgsfield crea l'avatar AI e gli Short di prova (<a href=\"/blog/come-usare-higgsfield-guadagnare-video-ia.it.html\">come uso Higgsfield per guadagnare con i video AI</a>), Remotion genera gli Short da un template e dai dati dell'app, e YouTube Studio e le analytics dell'app mostrano quali video portano un abbonato.",
     ],
     result="Il lavoro parte con un mese di analisi: audit di YouTube Studio incrociato con i dati dell'app, retention per coorte, un link e un codice tracciati per ogni video e ogni creator, un avatar IA pilota con quattro Short di prova, un'analisi del canale concorrente e una lista di creator nel Regno Unito e in America Latina. La produzione segue da gennaio.",
     day=[

@@ -13,12 +13,13 @@ T["01"] = dict(
     sector="Eventos y producción en vivo", country="Italia",
     h1="IA para empresas de eventos y producción en vivo",
     title="IA para Empresas de Eventos: Presupuestos y Briefings en Automático",
-    desc="Cómo una empresa de producción de eventos automatizó el 85–90% de sus presupuestos y briefings con IA. Un día en la vida, qué se construyó y cómo empezar.",
+    desc="Cómo una empresa de producción de eventos automatizó el 85–90% de sus presupuestos y briefings con Claude. Un día en la vida, qué se construyó y cómo empezar.",
     roles=["Dueño", "Jefe de operaciones", "Coordinador de equipo"],
     answer="Una empresa de eventos puede usar la IA para convertir la transcripción de una visita técnica en tres documentos a la vez: un briefing de logística, uno técnico y el presupuesto para el cliente. La clave es una tarifa y unas reglas de descuento por escrito que la IA pueda leer, no un prompt más largo.",
     story=[
         "Diriges un negocio de servicios donde cada trabajo es un presupuesto nuevo, un briefing nuevo y mil piezas en movimiento: especificaciones técnicas para tu equipo y una versión cuidada para el cliente. Le pasaste esto a la IA y se rompía en cuanto el encargo no era simple: formato equivocado, partidas que faltaban, documentos que tu equipo no podía usar.",
         "<strong>El problema nunca fue la herramienta. Era tratar un negocio de 400 eventos al año como un solo prompt.</strong> Cuando el trabajo se dividió en los documentos correctos para cada persona, con una tarifa real y reglas de descuento por escrito, el resultado cambió por completo.",
+        "<strong>Claude y ChatGPT Codex construyen y ejecutan el sistema.</strong> Entra la transcripción de una visita técnica y salen el briefing de logística, el técnico y el presupuesto para el cliente. Claude se configura con <a href=\"/configura-chatgpt-claude-con-tus-archivos.es.html\">tus propios archivos y reglas</a>. Los precios y las facturas viven en Xero, los clientes y los eventos están en el CRM del cliente, y los mensajes y aprobaciones de clientes circulan por WhatsApp Business.",
     ],
     result="El trabajo de presupuestos y briefings funciona ahora automatizado en un 85–90%. El dueño solo interviene en la estrategia y en los casos realmente especiales.",
     day=[
@@ -42,7 +43,7 @@ T["01"] = dict(
     ],
     faq=[
         ("¿Puede la IA hacer presupuestos para una empresa de eventos?", "Sí, si tiene tu tarifa real, tus reglas de descuento y dos o tres presupuestos de ejemplo. Sin eso adivina, y las adivinanzas son lo que se rompe en los trabajos complejos."),
-        ("¿Tengo que cambiar de software?", "No. En este caso se usó el Google Drive que ya tenía el dueño y un proyecto de Claude. Lo nuevo fue poner por escrito reglas que solo existían en su cabeza."),
+        ("¿Tengo que cambiar de software?", "No. La configuración de este caso se apoya en las herramientas que el dueño ya tenía: Xero, el CRM del cliente y WhatsApp Business. Claude y ChatGPT Codex son lo nuevo, junto con poner por escrito reglas que solo existían en su cabeza."),
         ("¿Cuánto tarda en ahorrar tiempo?", "La primera prueba con una transcripción real dio un briefing y un presupuesto utilizables en las primeras clases. Después, casi todo el trabajo es rellenar huecos que la IA deja a la vista, como una tarifa de artistas que faltaba."),
     ],
 )
@@ -52,12 +53,13 @@ T["02"] = dict(
     sector="Permisos y cumplimiento en infraestructuras", country="Proyectos internacionales",
     h1="IA para ingeniería y cumplimiento normativo en infraestructuras",
     title="IA para Ingeniería: Sistemas Verificables, no Chatbots",
-    desc="Cómo un coordinador de permisos de trabajo en proyectos internacionales construyó subsistemas de IA verificables sin pérdida de datos entre sedes.",
+    desc="Cómo un coordinador de permisos de trabajo en proyectos internacionales construyó con Claude Code subsistemas verificables, sin pérdida de datos entre sedes.",
     roles=["Cumplimiento", "Responsable técnico", "Auditor"],
     answer="En ingeniería regulada, la IA es útil cuando se construye como agentes pequeños y verificables, con entradas y reglas definidas, no como una única ventana de chat. Cada agente hace un trabajo y una persona puede comprobar cada traspaso.",
     story=[
         "Trabajas donde un error tiene consecuencias reales: documentación de seguridad, permisos, coordinación entre varias obras, todo bajo inspección. No quieres un chatbot. Quieres un sistema que puedas verificar.",
         "<strong>No se trata de escribir mejores prompts. Se trata de construir un sistema de varios pasos</strong>: agentes que hacen partes concretas del trabajo, con reglas que puedes comprobar y sin pérdidas silenciosas de datos entre pasos.",
+        "<strong>Claude Code construye los agentes y estos se ejecutan en tu propio servidor.</strong> Cada paso escribe en un registro estructurado, así que puedes ver qué se ejecutó, qué regla se aplicó y quién firmó.",
     ],
     result="Subsistemas verificados sin pérdida de datos entre sedes, ahora escalando hacia un sistema de coordinación completo. El cliente ha ampliado el proyecto por iniciativa propia.",
     day=[
@@ -91,12 +93,13 @@ T["03"] = dict(
     sector="Marketing corporativo y producción creativa", country="Italia",
     h1="Producción de vídeo con IA para equipos de marketing internos",
     title="Vídeo con IA para Equipos de Marketing: un Flujo de Producción Real",
-    desc="Cómo un responsable de marketing montó un flujo de vídeo con IA coherente: fichas de personajes y localizaciones, plan de cámara y entrega real.",
+    desc="Cómo un responsable de marketing montó un flujo de vídeo con IA y Seedance 2.5: fichas de personajes y localizaciones, plan de cámara y entrega real.",
     roles=["Director creativo", "Responsable de contenidos", "Gestor de campañas"],
     answer="El vídeo con IA parece profesional cuando fijas personajes y localizaciones antes de generar nada y sigues un plan de cámara por escrito. Las fichas de coherencia y el plan de planos importan más que la herramienta de vídeo que elijas.",
     story=[
         "Eres responsable de lo que publica tu empresa, y eso ya incluye vídeo. Probaste herramientas de vídeo con IA y chocaste enseguida con el problema: personajes y lugares cambian de un plano a otro y nada tiene nivel para llevar la marca.",
         "<strong>La solución no es una herramienta mejor. Es la disciplina de una producción real</strong>: fijar primero la coherencia de personajes y localizaciones y rodar con un plan de cámara en lugar de prompts sueltos.",
+        "<strong>Venice es donde se producen los vídeos, con Kling y <a href=\"/blog/seedance-2-5-para-pequenas-empresas.html\">Seedance 2.5</a> como modelos de vídeo.</strong> Cada plano se genera a partir de las fichas bloqueadas de personajes y localizaciones, y el plan de cámara decide si lo toma Kling o Seedance 2.5. Claude escribe el guion y lo divide en planos, y CapCut mantiene unido el montaje.",
     ],
     result="Flujo de producción completo: sistema de coherencia, plan de cámara y una pieza real usada en una campaña de la empresa en un gran evento del sector.",
     day=[
@@ -130,12 +133,13 @@ T["04"] = dict(
     sector="Servicios freelance", country="Suiza y otros",
     h1="IA para freelancers que trabajan con varios clientes",
     title="IA para Freelancers con Varios Clientes: Informes y Administración",
-    desc="Cómo los freelancers con varios clientes usan la IA para dejar de rehacer informes y administración a mano: informes en vivo, facturas y clientes.",
+    desc="Cómo los freelancers con varios clientes usan Claude para dejar de rehacer informes y administración a mano: informes en vivo, facturas y clientes.",
     roles=["Consultor", "Freelance", "Asistente virtual"],
     answer="Un freelance con varios clientes saca más partido a la IA construyendo un único sistema reutilizable alrededor del trabajo que repite cada mes, como informes, facturas y listas de clientes, conectado a datos reales en lugar de copiar y pegar.",
     story=[
         "Atiendes a varios clientes a la vez y gran parte de tu semana se va en trabajo que no hace crecer a nadie: el mismo resumen rehecho a mano, facturas, listas de clientes. Sabes que la IA debería encargarse. No has tenido tiempo de montarlo bien.",
         "<strong>La clave no es una herramienta de IA genérica. Es un sistema construido alrededor de tu forma real de trabajar</strong>, conectado a datos reales y reutilizado con cada cliente en lugar de empezar de cero cada mes.",
+        "Claude construye el sistema de informes, incluidos los paneles HTML interactivos que sustituyeron al informe mensual hecho a mano, y Google Sheets forma parte del conjunto para los datos y las listas de clientes.",
     ],
     result="Un freelance pasó de un informe mensual hecho a mano a un sistema de informes interactivo con datos en vivo, y ganó un cliente nuevo en parte gracias a él. Otro, en Suiza, está convirtiendo una herramienta de facturación hecha por él para un negocio de fitness en agentes que colaboran.",
     day=[
@@ -169,12 +173,13 @@ T["05"] = dict(
     sector="Ventas y desarrollo de negocio", country="Europa",
     h1="IA para profesionales de ventas y desarrollo de negocio",
     title="IA para Comerciales: Prospección e Investigación sin Sonar a Robot",
-    desc="Un flujo de IA para account executives, SDRs y consultores: prospección más inteligente, mensajes personalizados e investigación previa a la llamada en minutos.",
+    desc="Flujo con Claude para account executives, SDRs y consultores: prospección más inteligente, mensajes personalizados e investigación previa a la llamada.",
     roles=["Account executive", "SDR", "Consultor"],
     answer="Los comerciales sacan más partido a la IA en la investigación y la preparación: estudiar cuentas, preparar llamadas y primeros borradores de mensajes. Lo humano sigue siendo la relación y el criterio sobre qué decir.",
     story=[
         "Eres bueno en lo tuyo. Pero los mejores de tu entorno usan la IA para prospectar mejor, personalizar más rápido e investigar más a fondo, y la distancia crece cada trimestre.",
         "<strong>Tienes el instinto y las relaciones. Te faltan las herramientas adecuadas encima.</strong> No prompts genéricos: un flujo construido sobre cómo vendes tú.",
+        "Claude hace la investigación de cuentas y los primeros borradores, LinkedIn es donde se investiga a prospectos y cuentas, y tu CRM y los grabadores de llamadas recogen el resumen de la llamada y los siguientes pasos.",
     ],
     result="Objetivo fijado en el trabajo conjunto: reducir la investigación previa a cada llamada de 45 minutos a 5.",
     day=[
@@ -208,12 +213,13 @@ T["06"] = dict(
     sector="Transición entre sectores", country="España",
     h1="Coaching de carrera con IA para quien cambia de sector",
     title="Coaching de Carrera con IA para Cambiar de Sector",
-    desc="Cómo alguien que cambia de carrera usa la IA para buscar empleo con datos: salarios, empresas objetivo y posicionamiento en tres tipos de puesto.",
+    desc="Cómo alguien que cambia de carrera usa Claude para buscar empleo con datos: salarios, empresas objetivo y posicionamiento en tres tipos de puesto.",
     roles=["Cambio de carrera", "Varios sectores", "Reposicionamiento"],
     answer="Quien cambia de carrera puede usar la IA para investigar cuánto pagan y qué piden los puestos objetivo, preparar una lista de empresas y reescribir un perfil variado como una sola historia clara. El valor está en los datos, no en un CV más bonito.",
     story=[
         "Has hecho trabajo de verdad en más de un mundo, y esa variedad es un activo. Nadie te ha enseñado a contarlo, así que se lee como dispersión en lugar de intención.",
         "<strong>No es un retoque del CV. Es construir un argumento con datos</strong>: qué pagan y qué piden esos puestos, y un posicionamiento que convierte tu trayectoria en tu ventaja.",
+        "Todo tu historial laboral vive en un solo proyecto de Claude, así que la investigación, el CV de cada categoría de puesto y la preparación de entrevistas parten de la misma fuente.",
     ],
     result="Un argumento con datos en tres categorías de puesto, con salarios reales de referencia, listas de empresas objetivo, una web personal y un posicionamiento para cada una.",
     day=[
@@ -247,12 +253,13 @@ T["07"] = dict(
     sector="Instalaciones eléctricas", country="Australia",
     h1="IA para electricistas y empresas de oficios",
     title="IA para Electricistas y Oficios: Encuentra Dinero Perdido",
-    desc="Cómo una empresa eléctrica en Australia conectó la IA a su gestión y contabilidad para detectar trabajos sin cobrar y leads sin atender.",
+    desc="Cómo una empresa eléctrica en Australia conectó HubSpot y Xero a Claude para detectar trabajos sin cobrar y leads sin atender.",
     roles=["Dueño", "Director general", "Oficina"],
-    answer="Una empresa de oficios puede conectar la IA a su software de gestión de trabajos y de contabilidad para detectar trabajos terminados sin cobrar, leads que nadie siguió y trabajos sin notas. El valor está en encontrar fugas, no en contar trabajos.",
+    answer="Una empresa de oficios puede conectar Claude a su CRM (HubSpot) y a su contabilidad (Xero) para detectar trabajos terminados sin cobrar, leads que nadie siguió y trabajos sin notas. El valor está en encontrar fugas, no en contar trabajos.",
     story=[
         "Tienes un equipo de técnicos en la calle y un equipo de oficina. Los leads llegan por correo, formulario web y WhatsApp; los trabajos viven en tu software y el dinero en tu contabilidad. Solo te enteras de que algo se escapó cuando un cliente se queja o falta caja.",
         "<strong>Un trabajo puede valer más que diez. Así que la pregunta no es cuántos trabajos hiciste.</strong> Es qué dinero está atascado, qué lead no llamó nadie y quién del equipo necesita ayuda.",
+        "<strong>En este caso el CRM es HubSpot, la herramienta de contabilidad es Xero y Claude está conectado a ambos.</strong> En su primera prueba, Claude leyó HubSpot y Xero a la vez y detectó un pago vencido que el dueño no conocía; la siguiente ejecución encontró un lead que nadie había trabajado. Es la misma idea que <a href=\"/blog/chatgpt-contabilidad-quickbooks-xero-pymes.es.html\">conectar un asistente de IA a Xero</a>, hecha aquí con conectores oficiales.",
     ],
     result="En su primera prueba, el espacio de trabajo con IA detectó un pago vencido que el dueño no conocía; la siguiente encontró un lead que nadie había trabajado. Un informe semanal de trabajos de inmobiliarias pasó de unos cinco minutos a uno.",
     day=[
@@ -275,7 +282,7 @@ T["07"] = dict(
         "Un panel visual para dueño y director, pensado para el móvil",
     ],
     faq=[
-        ("¿Se puede conectar la IA a ServiceM8 y Xero?", "Sí. En este caso ambos se conectaron a Claude con conectores oficiales, así que los informes leen datos de trabajos y contabilidad en vivo en lugar de exportaciones."),
+        ("¿Se puede conectar la IA a HubSpot y Xero?", "Sí. En este caso ambos se conectaron a Claude con conectores oficiales, así que los informes leen datos del CRM y de contabilidad en vivo en lugar de exportaciones."),
         ("¿Qué debería vigilar con IA una empresa de oficios?", "El dinero atascado entre «trabajo hecho» y «cobrado», los leads sin seguimiento, los trabajos sin notas y los trabajos sin tipo de cliente. El número de trabajos importa menos."),
         ("¿Necesito un programador?", "No para empezar. Los conectores y un proyecto bien escrito cubren los primeros meses. La automatización y las API llegan después, cuando sabes qué informes usas de verdad."),
     ],
@@ -286,12 +293,13 @@ T["08"] = dict(
     sector="Fachadas y revestimientos", country="Reino Unido",
     h1="IA para operaciones de construcción e informes de seguridad y salud",
     title="IA para Empresas de Construcción: Informes y Seguridad",
-    desc="Cómo el director de operaciones de una empresa de fachadas usa la IA para informes al consejo, incidentes, seguridad y actas de visita de obra.",
+    desc="Cómo el director de operaciones de una empresa de fachadas usa Claude Code para informes al consejo, incidentes, seguridad y actas de visita de obra.",
     roles=["Director de operaciones", "Responsable de seguridad", "Jefe de obra"],
     answer="Los equipos de construcción pueden usar la IA para convertir notas de voz de obra y registros de seguridad en informes, listas de acciones y resúmenes para el consejo. Funciona cuando la IA tiene las reglas y plantillas de tu empresa, configuradas una vez en un espacio compartido.",
     story=[
         "Un grupo más grande entró en el capital de tu empresa, y con él llegaron los informes corporativos: el dossier mensual del consejo, el registro de incidentes, las charlas de seguridad, los informes de obra. Intentaste arreglar un solo formulario de incidente con IA y perdiste once horas y doscientos prompts.",
         "<strong>El problema no era el esfuerzo. Era empezar cada chat de cero.</strong> Un espacio de trabajo que ya conoce tu empresa, tus plantillas y tus normas de seguridad convierte cada informe en una revisión corta en lugar de una pelea.",
+        "<strong>La redacción se automatiza con Claude Code.</strong> Enseño a la empresa a usar Claude Code y Claude Cowork juntos para automatizar los informes al consejo, los registros de incidentes y los informes de obra, para que el equipo pueda manejarlo solo.",
     ],
     result="Hay un espacio de IA de empresa configurado con instrucciones y material de charlas de seguridad; ya funcionan el informe al consejo y los resúmenes de hilos de correo. Siguiente paso: el libro mensual de seguridad y salud convertido en un resumen listo para el consejo.",
     day=[
@@ -325,12 +333,13 @@ T["09"] = dict(
     sector="Dirección general", country="África",
     h1="Un asistente de IA para CEOs",
     title="Asistente de IA para CEOs: Informes, Slides y Briefing Diario",
-    desc="Cómo el CEO de una empresa de 60 personas usa la IA como jefe de gabinete: diapositivas desde bocetos, informes de ventas y vigilancia de rivales.",
+    desc="Cómo el CEO de una empresa de 60 personas usa Claude como jefe de gabinete: diapositivas desde bocetos, informes de ventas y vigilancia de rivales.",
     roles=["CEO", "Director general", "Fundador"],
     answer="Un CEO saca más partido a la IA como jefe de gabinete personal: un espacio de trabajo que conoce la empresa, convierte bocetos en esquemas de diapositivas, resume las ventas y vigila a la competencia. El CEO sigue tomando todas las decisiones.",
     story=[
         "Diriges una empresa de unas sesenta personas con un equipo comercial que se mueve cada día. Las presentaciones se comen tus noches. Los números de ventas que recibes dicen qué pasó, no quién rinde ni qué productos se mueven.",
         "<strong>No necesitas aprender a programar. Necesitas la IA en el centro de cómo diriges.</strong> Dos asistentes, configurados una vez, llevan el contexto de la empresa para que cada petición empiece desde lo que ya sabes.",
+        "<strong>La vigilancia de competidores es donde se ven las herramientas.</strong> Grok lee X. Claude lee la prensa y, mediante un conector de Apify, las páginas públicas de LinkedIn de los competidores. Todo llega a una sola hoja de Google Sheets y Claude lo convierte en el informe del lunes. Es la configuración detrás de <a href=\"/blog/vigilancia-competidores-ia.es.html\">una vigilancia de competidores con IA con Claude, Grok y Apify</a>.",
     ],
     result="En la primera clase el CEO creó dos asistentes: un Asistente de Presentaciones que convierte bocetos de diapositivas hechos a mano en esquemas, y un Asistente de CEO con el dossier de la empresa, el informe de ventas y el folleto. Siguiente: un informe diario de ventas por comercial y una vigilancia regional de la competencia.",
     day=[
@@ -364,12 +373,13 @@ T["10"] = dict(
     sector="Inmobiliaria residencial", country="Emiratos Árabes Unidos",
     h1="IA para agentes inmobiliarios",
     title="IA para Agentes Inmobiliarios: Datos Ordenados y Más Leads",
-    desc="Cómo un agente inmobiliario en los Emiratos sincronizó leads e inmuebles entre hojas de cálculo e IA y convirtió 5.000 contactos en un plan.",
+    desc="Cómo un agente inmobiliario en los Emiratos sincronizó leads e inmuebles entre Google Sheets y ChatGPT y convirtió 5.000 contactos en un plan.",
     roles=["Agente", "Jefe de equipo", "Gestor de inmuebles"],
     answer="Los agentes inmobiliarios sacan más partido a la IA cuando sus leads e inmuebles están limpios. Con un CRM ligero en hojas de cálculo conectado a un espacio de IA, el siguiente paso es el marketing a los contactos existentes: manual de marca, landing page y campañas de mensajes.",
     story=[
         "Tu pequeño equipo funciona con hojas de cálculo y un espacio de IA en lugar de un CRM. Los leads, los inmuebles y los paneles para dirección dejaron de cuadrar, y nadie se fiaba de los números.",
         "<strong>Hacer marketing a 5.000 contactos no funciona con datos rotos.</strong> Así que lo primero fue arreglar la sincronización. Lo segundo, convertir esos contactos en una campaña que la gente quiera leer.",
+        "El equipo trabaja con Google Sheets y un espacio de trabajo de ChatGPT; Apps Script sincroniza leads e inmuebles entre ambos, y Canva se usa para el libro de marca.",
     ],
     result="Tras la primera sesión, la sincronización entre leads, inmuebles y paneles quedó prácticamente resuelta. El foco pasó al marketing a unos 5.000 contactos existentes: manual de marca, landing page y un canal social.",
     day=[
@@ -403,12 +413,13 @@ T["11"] = dict(
     sector="Clínica dental", country="Estados Unidos",
     h1="IA para dueños de clínicas dentales",
     title="IA para Clínicas Dentales: Seguros, Protocolos y Reuniones",
-    desc="Cómo el dueño de una clínica dental planifica la IA para seguros, ajustes de cuenta, protocolos y reuniones, con pacientes ficticios y privacidad.",
+    desc="Cómo el dueño de una clínica dental planifica Claude para seguros, ajustes de cuenta, protocolos y reuniones, con pacientes ficticios y privacidad.",
     roles=["Dueño de la clínica", "Gerente", "Responsable de equipo"],
     answer="Las clínicas dentales pueden usar ya la IA para resúmenes de reuniones, protocolos y manuales de formación. Escribir en el software de gestión, para pagos de seguros o ajustes, necesita antes una configuración segura: un acuerdo que cubra los datos de pacientes y pruebas con pacientes ficticios.",
     story=[
         "Tienes una clínica de doce personas que ya funciona con un sistema de gestión claro: reuniones semanales, cuadros de mando, objetivos. Usas la IA en el chat. Quieres que entre en el software de la clínica para registrar pagos de seguros y ajustes, sin arriesgar los datos de pacientes ni el propio sistema.",
         "<strong>La regla es simple: nada toca a pacientes reales hasta que funciona con pacientes ficticios.</strong> Por eso el primer proyecto es una prueba de concepto con datos inventados, y el acuerdo sobre datos de pacientes llega antes de poner nada en marcha.",
+        "Claude es la herramienta que ya usas en el chat y la que redacta agendas y resúmenes a partir de las transcripciones de las reuniones; la API del software de gestión de la clínica se prueba con pacientes ficticios.",
     ],
     result="Primer proyecto acordado: un panel de prueba con pacientes ficticios para probar con seguridad la API del software de la clínica, mientras la clínica cierra un acuerdo de datos de pacientes para sus herramientas de IA.",
     day=[
@@ -442,12 +453,13 @@ T["12"] = dict(
     sector="Software de gestión para hostelería", country="España",
     h1="IA para hosteleros que construyen su propio software",
     title="IA para Hostelería: tu Propio Software de Gestión de Bares",
-    desc="Cómo una profesional de la hostelería en España saca su app de gestión de bares de una plataforma no-code cara y la convierte en un SaaS.",
+    desc="Cómo una profesional de la hostelería en España saca su app de gestión de bares de Base44, una plataforma no-code cara, y la convierte en un SaaS.",
     roles=["Operadora", "Consultora", "Fundadora"],
     answer="Los hosteleros pueden construir su propio software de gestión con IA, pero las plataformas no-code se encarecen al crecer el uso. El camino habitual es reconstruir un módulo cada vez en un stack propio y después empaquetarlo para otros locales.",
     story=[
         "Llevas las operaciones y la contabilidad de varios bares y construiste una app para gestionarlos: finanzas, presupuestos, personal, temas legales, pedidos a proveedores. Funciona y la gente la usa a diario. Pero la plataforma no-code donde vive cuesta más cada mes y la lógica se ha ido enredando.",
         "<strong>El objetivo no es solo un alojamiento más barato. Es ser dueña del producto</strong>, para que pueda convertirse en un software por el que otros bares paguen, junto con la experiencia que hay detrás.",
+        "<strong>La pila cambia en tres puntos.</strong> La primera app ya funciona fuera de Base44, con Vercel para el alojamiento y Supabase para la base de datos. Claude Code reconstruye los módulos uno a uno.",
     ],
     result="Una primera app ya funciona con su propio alojamiento y base de datos, fuera de la plataforma no-code. El plan: reducir a la mitad el coste mensual, reconstruir los módulos uno a uno y empaquetar un plan de entrada para otros bares.",
     day=[
@@ -481,12 +493,13 @@ T["13"] = dict(
     sector="Contabilidad y auditoría", country="Europa",
     h1="IA para contables que construyen sus propias herramientas de auditoría",
     title="IA para Contables: tu Propio Software de Auditoría",
-    desc="Cómo una contable europea está pasando de pegar prompts entre herramientas de IA a construir un MVP estructurado de su propio software de auditoría legal.",
+    desc="Cómo una contable europea pasa de pegar prompts entre herramientas de IA a construir con Claude Code un MVP de su propio software de auditoría legal.",
     roles=["Contable", "Auditora", "Socia de despacho"],
     answer="Los contables pueden usar la IA para construir sus propias herramientas, como listas de comprobación de auditoría y detección de anomalías, sin ser programadores. El paso que importa es pasar de copiar prompts entre chats a un proyecto estructurado con un MVP claro.",
     story=[
         "Quieres dedicar menos tiempo a la rutina y más a clientes nuevos. Ya construiste una herramienta de escritorio que funciona para auditorías legales escribiendo prompts en una IA y pegándolos en otra.",
         "<strong>Funciona, pero no escala.</strong> El siguiente paso es estructura: un único sitio para la lógica, un MVP definido y una IA que señala anomalías mientras tú firmas la auditoría.",
+        "<strong>Claude Code es donde va la estructura.</strong> Un proyecto guarda la lógica, las versiones y las pruebas, en lugar de prompts que viajan entre Claude y ChatGPT.",
     ],
     result="Las primeras clases definen el objetivo del software y la estructura del MVP, para que la herramienta crezca con intención y no a base de copiar y pegar.",
     day=[
@@ -520,13 +533,14 @@ T["15"] = dict(
     sector="App de análisis deportivo", country="Europa",
     h1="Vídeo con IA para apps y medios: de espectadores a suscriptores",
     title="Vídeo con IA para Apps y Medios: de Espectadores a Suscriptores",
-    desc="Cómo una app de análisis deportivo con más de 100.000 suscriptores en YouTube planifica vídeo con IA para convertir espectadores en suscriptores que se quedan.",
+    desc="Cómo una app de análisis deportivo con más de 100.000 suscriptores en YouTube planifica vídeo con Higgsfield para convertir espectadores en suscriptores.",
     roles=["Fundador", "Responsable de marketing", "Responsable de contenidos"],
     answer="Una app con un canal grande y pocos usuarios de pago puede usar el vídeo con IA para enseñar el producto trabajando: vídeos cortos que van del tip a la herramienta, una serie de bienvenida para los primeros 30 días y Shorts creados con los propios datos de la app en varios idiomas, sin que nadie del equipo tenga que salir en cámara.",
     story=[
         "Construiste una audiencia antes que un hábito. El canal tiene más de 100.000 suscriptores, pero las visualizaciones por suscriptor son bajas y solo una pequeña parte de las cuentas llega a pagar. Un canal competidor con menos suscriptores consigue más del triple de visualizaciones por suscriptor con una cara, la herramienta siempre en pantalla y una cita fija cada semana.",
         "<strong>La respuesta no son más vídeos. Son vídeos que llevan a la gente del tip a la herramienta.</strong> Quien aprende a usar las herramientas se queda meses; quien solo quiere un tip se va después del primero. Por eso cada vídeo enseña el filtro o el escáner que encontró el tip, y una cuenta nueva recibe su propia serie de vídeos en los primeros 30 días, cuando se decide la suscripción.",
         "El método viene de un trabajo anterior para un mercado de predicciones de fútbol: alianzas con creadores en Reino Unido, España e Italia, una base de datos de cada vídeo publicado con sus visualizaciones y un informe semanal de retención por cohortes a 1, 7 y 30 días. Un mes de ese programa produjo 28 publicaciones de creadores en TikTok e Instagram.",
+        "<strong>La pila de este encargo:</strong> Higgsfield crea el avatar de IA y los Shorts de prueba (<a href=\"/blog/como-usar-higgsfield-ganar-dinero-videos-ia.es.html\">cómo uso Higgsfield para ganar dinero con vídeos de IA</a>), Remotion genera los Shorts a partir de una plantilla y los datos de la app, y YouTube Studio y las analíticas de la app muestran qué vídeos aportan un suscriptor.",
     ],
     result="El trabajo empieza con un mes de análisis: auditoría de YouTube Studio cruzada con los datos de la app, retención por cohortes, un enlace y un código de seguimiento para cada vídeo y cada creador, un avatar de IA piloto con cuatro Shorts de prueba, un análisis del canal competidor y una lista de creadores en Reino Unido y Latinoamérica. La producción sigue desde enero.",
     day=[
