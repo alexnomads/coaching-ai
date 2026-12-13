@@ -59,7 +59,7 @@ T["02"] = dict(
     story=[
         "Lavori dove un errore ha conseguenze reali: documentazione di sicurezza, permessi, coordinamento tra più cantieri, tutto sotto controllo. Non vuoi un chatbot. Vuoi un sistema che puoi verificare.",
         "<strong>Non si tratta di scrivere prompt migliori. Si tratta di costruire un sistema a più passaggi</strong>: agenti che gestiscono parti definite del lavoro, con regole controllabili e nessuna perdita silenziosa di dati tra un passaggio e l'altro.",
-        "<strong>Claude Code costruisce gli agenti, che girano sul tuo server.</strong> Ogni passaggio scrive in un log strutturato, così vedi cosa è girato, quale regola è stata applicata e chi ha firmato.",
+        "<strong>Claude Code costruisce gli agenti, che girano sul tuo server.</strong> Qui quel server è un <a href=\"https://www.hostinger.com?REFERRALCODE=6XXCOLIVIGCZ\" target=\"_blank\" rel=\"noopener sponsored nofollow\">VPS Hostinger</a> (link di affiliazione: posso ricevere una commissione senza costi aggiuntivi per te). Ogni passaggio scrive in un log strutturato, così vedi cosa è girato, quale regola è stata applicata e chi ha firmato.",
     ],
     result="Sottosistemi verificati senza perdita di dati tra i cantieri, ora in crescita verso un sistema di coordinamento completo. Il cliente ha poi ampliato il progetto di sua iniziativa.",
     day=[
@@ -179,14 +179,14 @@ T["05"] = dict(
     story=[
         "Sei bravo nel tuo lavoro. Ma i migliori intorno a te usano l'AI per fare prospecting meglio, personalizzare più in fretta e approfondire di più, e il distacco cresce ogni trimestre.",
         "<strong>Hai l'istinto e le relazioni. Ti mancano gli strumenti giusti sopra.</strong> Non prompt generici: un flusso costruito su come vendi tu.",
-        "Claude fa la ricerca sugli account e le prime bozze, LinkedIn è dove si ricercano prospect e account, e il tuo CRM e i registratori di chiamate raccolgono il riassunto della call e i prossimi passi.",
+        "Claude fa la ricerca sugli account e le prime bozze, LinkedIn è dove si ricercano prospect e account, e HubSpot e i registratori di chiamate raccolgono il riassunto della call e i prossimi passi.",
     ],
     result="Obiettivo fissato nel percorso: ridurre la ricerca prima di ogni call da 45 minuti a 5.",
     day=[
         ("08:00", "Scorri LinkedIn cercando chi chiamare.", "C'è una lista corta di account con un motivo per chiamare oggi."),
         ("09:30", "Ogni email parte da una pagina bianca.", "Le prime bozze usano dettagli reali dell'account. Tu le rendi tue."),
         ("12:00", "45 minuti di preparazione prima di una call.", "Cinque minuti con una scheda di una pagina: azienda, persona, obiezioni probabili."),
-        ("15:00", "Dopo la call gli appunti restano nella tua testa.", "Il riepilogo e i prossimi passi si scrivono da soli nel CRM."),
+        ("15:00", "Dopo la call gli appunti restano nella tua testa.", "Il riepilogo e i prossimi passi si scrivono da soli in HubSpot."),
         ("17:30", "Ti chiedi come faccia il migliore del team.", "Adesso lo sai."),
     ],
     signals=[

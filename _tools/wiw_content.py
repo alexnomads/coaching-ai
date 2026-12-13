@@ -69,7 +69,7 @@ P.append(dict(
     story=[
         "You work where getting it wrong has real consequences: safety documentation, permits, coordination across several sites, all under scrutiny. You don't want a chatbot. You want a system you can verify.",
         "<strong>This isn't about typing better prompts. It's about building a multi-step system</strong>: agents that handle defined pieces of the work, with rules you can check and no silent data loss between steps.",
-        "<strong>Claude Code builds the agents, and they run on your own server.</strong> Every step writes to a structured log, so you can see what ran, which rule applied and who signed.",
+        "<strong>Claude Code builds the agents, and they run on your own server.</strong> Here that server is a <a href=\"https://www.hostinger.com?REFERRALCODE=6XXCOLIVIGCZ\" target=\"_blank\" rel=\"noopener sponsored nofollow\">Hostinger VPS</a> (referral link: I may earn a commission at no extra cost to you). Every step writes to a structured log, so you can see what ran, which rule applied and who signed.",
     ],
     result="Verified sub-systems with zero data loss between sites, now scaling toward a full coordinating system. The client has since expanded the project on their own initiative.",
     day=[
@@ -91,7 +91,7 @@ P.append(dict(
         "A framework to scale from one working piece to a coordinated system",
         "Confidence in exactly what the system is doing at every step",
     ],
-    tools=["Claude Code", "Self-hosted agents (VPS)", "Structured logs"],
+    tools=["Claude Code", "Hostinger VPS (self-hosted agents)", "Structured logs"],
     faq=[
         ("Is AI safe for permit-to-work and compliance documents?", "It can be, when every agent has narrow rules and every output is checked by a person before it counts. The AI drafts and flags; the qualified person approves."),
         ("Should regulated teams use self-hosted AI?", "Often yes, for data control. Agents on your own server keep documents out of consumer chat apps and give you a full log of what ran."),
@@ -196,14 +196,14 @@ P.append(dict(
     story=[
         "You're good at what you do. But the top performers around you use AI to prospect smarter, personalise faster and research deeper, and the gap widens every quarter.",
         "<strong>You have the instinct and the relationships. You need the right tools on top of them.</strong> Not generic prompts: a workflow built around how you actually sell.",
-        "Claude does the account research and the first drafts, LinkedIn is where prospects and accounts get researched, and your CRM and call recorders catch the call summary and next steps.",
+        "Claude does the account research and the first drafts, LinkedIn is where prospects and accounts get researched, and HubSpot and your call recorders catch the call summary and next steps.",
     ],
     result="Goal set in the engagement: cut pre-call research from 45 minutes to 5.",
     day=[
         ("08:00", "You scroll LinkedIn looking for who to call.", "A short list of accounts with a reason to call today is ready."),
         ("09:30", "Each email starts from a blank page.", "First drafts use real details from the account. You make them yours."),
         ("12:00", "45 minutes of prep before a call.", "Five minutes with a one-page brief: company, person, likely objections."),
-        ("15:00", "Notes stay in your head after the call.", "The call summary and next steps write themselves into your CRM."),
+        ("15:00", "Notes stay in your head after the call.", "The call summary and next steps write themselves into HubSpot."),
         ("17:30", "You wonder how the top rep does it.", "Now you know."),
     ],
     signals=[
@@ -218,7 +218,7 @@ P.append(dict(
         "A pre-call research system: 5 minutes instead of 45",
         "A way to position your AI fluency with clients",
     ],
-    tools=["Claude", "LinkedIn", "Your CRM", "Call recorders"],
+    tools=["Claude", "LinkedIn", "HubSpot", "Call recorders"],
     faq=[
         ("How do salespeople use AI without sounding robotic?", "Use AI for research and structure, then write the opening line and the ask yourself. Specific details about the person beat any template."),
         ("What's the fastest AI win in sales?", "Pre-call research. A one-page brief on the company and person, built from public sources, saves the most time in the first week."),

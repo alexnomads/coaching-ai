@@ -59,7 +59,7 @@ T["02"] = dict(
     story=[
         "Trabajas donde un error tiene consecuencias reales: documentación de seguridad, permisos, coordinación entre varias obras, todo bajo inspección. No quieres un chatbot. Quieres un sistema que puedas verificar.",
         "<strong>No se trata de escribir mejores prompts. Se trata de construir un sistema de varios pasos</strong>: agentes que hacen partes concretas del trabajo, con reglas que puedes comprobar y sin pérdidas silenciosas de datos entre pasos.",
-        "<strong>Claude Code construye los agentes y estos se ejecutan en tu propio servidor.</strong> Cada paso escribe en un registro estructurado, así que puedes ver qué se ejecutó, qué regla se aplicó y quién firmó.",
+        "<strong>Claude Code construye los agentes y estos se ejecutan en tu propio servidor.</strong> Aquí ese servidor es un <a href=\"https://www.hostinger.com?REFERRALCODE=6XXCOLIVIGCZ\" target=\"_blank\" rel=\"noopener sponsored nofollow\">VPS de Hostinger</a> (enlace de afiliado: puedo recibir una comisión sin coste extra para ti). Cada paso escribe en un registro estructurado, así que puedes ver qué se ejecutó, qué regla se aplicó y quién firmó.",
     ],
     result="Subsistemas verificados sin pérdida de datos entre sedes, ahora escalando hacia un sistema de coordinación completo. El cliente ha ampliado el proyecto por iniciativa propia.",
     day=[
@@ -179,14 +179,14 @@ T["05"] = dict(
     story=[
         "Eres bueno en lo tuyo. Pero los mejores de tu entorno usan la IA para prospectar mejor, personalizar más rápido e investigar más a fondo, y la distancia crece cada trimestre.",
         "<strong>Tienes el instinto y las relaciones. Te faltan las herramientas adecuadas encima.</strong> No prompts genéricos: un flujo construido sobre cómo vendes tú.",
-        "Claude hace la investigación de cuentas y los primeros borradores, LinkedIn es donde se investiga a prospectos y cuentas, y tu CRM y los grabadores de llamadas recogen el resumen de la llamada y los siguientes pasos.",
+        "Claude hace la investigación de cuentas y los primeros borradores, LinkedIn es donde se investiga a prospectos y cuentas, y HubSpot y los grabadores de llamadas recogen el resumen de la llamada y los siguientes pasos.",
     ],
     result="Objetivo fijado en el trabajo conjunto: reducir la investigación previa a cada llamada de 45 minutos a 5.",
     day=[
         ("08:00", "Repasas LinkedIn buscando a quién llamar.", "Tienes una lista corta de cuentas con un motivo para llamar hoy."),
         ("09:30", "Cada correo empieza en blanco.", "Los primeros borradores usan detalles reales de la cuenta. Tú los haces tuyos."),
         ("12:00", "45 minutos de preparación antes de una llamada.", "Cinco minutos con una ficha de una página: empresa, persona, objeciones probables."),
-        ("15:00", "Las notas se quedan en tu cabeza después de la llamada.", "El resumen y los próximos pasos se escriben solos en tu CRM."),
+        ("15:00", "Las notas se quedan en tu cabeza después de la llamada.", "El resumen y los próximos pasos se escriben solos en HubSpot."),
         ("17:30", "Te preguntas cómo lo hace el mejor del equipo.", "Ahora lo sabes."),
     ],
     signals=[
