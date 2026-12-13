@@ -528,6 +528,44 @@ T["13"] = dict(
     ],
 )
 
+T["14"] = dict(
+    slug="costruttori-edili", persona="Il <em>Costruttore</em> Edile", persona_plain="Il Costruttore Edile",
+    sector="Edilizia commerciale", country="Regno Unito",
+    h1="AI per costruttori edili: l'amministrazione d'ufficio dal cantiere",
+    title="AI per Costruttori Edili: CIS, IVA e Amministrazione",
+    desc="Come un costruttore edile britannico toglie ricevute, IVA, CIS, email e report dal tavolo della cucina con un assistente ChatGPT. Una giornata tipo.",
+    roles=["Costruttore", "Capocantiere", "Titolare"],
+    answer="Un costruttore che passa la giornata in cantiere può affidare gran parte dell'amministrazione d'ufficio a un assistente AI che conosce l'azienda: ricevute, IVA, imposte dei subappaltatori (CIS), email e report. Costruito un blocco alla volta, porta le carte della sera fuori dal tavolo della cucina.",
+    story=[
+        "Sei in cantiere dalle 6 alle 17 e ti definisci un dinosauro con i computer. L'amministrazione arriva la sera: circa 53 ore al mese tra ricevute, IVA, dichiarazioni CIS, email e report.",
+        "<strong>Non devi imparare un sistema nuovo. Devi passare l'amministrazione a piccoli blocchi, uno alla volta.</strong> L'assistente è un Progetto ChatGPT che conosce la tua azienda, e ogni passaggio va clic dopo clic così puoi gestirlo da solo. Xero e Dext, i tuoi strumenti di contabilità e ricevute, restano il posto dove vivono i numeri (<a href=\"/blog/chatgpt-contabilita-quickbooks-xero-piccole-imprese.it.html\">come una piccola impresa dovrebbe collegare l'AI a Xero</a>).",
+    ],
+    result="Alla prima sessione abbiamo costruito un assistente d'ufficio con quattro scorciatoie: RECEIPT, CIS, REPORT ed EMAIL. Roadmap, un blocco alla volta: ricevute e IVA, registro CIS, email, buste paga, report di cantiere, panoramica settimanale.",
+    day=[
+        ("06:00", "Parti per il cantiere sapendo che le carte si accumulano alle tue spalle.", "L'amministrazione ha una casa: un assistente che conosce la tua azienda, con quattro scorciatoie."),
+        ("11:00", "Una ricevuta finisce in tasca e ci resta.", "RECEIPT la prende in carico, pronta per i registri IVA."),
+        ("14:00", "Il pagamento a un subappaltatore richiede le sue carte fiscali.", "CIS tiene i registri dei subappaltatori in un unico posto."),
+        ("17:00", "Finisci in cantiere e inizi il secondo lavoro: email e report.", "EMAIL e REPORT li preparano. Tu leggi, correggi e invii."),
+        ("21:00", "Il tavolo della cucina è coperto di ricevute.", "La serata è tua. Le carte si costruiscono strada facendo."),
+    ],
+    signals=[
+        "Sono in cantiere tutto il giorno e l'amministrazione si fa la sera",
+        "Sono un dinosauro con i computer",
+        "Ricevute, IVA e CIS si accumulano ogni mese",
+        "Non voglio imparare software nuovo. Voglio l'amministrazione fatta",
+    ],
+    outcomes=[
+        "Un assistente d'ufficio che conosce la tua azienda",
+        "Quattro scorciatoie per ciò che ripeti: RECEIPT, CIS, REPORT ed EMAIL",
+        "Una roadmap di attività amministrative da passare, un blocco alla volta",
+        "Un piano per togliere le carte della sera dal tavolo della cucina",
+    ],
+    faq=[
+        ("L'AI può gestire l'amministrazione CIS e IVA di un costruttore?", "Può ordinare le ricevute e preparare i registri IVA e CIS dentro un assistente che conosce la tua azienda. Il tuo commercialista e il tuo software di contabilità restano la fonte di verità."),
+        ("Non sono tecnico. Posso farlo lo stesso?", "Sì. Questo caso è partito da un costruttore che si definisce un dinosauro con i computer. Il lavoro va clic dopo clic, un blocco alla volta, così puoi gestirlo da solo."),
+    ],
+)
+
 T["15"] = dict(
     slug="video-per-app-e-media", persona="L'App con Tanto <em>Pubblico</em>", persona_plain="L'App con Tanto Pubblico",
     sector="App di analisi sportiva", country="Europa",

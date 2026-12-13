@@ -528,6 +528,44 @@ T["13"] = dict(
     ],
 )
 
+T["14"] = dict(
+    slug="contratistas-de-obra", persona="El <em>Contratista</em> de Obra", persona_plain="El Contratista de Obra",
+    sector="Construcción comercial", country="Reino Unido",
+    h1="IA para contratistas de obra: la administración de la oficina desde la obra",
+    title="IA para Contratistas de Obra: CIS, IVA y Administración",
+    desc="Cómo un contratista de obra británico saca recibos, IVA, CIS, correos e informes de la mesa de la cocina con un asistente de ChatGPT. Un día en la vida.",
+    roles=["Contratista", "Jefe de obra", "Dueño del negocio"],
+    answer="Un contratista que pasa el día en obra puede delegar la mayor parte de la administración de oficina en un asistente de IA que conoce la empresa: recibos, IVA, impuestos de subcontratistas (CIS), correos e informes. Construido bloque a bloque, saca el papeleo de la noche de la mesa de la cocina.",
+    story=[
+        "Estás en obra de 6 a 17 h y te defines como un dinosaurio con los ordenadores. La administración llega por la noche: unas 53 horas al mes de recibos, IVA, declaraciones del CIS, correos e informes.",
+        "<strong>No necesitas aprender un sistema nuevo. Necesitas ceder la administración en bloques pequeños, uno a uno.</strong> El asistente es un Proyecto de ChatGPT que conoce tu empresa, y cada paso se hace clic a clic para que puedas manejarlo tú. Xero y Dext, tus herramientas de contabilidad y de recibos, siguen siendo donde viven los números (<a href=\"/blog/chatgpt-contabilidad-quickbooks-xero-pymes.es.html\">cómo debería una pyme conectar la IA a Xero</a>).",
+    ],
+    result="En la primera sesión construimos un asistente de oficina con cuatro atajos: RECEIPT, CIS, REPORT y EMAIL. Hoja de ruta, bloque a bloque: recibos e IVA, control del CIS, correo, nóminas, informes de obra, resumen semanal.",
+    day=[
+        ("06:00", "Sales hacia la obra sabiendo que el papeleo se acumula detrás de ti.", "La administración tiene un hogar: un asistente que conoce tu empresa, con cuatro atajos."),
+        ("11:00", "Un recibo entra en tu bolsillo y se queda ahí.", "RECEIPT lo recoge, listo para los registros del IVA."),
+        ("14:00", "El pago a un subcontratista necesita su papeleo fiscal.", "CIS guarda los registros de subcontratistas en un solo sitio."),
+        ("17:00", "Terminas en obra y empiezas el segundo trabajo: correos e informes.", "EMAIL y REPORT los redactan. Tú lees, corriges y envías."),
+        ("21:00", "La mesa de la cocina está cubierta de recibos.", "La noche es tuya. El papeleo se va construyendo sobre la marcha."),
+    ],
+    signals=[
+        "Estoy en obra todo el día y la administración ocurre por la noche",
+        "Soy un dinosaurio con los ordenadores",
+        "Los recibos, el IVA y el CIS se acumulan cada mes",
+        "No quiero aprender software nuevo. Quiero la administración hecha",
+    ],
+    outcomes=[
+        "Un asistente de oficina que conoce tu empresa",
+        "Cuatro atajos para lo que repites: RECEIPT, CIS, REPORT y EMAIL",
+        "Una hoja de ruta de tareas administrativas para ceder, bloque a bloque",
+        "Un plan para sacar el papeleo de la noche de la mesa de la cocina",
+    ],
+    faq=[
+        ("¿Puede la IA encargarse de la administración del CIS y el IVA de un contratista?", "Puede ordenar recibos y preparar registros de IVA y CIS dentro de un asistente que conoce tu empresa. Tu contable y tu software de contabilidad siguen siendo la fuente de verdad."),
+        ("No soy técnico. ¿Puedo hacerlo igualmente?", "Sí. Este caso empezó con un contratista que se define como un dinosaurio con los ordenadores. El trabajo va clic a clic, bloque a bloque, para que puedas manejarlo tú."),
+    ],
+)
+
 T["15"] = dict(
     slug="video-para-apps-y-medios", persona="La App con Mucha <em>Audiencia</em>", persona_plain="La App con Mucha Audiencia",
     sector="App de análisis deportivo", country="Europa",
