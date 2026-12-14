@@ -286,5 +286,9 @@
  "ai-answering-service-plumbers-electricians": {
   "es": "recepcionista-ia-fontaneros-electricistas",
   "it": "segreteria-ai-idraulici-elettricisti"
+ },
+ "gpt-6-3-astra-persistent-mode-small-business": {
+  "es": "gpt-6-3-astra-modo-persistente-trabajo-largo",
+  "it": "gpt-6-3-astra-modalita-persistente-lavoro-lungo"
  }
 }
