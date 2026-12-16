@@ -290,5 +290,9 @@
  "gpt-6-3-astra-persistent-mode-small-business": {
   "es": "gpt-6-3-astra-modo-persistente-trabajo-largo",
   "it": "gpt-6-3-astra-modalita-persistente-lavoro-lungo"
+ },
+ "gemini-decision-2-cheap-ai-decisions-small-business": {
+  "es": "gemini-decision-2-ia-decide-clasificar-correos-clientes",
+  "it": "gemini-decision-2-ia-che-decide-smistare-email-clienti"
  }
 }
