@@ -294,5 +294,9 @@
  "gemini-decision-2-cheap-ai-decisions-small-business": {
   "es": "gemini-decision-2-ia-decide-clasificar-correos-clientes",
   "it": "gemini-decision-2-ia-che-decide-smistare-email-clienti"
+ },
+ "ai-process-automation-small-business-examples": {
+  "es": "automatizacion-procesos-ia-pymes-ejemplos",
+  "it": "automazione-processi-ai-pmi-esempi"
  }
 }
