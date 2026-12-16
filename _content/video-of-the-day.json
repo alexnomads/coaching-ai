@@ -5,6 +5,16 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "gPniA77NSi4",
+      "title": "Still writing every quote twice? 85 to 90 percent automated",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "d5r09Cxwhys",
+      "title": "Do not send a proposal. Send the demo",
+      "date": "2026-12-15"
+    },
+    {
       "id": "i9ONsjyW78M",
       "title": "No envíes una propuesta. Envía la demo",
       "date": "2026-12-15"
@@ -116,6 +126,11 @@
   "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
   "latest_videos": [
     {
+      "id": "_Bpn34IIRq4",
+      "title": "How I helped an Italy events company automate 85 to 90 percent of its quotes and briefs",
+      "date": "2026-12-15"
+    },
+    {
       "id": "wwUDfp6CAv4",
       "title": "The horse is missing: GPT 6.3 Astra pulls for hours with 3x usage",
       "date": "2026-12-14"
@@ -123,11 +138,6 @@
     {
       "id": "TX41LLeqQVU",
       "title": "How I grew my channel in 28 days with AI video",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "HuETAYYIsig",
-      "title": "Why you're missing competitor launches (and how to fix it)",
       "date": "2026-12-11"
     }
   ]
