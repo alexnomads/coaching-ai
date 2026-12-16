@@ -87,6 +87,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Gemini Decision 2: cheap AI sorting for small business (Dec 2026)](https://aicoachalex.com/blog/gemini-decision-2-cheap-ai-decisions-small-business.html): Google's Gemini Decision 2 picks answers instead of writing text: $0.10 per million tokens, 1,000 questions per request. What to sort first.
 - [GPT-6.3 Astra can work for hours: what to hand it (Dec 2026)](https://aicoachalex.com/blog/gpt-6-3-astra-persistent-mode-small-business.html): OpenAI's GPT-6.3 Astra: 3x usage on paid plans, same API price, audio and video input, and a persistent mode. What to try and what to keep human.
 - [AI answering service for plumbers, electricians and HVAC (2026)](https://aicoachalex.com/blog/ai-answering-service-plumbers-electricians.html): AI answering service for plumbers, electricians and HVAC: how it triages emergencies, books jobs and texts you, the rules it needs, and 2026 prices.
 - [Meta Muse for video: what it can do for your Reels](https://aicoachalex.com/blog/meta-muse-video-content-reels.html): Can Meta Muse make videos? What the agent does for Reels today (planning, Edits rough cuts, briefs), what Muse Video is, and where to generate the footage.
