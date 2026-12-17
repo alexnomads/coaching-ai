@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "title": "How to use Muse to study medicine at university",
+      "excerpt": "Use Muse as a medicine study tutor and organiser: learn systems by mechanism, practise clinical reasoning with invented teaching cases, and verify every fact before your exam.",
+      "url": "https://aicoachalex.com/blog/how-to-use-muse-to-study-medicine-at-university.html",
+      "image": "/assets/blog/medicine-students-series/how-to-use-muse-to-study-medicine-at-university.svg",
+      "faculty": "medicine",
+      "language": "en",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Cómo usar Muse para estudiar medicina en la universidad",
+      "excerpt": "Cómo usar Muse para estudiar medicina en la universidad: sistemas, mecanismos, casos de enseñanza inventados, farmacología, ECOE y verificación.",
+      "url": "https://aicoachalex.com/blog/como-usar-muse-para-estudiar-medicina-en-la-universidad.es.html",
+      "image": "/assets/blog/medicine-students-series/como-usar-muse-para-estudiar-medicina-en-la-universidad.svg",
+      "faculty": "medicine",
+      "language": "es",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Come usare Muse per studiare medicina",
+      "excerpt": "Come usare Muse per studiare medicina: sistemi del corpo, meccanismi, casi didattici inventati, farmacologia, simulazioni e verifica delle fonti.",
+      "url": "https://aicoachalex.com/blog/come-usare-muse-per-studiare-medicina.it.html",
+      "image": "/assets/blog/medicine-students-series/come-usare-muse-per-studiare-medicina.svg",
+      "faculty": "medicine",
+      "language": "it",
+      "date": "2026-12-17"
+    },
+    {
       "title": "How to use Muse to study law at university",
       "excerpt": "Turn your syllabus, statutes and judgments into a study plan, flashcards and oral exam practice with Muse.",
       "url": "https://aicoachalex.com/blog/how-to-use-muse-to-study-law-at-university.html",
