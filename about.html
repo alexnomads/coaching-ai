@@ -576,6 +576,197 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
   </div>
 </div>
 
+<!-- ===== Real cases, real numbers: fanned deck + full-screen case view ===== -->
+<style>
+  .rc{border-top:none;padding:72px 0 40px;overflow:hidden}
+  .rc-head{text-align:center}
+  .rc-head h2{margin:0 auto 14px;max-width:20ch}
+  .rc-head p{color:var(--muted);max-width:56ch;margin:0 auto;font-size:17px}
+  .rc-deck{position:relative;height:590px;max-width:1240px;margin:28px auto 0}
+  .rc-card{position:absolute;left:50%;top:20px;width:330px;margin-left:-165px;height:520px;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:14px;box-shadow:0 18px 50px rgba(15,15,13,.12);display:flex;flex-direction:column;text-align:left;transition:transform .55s cubic-bezier(.2,.8,.2,1),filter .4s,opacity .4s;transform-origin:50% 120%}
+  .rc-ph{height:220px;border-radius:9px;flex:none;background:var(--ink) center/cover no-repeat;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:16px}
+  .rc-ph b{font-family:var(--serif);font-weight:900;font-size:64px;line-height:.9;letter-spacing:-.03em;color:var(--lime)}
+  .rc-meta{font-family:var(--mono);font-size:12px;color:var(--muted);margin:16px 4px 6px}
+  .rc-card h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.1;margin:0 4px}
+  .rc-card p{margin:10px 4px 0;color:var(--muted);font-size:15.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .rc-open{margin:auto 4px 4px;align-self:flex-start;border:1.5px solid var(--ink);background:none;border-radius:999px;padding:10px 18px;min-height:44px;font:500 15px var(--sans);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;gap:10px;align-items:center}
+  .rc-open:hover{background:var(--lime);border-color:var(--lime)}
+  .rc-card.side{filter:grayscale(1);opacity:.5;cursor:pointer}
+  .rc-card.side .rc-open{pointer-events:none}
+  .rc-card.cta .rc-ph{background:var(--lime)}.rc-card.cta .rc-ph b{color:var(--ink)}
+  .rc-ctrl{display:flex;justify-content:center;gap:14px;align-items:center}
+  .rc-ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+  .rc-dots{display:flex;gap:7px}.rc-dots i{width:8px;height:8px;border-radius:4px;background:var(--rule);transition:width .3s}.rc-dots i.on{background:var(--ink);width:22px}
+  .rc-filter{display:flex;justify-content:center;gap:8px;margin-top:22px;flex-wrap:wrap}
+  .rc-filter button{font:500 14px var(--sans);border:1px solid var(--rule);background:none;border-radius:999px;padding:9px 16px;min-height:40px;cursor:pointer;color:var(--ink)}
+  .rc-filter button[aria-pressed=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .rc :focus-visible,.rc-ov :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+  @media (max-width:760px){
+    .rc-deck{height:auto;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:16px 24px 24px;scrollbar-width:none}
+    .rc-card{position:static;margin:0;flex:0 0 84%;transform:none!important;filter:none!important;opacity:1!important;visibility:visible!important;scroll-snap-align:center;height:470px}
+    .rc-card .rc-open{pointer-events:auto!important}
+    .rc-ctrl .rc-arr{display:none}
+  }
+  .rc-ov{position:fixed;inset:0;z-index:10000;background:var(--cream);overflow-y:auto;scroll-snap-type:y mandatory;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+  .rc-ov.on{opacity:1;visibility:visible}
+  .rc-ov .rc-cs{padding:0;margin:0;border:0;max-width:none}
+  .rc-cs{height:100vh;height:100dvh;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+  .rc-big{background:var(--ink) center/cover no-repeat;display:flex;align-items:flex-end;padding:40px}
+  .rc-big b{font-family:var(--serif);font-weight:900;font-size:clamp(90px,14vw,200px);line-height:.85;letter-spacing:-.04em;color:var(--lime)}
+  .rc-txt{background:#fff;padding:clamp(28px,8vh,80px) clamp(22px,3vw,48px) 28px;overflow-y:auto;display:flex;flex-direction:column}
+  .rc-txt .rc-meta{margin:0}
+  .rc-txt h3{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.2vw,44px);line-height:1.05;margin:10px 0 18px}
+  .rc-txt h4{font:600 15px var(--sans);margin:14px 0 2px}
+  .rc-txt p{margin:0;font-size:16px;line-height:1.55;max-width:60ch}
+  .rc-stat{margin-top:auto;padding-top:22px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:12px 28px}
+  .rc-stat div b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(28px,2.6vw,40px);line-height:1;letter-spacing:-.02em;color:var(--green)}
+  .rc-stat div span{display:block;font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:6px;max-width:20ch}
+  .rc-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:18px;font-size:15px}
+  .rc-links a{color:var(--ink);font-weight:500}
+  .rc-links a.rc-bk{background:var(--lime);text-decoration:none;padding:11px 16px;border-radius:4px}
+  .rc-bar{position:fixed;z-index:10001;top:16px;right:16px;display:none;gap:10px;align-items:center}
+  .rc-ov.on~.rc-bar{display:flex}
+  .rc-bar span{font:500 13px var(--mono);background:rgba(15,15,13,.6);color:#fff;border-radius:999px;padding:10px 14px}
+  .rc-bar button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:var(--cream);font:500 15px var(--sans);cursor:pointer}
+  @media (max-width:760px){
+    .rc-ov{scroll-snap-type:y proximity}
+    .rc-cs{height:auto;min-height:100dvh;grid-template-columns:1fr;grid-template-rows:40vh auto}
+    .rc-big{padding:22px}.rc-big b{font-size:96px}
+    .rc-txt{overflow:visible;padding-top:28px}
+  }
+  @media (prefers-reduced-motion:reduce){.rc-card,.rc-ov{transition:none}.rc-ov{scroll-snap-type:none}}
+</style>
+<section class="rc" id="real-numbers" aria-labelledby="rc-h">
+  <div class="wrap rc-head">
+    <div class="eyebrow">Real cases · Real numbers</div>
+    <h2 id="rc-h">What the work <em>produced.</em></h2>
+    <p>Owners I coach today, kept anonymous, and the growth work that came before. Pick a card, then scroll through the full cases.</p>
+    <div class="rc-filter" role="group" aria-label="Filter cases">
+      <button type="button" data-f="all" aria-pressed="true">All cases</button>
+      <button type="button" data-f="owners" aria-pressed="false">AI for business owners</button>
+      <button type="button" data-f="growth" aria-pressed="false">Growth &amp; GTM</button>
+    </div>
+  </div>
+  <div class="rc-deck" id="rc-deck" aria-roledescription="carousel" aria-label="Case studies"></div>
+  <div class="rc-ctrl"><button type="button" class="rc-arr" id="rc-prev" aria-label="Previous case">←</button><div class="rc-dots" id="rc-dots"></div><button type="button" class="rc-arr" id="rc-next" aria-label="Next case">→</button></div>
+</section>
+<div class="rc-ov" id="rc-ov" role="dialog" aria-modal="true" aria-label="Case studies, full view"></div>
+<div class="rc-bar"><span id="rc-pos">1 / 1</span><button type="button" id="rc-close">Close ✕</button></div>
+<script>
+{
+const IMG={"colosseum":"/assets/about-cases/ai-video-manufacturer-ceo-approval.webp","bluestacks":"/assets/about-cases/esports-community-growth-alessandro-capezza.webp","seriesb":"/assets/about-cases/series-b-blockchain-marketing-partnerships.webp","genlayer":"/assets/about-cases/ai-video-pipeline-500k-views.webp","qubit":"/assets/about-cases/web3-wallet-go-to-market-from-scratch.webp"};
+const BOOK='https://alessandrocapezza.youcanbook.me/';
+const CASES=[
+ {g:'owners',meta:'Electrical contractor · Sydney',title:'The unworked lead',big:'Day 1',
+  teaser:'On the first test of his new AI setup, the accounts chat found an overdue payment nobody had flagged, and a lead nobody had worked.',
+  ch:'Eight technicians, office support offshore, and about 70% of enquiries arriving on WhatsApp. The numbers sat in job-management and accounting systems that nobody cross-checked.',
+  built:'An AI workspace connected to his job-management and accounting systems, run as an evidence-first audit: every finding has to name the file and line it comes from.',
+  res:'The first test surfaced an unpaid invoice nobody had chased and a lead nobody had worked, plus a list of rules that only lived in the owner’s head.',
+  stats:[['Day 1','first test found money he was already owed'],['70%','of enquiries arrive on WhatsApp']],
+  link:['/blog/ai-business-audit-evidence-first.html','Full write-up on the blog']},
+ {g:'owners',meta:'Manufacturer · Italy',title:'The nine-second yes',img:'colosseum',
+  teaser:'An AI video for a design event the company sponsored. The CEO watched nine seconds and approved it.',
+  ch:'The company was main sponsor of a design event and needed a video spot that felt like the brand, not like a stock reel.',
+  built:'A 30-second AI split-screen spot planned shot by shot: two thousand years of building history in AI scenes, cut against real site photos.',
+  res:'The CEO watched nine seconds and said yes. He never asked which AI tool made it.',
+  stats:[['9 s','from first play to the CEO’s approval'],['30 s','spot, planned shot by shot']],
+  link:['/case-studies/terra-solida.html','Open the full case study']},
+ {g:'owners',meta:'Real estate · CEO',title:'The Monday report',big:'$0.20',
+  teaser:'His competitors’ week now lands in one sheet and one report every Monday at 8:00, with nobody collecting it by hand.',
+  ch:'He heard about rivals’ projects and sales pushes weeks after they happened. The signal was scattered across X, LinkedIn and the press, and nobody had the hours to read all three.',
+  built:'Over four lessons: Grok watches X, Apify and Claude read LinkedIn and the press, everything lands in one Google Sheet, and a scheduled Claude task writes the report.',
+  res:'One report every Monday at 8:00 covering 7 regional developers across 4 markets, each item marked confirmed or to verify.',
+  stats:[['$0.20','a week in data costs, AI subscriptions aside'],['7 × 4','developers watched across markets']],
+  link:['/blog/ai-competitor-monitoring-claude-grok-apify.html','Full write-up on the blog']},
+ {g:'growth',meta:'Mobile gaming · BlueStacks + Game.tv',title:'2.4M impressions from 1,300 videos',img:'bluestacks',
+  teaser:'eSports tournaments, a high-volume video pipeline and affiliates for two mobile gaming platforms.',
+  ch:'Both platforms had to grow their user base in crowded mobile gaming markets, which meant high-volume content, community events and acquisition channels that scale.',
+  built:'eSports tournament infrastructure, a pipeline that produced 1,300+ videos, live events of 300+ attendees each, and an affiliate system.',
+  res:'2.4M+ video impressions, a tournament community of 100k participants and affiliate traffic up 271%.',
+  stats:[['2.4M+','video impressions'],['100k','eSports participants'],['+271%','affiliate traffic']],
+  link:['https://alexnomads.github.io/alexnomads-online-curriculum/game-tv.html','Open the Game.tv case study ↗']},
+ {g:'growth',meta:'Web3 gaming platform',title:'From zero to $200k in LAND sales',big:'$200k',
+  teaser:'224+ NFT LANDs sold through affiliates, KOLs, exchanges and gaming schools, to buyers who had never used a blockchain.',
+  ch:'Selling virtual land in a young NFT market, where most potential buyers had never touched blockchain or seen the value of digital real estate.',
+  built:'A network of affiliates and KOLs, partnerships with exchanges and gaming schools, IRL meetups, and National TV podcast appearances to reach the mainstream.',
+  res:'224+ LANDs sold for over $200k, thousands educated in person and on air, and a community playbook the team could repeat.',
+  stats:[['$200k+','NFT sales'],['224+','LANDs sold']]},
+ {g:'growth',meta:'Blockchain protocol · post-Series B',title:'30+ partnerships after a $25M raise',img:'seriesb',
+  teaser:'Partnerships, a rebrand, a new marketing team and the Matera protocol launch after a $25M Series B.',
+  ch:'After raising $25M, the company had to scale marketing fast, sign ecosystem partners and rebrand, while launching a new protocol.',
+  built:'30+ partnerships including Chainlink and DappRadar, a hired and trained marketing team, a full rebrand, and presence at 100+ conferences.',
+  res:'Brand reach up 15%, a partner network that kept producing co-marketing, and the Matera protocol launched.',
+  stats:[['30+','partnerships'],['100+','conferences'],['+15%','brand reach']]},
+ {g:'growth',meta:'AI blockchain company · $7.5M',title:'One video, half a million views',img:'genlayer',
+  teaser:'An LLM-assisted video pipeline that kept output high without a large production team.',
+  ch:'The company needed a steady flow of educational and marketing video without hiring a big production team.',
+  built:'LLM-assisted scripting, an editorial review step, automated cross-platform scheduling, and analytics feeding back into hooks and formats.',
+  res:'One video crossed 500k organic views, and the pipeline kept quality steady at a fraction of the usual cost and time.',
+  stats:[['500k+','views on one video'],['Auto','scheduling across platforms']]},
+ {g:'growth',meta:'Web3 wallet · Qubit',title:'Go-to-market from a blank page',img:'qubit',
+  teaser:'Brand, community and partnerships for a new wallet in a crowded market, starting from nothing.',
+  ch:'No brand, no community, and established wallets already owning the space.',
+  built:'Brand identity and positioning, a community system, a referral-driven beta programme, and partnerships with Polygon, Arbitrum, Optimism and Safe.',
+  res:'500 beta testers, an 8.4% engagement rate against an industry average of about 1–3%, and the community up 54% month over month.',
+  stats:[['8.4%','engagement rate'],['500','beta testers'],['+54%','community growth']]}
+];
+const CTA={cta:1,meta:'Your business',title:'Your numbers come next',big:'49€',teaser:'A 50-minute diagnostic: we map where your numbers live and find the first process AI should fix.'};
+const deck=document.getElementById('rc-deck'),dots=document.getElementById('rc-dots'),ov=document.getElementById('rc-ov'),pos=document.getElementById('rc-pos');
+const mob=matchMedia('(max-width:760px)');
+let list=[],cur=0,last=null;
+const ph=(c,cls)=>c.img?`style="background-image:url('${IMG[c.img]}')"`:'';
+function render(f){
+  const cs=CASES.filter(c=>f==='all'||c.g===f);list=[...cs,CTA];cur=0;
+  deck.innerHTML=list.map((c,i)=>`<article class="rc-card${c.cta?' cta':''}" data-i="${i}">
+   <div class="rc-ph" ${ph(c)}>${c.img?'':`<b>${c.big}</b>`}</div>
+   <div class="rc-meta">${c.meta}</div><h3>${c.title}</h3><p>${c.teaser}</p>
+   ${c.cta?`<a class="rc-open" href="${BOOK}" target="_blank" rel="noopener" data-cta="about-cases-book">Book the diagnostic ↗</a>`:`<button type="button" class="rc-open" data-open="${i}">Read the case <span aria-hidden="true">⤢</span></button>`}
+  </article>`).join('');
+  dots.innerHTML=list.map(()=>'<i></i>').join('');
+  ov.innerHTML=cs.map((c,i)=>`<section class="rc-cs">
+   <div class="rc-big" ${ph(c)}>${c.img?'':`<b>${c.big}</b>`}</div>
+   <div class="rc-txt"><div class="rc-meta">Case ${String(i+1).padStart(2,'0')} · ${c.meta}</div><h3>${c.title}</h3>
+    <h4>The challenge</h4><p>${c.ch}</p><h4>What we built</h4><p>${c.built}</p><h4>The result</h4><p>${c.res}</p>
+    <div class="rc-stat">${c.stats.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div>
+    <div class="rc-links">${c.link?`<a href="${c.link[0]}"${c.link[0].startsWith('http')?' target="_blank" rel="noopener"':''}>${c.link[1]} →</a>`:''}<a class="rc-bk" href="${BOOK}" target="_blank" rel="noopener" data-cta="about-cases-book">Book a 49€ diagnostic</a></div>
+   </div></section>`).join('');
+  [...ov.children].forEach(s=>io.observe(s));
+  lay();
+}
+function lay(){
+  const n=list.length;
+  [...deck.children].forEach((el,i)=>{let o=i-cur;if(o>n/2)o-=n;if(o<-n/2)o+=n;const a=Math.abs(o);
+    el.style.transform=`translateX(${o*225}px) translateY(${a*34}px) rotate(${o*7}deg) scale(${1-a*.07})`;
+    el.style.zIndex=20-a;el.style.visibility=a>3?'hidden':'visible';el.classList.toggle('side',o!==0);
+    if(mob.matches)el.removeAttribute('aria-hidden');else el.setAttribute('aria-hidden',String(o!==0))});
+  [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===cur));
+}
+const go=i=>{cur=(i+list.length)%list.length;lay()};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)pos.textContent=`${[...ov.children].indexOf(e.target)+1} / ${ov.children.length}`}),{root:ov,threshold:.6});
+deck.addEventListener('click',e=>{
+  const b=e.target.closest('[data-open]');if(b){openCase(+b.dataset.open,b);return}
+  const c=e.target.closest('.rc-card');if(c&&c.classList.contains('side')&&!mob.matches){e.preventDefault();go(+c.dataset.i)}
+});
+let sx=null;deck.addEventListener('pointerdown',e=>sx=e.clientX);
+deck.addEventListener('pointerup',e=>{if(sx!==null&&!mob.matches&&Math.abs(e.clientX-sx)>50)go(cur+(e.clientX<sx?1:-1));sx=null});
+document.getElementById('rc-prev').onclick=()=>go(cur-1);
+document.getElementById('rc-next').onclick=()=>go(cur+1);
+document.querySelectorAll('.rc-filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.rc-filter button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render(b.dataset.f)});
+function openCase(i,from){last=from;ov.classList.add('on');document.documentElement.style.overflow='hidden';ov.scrollTop=ov.children[i].offsetTop;pos.textContent=`${i+1} / ${ov.children.length}`;document.getElementById('rc-close').focus()}
+function closeCase(){const i=Math.round(ov.scrollTop/ov.clientHeight);ov.classList.remove('on');document.documentElement.style.overflow='';go(Math.min(i,list.length-2));const b=deck.querySelector(`[data-open="${cur}"]`);(b||last)?.focus({preventScroll:true})}
+document.getElementById('rc-close').onclick=closeCase;
+addEventListener('keydown',e=>{
+  if(ov.classList.contains('on')){if(e.key==='Escape')closeCase();return}
+  const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+  if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);
+});
+mob.addEventListener('change',lay);
+render('all');
+}
+</script>
+<!-- ===== /Real cases ===== -->
+
+
 <section style="border-top:none;padding-bottom:0;">
   <div class="wrap">
     <h2>Three eras of work. The same arc I coach <em>you</em> through.</h2>
