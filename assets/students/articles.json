@@ -1,0 +1,58 @@
+{
+  "articles": [
+    {
+      "title": "How to use Muse to study law at university",
+      "excerpt": "Turn your syllabus, statutes and judgments into a study plan, flashcards and oral exam practice with Muse.",
+      "url": "https://aicoachalex.com/blog/how-to-use-muse-to-study-law-at-university.html",
+      "image": "/assets/blog/muse-law-series/how-to-use-muse-to-study-law-at-university.svg",
+      "faculty": "law",
+      "language": "en",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Cómo usar Muse para estudiar Derecho en la universidad sin perder el control del temario",
+      "excerpt": "Convierte el temario, las normas y las sentencias en un plan de estudio, tarjetas y simulación oral con Muse.",
+      "url": "https://aicoachalex.com/blog/como-usar-muse-para-estudiar-derecho-en-la-universidad.es.html",
+      "image": "/assets/blog/muse-law-series/como-usar-muse-para-estudiar-derecho-en-la-universidad.svg",
+      "faculty": "law",
+      "language": "es",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Come usare Muse per studiare giurisprudenza senza perdere il filo",
+      "excerpt": "Trasforma programma, norme e sentenze in piano di esame, schede di ripasso e simulazione orale con Muse.",
+      "url": "https://aicoachalex.com/blog/come-usare-muse-per-studiare-giurisprudenza.it.html",
+      "image": "/assets/blog/muse-law-series/come-usare-muse-per-studiare-giurisprudenza.svg",
+      "faculty": "law",
+      "language": "it",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "How your kids can easily build games with AI",
+      "excerpt": "A student built her own study app, then turned studying into a playable game in one lesson.",
+      "url": "https://aicoachalex.com/blog/how-kids-can-build-games-with-ai.html",
+      "image": "/assets/blog/kids-build-games-with-ai/how-kids-can-build-games-with-ai.jpg",
+      "faculty": "other",
+      "language": "en",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Cómo tus hijos pueden crear videojuegos con IA",
+      "excerpt": "Una alumna creó su app de estudio y convirtió el estudio en un videojuego jugable en una clase.",
+      "url": "https://aicoachalex.com/blog/como-crear-videojuegos-con-ia-para-ninos.es.html",
+      "image": "/assets/blog/kids-build-games-with-ai/como-crear-videojuegos-con-ia-para-ninos.jpg",
+      "faculty": "other",
+      "language": "es",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Come i tuoi figli possono creare videogiochi con l'IA",
+      "excerpt": "Una studentessa ha creato la sua app di studio e ha trasformato lo studio in un gioco in una lezione.",
+      "url": "https://aicoachalex.com/blog/come-creare-videogiochi-con-ia-per-ragazzi.it.html",
+      "image": "/assets/blog/kids-build-games-with-ai/come-creare-videogiochi-con-ia-per-ragazzi.jpg",
+      "faculty": "other",
+      "language": "it",
+      "date": "2026-12-09"
+    }
+  ]
+}
