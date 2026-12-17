@@ -451,7 +451,7 @@ fbq('track', 'PageView');
 </header>
 <section class="stu-sec" aria-label="¿Qué estudias?">
 <h2>¿Qué estudias?</h2>
-<button type="button" class="stu-all" data-faculty="all" aria-pressed="true">Todas las facultades</button>
+<button type="button" class="stu-all" data-faculty="all" aria-pressed="true">Todas las facultades</button> <span style="font-size:14px;opacity:.75">Toca de nuevo la facultad elegida para ver todas las guías.</span>
 <div class="stu-grid"><button type="button" class="stu-card" data-faculty="law" aria-pressed="false"><img src="/assets/students/student-law.svg?v=2" alt="Derecho" width="1408" height="1760" loading="lazy"><span class="stu-in"><h3>Derecho</h3><p>Códigos, casos, examen oral e investigación con fuentes verificadas.</p></span></button>
 <button type="button" class="stu-card" data-faculty="medicine" aria-pressed="false"><img src="/assets/students/student-medicine.svg?v=2" alt="Medicina" width="1408" height="1760" loading="lazy"><span class="stu-in"><h3>Medicina</h3><p>Anatomía, razonamiento clínico y práctica de examen. Guías muy pronto.</p></span></button>
 <button type="button" class="stu-card" data-faculty="engineering" aria-pressed="false"><img src="/assets/students/student-engineering.svg?v=2" alt="Ingeniería" width="1408" height="1760" loading="lazy"><span class="stu-in"><h3>Ingeniería</h3><p>Matemáticas, mecánica, laboratorios y proyectos. Guías muy pronto.</p></span></button>
@@ -488,7 +488,7 @@ function apply(f){
  if(window.__stuArticles){render(window.__stuArticles);}
  else{var any=false;grid.querySelectorAll('.stu-art').forEach(function(el){var show=f==='all'||el.dataset.faculty===f;el.hidden=!show;if(show)any=true;});soon.hidden=any;}
 }
-document.querySelectorAll('button[data-faculty]').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.faculty);});});
+document.querySelectorAll('button[data-faculty]').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.faculty;apply(f!=='all'&&current===f?'all':f);});});
 fetch('/assets/students/articles.json').then(function(r){return r.json();}).then(function(d){window.__stuArticles=d.articles||[];render(window.__stuArticles);}).catch(function(){});
 })();
 </script>
