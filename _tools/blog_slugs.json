@@ -310,5 +310,21 @@
  "how-to-use-muse-to-study-medicine-at-university": {
   "es": "como-usar-muse-para-estudiar-medicina-en-la-universidad",
   "it": "come-usare-muse-per-studiare-medicina"
+ },
+ "how-to-use-claude-as-a-lawyer": {
+  "es": "como-usar-claude-como-abogado",
+  "it": "come-utilizzare-claude-come-avvocato"
+ },
+ "how-to-use-chatgpt-as-a-lawyer": {
+  "es": "como-usar-chatgpt-como-abogado",
+  "it": "come-utilizzare-chatgpt-come-avvocato"
+ },
+ "how-to-use-grok-as-a-lawyer": {
+  "es": "como-usar-grok-como-abogado",
+  "it": "come-utilizzare-grok-come-avvocato"
+ },
+ "how-to-use-muse-to-study-engineering-at-university": {
+  "es": "como-usar-muse-para-estudiar-ingenieria-en-la-universidad",
+  "it": "come-usare-muse-per-studiare-ingegneria"
  }
 }

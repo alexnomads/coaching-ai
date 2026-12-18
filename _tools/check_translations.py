@@ -14,7 +14,7 @@ import datetime, json, os, re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ENFORCE_FROM = datetime.date(2026, 11, 26)   # posts before this are a known backlog (listed, not failing)
-GRACE_DAYS = 1
+GRACE_DAYS = 3   # gradual language publishing: EN, ES and IT can land on consecutive days
 SLUG_RULE_FROM = datetime.date(2026, 12, 7)   # ES/IT posts from here on must have translated slugs
 slug_fail = []
 
