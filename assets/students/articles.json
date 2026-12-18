@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "title": "How to use Muse to study engineering at university",
+      "excerpt": "Use Muse as an engineering study tutor: map your syllabus, solve problems step by step, practise derivations, debug code and verify every formula and unit.",
+      "url": "https://aicoachalex.com/blog/how-to-use-muse-to-study-engineering-at-university.html",
+      "image": "/assets/blog/engineering-students-series/how-to-use-muse-to-study-engineering-at-university.svg",
+      "faculty": "engineering",
+      "language": "en",
+      "date": "2026-12-18"
+    },
+    {
       "title": "How to use Muse to study medicine at university",
       "excerpt": "Use Muse as a medicine study tutor and organiser: learn systems by mechanism, practise clinical reasoning with invented teaching cases, and verify every fact before your exam.",
       "url": "https://aicoachalex.com/blog/how-to-use-muse-to-study-medicine-at-university.html",
