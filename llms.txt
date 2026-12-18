@@ -88,6 +88,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Meta Muse Video 2: 30-second AI clips from one photo](https://aicoachalex.com/blog/meta-muse-video-2-30-second-reels-small-business.html): Meta's Muse Video 2 makes up to 30-second clips with sound from a photo or video. What it costs, what's live, and how small businesses can use it.
 - [AI Process Automation for Small Business: 7 Real Examples](https://aicoachalex.com/blog/ai-process-automation-small-business-examples.html): AI process automation for small business: 7 real examples (quotes, invoices, reports, calls), the tools each one uses and what it costs per month.
 - [Gemini Decision 2: cheap AI sorting for small business (Dec 2026)](https://aicoachalex.com/blog/gemini-decision-2-cheap-ai-decisions-small-business.html): Google's Gemini Decision 2 picks answers instead of writing text: $0.10 per million tokens, 1,000 questions per request. What to sort first.
 - [GPT-6.3 Astra can work for hours: what to hand it (Dec 2026)](https://aicoachalex.com/blog/gpt-6-3-astra-persistent-mode-small-business.html): OpenAI's GPT-6.3 Astra: 3x usage on paid plans, same API price, audio and video input, and a persistent mode. What to try and what to keep human.
