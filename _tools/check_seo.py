@@ -84,6 +84,20 @@ def is_noindex(head: str) -> bool:
 SHARE_RULE_FROM = "2026-12-09"   # posts from here on: share image must be the article's cover picture
 
 
+def clean_asset(ref: str) -> str:
+    """Normalise an asset reference to a site path.
+
+    Share previews route the cover SVG through the weserv image proxy so
+    WhatsApp gets a 1200x630 JPG. Validate the underlying asset, not the proxy.
+    """
+    ref = htmllib.unescape(ref)
+    m = re.search(r"images\.weserv\.nl/\?url=([^&]+)", ref)
+    if m:
+        ref = "https://" + m.group(1)
+    ref = re.sub(r"^https?://(www\.)?aicoachalex\.com", "", ref)
+    return ref.split("?")[0].split("&")[0]
+
+
 def share_image_problem(rel, html):
     """Rule (9 Dec 2026): og:image shows the same picture as the article's cover."""
     if not rel.startswith("blog/") or "<article>" not in html:
@@ -95,7 +109,7 @@ def share_image_problem(rel, html):
     art = html[html.index("<article>"):]
     cov = (re.search(r'hero-figure.*?<img[^>]*\ssrc="(/assets/[^"]+)"', art, re.S)
            or re.search(r'<img[^>]*\ssrc="(/assets/[^"]+)"', art))
-    if og and cov and og.group(1).rsplit(".", 1)[0] != cov.group(1).rsplit(".", 1)[0]:
+    if og and cov and clean_asset(og.group(1)).rsplit(".", 1)[0] != clean_asset(cov.group(1)).rsplit(".", 1)[0]:
         return f"{rel}: share image {og.group(1)} is not the article's cover {cov.group(1)} (rebuild with build_blog_post.py)"
     return None
 
@@ -135,7 +149,7 @@ def image_problems(rel: str, html: str):
     refs += re.findall(r'"image":\s*"([^"]*/assets/blog/[^"]+)"', html)
     out = []
     for ref in sorted(set(refs)):
-        path = re.sub(r"^https?://(www\.)?aicoachalex\.com", "", ref)
+        path = clean_asset(ref)
         if "/assets/blog/logos/" in path:
             continue
         if not (ROOT / path.lstrip("/")).exists():
