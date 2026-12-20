@@ -711,6 +711,64 @@ src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
     <p class="rm-note">Forn Lluna è un forno inventato, usato per mostrare il tipo di risultato di ogni tappa. Tutti i numeri in questa pagina sono illustrativi.</p>
   </section>
 
+  <section class="rm-calc" id="your-numbers" aria-label="Prima della strada · I tuoi numeri">
+    <style id="rm-calc-css">
+.rm-calc{margin:56px 0 0;border:2px solid var(--ink);border-radius:22px;background:var(--deep);color:var(--cream);padding:30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.rm-calc .eyebrow{color:var(--lime)}
+.rm-calc h2{font-family:var(--f-display);font-weight:900;font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:8px 0 10px;color:var(--cream);text-transform:none;letter-spacing:-.01em}
+.rm-calc h2 em{color:var(--lime)}
+.rm-calc .sub{opacity:.85;margin:0 0 18px;line-height:1.5}
+.rm-calc label{display:block;font-weight:600;font-size:14.5px;margin:16px 0 6px}
+.rm-calc label small{display:block;font-weight:400;opacity:.7;font-size:12.5px;margin-top:2px}
+.rm-calc input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;padding:10px 12px;border-radius:10px;border:2px solid var(--cream);background:transparent;color:var(--cream)}
+.rm-calc input:focus{outline:3px solid var(--lime);outline-offset:1px}
+.rm-calc .out{background:var(--cream);color:var(--ink);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+.rm-calc .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid rgba(13,12,10,.12);font-size:14.5px}
+.rm-calc .row b{font-family:var(--f-display);font-size:24px;font-weight:900;white-space:nowrap}
+.rm-calc .row.hi b{background:var(--lime);padding:0 6px;border-radius:6px}
+.rm-calc .note{font-size:12.5px;color:var(--muted);margin:12px 0 16px;line-height:1.45}
+.rm-calc .go{display:inline-block;background:var(--ink);color:var(--cream);border-radius:10px;padding:12px 16px;font-weight:700;text-decoration:none;text-align:center}
+.rm-calc .go-sub{font-size:12.5px;color:var(--muted);margin:8px 0 12px}
+.rm-calc .wa{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;font-size:14px}
+@media (max-width:820px){.rm-calc{grid-template-columns:1fr;padding:22px;gap:22px}.rm-calc .row b{font-size:19px}.rm-calc .row span{flex:1}}
+</style>
+    <div>
+      <div class="eyebrow">Prima della strada · I tuoi numeri</div>
+      <h2>Quanto ti costa il lavoro ripetitivo <em>adesso?</em></h2>
+      <p class="sub">Tre numeri, dieci secondi. Vedi il tempo che il tuo team passa su attività che l'IA può prendere in carico, e quanto costa quel tempo.</p>
+      <label for="rcTeam">Persone nel tuo team</label>
+      <input id="rcTeam" type="number" inputmode="numeric" min="1" max="500" value="8">
+      <label for="rcHours">Ore a settimana che tutto il team passa su lavoro ripetitivo<small>Preventivi, report, follow-up, fatture, copiare dati da uno strumento all'altro.</small></label>
+      <input id="rcHours" type="number" inputmode="numeric" min="0" max="2000" value="40">
+      <label for="rcRate">Costo medio di un'ora di quel lavoro (€)</label>
+      <input id="rcRate" type="number" inputmode="decimal" min="0" max="1000" value="25">
+    </div>
+    <div class="out" aria-live="polite">
+      <div class="row"><span>Lavoro ripetitivo, a settimana</span><b id="rcWeek">–</b></div>
+      <div class="row"><span>All'anno (48 settimane lavorative)</span><b id="rcYear">–</b></div>
+      <div class="row"><span>Tempo che l'IA potrebbe restituirti (30%)</span><b id="rcRec">–</b></div>
+      <div class="row hi"><span>Valore di quel tempo, all'anno</span><b id="rcRecV">–</b></div>
+      <p class="note">È una stima, non una promessa. Il 30% è una cifra prudente per un primo giro di automazione. Quanto risparmi davvero dipende da quali processi sistemiamo e da come usi il tempo recuperato.</p>
+      <a class="go" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="roadmap-calc-diagnostic">Prenota la diagnosi da 49€ →</a>
+      <p class="go-sub">50 minuti. Capiamo quali ore recuperare per prime. I 49€ vengono scalati se prosegui entro 7 giorni.</p>
+      <a class="wa" id="rcWa" href="https://wa.me/393292484876" target="_blank" rel="noopener" data-cta="roadmap-calc-whatsapp">Manda questi numeri ad Alex su WhatsApp →</a>
+    </div>
+    <script id="rm-calc-js">(function(){
+var L="it-IT",PW="h a settimana",MSG="Ciao Alex, ho usato il calcolatore della tua Roadmap. Team: {team} persone. Lavoro ripetitivo: {hours} h a settimana a circa {rate}\u20ac l'ora. Possiamo parlare di da dove partire?";
+function $(i){return document.getElementById(i)}
+var eur=new Intl.NumberFormat(L,{style:'currency',currency:'EUR',maximumFractionDigits:0}),num=new Intl.NumberFormat(L,{maximumFractionDigits:1});
+function v(i,mx){var n=parseFloat($(i).value);if(!isFinite(n)||n<0)n=0;return Math.min(n,mx)}
+var sent=false;
+function calc(ev){var t=v('rcTeam',500),h=v('rcHours',2000),r=v('rcRate',1000);
+var wk=h*r,yr=wk*48,rh=h*0.3,rv=yr*0.3;
+$('rcWeek').textContent=eur.format(wk);$('rcYear').textContent=eur.format(yr);
+$('rcRec').textContent=num.format(rh)+' '+PW;$('rcRecV').textContent=eur.format(rv);
+$('rcWa').href='https://wa.me/393292484876?text='+encodeURIComponent(MSG.replace('{team}',num.format(t)).replace('{hours}',num.format(h)).replace('{rate}',num.format(r)));
+if(ev&&!sent){sent=true;try{(window.dataLayer=window.dataLayer||[]).push({event:'calc_used',calc:'roadmap'})}catch(e){}}}
+['rcTeam','rcHours','rcRate'].forEach(function(i){$(i).addEventListener('input',calc)});calc();
+})();</script>
+  </section>
+
   <section class="rm-seo">
     <div>
       <h2>Cos'è una roadmap AI per il business?</h2>
