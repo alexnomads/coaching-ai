@@ -814,7 +814,7 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
   <div class="owners-head">
     <p class="kicker">Para dueños y fundadores</p>
     <h2>Negocios reales. Sus <em>propios</em> números.</h2>
-    <p>Tres dueños con los que trabajo, de forma anónima. Cada caso está contado entero en el blog.</p>
+    <p>Tres dueños con los que trabajo, de forma anónima. Cada caso está contado entero.</p>
   </div>
   <div class="flow-inner steps-grid owners-grid">
       <article class="step">
@@ -829,7 +829,7 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
         <h3>El sí en nueve segundos</h3>
         <p class="step-pre">Fabricante · Italia</p>
         <p>Hicimos un vídeo con IA para un evento de diseño que patrocinaba la empresa. El CEO vio nueve segundos y lo aprobó. Nunca preguntó qué herramienta lo había hecho.</p>
-        <a href="/blog/deja-de-vender-ia-arregla-la-fuga.es.html" class="card-cta">Leer el caso →</a>
+        <a href="/es/con-quien-trabajo/equipos-de-marketing/" class="card-cta">Leer el caso →</a>
       </article>
       <article class="step">
         <span class="step-n">03</span>
@@ -996,7 +996,7 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
       <p class="today" data-show="0.25 0.38">Hoy.</p>
       <div class="b-notes" data-show="0.4 0.5">
         <p>50 minutos por videollamada · 49€ · un siguiente paso claro por escrito · sin compromiso · en español, inglés o italiano · Barcelona y online</p>
-        <a href="https://t.me/alexnomads">Escríbeme por Telegram →</a>
+        <span style="display:flex;flex-wrap:wrap;gap:8px 28px"><a href="https://t.me/alexnomads">Escríbeme por Telegram →</a> <a href="https://wa.me/393292484876" target="_blank" rel="noopener">o por WhatsApp →</a></span>
       </div>
     </div>
     <div class="dot-wrap">
@@ -1514,6 +1514,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
 })();
 </script>
+<script id="cta-track-js">(function(){if(window.__ctaTrack)return;window.__ctaTrack=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;if(h.indexOf("youcanbook.me")>-1)ev="click_booking";else if(h.indexOf("wa.me/")>-1)ev="click_whatsapp";else if(h.indexOf("t.me/")>-1)ev="click_telegram";if(!ev)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:ev,cta_page:location.pathname,cta_text:(a.textContent||"").trim().slice(0,80)});},true);})();</script>
 <script id="sn-dark-sync">
 (function(){var n=document.getElementById('siteNav'),r=document.documentElement;if(!n)return;
 function s(){n.classList.toggle('sn-dark',r.getAttribute('data-nav')==='dark')}

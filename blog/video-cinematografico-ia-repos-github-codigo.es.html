@@ -665,6 +665,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
 })();
 </script>
+<script id="cta-track-js">(function(){if(window.__ctaTrack)return;window.__ctaTrack=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;if(h.indexOf("youcanbook.me")>-1)ev="click_booking";else if(h.indexOf("wa.me/")>-1)ev="click_whatsapp";else if(h.indexOf("t.me/")>-1)ev="click_telegram";if(!ev)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:ev,cta_page:location.pathname,cta_text:(a.textContent||"").trim().slice(0,80)});},true);})();</script>
 <script id="article-copy-js">
 document.querySelectorAll('.copy-btn').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.copy).textContent;var ok=function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1600)};if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok)}if(window.dataLayer){dataLayer.push({event:'blog_prompt_copied',page:location.pathname})}})});
 </script>

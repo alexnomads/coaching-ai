@@ -626,6 +626,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
 })();
 </script>
+<script id="cta-track-js">(function(){if(window.__ctaTrack)return;window.__ctaTrack=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;if(h.indexOf("youcanbook.me")>-1)ev="click_booking";else if(h.indexOf("wa.me/")>-1)ev="click_whatsapp";else if(h.indexOf("t.me/")>-1)ev="click_telegram";if(!ev)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:ev,cta_page:location.pathname,cta_text:(a.textContent||"").trim().slice(0,80)});},true);})();</script>
 <script>
 /* Show an approximate USD amount next to euro prices for visitors in US time zones. Rate: ECB reference 1 EUR = 1.0827 USD (3 Dec 2026). */
 (function(){try{var tz=(Intl.DateTimeFormat().resolvedOptions().timeZone)||'';
