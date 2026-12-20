@@ -23,6 +23,7 @@ Rules it enforces (each one maps to a Google Search Console "not indexed" reason
      Applies to every blog post except the ones listed in _tools/legacy_image_names.txt (older posts still to be
      renamed; remove a line once its post is fixed, never add new posts to it).
 """
+import urllib.parse
 import collections
 import html as htmllib
 import os
@@ -93,7 +94,7 @@ def clean_asset(ref: str) -> str:
     ref = htmllib.unescape(ref)
     m = re.search(r"images\.weserv\.nl/\?url=([^&]+)", ref)
     if m:
-        ref = "https://" + m.group(1)
+        ref = "https://" + urllib.parse.unquote(m.group(1))  # the proxied url is percent-encoded (…svg%3Fv%3D4)
     ref = re.sub(r"^https?://(www\.)?aicoachalex\.com", "", ref)
     return ref.split("?")[0].split("&")[0]
 
