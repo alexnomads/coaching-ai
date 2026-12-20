@@ -1,38 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-T93CHX6Z');</script>
-<!-- End Google Tag Manager -->
-
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2696345404134131');
-fbq('track', 'PageView');
+<!-- Tracking: loads only after cookie consent (see /assets/consent.js) -->
+<script id="aca-tracking">
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+!function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
+fbq('init','2696345404134131');fbq('track','PageView');
+gtag('js',new Date());gtag('config','AW-18591414066');gtag('config','G-KL6X6FVDWQ');
 </script>
-<!-- End Meta Pixel Code -->
-<!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18591414066"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<script src="/assets/consent.js" defer></script>
+<!-- End tracking -->
 
-  gtag('config', 'AW-18591414066');
-</script>
-<!-- End Google Ads tag -->
+
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="alternate" hreflang="en" href="https://aicoachalex.com/blog/claude-auto-mode-default-apps.html">
@@ -56,13 +37,7 @@ fbq('track', 'PageView');
 <meta name="twitter:title" content="Claude está a punto de dejar de pedirte permiso para cada paso">
 <meta name="twitter:description" content="El modo automático pasa a ser el predeterminado en las apps de Claude (Pro, Max y Team). Qué cambia, qué sigue siendo arriesgado y cómo configurarlo bien.">
 <meta name="twitter:image" content="https://aicoachalex.com/assets/blog/2026-10-24/og.png">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-KL6X6FVDWQ"></script>
-<script>
-window.dataLayer=window.dataLayer||[];
-function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());
-gtag('config','G-KL6X6FVDWQ');
-</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,700;1,9..144,900&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -236,7 +211,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
     "@type": "Person",
     "name": "Alessandro Capezza",
     "url": "https://www.linkedin.com/in/alessandrocapezza/",
-    "jobTitle": "AI Coach",
+    "jobTitle": ["Partner de implementación de IA", "Coach de IA"],
     "sameAs": [
      "https://www.linkedin.com/in/alessandrocapezza/",
      "https://www.instagram.com/alexislimitless/",
@@ -384,13 +359,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 </style>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Google Tag Manager (noscript) -->
+
 
 <div class="sn" id="siteNav" role="navigation" aria-label="Menú">
   <div class="sn-in">
@@ -680,7 +649,7 @@ t.querySelector('.atm-toast-x').addEventListener('click',function(){t.classList.
   <div class="footer-grid">
     <div>
       <div class="footer-brand">Alessandro Capezza</div>
-      <div class="footer-tagline">Coach de Carrera de la Era de la IA</div>
+      <div class="footer-tagline">Partner de implementación de IA · Barcelona</div>
     </div>
 
     <div class="footer-links">
@@ -708,6 +677,7 @@ t.querySelector('.atm-toast-x').addEventListener('click',function(){t.classList.
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         aicoachalex@gmail.com
       </a>
+      <a href="/politica-de-privacidad.es.html" class="footer-link" data-privacy-link>Privacidad</a><a href="/politica-de-privacidad.es.html" class="footer-link" onclick="if(window.acaConsentReset){acaConsentReset();return false}">Ajustes de cookies</a>
       <a href="/es/con-quien-trabajo/" class="footer-link">Who I Work With</a><a href="/es/clases-de-ia-para-ninos/" class="footer-link">IA para Niños</a>
       <a href="/personal-ai-agent.html" class="footer-link">Your Own AI</a>
       <a href="/ai-video-course-booking.html" class="footer-link">AI VideoGen</a>

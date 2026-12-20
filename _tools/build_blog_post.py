@@ -187,7 +187,7 @@ def main(meta_path, article_path):
          "dateModified": m["date"], "inLanguage": "en", "keywords": m["keywords"],
          "mainEntityOfPage": url,
          "author": {"@type": "Person", "name": "Alessandro Capezza", "url": LINKEDIN,
-                    "jobTitle": "AI Coach", "sameAs": [LINKEDIN, "https://www.instagram.com/alexislimitless/",
+                    "jobTitle": ["AI Implementation Partner", "AI Coach"], "sameAs": [LINKEDIN, "https://www.instagram.com/alexislimitless/",
                                                        "https://www.youtube.com/@alexislimitless"]},
          "publisher": {"@type": "Organization", "name": "AI Coach Alex", "url": "https://aicoachalex.com/",
                        "logo": {"@type": "ImageObject", "url": "https://aicoachalex.com/assets/aicoachalex-mark.png"}}},
