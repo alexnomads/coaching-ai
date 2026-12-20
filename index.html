@@ -863,7 +863,7 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
   <div class="owners-head">
     <p class="kicker">For owners and founders</p>
     <h2>Real businesses. Their <em>own</em> numbers.</h2>
-    <p>Three owners I work with, kept anonymous. Each case is written up in full on the blog.</p>
+    <p>Three owners I work with, kept anonymous. Each case is written up in full.</p>
   </div>
   <div class="flow-inner steps-grid owners-grid">
       <article class="step">
@@ -878,7 +878,7 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
         <h3>The nine-second yes</h3>
         <p class="step-pre">Manufacturer · Italy</p>
         <p>We made an AI video for a design event the company sponsored. The CEO watched nine seconds and approved it. He never asked which tool made it.</p>
-        <a href="/blog/sell-ai-to-small-business-fix-the-leak.html" class="card-cta">Read the case →</a>
+        <a href="/who-i-work-with/in-house-marketing-teams/" class="card-cta">Read the case →</a>
       </article>
       <article class="step">
         <span class="step-n">03</span>
@@ -1064,7 +1064,7 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
       <p class="today" data-show="0.25 0.38">Today.</p>
       <div class="b-notes" data-show="0.4 0.5">
         <p>50 minutes by video call · 49€ · a clear next step in writing · no obligation to continue · English, Spanish or Italian · Barcelona, and online worldwide</p>
-        <a href="https://t.me/alexnomads">Message on Telegram →</a>
+        <span style="display:flex;flex-wrap:wrap;gap:8px 28px"><a href="https://t.me/alexnomads">Message on Telegram →</a> <a href="https://wa.me/393292484876" target="_blank" rel="noopener">or WhatsApp →</a></span>
       </div>
     </div>
     <div class="dot-wrap">
@@ -1583,6 +1583,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDD();n
 var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEventListener('click',function(){n.classList.remove('sn-open');});
 })();
 </script>
+<script id="cta-track-js">(function(){if(window.__ctaTrack)return;window.__ctaTrack=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;if(h.indexOf("youcanbook.me")>-1)ev="click_booking";else if(h.indexOf("wa.me/")>-1)ev="click_whatsapp";else if(h.indexOf("t.me/")>-1)ev="click_telegram";if(!ev)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:ev,cta_page:location.pathname,cta_text:(a.textContent||"").trim().slice(0,80)});},true);})();</script>
 <script id="sn-dark-sync">
 (function(){var n=document.getElementById('siteNav'),r=document.documentElement;if(!n)return;
 function s(){n.classList.toggle('sn-dark',r.getAttribute('data-nav')==='dark')}
