@@ -1,16 +1,28 @@
 /* AI Coach Alex: cookie consent.
-   Google Tag Manager, Google Analytics 4, the Meta Pixel and the Google Ads tag load only after the
-   visitor accepts. Until then, calls to gtag() and fbq() wait in a queue and are
-   never sent. The choice is stored in localStorage for 12 months. */
+   Two optional categories, chosen separately by the visitor:
+     analytics -> Google Analytics 4
+     ads       -> Google Ads tag and the Meta Pixel
+   Google Tag Manager loads only if at least one category is allowed, and Google
+   consent mode tells its tags which categories are allowed. Until the visitor
+   chooses, calls to gtag() and fbq() wait in a queue and are never sent.
+   The choice is stored in localStorage for 12 months. */
 (function () {
   var KEY = 'aca_consent', MAX_AGE = 365 * 24 * 3600 * 1000;
   var GTM = 'GTM-T93CHX6Z', ADS = 'AW-18591414066', GA4 = 'G-KL6X6FVDWQ';
-  var loaded = false;
+  var loaded = null; /* the choice the trackers were loaded with */
 
+  /* Stored value: {c:{a:bool,m:bool},t:time}. Older values 'granted' and
+     'denied' mean all or nothing. */
+  function norm(c) {
+    if (c === 'granted') return { a: true, m: true };
+    if (c === 'denied') return { a: false, m: false };
+    if (c && typeof c === 'object') return { a: !!c.a, m: !!c.m };
+    return null;
+  }
   function read() {
     try {
       var v = JSON.parse(localStorage.getItem(KEY) || 'null');
-      if (v && v.c && Date.now() - v.t < MAX_AGE) return v.c;
+      if (v && v.c && Date.now() - v.t < MAX_AGE) return norm(v.c);
     } catch (e) {}
     return null;
   }
@@ -21,32 +33,68 @@
     var s = document.createElement('script'); s.async = true; s.src = src;
     document.head.appendChild(s);
   }
-  function load() {
-    if (loaded) return; loaded = true;
+  /* Drop queued gtag('config', id) calls for a category the visitor refused,
+     so gtag.js never sends anything for that id. */
+  function dropConfig(prefix) {
+    var dl = window.dataLayer || [];
+    for (var i = dl.length - 1; i >= 0; i--) {
+      var e = dl[i];
+      if (e && e[0] === 'config' && typeof e[1] === 'string' && e[1].indexOf(prefix) === 0) dl.splice(i, 1);
+    }
+  }
+  function load(c) {
+    if (loaded || !(c.a || c.m)) return;
+    loaded = c;
     window.dataLayer = window.dataLayer || [];
+    if (!c.a) dropConfig('G-');
+    if (!c.m) dropConfig('AW-');
     if (typeof gtag === 'function') {
-      gtag('consent', 'update', { ad_storage: 'granted', analytics_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+      var g = c.m ? 'granted' : 'denied';
+      gtag('consent', 'update', {
+        analytics_storage: c.a ? 'granted' : 'denied',
+        ad_storage: g, ad_user_data: g, ad_personalization: g
+      });
     }
     window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     add('https://www.googletagmanager.com/gtm.js?id=' + GTM);
-    add('https://www.googletagmanager.com/gtag/js?id=' + ADS);
-    add('https://www.googletagmanager.com/gtag/js?id=' + GA4);
-    add('https://connect.facebook.net/en_US/fbevents.js');
+    if (c.a) add('https://www.googletagmanager.com/gtag/js?id=' + GA4);
+    if (c.m) {
+      add('https://www.googletagmanager.com/gtag/js?id=' + ADS);
+      add('https://connect.facebook.net/en_US/fbevents.js');
+    }
   }
 
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   var T = {
     en: { t: 'Analytics and ad cookies (Google, Meta), only if you agree.',
-          a: 'Accept', r: 'Reject', p: 'Privacy policy', u: '/privacy.html' },
+          a: 'Accept all', r: 'Reject all', c: 'Choose', s: 'Save choice',
+          an: 'Analytics', ad: 'How many people visit and which pages they read (Google Analytics)',
+          mn: 'Ads', md: 'Which ads lead to enquiries (Google Ads, Meta)',
+          p: 'Privacy policy', u: '/privacy.html' },
     es: { t: 'Cookies de analítica y publicidad (Google, Meta), solo si aceptas.',
-          a: 'Aceptar', r: 'Rechazar', p: 'Política de privacidad', u: '/politica-de-privacidad.es.html' },
+          a: 'Aceptar todo', r: 'Rechazar todo', c: 'Elegir', s: 'Guardar',
+          an: 'Analítica', ad: 'Cuántas personas visitan y qué páginas leen (Google Analytics)',
+          mn: 'Publicidad', md: 'Qué anuncios traen consultas (Google Ads, Meta)',
+          p: 'Política de privacidad', u: '/politica-de-privacidad.es.html' },
     it: { t: 'Cookie di analisi e pubblicità (Google, Meta), solo se accetti.',
-          a: 'Accetta', r: 'Rifiuta', p: 'Informativa privacy', u: '/informativa-privacy.it.html' }
+          a: 'Accetta tutto', r: 'Rifiuta tutto', c: 'Scegli', s: 'Salva',
+          an: 'Analisi', ad: 'Quante persone visitano e quali pagine leggono (Google Analytics)',
+          mn: 'Pubblicità', md: 'Quali annunci portano richieste (Google Ads, Meta)',
+          p: 'Informativa privacy', u: '/informativa-privacy.it.html' }
   };
   T = T[lang] || T.en;
 
-  function banner() {
+  function decide(b, c) {
+    save(c); b.remove();
+    /* Trackers can't be unloaded or reconfigured cleanly: if anything was already
+       loaded and the choice changed, reload so the page starts from the new choice. */
+    if (loaded) { if (loaded.a !== c.a || loaded.m !== c.m) location.reload(); return; }
+    load(c);
+  }
+
+  function banner(open, cur) {
     if (document.getElementById('aca-consent')) return;
+    cur = cur || { a: false, m: false };
     var b = document.createElement('div');
     b.id = 'aca-consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', T.p);
     b.innerHTML =
@@ -56,24 +104,37 @@
       '#aca-consent p{margin:0 0 8px}#aca-consent a{color:#9fe870;text-decoration:underline}' +
       '#aca-consent .b{display:flex;gap:8px}#aca-consent button{flex:1;font:inherit;font-weight:700;border-radius:7px;' +
       'padding:6px 10px;cursor:pointer;border:1.5px solid #9fe870;background:#9fe870;color:#0d0c0a}' +
+      '#aca-consent button.c{flex:0 0 auto;background:transparent;color:#9fe870}' +
+      '#aca-consent .o{display:none;margin:0 0 8px}#aca-consent.open .o{display:block}' +
+      '#aca-consent.open .c{display:none}' +
+      '#aca-consent label{display:flex;gap:8px;align-items:flex-start;margin:0 0 6px;cursor:pointer}' +
+      '#aca-consent label span{opacity:.8}#aca-consent input{margin:2px 0 0;accent-color:#9fe870}' +
+      '#aca-consent .k{display:none}#aca-consent.open .k{display:block}' +
       '@media (max-width:480px){#aca-consent{right:12px;max-width:none}}</style>' +
       '<p>' + T.t + ' <a href="' + T.u + '">' + T.p + '</a></p>' +
-      '<div class="b"><button type="button" class="n">' + T.r + '</button><button type="button" class="y">' + T.a + '</button></div>';
-    b.querySelector('.y').onclick = function () { save('granted'); b.remove(); load(); };
-    b.querySelector('.n').onclick = function () { save('denied'); b.remove(); };
+      '<div class="o">' +
+      '<label><input type="checkbox" class="ia"' + (cur.a ? ' checked' : '') + '><div><b>' + T.an + '</b><br><span>' + T.ad + '</span></div></label>' +
+      '<label><input type="checkbox" class="im"' + (cur.m ? ' checked' : '') + '><div><b>' + T.mn + '</b><br><span>' + T.md + '</span></div></label>' +
+      '</div>' +
+      '<div class="b"><button type="button" class="n">' + T.r + '</button>' +
+      '<button type="button" class="c">' + T.c + '</button>' +
+      '<button type="button" class="k">' + T.s + '</button>' +
+      '<button type="button" class="y">' + T.a + '</button></div>';
+    if (open) b.className = 'open';
+    b.querySelector('.y').onclick = function () { decide(b, { a: true, m: true }); };
+    b.querySelector('.n').onclick = function () { decide(b, { a: false, m: false }); };
+    b.querySelector('.c').onclick = function () { b.className = 'open'; b.querySelector('.ia').focus(); };
+    b.querySelector('.k').onclick = function () {
+      decide(b, { a: b.querySelector('.ia').checked, m: b.querySelector('.im').checked });
+    };
     document.body.appendChild(b);
   }
 
-  /* Reopen the choice, e.g. from the privacy page. */
-  window.acaConsentReset = function () {
-    try { localStorage.removeItem(KEY); } catch (e) {}
-    if (loaded) { location.reload(); return; }
-    banner();
-  };
+  /* Reopen the choice with the current settings shown, e.g. from the footer. */
+  window.acaConsentReset = function () { banner(true, read()); };
 
   var c = read();
-  if (c === 'granted') { load(); return; }
-  if (c === 'denied') return;
+  if (c) { load(c); return; }
   if (window.top !== window.self) return; /* embedded copies never show the banner */
-  if (document.body) banner(); else document.addEventListener('DOMContentLoaded', banner);
+  if (document.body) banner(); else document.addEventListener('DOMContentLoaded', function () { banner(); });
 })();
