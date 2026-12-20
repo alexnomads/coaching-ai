@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "VUZ7W-V-ifs",
+      "title": "La IA no está despidiendo gente. Está dejando de contratar",
+      "date": "2026-12-20"
+    },
+    {
       "id": "hRhqMg9WfKw",
       "title": "Tu próximo cliente pregunta a ChatGPT antes que a Google",
       "date": "2026-12-19"
@@ -141,10 +146,6 @@
     {
       "id": "ppfCvoiFo54",
       "title": "The #1 reason you're stuck at basic prompts"
-    },
-    {
-      "id": "q9ASA8Bs7uk",
-      "title": "Is your career going in the right direction? Ask your AI coach"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
