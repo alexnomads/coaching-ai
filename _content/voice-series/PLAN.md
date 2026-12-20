@@ -90,9 +90,7 @@ Paraphrase and credit; quote max 15 words. Useful ideas:
    AI lead qualification calls
 09 replace-ivr-with-conversational-ai / centralita-automatizada-ia-sustituir-ivr / centralino-automatizzato-ai-sostituire-ivr
    conversational IVR replacement, automated phone system for small business
-10 ai-receptionist-vs-human-receptionist / recepcionista-ia-vs-recepcionista-humana / receptionist-ai-vs-receptionist-umana
-   AI receptionist vs human receptionist (draft 20 Dec 2026; BLS and Indeed Spain wage figures)
-13 how-to-build-an-ai-receptionist-no-code / como-crear-recepcionista-ia-sin-codigo / come-creare-receptionist-ai-senza-codice
+10 how-to-build-an-ai-receptionist-no-code / como-crear-recepcionista-ia-sin-codigo / come-creare-receptionist-ai-senza-codice
    build an AI receptionist without code (Google AI Studio + the 3-part system instruction from the podcast)
 11 ai-receptionist-law-firms / recepcionista-ia-despachos-abogados / segreteria-ai-studi-legali
    AI receptionist for law firms and professional offices
