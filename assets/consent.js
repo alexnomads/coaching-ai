@@ -36,11 +36,11 @@
 
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   var T = {
-    en: { t: 'This site uses cookies for analytics and advertising (Google, Meta) only if you agree. Essential features work either way.',
+    en: { t: 'Analytics and ad cookies (Google, Meta), only if you agree.',
           a: 'Accept', r: 'Reject', p: 'Privacy policy', u: '/privacy.html' },
-    es: { t: 'Este sitio usa cookies de analítica y publicidad (Google, Meta) solo si aceptas. Las funciones esenciales funcionan igual.',
+    es: { t: 'Cookies de analítica y publicidad (Google, Meta), solo si aceptas.',
           a: 'Aceptar', r: 'Rechazar', p: 'Política de privacidad', u: '/politica-de-privacidad.es.html' },
-    it: { t: 'Questo sito usa cookie di analisi e pubblicità (Google, Meta) solo se accetti. Le funzioni essenziali funzionano comunque.',
+    it: { t: 'Cookie di analisi e pubblicità (Google, Meta), solo se accetti.',
           a: 'Accetta', r: 'Rifiuta', p: 'Informativa privacy', u: '/informativa-privacy.it.html' }
   };
   T = T[lang] || T.en;
@@ -50,14 +50,13 @@
     var b = document.createElement('div');
     b.id = 'aca-consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', T.p);
     b.innerHTML =
-      '<style>#aca-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:10000;max-width:720px;margin:0 auto;' +
-      'background:#0d0c0a;color:#f8f6f1;border:2px solid #9fe870;border-radius:14px;padding:16px 18px;' +
-      'font:14.5px/1.45 Inter,-apple-system,Segoe UI,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.35);' +
-      'display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}' +
-      '#aca-consent p{margin:0;flex:1 1 320px}#aca-consent a{color:#9fe870;text-decoration:underline}' +
-      '#aca-consent .b{display:flex;gap:10px}#aca-consent button{font:inherit;font-weight:700;border-radius:9px;' +
-      'padding:9px 18px;cursor:pointer;border:2px solid #9fe870;min-width:104px}' +
-      '#aca-consent .y{background:#9fe870;color:#0d0c0a}#aca-consent .n{background:#9fe870;color:#0d0c0a}</style>' +
+      '<style>#aca-consent{position:fixed;left:12px;bottom:12px;z-index:10000;max-width:360px;' +
+      'background:#0d0c0a;color:#f8f6f1;border:1.5px solid #9fe870;border-radius:10px;padding:10px 12px;' +
+      'font:12.5px/1.4 Inter,-apple-system,Segoe UI,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3)}' +
+      '#aca-consent p{margin:0 0 8px}#aca-consent a{color:#9fe870;text-decoration:underline}' +
+      '#aca-consent .b{display:flex;gap:8px}#aca-consent button{flex:1;font:inherit;font-weight:700;border-radius:7px;' +
+      'padding:6px 10px;cursor:pointer;border:1.5px solid #9fe870;background:#9fe870;color:#0d0c0a}' +
+      '@media (max-width:480px){#aca-consent{right:12px;max-width:none}}</style>' +
       '<p>' + T.t + ' <a href="' + T.u + '">' + T.p + '</a></p>' +
       '<div class="b"><button type="button" class="n">' + T.r + '</button><button type="button" class="y">' + T.a + '</button></div>';
     b.querySelector('.y').onclick = function () { save('granted'); b.remove(); load(); };
