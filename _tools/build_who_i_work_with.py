@@ -106,17 +106,13 @@ def vb(kind, pad=10):
 
 # ---------- chrome ----------
 HEAD_TRACKING = read("_tracking_head.html")
-BODY_NOSCRIPT = """<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T93CHX6Z"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2696345404134131&ev=PageView&noscript=1"
-/></noscript>"""
+BODY_NOSCRIPT = ""  # no-JS tracking pixels removed: tracking loads only after cookie consent
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
          '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700;1,9..144,900'
          '&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">')
 PERSON = {"@type": "Person", "@id": SITE + "/#alessandro", "name": "Alessandro Capezza",
-          "alternateName": "AI Coach Alex", "jobTitle": "AI Coach", "url": SITE + "/",
+          "alternateName": "AI Coach Alex", "jobTitle": ["AI Implementation Partner", "AI Coach"], "url": SITE + "/",
           "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES"},
           "sameAs": ["https://www.instagram.com/alexislimitless/", "https://www.youtube.com/@alexislimitless",
                      "https://www.linkedin.com/in/alessandrocapezza/", "https://x.com/alexNomads",
