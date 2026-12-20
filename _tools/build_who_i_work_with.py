@@ -146,6 +146,13 @@ def nav(lang, alts):
     return t.rstrip("\n")
 
 
+PRIVACY_LINE = {l: (f'<p style="margin:10px 0 0;font-size:12.5px;opacity:.8"><a href="{u}" data-privacy-link style="color:inherit">{a}</a> · '
+                    f'<a href="{u}" style="color:inherit" onclick="if(window.acaConsentReset){{acaConsentReset();return false}}">{b}</a></p>\n')
+                for l, (u, a, b) in {"en": ("/privacy.html", "Privacy", "Cookie settings"),
+                                     "es": ("/politica-de-privacidad.es.html", "Privacidad", "Ajustes de cookies"),
+                                     "it": ("/informativa-privacy.it.html", "Privacy", "Impostazioni cookie")}.items()}
+
+
 def footer(lang):
     u = UI[lang]
     links = [(u["base"], u["hub_name"]), KIDS_LINK[lang]] + FOOTER_LINKS[lang] + [
@@ -155,7 +162,7 @@ def footer(lang):
   <div class="foot-brand"><img src="/assets/aicoachalex-mark-96.webp" alt="" width="48" height="48" loading="lazy"><div><b>Alessandro Capezza</b><span>{u['footer_role']}</span></div></div>
   <nav aria-label="Footer">{a}</nav>
   <p class="copy">{esc(u['footer_note'])}</p>
-</div></footer>"""
+{PRIVACY_LINE[lang]}</div></footer>"""
 
 
 def first_published(canonical):
