@@ -330,5 +330,9 @@
  "meta-muse-video-2-30-second-reels-small-business": {
   "es": "muse-video-2-meta-videos-30-segundos-reels",
   "it": "muse-video-2-meta-video-30-secondi-reel"
+ },
+ "ai-receptionist-dental-clinics": {
+  "es": "recepcionista-ia-clinicas-dentales",
+  "it": "segreteria-ai-studi-dentistici"
  }
 }
