@@ -89,6 +89,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [ChatGPT voice can now see: GPT-Live-1.2 explained](https://aicoachalex.com/blog/chatgpt-live-video-screen-sharing-gpt-live-1-2.html): OpenAI's GPT-Live-1.2 adds live camera and screen sharing to ChatGPT voice. Who gets it, the limits, and how to use it for real work this week.
 - [AI receptionist for dentists and clinics: privacy, rules, prices (2026)](https://aicoachalex.com/blog/ai-receptionist-dental-clinics.html): AI receptionist for dentists and clinics: what it books, what it must never say, patient data and consent (HIPAA, GDPR, AI Act) and 2026 prices.
 - [Meta Muse Video 2: 30-second AI clips from one photo](https://aicoachalex.com/blog/meta-muse-video-2-30-second-reels-small-business.html): Meta's Muse Video 2 makes up to 30-second clips with sound from a photo or video. What it costs, what's live, and how small businesses can use it.
 - [AI Process Automation for Small Business: 7 Real Examples](https://aicoachalex.com/blog/ai-process-automation-small-business-examples.html): AI process automation for small business: 7 real examples (quotes, invoices, reports, calls), the tools each one uses and what it costs per month.
