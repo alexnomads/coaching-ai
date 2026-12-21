@@ -19,7 +19,9 @@ Each run (Europe/Madrid date):
   - refreshes the "Keep reading" block of every published series article (only links to live pages)
   - marks the item published and prints the new URLs (feed them to indexnow.py)
 
-Usage: python3 _tools/publish_video_series.py [YYYY-MM-DD] [--dry-run] [--series voice-series]
+Usage: python3 _tools/publish_video_series.py [YYYY-MM-DD] [--dry-run] [--series voice-series] [--only <dir>]
+  --only <dir> publishes that one approved draft now, even if another went out today (extras Alessandro asks for;
+  never used by the daily task).
   --series picks _content/<series>/ (default video-series). An optional series.json there overrides the AI Video
   hub/guide/course links: {"data_series": "voice-ai", "hubs": {"en": "hub.html", "es": "hub.es.html", ...},
   "guide": {"en": [url, title], ...} or {}, "course": {"en": [url, label], ...}, "start_here": "Start here"}
@@ -131,13 +133,19 @@ def main(argv):
         i = argv.index("--series")
         use_series(argv[i + 1])
         argv = argv[:i] + argv[i + 2:]
+    only = None
+    if "--only" in argv:
+        i = argv.index("--only")
+        only = argv[i + 1]
+        argv = argv[:i] + argv[i + 2:]
     args = [a for a in argv[1:] if not a.startswith("--")]
     day = args[0] if args else datetime.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     q = json.loads(QUEUE.read_text())
-    if any(i.get("published") == day for i in q):
+    if not only and any(i.get("published") == day for i in q):
         print(f"Already published a series article on {day}.")
         return 3
-    ready = [i for i in q if i.get("approved") and not i.get("published") and i.get("not_before", "") <= day]
+    ready = [i for i in q if i.get("approved") and not i.get("published") and i.get("not_before", "") <= day
+             and (not only or i["dir"] == only)]
     # dated items (e.g. the monthly "best AI video model" articles) go out on their date; the rest keep queue order
     nxt = min((i for i in ready if i.get("not_before")), key=lambda i: i["not_before"], default=None) \
         or next(iter(ready), None)

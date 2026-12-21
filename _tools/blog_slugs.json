@@ -342,5 +342,9 @@
  "claude-opus-5-6-sonnet-5-6": {
   "es": "claude-opus-5-6-y-sonnet-5-6-que-cambia",
   "it": "claude-opus-5-6-e-sonnet-5-6-cosa-cambia"
+ },
+ "ai-recruiter-phone-call-interview": {
+  "es": "entrevista-de-trabajo-con-ia-por-telefono",
+  "it": "colloquio-di-lavoro-con-ai-al-telefono"
  }
 }
