@@ -98,3 +98,6 @@ Paraphrase and credit; quote max 15 words. Useful ideas:
    AI receptionist for law firms and professional offices
 12 ai-voice-assistant-customer-support / asistente-de-voz-ia-atencion-al-cliente / assistente-vocale-ai-servizio-clienti
    AI voice assistant for customer support
+
+## Extras (outside the 13 numbered articles; they don't count towards the end of the series)
+- x1-ai-recruiter-phone-call: Alessandro's own call with Orbio's AI recruiter (21 Dec 2026). He applied for a job there: the disclosure at the top stays.

@@ -1,0 +1,148 @@
+{
+ "out": "assets/blog/voice-x1-ai-recruiter-phone-call",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "An AI recruiter called me.",
+   "em": "Here is what happened.",
+   "chips": [
+    [
+     "WhatsApp",
+     "first contact, straight away"
+    ],
+    [
+     "1 call",
+     "from a Spanish number"
+    ],
+    [
+     "1 question",
+     "to screen me"
+    ],
+    [
+     "My turn",
+     "to ask about the company"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "What to copy",
+   "list_em": "from this call",
+   "items": [
+    [
+     "Reply at once",
+     "While the person is still interested"
+    ],
+    [
+     "Ask only what matters",
+     "One clear question beats a long form"
+    ],
+    [
+     "Let them ask back",
+     "Give real answers about your business"
+    ],
+    [
+     "Hand over to a person",
+     "For anything that needs judgement"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Me llamó un reclutador con IA.",
+   "em": "Esto es lo que pasó.",
+   "chips": [
+    [
+     "WhatsApp",
+     "primer contacto, al momento"
+    ],
+    [
+     "1 llamada",
+     "desde un número español"
+    ],
+    [
+     "1 pregunta",
+     "para filtrarme"
+    ],
+    [
+     "Mi turno",
+     "de preguntar por la empresa"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Qué copiar",
+   "list_em": "de esta llamada",
+   "items": [
+    [
+     "Responde al momento",
+     "Mientras la persona sigue interesada"
+    ],
+    [
+     "Pregunta lo importante",
+     "Una pregunta clara gana a un formulario"
+    ],
+    [
+     "Deja que pregunten",
+     "Con respuestas reales sobre tu negocio"
+    ],
+    [
+     "Pasa con una persona",
+     "En todo lo que requiera criterio"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Mi ha chiamato un recruiter AI.",
+   "em": "Ecco com'è andata.",
+   "chips": [
+    [
+     "WhatsApp",
+     "primo contatto, subito"
+    ],
+    [
+     "1 chiamata",
+     "da un numero spagnolo"
+    ],
+    [
+     "1 domanda",
+     "per la selezione"
+    ],
+    [
+     "Tocca a me",
+     "chiedere dell'azienda"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cosa copiare",
+   "list_em": "da questa chiamata",
+   "items": [
+    [
+     "Rispondi subito",
+     "Finché la persona è interessata"
+    ],
+    [
+     "Chiedi l'essenziale",
+     "Una domanda chiara batte un modulo lungo"
+    ],
+    [
+     "Lascia fare domande",
+     "Con risposte vere sulla tua attività"
+    ],
+    [
+     "Passa a una persona",
+     "Per tutto ciò che richiede giudizio"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-recruiter-phone-call-interview",
+  "es": "entrevista-de-trabajo-con-ia-por-telefono",
+  "it": "colloquio-di-lavoro-con-ai-al-telefono"
+ },
+ "visual_html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-receptionist-robot-and-caller.jpg}}\">"
+}

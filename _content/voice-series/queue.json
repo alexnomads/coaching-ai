@@ -48,5 +48,10 @@
   "dir": "10-ai-receptionist-vs-human-receptionist",
   "approved": true,
   "published": null
+ },
+ {
+  "dir": "x1-ai-recruiter-phone-call",
+  "approved": true,
+  "published": "2026-12-21"
  }
 ]
