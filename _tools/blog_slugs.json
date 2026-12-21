@@ -334,5 +334,9 @@
  "ai-receptionist-dental-clinics": {
   "es": "recepcionista-ia-clinicas-dentales",
   "it": "segreteria-ai-studi-dentistici"
+ },
+ "chatgpt-live-video-screen-sharing-gpt-live-1-2": {
+  "es": "voz-chatgpt-video-en-directo-pantalla-compartida-gpt-live-1-2",
+  "it": "voce-chatgpt-video-in-diretta-condivisione-schermo-gpt-live-1-2"
  }
 }
