@@ -31,17 +31,22 @@
  },
  {
   "dir": "07-ai-receptionist-dental-clinics",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "08-ai-lead-qualification-calls",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "09-replace-ivr-with-conversational-ai",
-  "approved": false,
+  "approved": true,
+  "published": null
+ },
+ {
+  "dir": "10-ai-receptionist-vs-human-receptionist",
+  "approved": true,
   "published": null
  }
 ]

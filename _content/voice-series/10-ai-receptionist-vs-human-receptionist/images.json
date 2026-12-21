@@ -1,0 +1,148 @@
+{
+ "out": "assets/blog/voice-10-ai-receptionist-vs-human",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "AI receptionist or human receptionist?",
+   "em": "Which one your business needs.",
+   "chips": [
+    [
+     "168 h",
+     "a week the AI covers"
+    ],
+    [
+     "≈ 40 h",
+     "one full-time person"
+    ],
+    [
+     "79%",
+     "switch to a faster reply"
+    ],
+    [
+     "59%",
+     "prefer a person, all else equal"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "AI or human:",
+   "list_em": "who should pick up?",
+   "items": [
+    [
+     "After hours and weekends",
+     "AI: it never closes"
+    ],
+    [
+     "Busy moments, calls at once",
+     "AI: it answers them all"
+    ],
+    [
+     "Complaints and upset callers",
+     "A person: empathy matters"
+    ],
+    [
+     "Complex sales and advice",
+     "A person, with AI notes"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "¿Recepcionista con IA o recepcionista humana?",
+   "em": "Cuál necesita tu negocio.",
+   "chips": [
+    [
+     "168 h",
+     "a la semana cubre la IA"
+    ],
+    [
+     "≈ 40 h",
+     "una persona a jornada completa"
+    ],
+    [
+     "79%",
+     "cambia por una respuesta más rápida"
+    ],
+    [
+     "59%",
+     "prefiere a una persona, en igualdad"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "IA o persona:",
+   "list_em": "¿quién debe contestar?",
+   "items": [
+    [
+     "Fuera de horario y fines de semana",
+     "IA: nunca cierra"
+    ],
+    [
+     "Picos, varias llamadas a la vez",
+     "IA: las atiende todas"
+    ],
+    [
+     "Quejas y clientes enfadados",
+     "Una persona: la empatía cuenta"
+    ],
+    [
+     "Ventas complejas y asesoramiento",
+     "Una persona, con notas de la IA"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Receptionist AI o receptionist umana?",
+   "em": "Quale serve alla tua attività.",
+   "chips": [
+    [
+     "168 h",
+     "a settimana copre l'AI"
+    ],
+    [
+     "≈ 40 h",
+     "una persona a tempo pieno"
+    ],
+    [
+     "79%",
+     "cambia per una risposta più rapida"
+    ],
+    [
+     "59%",
+     "preferisce una persona, a parità"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "AI o persona:",
+   "list_em": "chi deve rispondere?",
+   "items": [
+    [
+     "Fuori orario e nel weekend",
+     "AI: non chiude mai"
+    ],
+    [
+     "Picchi, più chiamate insieme",
+     "AI: le prende tutte"
+    ],
+    [
+     "Reclami e clienti arrabbiati",
+     "Una persona: l'empatia conta"
+    ],
+    [
+     "Vendite complesse e consulenza",
+     "Una persona, con le note dell'AI"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-receptionist-vs-human-receptionist",
+  "es": "recepcionista-ia-vs-recepcionista-humana",
+  "it": "receptionist-ai-o-segretaria-umana"
+ },
+ "visual_html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-receptionist-and-human-agent.jpg}}\">"
+}
