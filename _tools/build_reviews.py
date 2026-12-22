@@ -11,7 +11,7 @@ import glob, html, json, os, re
 from reviews_data import REVIEWS, L, PREPLY, label, GOOGLE, GOOGLE_REVIEWS, HOME_TXT, FAQ, FAQ_H, LANGNAME
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "6"
+V = "7"
 A = "/assets/reviews/"
 CSS = f'<link rel="stylesheet" href="{A}reviews.css?v={V}">'
 JS = f'<script src="{A}reviews.js?v={V}" defer></script>'
@@ -106,7 +106,7 @@ def google_card(r, lang):
 def home(lang):
     u, t = L[lang], HOME_TXT[lang]
     return f"""{CSS}
-<section class="flow rv rv-home" id="reviews" data-wall="cream" data-nav="light" aria-label="{u['carousel']}">
+<section class="flow rv rv-home" id="reviews" data-video-label="{t['vid']}" data-wall="cream" data-nav="light" aria-label="{u['carousel']}">
   <div class="rv-head"><p class="rv-eye">{t['eye'].replace(' — ', '<br>')}</p><h2>{t['h2']}</h2></div>
   <h3 class="rv-src">{t['hp']}</h3>
   <div class="rv-trio">
