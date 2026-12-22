@@ -2,6 +2,7 @@
 
 phone(lang)   a phone screen: the AI assistant answering a late call and booking it
 clinic(lang)  the same phone screen for a dental clinic: a patient books a check-up, no health details asked
+law(lang)     the same phone screen for a law office: no legal advice, a consultation call-back booked
 missed(lang)  a call log: missed calls that the AI answered instead
 cost(lang)    a worked cost example for one month of calls
 lead(lang)    a lead card: web form lead, AI call-back a minute later, qualifying answers, visit booked
@@ -74,6 +75,29 @@ CLINIC = {
 
 def clinic(lang):
     return phone(lang, CLINIC[lang])
+
+
+LAW = {
+ "en": dict(time="19:20", incoming="Incoming call", ai="AI assistant",
+            a1="Hi, you've reached the law office. I'm the AI assistant, not a lawyer. How can I help?",
+            c1="My landlord won't return my deposit. Do I have a case?",
+            a2="I can't give legal advice, but a lawyer can call you. Is Thursday at 11:00 good?",
+            ok="Consultation booked", okd="Thursday, 11:00 · intake summary sent to the firm"),
+ "es": dict(time="19:20", incoming="Llamada entrante", ai="Asistente de IA",
+            a1="Hola, has llamado al despacho. Soy el asistente de IA, no un abogado. ¿En qué te ayudo?",
+            c1="Mi casero no me devuelve la fianza. ¿Tengo un caso?",
+            a2="No puedo darte asesoramiento legal, pero un abogado te llama. ¿Te va el jueves a las 11:00?",
+            ok="Consulta reservada", okd="Jueves, 11:00 · resumen enviado al despacho"),
+ "it": dict(time="19:20", incoming="Chiamata in arrivo", ai="Assistente AI",
+            a1="Ciao, hai chiamato lo studio legale. Sono l'assistente AI, non un avvocato. Come posso aiutarti?",
+            c1="Il proprietario non mi restituisce la cauzione. Ho ragione?",
+            a2="Non posso dare pareri legali, ma un avvocato ti richiama. Va bene giovedì alle 11:00?",
+            ok="Consulenza prenotata", okd="Giovedì, 11:00 · riepilogo inviato allo studio"),
+}
+
+
+def law(lang):
+    return phone(lang, LAW[lang])
 
 
 def phone(lang, t=None):

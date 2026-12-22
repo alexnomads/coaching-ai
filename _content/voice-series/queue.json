@@ -53,5 +53,10 @@
   "dir": "x1-ai-recruiter-phone-call",
   "approved": true,
   "published": "2026-12-21"
+ },
+ {
+  "dir": "11-ai-receptionist-law-firms",
+  "approved": false,
+  "published": null
  }
 ]

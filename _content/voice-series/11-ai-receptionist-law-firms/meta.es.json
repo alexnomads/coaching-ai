@@ -1,0 +1,35 @@
+{
+ "slug": "ai-receptionist-law-firms",
+ "title": "Recepcionista con IA para despachos de abogados",
+ "og_title": "Recepcionista con IA para despachos de abogados",
+ "description": "Recepcionista con IA para despachos de abogados: qué recoge en la primera llamada, por qué nunca debe asesorar, qué dicen la ABA y Oregón, normas UE y precios 2026.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Cómo una recepcionista con IA atiende y filtra las llamadas de clientes nuevos en despachos de abogados y oficinas profesionales, qué no debe decir nunca, qué dicen las opiniones deontológicas y cuánto cuesta.",
+ "keywords": "recepcionista con IA para despachos de abogados, recepcionista virtual abogados, atención telefónica IA despacho, captación de clientes con IA abogados, recepcionista IA asesorías y gestorías",
+ "image": "/assets/blog/voice-11-ai-receptionist-law-firms/recepcionista-ia-despachos-abogados-guia.png",
+ "faq": [
+  [
+   "¿Puede una recepcionista con IA dar asesoramiento legal?",
+   "No, y hay que configurarla para que nunca lo intente. Cuando alguien pregunta si tiene un caso, debe decir que es una IA y no un abogado, tomar los datos y reservar una consulta o una llamada. Las opiniones deontológicas y los abogados citados en la prensa jurídica tratan como terreno prohibido todo lo que suene a asesoramiento legal."
+  ],
+  [
+   "¿Es ético que un despacho use una recepcionista con IA?",
+   "Las opiniones publicadas hasta ahora dicen que sí, con condiciones. La Opinión formal 2026-208 de Oregón permite agentes de IA para captar clientes si el despacho los entiende y supervisa, protege la información confidencial y se asegura de que no parezcan crear una relación abogado-cliente ni garantizar resultados. Revisa las normas de tu colegio."
+  ],
+  [
+   "¿Puede una recepcionista con IA comprobar conflictos de interés?",
+   "Puede recoger lo necesario para hacerlo: el nombre de quien llama y los de las otras partes, antes de oír los detalles. La Opinión formal 506 de la ABA incluye una primera comprobación de conflictos entre las tareas de captación que puede hacer el personal no abogado. La decisión sigue siendo del abogado."
+  ],
+  [
+   "¿Cuánto cuesta una recepcionista con IA para abogados?",
+   "La plataforma cuesta desde céntimos por minuto (Retell AI desde 0,07 $ por minuto) o una cuota fija (79 $ al mes en Goodcall, 50 $ por 25 llamadas en el AI Basic de Smith.ai). Las herramientas de captación legal tienen sus propios precios, así que consulta su web. La configuración y las pruebas son un coste aparte."
+  ],
+  [
+   "¿Sabrá quien llama que habla con una IA?",
+   "Debería, y en la UE hay que decírselo: desde el 2 de agosto de 2026 la Ley de IA exige informar con claridad, como tarde en la primera interacción. Haz que el agente diga en su primera frase que es un asistente de IA y no un abogado."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "recepcionista-ia-despachos-abogados"
+}
