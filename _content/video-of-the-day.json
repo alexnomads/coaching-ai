@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "RnINSDKsNXc",
+      "title": "My AI Students Are Making Me Proud #aicoach #preply",
+      "date": "2026-12-22"
+    },
+    {
       "id": "Sp61rQWVU7M",
       "title": "He built this game live. Then my student Mark built his own",
       "date": "2026-12-22"
@@ -143,10 +148,6 @@
     {
       "id": "ELBDGdqLuPY",
       "title": "When Fable & Mythos went dark: the case for decentralised AI"
-    },
-    {
-      "id": "a1-mj1Qz16k",
-      "title": "Two things to do before you vibe-code an MVP"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
