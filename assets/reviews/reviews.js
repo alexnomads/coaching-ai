@@ -31,4 +31,14 @@
     fan.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
     mob.addEventListener('change',lay);lay();
   });
+  // homepage: the floating video shrinks to a small circle while the reviews are on screen (not while its sound is on)
+  var home=document.querySelector('.rv-home'),phone=document.getElementById('heroPhone');
+  if(home&&phone&&'IntersectionObserver' in window){
+    var vid=phone.querySelector('video'),btn=document.createElement('button'),inView=false,opened=false;
+    btn.type='button';btn.className='rv-phone-open';btn.setAttribute('aria-label',home.dataset.videoLabel);phone.appendChild(btn);
+    var set=function(){phone.classList.toggle('rv-mini',inView&&!opened&&!(vid&&!vid.muted))};
+    btn.addEventListener('click',function(){opened=true;set()});
+    if(vid)vid.addEventListener('volumechange',set);
+    new IntersectionObserver(function(es){inView=es[es.length-1].isIntersecting;if(!inView)opened=false;set()},{rootMargin:'-45% 0px 0px 0px'}).observe(home);
+  }
 })();

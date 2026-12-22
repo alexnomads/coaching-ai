@@ -97,11 +97,11 @@ GOOGLE_REVIEWS = [
   it="Alex è un formatore di AI incredibile. Le sue conoscenze, la professionalità e la capacità di spiegare argomenti complessi in modo chiaro e pratico sono davvero eccezionali. Lavoro in un contesto corporate, gestendo ricavi importanti, e capire come sfruttare bene l’AI è diventato sempre più importante nel mio ruolo. Alex mi ha dato una visione preziosa dei diversi strumenti di AI disponibili, spiegandomi le funzionalità, le applicazioni pratiche e come usarli per migliorare l’efficienza e i risultati aziendali. La sua guida è stata estremamente utile, e ora capisco molto meglio il panorama dell’AI e le opportunità che questi strumenti offrono in un contesto corporate. Consiglio vivamente Alex a chiunque voglia approfondire l’AI e capire come metterla in pratica. Un ottimo insegnante e un’esperienza di apprendimento davvero preziosa!"),
 ]
 HOME_TXT = {
- "en": dict(hp="Preply reviews", hg="Google reviews", eye=f"5.0 on Preply · {COUNT} reviews — 5.0 on Google · {GOOGLE_COUNT} reviews", h2="What clients <em>say.</em>", g="Google review", all="See them on Google",
+ "en": dict(vid="Open the video", hp="Preply reviews", hg="Google reviews", eye=f"5.0 on Preply · {COUNT} reviews — 5.0 on Google · {GOOGLE_COUNT} reviews", h2="What clients <em>say.</em>", g="Google review", all="See them on Google",
    p=f"5.0 on Preply ({COUNT} reviews)", q=f"5.0 on Google ({GOOGLE_COUNT} reviews)", n=f"{LESSONS}+ lessons taught"),
- "es": dict(hp="Reseñas en Preply", hg="Reseñas en Google", eye=f"5,0 en Preply · {COUNT} reseñas — 5,0 en Google · {GOOGLE_COUNT} reseñas", h2="Qué dicen los <em>clientes.</em>", g="Reseña de Google", all="Verlas en Google",
+ "es": dict(vid="Abrir el vídeo", hp="Reseñas en Preply", hg="Reseñas en Google", eye=f"5,0 en Preply · {COUNT} reseñas — 5,0 en Google · {GOOGLE_COUNT} reseñas", h2="Qué dicen los <em>clientes.</em>", g="Reseña de Google", all="Verlas en Google",
    p=f"5,0 en Preply ({COUNT} reseñas)", q=f"5,0 en Google ({GOOGLE_COUNT} reseñas)", n=f"Más de {LESSONS} clases impartidas"),
- "it": dict(hp="Recensioni su Preply", hg="Recensioni su Google", eye=f"5,0 su Preply · {COUNT} recensioni — 5,0 su Google · {GOOGLE_COUNT} recensioni", h2="Cosa dicono i <em>clienti.</em>", g="Recensione Google", all="Vedile su Google",
+ "it": dict(vid="Apri il video", hp="Recensioni su Preply", hg="Recensioni su Google", eye=f"5,0 su Preply · {COUNT} recensioni — 5,0 su Google · {GOOGLE_COUNT} recensioni", h2="Cosa dicono i <em>clienti.</em>", g="Recensione Google", all="Vedile su Google",
    p=f"5,0 su Preply ({COUNT} recensioni)", q=f"5,0 su Google ({GOOGLE_COUNT} recensioni)", n=f"Oltre {LESSONS} lezioni"),
 }
 FAQ_H = {"en": "Before you <em>book.</em>", "es": "Antes de <em>reservar.</em>", "it": "Prima di <em>prenotare.</em>"}
