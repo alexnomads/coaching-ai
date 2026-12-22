@@ -346,5 +346,9 @@
  "ai-recruiter-phone-call-interview": {
   "es": "entrevista-de-trabajo-con-ia-por-telefono",
   "it": "colloquio-di-lavoro-con-ai-al-telefono"
+ },
+ "ai-lead-qualification-calls": {
+  "es": "llamadas-calificacion-leads-ia",
+  "it": "chiamate-qualificazione-lead-ai"
  }
 }
