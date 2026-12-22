@@ -172,6 +172,8 @@ def main(meta_path, article_path):
     s = re.sub(r'<script type="application/ld\+json">\n(.*?)\n</script>', fix_ld, s, count=1, flags=re.S)
 
     out = ROOT / page_path(slug, lang).lstrip("/")
+    from build_reviews import with_blog_review  # one student review in the closing booking block
+    s = with_blog_review(s, lang)
     out.write_text(s)
     link_versions(slug)
 
