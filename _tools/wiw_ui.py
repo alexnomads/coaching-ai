@@ -17,7 +17,7 @@ UI = {
     faq_hub_h="Questions about who I work with",
     faq_hub=[
         ("Who does AI Coach Alex work with?", "Owners, operators, leaders and professionals who want AI as a working tool: event companies, electricians, construction firms, clinics, accountants, CEOs, real estate agents, marketers and salespeople, plus individuals changing career. Each workshop in this city is a real, anonymised engagement."),
-        ("Are these real clients?", "Yes. Names, cities and identifying figures are removed; the country, or continent, is kept. Each workshop shows its first win, and the story says honestly where the work stands."),
+        ("Are these real clients?", "Yes. Names, cities and identifying figures are removed from the workshops; the country, or continent, is kept. The Preply reviews on this page keep the name each student uses there; they are placed by theme, not matched to a workshop. Each workshop shows its first win, and the story says honestly where the work stands."),
         ("Do I need to be technical?", "No. Most clients start non-technical. Lessons are 50 minutes, one to one, and built around your own files, tools and daily work."),
         ("Can AI write construction safety reports?", "It drafts them from site notes and phone forms in your company format. A competent person reviews and signs.", ("/who-i-work-with/construction-companies/", "See the workshop →")),
         ("Can AI handle CIS and VAT admin for a contractor?", "It sorts receipts and prepares VAT and CIS records inside an assistant that knows your company. Your accountant and accounting software stay the source of truth.", ("/who-i-work-with/building-contractors/", "See the workshop →")),
@@ -57,7 +57,7 @@ UI = {
     faq_hub_h="Preguntas sobre con quién trabajo",
     faq_hub=[
         ("¿Con quién trabaja AI Coach Alex?", "Con dueños, responsables de operaciones, directivos y profesionales que quieren la IA como herramienta de trabajo: empresas de eventos, electricistas, constructoras, clínicas, contables, CEOs, agentes inmobiliarios, marketing y ventas, y también personas que cambian de carrera. Cada taller de esta ciudad es un caso real y anónimo."),
-        ("¿Son clientes reales?", "Sí. Se eliminan nombres, ciudades y cifras identificativas; se mantiene el país o el continente. Cada taller muestra su primer logro y la historia cuenta con honestidad en qué punto está el trabajo."),
+        ("¿Son clientes reales?", "Sí. En los talleres se eliminan nombres, ciudades y cifras identificativas; se mantiene el país o el continente. Las reseñas de Preply de esta página conservan el nombre que cada estudiante usa allí; están colocadas por tema, no asociadas a un taller. Cada taller muestra su primer logro y la historia cuenta con honestidad en qué punto está el trabajo."),
         ("¿Necesito saber de tecnología?", "No. La mayoría de clientes empieza sin perfil técnico. Las clases duran 50 minutos, son individuales y se construyen sobre tus propios archivos, herramientas y trabajo diario."),
         ("¿Cómo empezamos?", "Con un diagnóstico de 50 minutos por 49€. Ubicamos dónde encaja la IA en tu trabajo y decidimos qué construir primero. Te llevas ese mapa sigamos o no."),
     ],
@@ -94,7 +94,7 @@ UI = {
     faq_hub_h="Domande su con chi lavoro",
     faq_hub=[
         ("Con chi lavora AI Coach Alex?", "Con titolari, responsabili operativi, manager e professionisti che vogliono l'AI come strumento di lavoro: aziende di eventi, elettricisti, imprese edili, studi medici, commercialisti, CEO, agenti immobiliari, marketing e vendite, e persone che cambiano carriera. Ogni bottega di questa città è un caso reale e anonimo."),
-        ("Sono clienti reali?", "Sì. Nomi, città e cifre identificative sono rimossi; resta il paese o il continente. Ogni bottega mostra il primo risultato e la storia dice con onestà a che punto è il lavoro."),
+        ("Sono clienti reali?", "Sì. Nelle botteghe nomi, città e cifre identificative sono rimossi; resta il paese o il continente. Le recensioni Preply in questa pagina mantengono il nome che ogni studente usa lì; sono disposte per tema, non abbinate a una bottega. Ogni bottega mostra il primo risultato e la storia dice con onestà a che punto è il lavoro."),
         ("Devo essere un tecnico?", "No. La maggior parte dei clienti parte senza competenze tecniche. Le lezioni durano 50 minuti, sono individuali e costruite sui tuoi file, strumenti e lavoro quotidiano."),
         ("Come iniziamo?", "Con una diagnosi di 50 minuti a 49€. Mappiamo dove l'AI si inserisce nel tuo lavoro e decidiamo cosa costruire per primo. Esci con quella mappa, che si continui o no."),
     ],
