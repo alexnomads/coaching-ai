@@ -7,11 +7,11 @@ Edit the reviews themselves in reviews_data.py.
 
     python3 _tools/build_reviews.py
 """
-import html, os, re
+import glob, html, os, re
 from reviews_data import REVIEWS, L, PREPLY, label
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "1"
+V = "3"
 A = "/assets/reviews/"
 CSS = f'<link rel="stylesheet" href="{A}reviews.css?v={V}">'
 JS = f'<script src="{A}reviews.js?v={V}" defer></script>'
@@ -91,6 +91,47 @@ def row(lang, keys, first, last):
             + ("\n" + JS if last else ""))
 
 
+HOME = ["matthew", "leonardo", "francesco"]
+
+
+def home(lang):
+    u = L[lang]
+    return f"""{CSS}
+<section class="flow rv rv-home" id="reviews" data-wall="cream" data-nav="light" aria-label="{u['carousel']}">
+  <div class="rv-head"><p class="rv-eye">{u['eyebrow']}</p><h2>{u['h2']}</h2></div>
+  <div class="rv-trio">
+{chr(10).join(card(k, lang, 'rv-card') for k in HOME)}
+  </div>
+  {link(lang, 'home-reviews-preply')}
+</section>
+{JS}"""
+
+
+def quote(key, lang, left=False):
+    """Small quote for dark booking blocks. Inline styles, so it adds no request to the page."""
+    r = REVIEWS[key]
+    svg = stars(lang).replace('class="rv-stars"', 'width="104" height="18" style="fill:#9fe870;display:block;margin:0 auto 12px"')
+    face = (f'<span aria-hidden="true" style="flex:none;width:40px;height:40px;border-radius:50%;'  # not an <img>: check_seo.py reads the first one as the cover
+            f'background:url({A}preply-student-{key}.webp) center/cover"></span>') if r["photo"] else ""
+    out = (f'<figure style="margin:30px auto 0;padding:24px 0 0;max-width:34rem;border-top:1px solid rgba(159,232,112,.3);text-align:center">{svg}'
+            f'<blockquote cite="{PREPLY}" style="margin:0;padding:0;border:0;background:none;font-style:normal"><p style="margin:0;max-width:none;color:#f8f6f1;font-size:18px;line-height:1.5">“{html.escape(r[lang], quote=False)}”</p></blockquote>'
+            f'<figcaption style="display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;color:#f8f6f1;font-size:15px;line-height:1.35;text-align:left">{face}<span><b>{r["name"]}</b><br>{tag(key, lang)} · Preply</span></figcaption></figure>')
+    if left:
+        out = (out.replace("margin:30px auto 0", "margin:34px 0 0").replace("text-align:center", "text-align:left")
+               .replace("margin:0 auto 12px", "margin:0 0 12px").replace("justify-content:center;", ""))
+    return out
+
+
+def with_blog_review(page, lang):
+    """Puts one review inside the closing booking block of a blog post (also called by the blog build tools)."""
+    block = "<!-- reviews:blog -->" + quote("harold", lang) + "<!-- /reviews:blog -->"
+    old = re.compile(r"<!-- reviews:blog -->.*?<!-- /reviews:blog -->", re.S)
+    if old.search(page):
+        return old.sub(lambda m: block, page, count=1)
+    hits = [m for m in re.finditer(r'<div class="(?:article-cta|cta dark)">(?:(?!<div|</div>).)*(?=</div>)', page, re.S) if "youcanbook.me" in m.group(0)]
+    return page[:hits[-1].end()] + block + page[hits[-1].end():] if hits else page
+
+
 def put(page, rid, block, anchor):
     """anchor: regex; the block goes right after its match."""
     block = f"<!-- reviews:{rid} -->\n{block}\n<!-- /reviews:{rid} -->"
@@ -127,6 +168,21 @@ def main():
                 s = put(s, d, row(lang, keys, i == 0, i == len(DISTRICTS) - 1), rf'<section class="district wrap" id="{d}".*?(?=\n</section>)')
             return s
         edit(f, hub)
+    for lang, f in (("en", "index.html"), ("es", "index.es.html"), ("it", "index.it.html")):
+        edit(f, lambda s: put(s, "home", home(lang), r'<section class="plans flow".*?</section>'))
+    edit("ai-video-course-booking.html", lambda s: put(
+        s, "video", CSS + '\n<div class="rv rv-one">' + card("francesco", "en", "rv-card") + "</div>\n" + JS,
+        r'<div class="wrap final-cta" id="book">.*?<div class="cta-row">.*?</div>'))
+    edit("courses.html", lambda s: put(s, "courses", quote("grace", "en", left=True), r'<a class="btn btn-lime"[^>]*data-cta="courses-book">.*?</a>'))
+    n = 0
+    for p in sorted(glob.glob(os.path.join(ROOT, "blog", "*.html"))):
+        s = open(p, encoding="utf-8").read()
+        m = re.search(r'<html[^>]*lang="(\w\w)', s)
+        t = with_blog_review(s, m.group(1)) if m and m.group(1) in L else s
+        n += "<!-- reviews:blog -->" in t
+        if t != s:
+            open(p, "w", encoding="utf-8").write(t)
+    print(f"blog posts with a review: {n}")
 
 
 if __name__ == "__main__":

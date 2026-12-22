@@ -209,6 +209,8 @@ def main(meta_path, article_path):
     nav = re.sub(r'<span class="sep">·</span><a href="/blog/[^"]+\.(?:es|it)\.html"[^>]*>(?:ES|IT)</a>', "", nav)
     page = head + ldjson + styles + EXTRA_CSS + "\n" + nav + article + "\n" + footer
     out = ROOT / "blog" / f"{m['slug']}.html"
+    from build_reviews import with_blog_review  # one student review in the closing booking block
+    page = with_blog_review(page, "en")
     out.write_text(page)
 
     # --- blog index card ---
