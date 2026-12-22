@@ -116,3 +116,5 @@ section.rv-sec{border-top:0;padding:72px 0 64px;max-width:none}
 .rv-faq details p{margin:0;padding:0 40px 22px 0;font-size:17px;line-height:1.6;color:#4b4842;max-width:62ch}
 @media (max-width:760px){.rv-faq{padding:60px 24px}.rv-faq-in{grid-template-columns:1fr;gap:26px}}
 @media (max-width:920px){.rv-trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;max-width:none;padding:0 24px 8px;gap:14px;scrollbar-width:none}.rv-trio::-webkit-scrollbar{display:none}.rv-trio>figure{flex:0 0 min(340px,86%)!important;scroll-snap-align:center}.rv-google{margin-top:16px}.rv-google .hc-card{height:auto}}
+.rv-home h3.rv-src{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:26px;line-height:1.2;letter-spacing:-.01em;max-width:1160px;margin:44px auto 0;padding:0 24px;color:#0d0c0a}
+.rv-home h3.rv-src+.rv-trio{margin-top:16px}
