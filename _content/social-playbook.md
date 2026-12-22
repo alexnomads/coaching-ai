@@ -153,6 +153,11 @@ Images for the weekly post must be **shareable and mobile-first**, built with `_
   (e.g. a comparison or "who does what" card) and a CTA slide ("Link in bio →").
 - The vertical set, in order (hero → proof → framework → checklist → CTA), doubles as the Instagram carousel for the week.
 - og.png at 1200×675. Check every image for overflow and empty dead space before publishing.
+- **Readability rule (Alessandro, 22 Dec 2026):** images are read on phones. A 1080px card shows at about one third of its size,
+  so no text under 40px on vertical cards and 32px on horizontal ones (labels and brand line 28px+), and keep headlines at 90px+.
+  Few words per line, big numbers, 4-5 rows at most per card. Check each card shrunk to 360px wide: if you can't read it, enlarge it
+  or cut words. `_tools/render_shareable_images.py` already follows this; copy its sizes when you rewrite the templates.
+- Weekly blog only for now: do not produce LinkedIn or Instagram posts unless asked (Alessandro, 22 Dec 2026).
 
 ## 8. Strategy sources for the weekly post
 

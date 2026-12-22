@@ -28,115 +28,105 @@ def brand(px, theme):
     col = "#163300" if theme == "lime" else "#7a7670"
     return f'<div class="brand" style="font-size:{px}px;color:{col}"><img src="data:image/png;base64,{MARK}" style="width:{px*2.2}px;height:{px*2.2}px">AI Coach Alex · aicoachalex.com</div>'
 
-# ---------- 1. HERO ----------
+
+
+# Readability rule (22 Dec 2026): on a phone a 1080px card shows at ~1/3 scale, so NO text below
+# 40px on vertical cards and 32px on horizontal cards (labels/brand >= 28px). Few words, big type.
+RUNGS = [("1","Diagnose","Find the one bottleneck."),
+         ("2","Fix one thing first","Small, visible, two days."),
+         ("3","Scope a fixed 30 days","One page. One price."),
+         ("4","Hand over or run it","Decide who owns it.")]
+
 def hero(w, h):
     v = h > w
     s = w / 1600 if not v else w / 1080
-    rungs = [("Research", "OK"), ("Prepare", "Contested"), ("Pay", "The fight")]
-    chips = "".join(f'<div style="flex:1;border:{2*s}px solid rgba(248,246,241,.22);border-radius:{12*s}px;padding:{18*s}px {22*s}px"><div class="f" style="font-size:{(34 if not v else 44)*s}px;font-weight:700">{a}</div><div style="font-size:{(20 if not v else 28)*s}px;color:#9fe870;margin-top:{6*s}px">{b}</div></div>' for a, b in rungs)
-    title_px = (96 if not v else 100) * s
-    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{(70 if not v else 90)*s}px {84*s}px;justify-content:space-between">
+    cell = lambda n,a: f'<div style="border:{2*s}px solid rgba(248,246,241,.28);border-radius:{14*s}px;padding:{(16 if not v else 24)*s}px {(18 if not v else 26)*s}px;display:flex;gap:{14*s}px;align-items:center"><span class="f" style="font-size:{(52 if not v else 72)*s}px;font-weight:900;color:#9fe870;line-height:1">{n}</span><span style="font-size:{(38 if not v else 42)*s}px;line-height:1.15">{a}</span></div>'
+    chips = "".join(cell(n,a) for n,a,_ in RUNGS)
+    grid = f'display:grid;grid-template-columns:repeat(2,1fr);gap:{14*s}px'
+    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{(64 if not v else 80)*s}px {(80 if not v else 70)*s}px;justify-content:space-between">
 <div style="position:absolute;right:-{140*s}px;top:-{140*s}px;width:{560*s}px;height:{560*s}px;border-radius:50%;border:{2*s}px solid rgba(159,232,112,.22)"></div>
-<div style="display:flex;gap:{16*s}px;align-items:center"><span class="lbl" style="font-size:{(20 if not v else 26)*s}px;background:#9fe870;color:#0d0c0a;padding:{6*s}px {14*s}px">From the coaching room</span></div>
-<div><div class="f" style="font-size:{title_px}px;font-weight:900;line-height:.98;letter-spacing:-.035em">Your next customer won't look at your website.<br><em style="font-style:italic">It will read it.</em></div>
-<div style="font-size:{(28 if not v else 38)*s}px;line-height:1.35;color:rgba(248,246,241,.72);margin-top:{(28 if not v else 44)*s}px;max-width:{1150*s}px">AI agents are starting to research, compare and buy for people. Is your business ready for them?</div></div>
-<div><div style="display:flex;gap:{14*s}px">{chips}</div><div style="margin-top:{(26 if not v else 40)*s}px">{brand((18 if not v else 24)*s, 'dark')}</div></div></div>"""
+<div><span class="lbl" style="font-size:{(28 if not v else 34)*s}px;background:#9fe870;color:#0d0c0a;padding:{8*s}px {18*s}px">From the coaching room</span></div>
+<div><div class="f" style="font-size:{(104 if not v else 132)*s}px;font-weight:900;line-height:1;letter-spacing:-.03em">How to structure an AI consulting <em style="font-style:italic">engagement.</em></div>
+<div style="font-size:{(38 if not v else 46)*s}px;line-height:1.3;color:rgba(248,246,241,.82);margin-top:{(24 if not v else 36)*s}px">Four rungs, from first diagnosis to hand-over.</div></div>
+<div><div style="{grid}">{chips}</div><div style="margin-top:{(24 if not v else 36)*s}px">{brand((26 if not v else 30)*s,'dark')}</div></div></div>"""
 
-# ---------- 2. LADDER ----------
-LADDER = [
-    ("3", "Pay", "The agent places the order or booking.", "Where the fight is. Big platforms block here to protect ads and upsells.", "Keep a human check: deposit link or your final OK."),
-    ("2", "Prepare", "The agent builds the quote or basket.", "Needs real prices, rules and availability it can read.", "Publish price ranges and your rules in plain text."),
-    ("1", "Research", "The agent finds and compares options.", "Most companies already allow this. It works like search.", "Let every agent in. Make your facts easy to read."),
-]
 def ladder(w, h):
     v = h > w
     s = w / 1600 if not v else w / 1080
     rows = ""
-    for n, name, what, fight, you in LADDER:
-        hi = name == "Pay"
-        bg = "#0d0c0a" if hi else "#ffffff"
-        fg = "#f8f6f1" if hi else "#0d0c0a"
-        sub = "rgba(248,246,241,.7)" if hi else "#7a7670"
-        youc = "#9fe870" if hi else "#163300"
-        if not v:
-            rows += f'''<div style="display:grid;grid-template-columns:{90*s}px {220*s}px 1fr 1fr;gap:{24*s}px;align-items:center;background:{bg};color:{fg};border:{2*s}px solid #0d0c0a;border-radius:{14*s}px;padding:{22*s}px {28*s}px">
-<div class="f" style="font-size:{72*s}px;font-weight:900;color:{youc};line-height:1">{n}</div>
-<div><div class="f" style="font-size:{40*s}px;font-weight:700">{name}</div><div style="font-size:{19*s}px;color:{sub};margin-top:{4*s}px;line-height:1.3">{what}</div></div>
-<div style="font-size:{22*s}px;color:{sub};line-height:1.4">{fight}</div>
-<div style="font-size:{22*s}px;line-height:1.4;font-weight:500;color:{youc}">→ {you}</div></div>'''
-        else:
-            rows += f'''<div style="background:{bg};color:{fg};border:{2*s}px solid #0d0c0a;border-radius:{18*s}px;padding:{26*s}px {32*s}px">
-<div style="display:flex;align-items:baseline;gap:{18*s}px"><span class="f" style="font-size:{64*s}px;font-weight:900;color:{youc};line-height:1">{n}</span><span class="f" style="font-size:{50*s}px;font-weight:700">{name}</span></div>
-<div style="font-size:{27*s}px;color:{sub};margin-top:{8*s}px;line-height:1.35">{fight}</div>
-<div style="font-size:{29*s}px;line-height:1.35;font-weight:500;color:{youc};margin-top:{10*s}px">→ {you}</div></div>'''
-    return f"""<div class="c light" style="width:{w}px;height:{h}px;padding:{(56 if not v else 80)*s}px {(84 if not v else 70)*s}px;gap:{(18 if not v else 22)*s}px">
-<div class="lbl" style="font-size:{(20 if not v else 26)*s}px;color:#163300">The ladder of trust</div>
-<div class="f" style="font-size:{(58 if not v else 74)*s}px;font-weight:900;letter-spacing:-.03em;line-height:1.02;margin-bottom:{(10 if not v else 14)*s}px">How far will you let <em style="font-style:italic">an agent</em> go?</div>
+    for n,name,sub in RUNGS:
+        hi = n == "2"
+        bg = "#0d0c0a" if hi else "#ffffff"; fg = "#f8f6f1" if hi else "#0d0c0a"
+        sc = "rgba(248,246,241,.85)" if hi else "#3a3732"; nc = "#9fe870" if hi else "#163300"
+        rows += f'<div style="display:flex;gap:{(28 if not v else 32)*s}px;align-items:center;background:{bg};color:{fg};border:{2*s}px solid #0d0c0a;border-radius:{(14 if not v else 20)*s}px;padding:{(14 if not v else 26)*s}px {(30 if not v else 36)*s}px;flex:1"><div class="f" style="font-size:{(90 if not v else 120)*s}px;font-weight:900;color:{nc};line-height:1;flex:0 0 auto">{n}</div><div><div class="f" style="font-size:{(54 if not v else 66)*s}px;font-weight:700;line-height:1.05">{name}</div><div style="font-size:{(34 if not v else 42)*s}px;color:{sc};margin-top:{6*s}px;line-height:1.2">{sub}</div></div></div>'
+    return f"""<div class="c light" style="width:{w}px;height:{h}px;padding:{(40 if not v else 70)*s}px {(76 if not v else 60)*s}px;gap:{(12 if not v else 20)*s}px">
+<div class="lbl" style="font-size:{(28 if not v else 34)*s}px;color:#163300">The framework</div>
+<div class="f" style="font-size:{(66 if not v else 92)*s}px;font-weight:900;letter-spacing:-.02em;line-height:1.02">Four rungs. <em style="font-style:italic">Fix before you pitch.</em></div>
 {rows}
-<div style="margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:20px">{brand((18 if not v else 22)*s,'light')}<span class="mut" style="font-size:{(16 if not v else 20)*s}px">Framework: Greg Isenberg</span></div></div>"""
+<div style="display:flex;justify-content:space-between;align-items:center;gap:20px">{brand((26 if not v else 30)*s,'light')}</div>
+<div style="font-size:{(28 if not v else 34)*s}px;color:#3a3732">Rungs 1-3 adapted from Greg Isenberg's Startup Ideas Podcast</div></div>"""
 
-# ---------- 3. TEST SCORECARD ----------
-STATS = [("0/3", "found the business on their own"), ("3/3", "ranked it well when asked by name"), ("0/3", "quoted the real price"), ("0/3", "could book it")]
-def score(w, h):
+STATS = [("1","session to fix the out-of-sync sheets"),("5,000","contacts waited for a clean CRM")]
+def proof(w, h):
     v = h > w
     s = w / 1600 if not v else w / 1080
-    cols = 4 if not v else 2
-    cards = "".join(f'<div style="background:{"#9fe870" if n=="3/3" else "#1a1917"};color:{"#0d0c0a" if n=="3/3" else "#f8f6f1"};border-radius:{16*s}px;padding:{(30 if not v else 34)*s}px;display:flex;flex-direction:column;gap:{12*s}px"><div class="f" style="font-size:{(104 if not v else 116)*s}px;font-weight:900;letter-spacing:-.04em;line-height:1;color:{"#163300" if n=="3/3" else "#9fe870"}">{n}</div><div style="font-size:{(26 if not v else 32)*s}px;line-height:1.3">{t}</div></div>' for n, t in STATS)
-    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{(60 if not v else 84)*s}px {(84 if not v else 70)*s}px;gap:{(30 if not v else 40)*s}px">
-<div class="lbl" style="font-size:{(20 if not v else 26)*s}px;color:#9fe870">One owner ran the test</div>
-<div class="f" style="font-size:{(62 if not v else 80)*s}px;font-weight:900;letter-spacing:-.03em;line-height:1.02">3 AI agents. 1 real booking request. <em style="font-style:italic">Zero bookings.</em></div>
-<div style="display:grid;grid-template-columns:repeat({cols},1fr);gap:{18*s}px;flex:1">{cards}</div>
-<div style="font-size:{(20 if not v else 24)*s}px;line-height:1.4;color:#7a7670">Claude, ChatGPT and Perplexity asked to plan a 150-guest company party in Manhattan. Test by an events business owner, Oct 2026.</div>
-{brand((18 if not v else 22)*s,'dark')}</div>"""
+    cards = "".join(f'<div style="background:{"#9fe870" if i==0 else "#1a1917"};color:{"#0d0c0a" if i==0 else "#f8f6f1"};border-radius:{18*s}px;padding:{(34 if not v else 44)*s}px;display:flex;flex-direction:column;gap:{14*s}px;justify-content:center"><div class="f" style="font-size:{(170 if not v else 150)*s}px;font-weight:900;letter-spacing:-.03em;line-height:1;color:{"#163300" if i==0 else "#9fe870"}">{n}</div><div style="font-size:{(38 if not v else 50)*s}px;line-height:1.2">{t}</div></div>' for i,(n,t) in enumerate(STATS))
+    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{(56 if not v else 80)*s}px {(80 if not v else 70)*s}px;gap:{(26 if not v else 36)*s}px">
+<div class="lbl" style="font-size:{(28 if not v else 34)*s}px;color:#9fe870">Real engagement · real estate, Dubai</div>
+<div class="f" style="font-size:{(84 if not v else 92)*s}px;font-weight:900;letter-spacing:-.02em;line-height:1">Fix first. <em style="font-style:italic">Campaign second.</em></div>
+<div style="display:grid;grid-template-columns:repeat({2 if not v else 1},1fr);gap:{18*s}px;flex:1">{cards}</div>
+<div style="font-size:{(30 if not v else 36)*s}px;line-height:1.3;color:#c4c0b8">Small team, leads in spreadsheets. Client anonymised.</div>
+{brand((26 if not v else 30)*s,'dark')}</div>"""
 
-# ---------- 4. CHECKLIST ----------
-CHECK = [("Run the agent test", "Ask 3 AIs to find, price and book you."),
-         ("Write your prices and rules down", "If they live in your head, agents guess."),
-         ("Put the facts in plain text", "Not in images, PDFs or Instagram stories."),
-         ("Give agents one next step", "A booking link, a quote form, a WhatsApp link."),
-         ("Choose where a human steps in", "Usually at the pay rung, for now.")]
+CHECK = [("List 50 people you know","Mark the 10 with a clear bottleneck."),
+         ("Diagnose one of them","20 minutes. Write the bottleneck."),
+         ("Fix one thing in two days","In writing, with data they share."),
+         ("Write a one-page scope","Outcome, inputs, done, price."),
+         ("Choose: run it or teach it","One sentence, inside the scope.")]
 def check(w, h):
     v = h > w
     s = w / 1600 if not v else w / 1080
-    rows = "".join(f'<div style="display:flex;gap:{(24 if not v else 28)*s}px;align-items:flex-start;padding:{(26 if not v else 34)*s}px 0;border-top:{2*s}px solid rgba(13,12,10,.14)"><div style="flex:0 0 auto;width:{(50 if not v else 62)*s}px;height:{(50 if not v else 62)*s}px;border-radius:{10*s}px;background:#0d0c0a;color:#9fe870;display:flex;align-items:center;justify-content:center" class="f"><span style="font-size:{(28 if not v else 36)*s}px;font-weight:900">{i+1}</span></div><div><div class="f" style="font-size:{(34 if not v else 44)*s}px;font-weight:700;line-height:1.1;letter-spacing:-.01em">{a}</div><div style="font-size:{(22 if not v else 29)*s}px;color:#3d4a2a;margin-top:{6*s}px;line-height:1.3">{b}</div></div></div>' for i, (a, b) in enumerate(CHECK))
-    head = f'<div class="lbl" style="font-size:{(20 if not v else 26)*s}px;color:#163300">Agent-ready in a week</div><div class="f" style="font-size:{(60 if not v else 78)*s}px;font-weight:900;letter-spacing:-.03em;line-height:1.02;margin:{14*s}px 0 {(20 if not v else 30)*s}px">5 moves for <em style="font-style:italic">small businesses</em></div>'
+    rows = "".join(f'<div style="display:flex;gap:{(24 if not v else 28)*s}px;align-items:center;padding:{(14 if not v else 18)*s}px 0;border-top:{2*s}px solid rgba(13,12,10,.18);flex:1"><div style="flex:0 0 auto;width:{(62 if not v else 80)*s}px;height:{(62 if not v else 80)*s}px;border-radius:{12*s}px;background:#0d0c0a;color:#9fe870;display:flex;align-items:center;justify-content:center" class="f"><span style="font-size:{(38 if not v else 50)*s}px;font-weight:900">{i+1}</span></div><div><div class="f" style="font-size:{(46 if not v else 56)*s}px;font-weight:700;line-height:1.08">{a}</div><div style="font-size:{(32 if not v else 40)*s}px;color:#24300f;margin-top:{4*s}px;line-height:1.2">{b}</div></div></div>' for i,(a,b) in enumerate(CHECK))
+    head = f'<div class="lbl" style="font-size:{(28 if not v else 34)*s}px;color:#163300">This week</div><div class="f" style="font-size:{(78 if not v else 96)*s}px;font-weight:900;letter-spacing:-.02em;line-height:1.02;margin:{10*s}px 0 {(14 if not v else 18)*s}px">5 moves to land your <em style="font-style:italic">first AI client</em></div>'
     if not v:
-        inner = f'<div style="display:grid;grid-template-columns:.8fr 1.2fr;gap:{60*s}px;flex:1"><div style="display:flex;flex-direction:column">{head}<div style="font-size:{24*s}px;line-height:1.45;color:#3d4a2a">You don\'t have ad revenue to protect. Being easy for agents to read and book is pure upside.</div><div style="margin-top:auto">{brand(18*s,"lime")}</div></div><div>{rows}</div></div>'
+        inner = f'<div style="display:grid;grid-template-columns:.78fr 1.22fr;gap:{50*s}px;flex:1"><div style="display:flex;flex-direction:column">{head}<div style="font-size:{34*s}px;line-height:1.3;color:#24300f">Show one finished fix before you ask for 30 days.</div><div style="margin-top:auto">{brand(26*s,"lime")}</div></div><div style="display:flex;flex-direction:column">{rows}</div></div>'
     else:
-        inner = f'{head}{rows}<div style="margin-top:auto">{brand(22*s,"lime")}</div>'
-    return f'<div class="c lime" style="width:{w}px;height:{h}px;padding:{(60 if not v else 84)*s}px {(84 if not v else 70)*s}px">{inner}</div>'
+        inner = f'{head}<div style="display:flex;flex-direction:column;flex:1">{rows}</div><div style="margin-top:{20*s}px">{brand(30*s,"lime")}</div>'
+    return f'<div class="c lime" style="width:{w}px;height:{h}px;padding:{(50 if not v else 64)*s}px {(76 if not v else 60)*s}px">{inner}</div>'
 
-# ---------- 5. CAROUSEL EXTRAS (vertical only) ----------
-def camps(w, h):
+def runteach(w, h):
     s = w / 1080
-    data = [("Block", "Amazon, Delta, Yelp (paid access only)", "#1a1917", "#f8f6f1"),
-            ("In the middle", "Zillow, Walmart", "#2a2925", "#f8f6f1"),
-            ("Welcome", "Meta + Walmart + Stripe on an open standard, Shopify, Visa, Mastercard", "#9fe870", "#0d0c0a")]
-    rows = "".join(f'<div style="background:{bg};color:{fg};border-radius:{18*s}px;padding:{42*s}px {38*s}px"><div class="f" style="font-size:{58*s}px;font-weight:900">{a}</div><div style="font-size:{33*s}px;line-height:1.35;margin-top:{10*s}px;opacity:.85">{b}</div></div>' for a, b, bg, fg in data)
-    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{84*s}px {70*s}px;gap:{24*s}px">
-<div class="lbl" style="font-size:{26*s}px;color:#9fe870">Big companies have picked sides</div>
-<div class="f" style="font-size:{76*s}px;font-weight:900;letter-spacing:-.03em;line-height:1.02;margin-bottom:{10*s}px">Who lets AI agents <em style="font-style:italic">in?</em></div>
-{rows}
-<div style="font-size:{29*s}px;line-height:1.4;color:rgba(248,246,241,.75);margin-top:{8*s}px">Agents skip ads, banners and upsells. That's why the giants block them. You probably have nothing to lose.</div>
-<div style="margin-top:auto">{brand(22*s,'dark')}</div></div>"""
+    cols = [("Run it for them","Managed AI, monthly fee",["Work repeats monthly","Owner wants the result"],"#1a1917","#f8f6f1","#9fe870"),
+            ("Teach them to run it","Coaching, independence",["It is their craft","The rules live in their head"],"#9fe870","#0d0c0a","#163300")]
+    cards = ""
+    for a,b,items,bg,fg,ac in cols:
+        li = "".join(f'<div style="font-size:{44*s}px;line-height:1.2;padding:{14*s}px 0;border-top:{2*s}px solid rgba(128,128,128,.4)">{x}</div>' for x in items)
+        cards += f'<div style="background:{bg};color:{fg};border-radius:{20*s}px;padding:{34*s}px {40*s}px {20*s}px;flex:1"><div class="f" style="font-size:{70*s}px;font-weight:900;color:{ac};line-height:1.02">{a}</div><div style="font-size:{40*s}px;margin:{8*s}px 0 {16*s}px">{b}</div>{li}</div>'
+    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{70*s}px {60*s}px;gap:{22*s}px">
+<div class="lbl" style="font-size:{34*s}px;color:#9fe870">Rung 4: decide before you sell</div>
+<div class="f" style="font-size:{104*s}px;font-weight:900;letter-spacing:-.02em;line-height:1">Run it, or <em style="font-style:italic">teach it?</em></div>
+{cards}
+<div style="font-size:{38*s}px;line-height:1.25;color:rgba(248,246,241,.85)">Either way: write down who owns the rules, logins and data.</div>
+<div>{brand(30*s,'dark')}</div></div>"""
 
 def cta(w, h):
     s = w / 1080
-    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{90*s}px {70*s}px;justify-content:center;gap:{40*s}px">
-<div class="lbl" style="font-size:{26*s}px;color:#9fe870">Full guide + 2 copy-paste prompts</div>
-<div class="f" style="font-size:{104*s}px;font-weight:900;letter-spacing:-.035em;line-height:1">Make your business <em style="font-style:italic">agent-ready.</em></div>
-<div style="font-size:{36*s}px;line-height:1.4;color:rgba(248,246,241,.8)">Read it on aicoachalex.com/blog, or book a 49€ diagnostic and we'll run the test on your business together.</div>
-<div style="align-self:flex-start;background:#9fe870;color:#0d0c0a;font-size:{38*s}px;font-weight:500;padding:{22*s}px {40*s}px;border-radius:999px">Link in bio →</div>
-<div style="position:absolute;bottom:{70*s}px;left:{70*s}px">{brand(22*s,'dark')}</div></div>"""
+    return f"""<div class="c dark" style="width:{w}px;height:{h}px;padding:{80*s}px {64*s}px;justify-content:center;gap:{40*s}px">
+<div class="lbl" style="font-size:{34*s}px;color:#9fe870">Full guide + 2 prompts</div>
+<div class="f" style="font-size:{140*s}px;font-weight:900;letter-spacing:-.03em;line-height:.98">Find your first <em style="font-style:italic">fix.</em></div>
+<div style="font-size:{46*s}px;line-height:1.3;color:rgba(248,246,241,.88)">Read the guide on aicoachalex.com/blog, or book a 49€ diagnostic.</div>
+<div style="align-self:flex-start;background:#9fe870;color:#0d0c0a;font-size:{52*s}px;font-weight:500;padding:{26*s}px {48*s}px;border-radius:999px">Link in bio →</div>
+<div style="position:absolute;bottom:{60*s}px;left:{64*s}px">{brand(30*s,'dark')}</div></div>"""
 
+P = "how-to-structure-ai-consulting-engagement"
 JOBS = {
-    "hero": (hero, [(1600, 900), (1080, 1350)]),
-    "ladder": (ladder, [(1600, 900), (1080, 1350)]),
-    "test": (score, [(1600, 900), (1080, 1350)]),
-    "checklist": (check, [(1600, 900), (1080, 1350)]),
-    "camps": (camps, [(1080, 1350)]),
-    "cta": (cta, [(1080, 1350)]),
-    "og": (hero, [(1200, 675)]),
+    "": (hero, [(1600, 900), (1080, 1350)]),
+    "-fix-first-proof": (proof, [(1600, 900), (1080, 1350)]),
+    "-four-rung-ladder": (ladder, [(1600, 900), (1080, 1350)]),
+    "-first-client-checklist": (check, [(1600, 900), (1080, 1350)]),
+    "-run-or-teach": (runteach, [(1080, 1350)]),
+    "-book-diagnostic": (cta, [(1080, 1350)]),
+    "-guide": (hero, [(1200, 675)]),
 }
 
 def main(out):
@@ -151,8 +141,8 @@ def main(out):
                 pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(250)
                 for c in make_readable(pg, w): print(name, "readable:", c)
                 ov = pg.evaluate("[...document.querySelectorAll('.c *')].filter(e=>{const r=e.getBoundingClientRect();return r.right>innerWidth+1||r.bottom>innerHeight+1}).length")
-                suffix = "" if name == "og" else ("-v" if h > w else "-h")
-                f = out / f"{name}{suffix}.png"
+                suffix = "" if name == "-guide" else ("-vertical" if h > w else "")
+                f = out / f"{P}{name}{suffix}.png"
                 pg.screenshot(path=str(f)); pg.close()
                 print(f.name, w, h, "overflow" if ov else "ok")
         b.close()

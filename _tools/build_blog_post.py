@@ -202,6 +202,11 @@ def main(meta_path, article_path):
     ldjson = '<script type="application/ld+json">\n' + json.dumps(ld, indent=1, ensure_ascii=False) + "\n</script>\n"
 
     nav = nav.replace(f"/blog/{TEMPLATE_SLUG}.html", f"/blog/{m['slug']}.html")
+    # The template's ES/IT alternates and language-switcher links point at the TEMPLATE's translations
+    # (e.g. ...-que-modelo-usar.es.html). A new post has none yet, so drop them instead of shipping dead links
+    # (bug found 22 Dec 2026). When translations exist, build_blog_translation.py re-adds the real ones.
+    head = re.sub(r'<link rel="alternate" hreflang="(?:es|it)"[^>]*>\n?', "", head)
+    nav = re.sub(r'<span class="sep">·</span><a href="/blog/[^"]+\.(?:es|it)\.html"[^>]*>(?:ES|IT)</a>', "", nav)
     page = head + ldjson + styles + EXTRA_CSS + "\n" + nav + article + "\n" + footer
     out = ROOT / "blog" / f"{m['slug']}.html"
     out.write_text(page)
