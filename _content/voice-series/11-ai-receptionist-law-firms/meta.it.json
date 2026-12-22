@@ -1,0 +1,35 @@
+{
+ "slug": "ai-receptionist-law-firms",
+ "title": "Segreteria AI per studi legali: clienti, regole, prezzi",
+ "og_title": "Segreteria AI per studi legali: clienti, regole, prezzi",
+ "description": "Segreteria AI per studi legali: cosa raccoglie alla prima chiamata, perché non deve mai dare pareri, cosa dicono ABA e Oregon, regole UE e prezzi 2026.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "Come una segreteria AI risponde e filtra le chiamate dei nuovi clienti in studi legali e studi professionali, cosa non deve mai dire, cosa dicono i pareri deontologici e quanto costa.",
+ "keywords": "segreteria AI per studi legali, receptionist AI avvocati, risposta telefonica AI studio legale, acquisizione clienti con AI avvocati, segreteria AI studi professionali commercialisti",
+ "image": "/assets/blog/voice-11-ai-receptionist-law-firms/segreteria-ai-studi-legali-guida.png",
+ "faq": [
+  [
+   "Una segreteria AI può dare pareri legali?",
+   "No, e va configurata perché non ci provi mai. Quando qualcuno chiede se ha ragione, deve dire che è un'AI e non un avvocato, raccogliere i dati e prenotare una consulenza o una richiamata. I pareri deontologici e gli avvocati citati dalla stampa giuridica considerano vietato tutto ciò che somiglia a un parere legale."
+  ],
+  [
+   "È deontologicamente corretto che uno studio usi una segreteria AI?",
+   "I pareri pubblicati finora dicono di sì, a certe condizioni. Il Parere formale 2026-208 dell'Oregon permette agenti AI per l'acquisizione dei clienti se lo studio li capisce e li supervisiona, protegge le informazioni riservate e si assicura che non sembrino creare un rapporto avvocato-cliente né garantire risultati. Verifica le regole del tuo Ordine."
+  ],
+  [
+   "Una segreteria AI può verificare i conflitti di interesse?",
+   "Può raccogliere ciò che serve per farlo: il nome di chi chiama e quelli delle altre parti, prima di ascoltare i dettagli. Il Parere formale 506 dell'ABA include una prima verifica dei conflitti tra i compiti di acquisizione che il personale non avvocato può svolgere. La decisione resta dell'avvocato."
+  ],
+  [
+   "Quanto costa una segreteria AI per avvocati?",
+   "La piattaforma costa da pochi centesimi al minuto (Retell AI da 0,07 $ al minuto) o un canone fisso (79 $ al mese con Goodcall, 50 $ per 25 chiamate con l'AI Basic di Smith.ai). Gli strumenti di acquisizione legale hanno prezzi propri, quindi controlla i loro siti. Configurazione e test sono un costo a parte."
+  ],
+  [
+   "Chi chiama saprà di parlare con un'AI?",
+   "Dovrebbe, e nell'UE va detto: dal 2 agosto 2026 l'AI Act richiede un'informazione chiara al più tardi alla prima interazione. Fai dire all'agente nella prima frase che è un assistente AI e non un avvocato."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "segreteria-ai-studi-legali"
+}

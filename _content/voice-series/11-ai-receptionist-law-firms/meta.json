@@ -1,0 +1,34 @@
+{
+ "slug": "ai-receptionist-law-firms",
+ "title": "AI receptionist for law firms: intake, ethics, prices",
+ "og_title": "AI receptionist for law firms: intake, ethics, prices",
+ "description": "AI receptionist for law firms: what it takes at intake, why it must never give legal advice, what the ABA and Oregon opinions say, EU rules and 2026 prices.",
+ "tag": "Voice AI",
+ "read_min": 8,
+ "excerpt": "How an AI receptionist answers and screens new-client calls for law firms and professional offices, what it must never say, what bar ethics opinions say about AI intake, and what it costs to run.",
+ "keywords": "AI receptionist for law firms, AI legal intake, law firm answering service AI, virtual receptionist for lawyers, AI receptionist for professional offices, AI client intake ethics",
+ "image": "/assets/blog/voice-11-ai-receptionist-law-firms/ai-receptionist-law-firms-guide.png",
+ "faq": [
+  [
+   "Can an AI receptionist give legal advice?",
+   "No, and it must be set up so it never tries. When a caller asks whether they have a case, it should say it's an AI and not a lawyer, take the details and book a consultation or a call-back. Bar opinions and the attorneys quoted in legal press treat anything that reads like legal advice as off-limits."
+  ],
+  [
+   "Is it ethical for a law firm to use an AI receptionist?",
+   "Bar opinions so far say yes, with conditions. Oregon's Formal Opinion 2026-208 allows AI agents for client intake if the firm understands and supervises them, protects confidential information and makes sure they don't seem to create an attorney-client relationship or guarantee results. Check your own bar's rules."
+  ],
+  [
+   "Can an AI receptionist run a conflict check?",
+   "It can collect what you need for one: the caller's name and the names of the other parties, before hearing the details. ABA Formal Opinion 506 lists an initial conflicts check among the intake tasks nonlawyer assistants may do. The decision stays with the lawyer."
+  ],
+  [
+   "How much does an AI receptionist for lawyers cost?",
+   "Platform costs start at cents per minute (Retell AI from $0.07 a minute) or a flat monthly fee ($79 a month on Goodcall, $50 for 25 calls on Smith.ai's AI Basic). Legal intake tools price differently, so check their pages. Setup and testing are a separate cost."
+  ],
+  [
+   "Will callers know they're talking to an AI?",
+   "They should, and in the EU they must be told: since 2 August 2026 the AI Act requires clear information at the latest at the first interaction. Have the agent say in its first sentence that it's an AI assistant and not a lawyer."
+  ]
+ ],
+ "resource_title": "AI receptionist for law firms and professional offices"
+}
