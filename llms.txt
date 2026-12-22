@@ -89,6 +89,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [How to structure an AI consulting engagement](https://aicoachalex.com/blog/how-to-structure-ai-consulting-engagement.html): Four rungs for an AI engagement: diagnose, fix one thing first, scope a fixed 30 days, then hand over or run it. Five moves for your first AI client.
 - [An AI recruiter called me: what the interview was like](https://aicoachalex.com/blog/ai-recruiter-phone-call-interview.html): I applied for a job and an AI recruiter phoned me. What it asked, how real it felt, and what small businesses can copy for their own calls.
 - [Claude Opus 5.6 and Sonnet 5.6: what changes for you](https://aicoachalex.com/blog/claude-opus-5-6-sonnet-5-6.html): Claude Opus 5.6 and Sonnet 5.6 are out: prices, benchmarks, which to use, prompt fixes and a day-one checklist in plain English.
 - [ChatGPT voice can now see: GPT-Live-1.2 explained](https://aicoachalex.com/blog/chatgpt-live-video-screen-sharing-gpt-live-1-2.html): OpenAI's GPT-Live-1.2 adds live camera and screen sharing to ChatGPT voice. Who gets it, the limits, and how to use it for real work this week.
