@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "Sp61rQWVU7M",
+      "title": "He built this game live. Then my student Mark built his own",
+      "date": "2026-12-22"
+    },
+    {
       "id": "VUZ7W-V-ifs",
       "title": "La IA no está despidiendo gente. Está dejando de contratar",
       "date": "2026-12-20"
@@ -142,10 +147,6 @@
     {
       "id": "a1-mj1Qz16k",
       "title": "Two things to do before you vibe-code an MVP"
-    },
-    {
-      "id": "ppfCvoiFo54",
-      "title": "The #1 reason you're stuck at basic prompts"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
@@ -157,6 +158,11 @@
   "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
   "latest_videos": [
     {
+      "id": "_5SgQH3am4o",
+      "title": "A streamer built his game live. Then my student Mark built his own game with Claude",
+      "date": "2026-12-22"
+    },
+    {
       "id": "_Bpn34IIRq4",
       "title": "How I helped an Italy events company automate 85 to 90 percent of its quotes and briefs",
       "date": "2026-12-15"
@@ -165,11 +171,6 @@
       "id": "wwUDfp6CAv4",
       "title": "The horse is missing: GPT 6.3 Astra pulls for hours with 3x usage",
       "date": "2026-12-14"
-    },
-    {
-      "id": "TX41LLeqQVU",
-      "title": "How I grew my channel in 28 days with AI video",
-      "date": "2026-12-11"
     }
   ]
 }
