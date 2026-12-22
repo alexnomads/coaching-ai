@@ -7,11 +7,11 @@ Edit the reviews themselves in reviews_data.py.
 
     python3 _tools/build_reviews.py
 """
-import glob, html, os, re
-from reviews_data import REVIEWS, L, PREPLY, label
+import glob, html, json, os, re
+from reviews_data import REVIEWS, L, PREPLY, label, GOOGLE, GOOGLE_REVIEWS, HOME_TXT, FAQ, FAQ_H, LANGNAME
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = "3"
+V = "5"
 A = "/assets/reviews/"
 CSS = f'<link rel="stylesheet" href="{A}reviews.css?v={V}">'
 JS = f'<script src="{A}reviews.js?v={V}" defer></script>'
@@ -94,17 +94,52 @@ def row(lang, keys, first, last):
 HOME = ["matthew", "leonardo", "francesco"]
 
 
+def google_card(r, lang):
+    u, t = L[lang], HOME_TXT[lang]
+    n = len(r[lang])
+    more = f'<button type="button" class="rv-more" data-close="{u["close"]}">{u["more"]}</button>' if n > 420 else ""
+    sub = t["g"] if lang == "en" else f'{t["g"]} · {u["tr"].format(LANGNAME[lang]["en"])}'
+    return (f'<figure class="hc-card g{" l" if more else ""}">{stars(lang)}<blockquote cite="{GOOGLE}"><p>“{html.escape(r[lang], quote=False)}”</p></blockquote>{more}'
+            f'<figcaption class="rv-who"><span class="rv-ini" aria-hidden="true">{r["name"][0]}</span><span><b>{r["name"]}</b><small>{sub}</small></span></figcaption></figure>')
+
+
 def home(lang):
-    u = L[lang]
+    u, t = L[lang], HOME_TXT[lang]
     return f"""{CSS}
 <section class="flow rv rv-home" id="reviews" data-wall="cream" data-nav="light" aria-label="{u['carousel']}">
-  <div class="rv-head"><p class="rv-eye">{u['eyebrow']}</p><h2>{u['h2']}</h2></div>
+  <div class="rv-head"><p class="rv-eye">{t['eye'].replace(' — ', '<br>')}</p><h2>{t['h2']}</h2></div>
   <div class="rv-trio">
 {chr(10).join(card(k, lang, 'rv-card') for k in HOME)}
   </div>
-  {link(lang, 'home-reviews-preply')}
+  <div class="rv-trio rv-google">
+{chr(10).join(google_card(r, lang) for r in GOOGLE_REVIEWS)}
+  </div>
+  <p class="rv-all"><a href="{PREPLY}" target="_blank" rel="noopener" data-cta="home-reviews-preply">{u['all']} ↗</a> <a href="{GOOGLE}" target="_blank" rel="noopener" data-cta="home-reviews-google">{t['all']} ↗</a></p>
 </section>
 {JS}"""
+
+
+def proof(lang):
+    t = HOME_TXT[lang]
+    return (f'<a class="hero-proof" href="#reviews" data-cta="home-proof-line" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;color:#f8f6f1;text-decoration:none;font-size:16px;line-height:1.4">'
+            f'<svg viewBox="0 0 116 20" width="104" height="18" aria-hidden="true" style="fill:#9fe870;flex:none">'
+            + "".join(f'<path d="{STAR}" transform="translate({i*24} 0)"/>' for i in range(5))
+            + f'</svg><span>{t["p"]}</span><span>{t["q"]}</span><span>{t["n"]}</span></a>')
+
+
+def faq(lang):
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ[lang]]}
+    items = "\n".join(f'    <details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(FAQ[lang]))
+    return f"""<section class="flow rv rv-faq" id="faq" data-wall="cream" data-nav="light">
+  <div class="rv-faq-in">
+    <h2>{FAQ_H[lang]}</h2>
+    <div>
+{items}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
 
 
 def quote(key, lang, left=False):
@@ -169,7 +204,9 @@ def main():
             return s
         edit(f, hub)
     for lang, f in (("en", "index.html"), ("es", "index.es.html"), ("it", "index.it.html")):
-        edit(f, lambda s: put(s, "home", home(lang), r'<section class="plans flow".*?</section>'))
+        edit(f, lambda s: put(put(put(s, "home", home(lang), r'<section class="plans flow".*?</section>'),
+                                  "proof", proof(lang), r'<a [^>]*class="btn-hero">.*?</a>'),
+                              "faq", faq(lang), r'<section class="scene s-quiz".*?</section>'))
     edit("ai-video-course-booking.html", lambda s: put(
         s, "video", CSS + '\n<div class="rv rv-one">' + card("francesco", "en", "rv-card") + "</div>\n" + JS,
         r'<div class="wrap final-cta" id="book">.*?<div class="cta-row">.*?</div>'))

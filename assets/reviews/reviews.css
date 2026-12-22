@@ -96,3 +96,23 @@ section.rv-sec{border-top:0;padding:72px 0 64px;max-width:none}
   .hc-grid{columns:1}
 }
 @media (prefers-reduced-motion:reduce){.rv-card,.rv-dots i{transition:none!important}}
+
+/* homepage: Google reviews and FAQ */
+.rv-google{align-items:start;margin-top:20px}
+.rv-google .hc-card{display:flex;flex-direction:column;margin:0;width:auto;height:100%}
+.rv-google .hc-card.l blockquote p{-webkit-line-clamp:10}
+.rv-google .rv-who{margin-top:auto;padding-top:18px}
+.rv-ini{flex:none;width:44px;height:44px;border-radius:50%;background:#163300;color:#9fe870;display:grid;place-items:center;font-weight:700;font-size:19px}
+.rv-home .rv-all a{margin:0 8px}
+.rv-faq{background:#f8f6f1;color:#0d0c0a;padding:88px 24px;position:relative}
+.rv-faq-in{max-width:1112px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px}
+.rv-faq h2{font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:clamp(34px,4.6vw,58px);line-height:1.02;letter-spacing:-.02em;margin:0}
+.rv-faq h2 em{font-style:italic;color:#3d6b22}
+.rv-faq details{border-top:1px solid rgba(13,12,10,.16)}.rv-faq details:last-child{border-bottom:1px solid rgba(13,12,10,.16)}
+.rv-faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:19px;line-height:1.35;padding:20px 40px 20px 0;position:relative}
+.rv-faq summary::-webkit-details-marker{display:none}
+.rv-faq summary::after{content:"+";position:absolute;right:6px;top:15px;font-size:26px;font-weight:400;color:#3d6b22}
+.rv-faq details[open] summary::after{content:"\2013"}
+.rv-faq details p{margin:0;padding:0 40px 22px 0;font-size:17px;line-height:1.6;color:#4b4842;max-width:62ch}
+@media (max-width:760px){.rv-faq{padding:60px 24px}.rv-faq-in{grid-template-columns:1fr;gap:26px}}
+@media (max-width:920px){.rv-trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;max-width:none;padding:0 24px 8px;gap:14px;scrollbar-width:none}.rv-trio::-webkit-scrollbar{display:none}.rv-trio>figure{flex:0 0 min(340px,86%)!important;scroll-snap-align:center}.rv-google{margin-top:16px}.rv-google .hc-card{height:auto}}
