@@ -58,11 +58,11 @@ def link(lang, cta):
     return f'<p class="rv-all"><a href="{PREPLY}" target="_blank" rel="noopener" data-cta="{cta}">{L[lang]["all"]} ↗</a></p>'
 
 
-def fan(lang, keys, cta, tag="section", extra=""):
+def fan(lang, keys, cta, tag="section", extra="", h2=None):
     u = L[lang]
     return f"""{CSS}
 <{tag} class="rv rv-sec rv-fan{extra}" id="reviews" aria-label="{u['carousel']}">
-<div class="rv-head"><p class="rv-eye">{u['eyebrow']}</p><h2>{u['h2']}</h2><p class="rv-lead">{u['lead']}</p></div>
+<div class="rv-head"><p class="rv-eye">{u['eyebrow']}</p><h2>{h2 or u['h2']}</h2><p class="rv-lead">{u['lead']}</p></div>
 <div class="rv-deck">
 {chr(10).join(card(k, lang, 'rv-card') for k in keys)}
 </div>
@@ -91,6 +91,7 @@ def row(lang, keys, first, last):
             + ("\n" + JS if last else ""))
 
 
+ABOUT_H2 = {"en": "What my clients <em>say.</em>", "es": "Qué dicen mis <em>clientes.</em>", "it": "Cosa dicono i miei <em>clienti.</em>"}
 HOME = ["matthew", "leonardo", "francesco"]
 
 
@@ -191,9 +192,9 @@ def edit(rel, fn):
 
 
 def main():
-    edit("about.html", lambda s: put(s, "about", fan("en", ALL, "about-reviews-preply"), r"<!-- ===== /Real cases ===== -->"))
+    edit("about.html", lambda s: put(s, "about", fan("en", ALL, "about-reviews-preply", h2=ABOUT_H2["en"]), r"<!-- ===== /Real cases ===== -->"))
     for lang in ("es", "it"):
-        edit(f"about.{lang}.html", lambda s: put(s, "about", fan(lang, ALL, "about-reviews-preply", "div", " rv-bleed"),
+        edit(f"about.{lang}.html", lambda s: put(s, "about", fan(lang, ALL, "about-reviews-preply", "div", " rv-bleed", ABOUT_H2[lang]),
                                                  r"<main class=\"ai\">.*?<h2>[^<]*</h2>\s*<ul>.*?</ul>"))
     for lang, f in (("en", "ai-career-coach.html"), ("es", "coach-ia-para-tu-carrera.es.html"), ("it", "coach-ia-per-la-carriera.it.html")):
         edit(f, lambda s: put(s, "career", happy(lang), r'<section id="how">.*?</section>'))
