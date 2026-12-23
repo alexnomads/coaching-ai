@@ -20,7 +20,7 @@ DIL = G + "langgenius/dify/blob/main/LICENSE"
 
 def prompt(label, text):
     pid = "gh-prompt-" + label.split()[1].rstrip(":")
-    copy = "Copy" if "understand" in label or "build" in label else "Copiar" if "entender" in label or "crear" in label else "Copia"
+    copy = "Copy" if "understand" in label or "build" in label else "Copiar" if "entender" in label or "crear la" in label else "Copia"
     return ("html", f'    <div class="prompt-box">\n      <span class="prompt-label" style="padding-right:5.5rem">{label}</span>\n      <button class="copy-btn" type="button" data-copy="{pid}">{copy}</button>\n      <pre id="{pid}">{html.escape(text.strip(), quote=False)}</pre>\n    </div>')
 
 
