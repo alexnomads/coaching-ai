@@ -90,6 +90,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Replace your IVR with conversational AI (2026 guide)](https://aicoachalex.com/blog/replace-ivr-with-conversational-ai.html): Replace your IVR phone menu with conversational AI: why callers hate "press 1", how a voice agent routes and books calls, 2026 prices and how to switch.
 - [GitHub for Marketers: A Beginner's Guide for 2027](https://aicoachalex.com/blog/github-for-marketers.html): GitHub for marketers in plain English: 7 terms, 8 useful repositories, copy-paste AI prompts and 10 prototype ideas to win clients in 2027. No coding needed.
 - [AI lead qualification calls: call every lead back in a minute (2026)](https://aicoachalex.com/blog/ai-lead-qualification-calls.html): AI lead qualification calls: how a voice agent calls web leads back in a minute, asks your questions and books the good ones. Consent rules and 2026 prices.
 - [How to structure an AI consulting engagement](https://aicoachalex.com/blog/how-to-structure-ai-consulting-engagement.html): Four rungs for an AI engagement: diagnose, fix one thing first, scope a fixed 30 days, then hand over or run it. Five moves for your first AI client.

@@ -354,5 +354,9 @@
  "github-for-marketers": {
   "es": "github-para-marketing-guia-principiantes",
   "it": "github-per-il-marketing-guida-principianti"
+ },
+ "replace-ivr-with-conversational-ai": {
+  "es": "centralita-automatizada-ia-sustituir-ivr",
+  "it": "centralino-automatizzato-ai-sostituire-ivr"
  }
 }
