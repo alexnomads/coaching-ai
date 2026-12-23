@@ -8,7 +8,7 @@ Edit the reviews themselves in reviews_data.py.
     python3 _tools/build_reviews.py
 """
 import glob, html, json, os, re
-from reviews_data import REVIEWS, L, PREPLY, label, GOOGLE, GOOGLE_REVIEWS, HOME_TXT, FAQ, FAQ_H, LANGNAME
+from reviews_data import REVIEWS, COUNT, L, PREPLY, label, GOOGLE, GOOGLE_REVIEWS, HOME_TXT, FAQ, FAQ_H, LANGNAME
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V = "7"
@@ -58,11 +58,11 @@ def link(lang, cta):
     return f'<p class="rv-all"><a href="{PREPLY}" target="_blank" rel="noopener" data-cta="{cta}">{L[lang]["all"]} ↗</a></p>'
 
 
-def fan(lang, keys, cta, tag="section", extra="", h2=None):
+def fan(lang, keys, cta, tag="section", extra="", h2=None, eye=None):
     u = L[lang]
     return f"""{CSS}
 <{tag} class="rv rv-sec rv-fan{extra}" id="reviews" aria-label="{u['carousel']}">
-<div class="rv-head"><p class="rv-eye">{u['eyebrow']}</p><h2>{h2 or u['h2']}</h2><p class="rv-lead">{u['lead']}</p></div>
+<div class="rv-head"><p class="rv-eye">{eye or u['eyebrow']}</p><h2>{h2 or u['h2']}</h2><p class="rv-lead">{u['lead']}</p></div>
 <div class="rv-deck">
 {chr(10).join(card(k, lang, 'rv-card') for k in keys)}
 </div>
@@ -92,6 +92,7 @@ def row(lang, keys, first, last):
 
 
 ABOUT_H2 = {"en": "What my clients <em>say.</em>", "es": "Qué dicen mis <em>clientes.</em>", "it": "Cosa dicono i miei <em>clienti.</em>"}
+ABOUT_EYE = {"en": f"Reviews · 5.0 on Preply · {COUNT} reviews", "es": f"Reseñas · 5,0 en Preply · {COUNT} reseñas", "it": f"Recensioni · 5,0 su Preply · {COUNT} recensioni"}
 HOME = ["matthew", "leonardo", "francesco"]
 
 
@@ -192,9 +193,9 @@ def edit(rel, fn):
 
 
 def main():
-    edit("about.html", lambda s: put(s, "about", fan("en", ALL, "about-reviews-preply", h2=ABOUT_H2["en"]), r"<!-- ===== /Real cases ===== -->"))
+    edit("about.html", lambda s: put(s, "about", fan("en", ALL, "about-reviews-preply", h2=ABOUT_H2["en"], eye=ABOUT_EYE["en"]), r"<!-- ===== /Real cases ===== -->"))
     for lang in ("es", "it"):
-        edit(f"about.{lang}.html", lambda s: put(s, "about", fan(lang, ALL, "about-reviews-preply", "div", " rv-bleed", ABOUT_H2[lang]),
+        edit(f"about.{lang}.html", lambda s: put(s, "about", fan(lang, ALL, "about-reviews-preply", "div", " rv-bleed", ABOUT_H2[lang], ABOUT_EYE[lang]),
                                                  r"<main class=\"ai\">.*?<h2>[^<]*</h2>\s*<ul>.*?</ul>"))
     for lang, f in (("en", "ai-career-coach.html"), ("es", "coach-ia-para-tu-carrera.es.html"), ("it", "coach-ia-per-la-carriera.it.html")):
         edit(f, lambda s: put(s, "career", happy(lang), r'<section id="how">.*?</section>'))
