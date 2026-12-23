@@ -1,0 +1,35 @@
+{
+ "slug": "github-for-small-business",
+ "title": "GitHub per piccole imprese: guida senza codice",
+ "og_title": "GitHub per piccole imprese: guida senza codice",
+ "description": "GitHub per piccole imprese spiegato in modo semplice: a cosa serve, cinque strumenti gratis, come iniziare in 30 minuti e cosa controllare prima.",
+ "tag": "GitHub",
+ "read_min": 7,
+ "excerpt": "A cosa serve GitHub a una piccola impresa, senza programmare: cinque strumenti gratis, un modo per iniziare in 30 minuti e i controlli da fare prima di installare qualcosa.",
+ "keywords": "GitHub per piccole imprese, GitHub per aziende, strumenti IA gratis per piccole imprese, test preparazione IA, calcolatore ROI IA, GitHub senza programmare, a cosa serve GitHub",
+ "image": "/assets/blog/github-02-github-for-small-business/github-per-piccole-imprese-guida-semplice-guida.png",
+ "faq": [
+  [
+   "A cosa serve GitHub in una piccola impresa?",
+   "A trovare strumenti e modelli gratis, tenere lo storico delle modifiche di un sito o di documenti, ordinare le istruzioni date agli assistenti IA e pubblicare piccoli strumenti gratuiti che attirano clienti."
+  ],
+  [
+   "GitHub è gratis per le piccole imprese?",
+   "C'è un piano gratuito con repository pubblici e privati illimitati. Alcuni strumenti che trovi richiedono comunque IA, hosting o dati a pagamento."
+  ],
+  [
+   "Posso usare GitHub se non so programmare?",
+   "Sì. Puoi leggere la descrizione dei progetti e chiedere a un assistente IA di spiegarli, controllarli e adattarli. Chiedi un controllo tecnico prima che li usino clienti veri."
+  ],
+  [
+   "È sicuro tenere documenti aziendali su GitHub?",
+   "Usa repository privati e lascia fuori dati dei clienti, password e contratti. Per i file d'ufficio di ogni giorno di solito è più semplice la cartella condivisa che usi già."
+  ],
+  [
+   "Da dove parte una piccola impresa con l'IA?",
+   "Da un lavoro che ripete ogni settimana e che sa descrivere passo per passo. Il test gratuito di preparazione all'IA su questo sito mostra cosa sistemare prima."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "github-per-piccole-imprese-guida-semplice"
+}

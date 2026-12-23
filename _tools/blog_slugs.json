@@ -362,5 +362,9 @@
  "fake-ai-agent-skills-malware-how-to-check": {
   "es": "skills-falsas-agentes-ia-malware-como-revisarlas",
   "it": "skill-false-agenti-ia-malware-come-controllare"
+ },
+ "github-for-small-business": {
+  "es": "github-para-pymes-guia-sin-programar",
+  "it": "github-per-piccole-imprese-guida-semplice"
  }
 }
