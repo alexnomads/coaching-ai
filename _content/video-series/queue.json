@@ -50,5 +50,11 @@
   "approved": true,
   "published": "2026-12-11",
   "not_before": "2026-12-11"
+ },
+ {
+  "dir": "M02-best-ai-video-model-2027",
+  "approved": false,
+  "published": null,
+  "not_before": "2026-12-28"
  }
 ]
