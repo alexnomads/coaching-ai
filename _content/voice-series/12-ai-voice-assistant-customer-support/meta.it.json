@@ -1,0 +1,35 @@
+{
+ "slug": "ai-voice-assistant-customer-support",
+ "title": "Assistente vocale AI per il servizio clienti: guida",
+ "og_title": "Assistente vocale AI per il servizio clienti: guida",
+ "description": "Assistente vocale AI per il servizio clienti: quali chiamate automatizzare, quando passare a una persona, cosa vogliono i clienti, costi e passi.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "Quali chiamate di assistenza dare a un assistente vocale AI, quali tenere per le persone, cosa dicono due sondaggi del 2026 e i passi per configurarlo.",
+ "keywords": "assistente vocale AI servizio clienti, agente vocale AI assistenza clienti, assistenza telefonica con AI PMI, risponditore automatico intelligente, voice AI customer service",
+ "image": "/assets/blog/voice-12-ai-voice-assistant/assistente-vocale-ai-servizio-clienti-guida.png",
+ "faq": [
+  [
+   "Cos'è un assistente vocale AI per il servizio clienti?",
+   "Un software che risponde al telefono, capisce le domande a voce, risponde con le informazioni che gli dai e può fissare appuntamenti, prendere messaggi o passare la chiamata a una persona."
+  ],
+  [
+   "L'AI può sostituire il mio personale di assistenza?",
+   "In una piccola impresa non la imposterei così. Prende le domande ripetitive e le chiamate a cui nessuno riesce a rispondere. Reclami, rimborsi e casi insoliti richiedono ancora una persona."
+  ],
+  [
+   "Come funziona il passaggio a una persona?",
+   "Le regole le decidi tu: certi argomenti, o la richiesta di chi chiama, fanno partire il trasferimento. Se nessuno risponde, l'assistente prende i dati e ricevi un riepilogo per richiamare."
+  ],
+  [
+   "I clienti riagganciano davanti a un'AI?",
+   "Alcuni sì. Riduci il rischio dicendo che è un'AI, rispondendo in fretta con frasi brevi e offrendo una persona senza far ripetere tutto."
+  ],
+  [
+   "Che lingue parla?",
+   "Dipende dalla piattaforma e dal modello vocale. Controlla la tua nelle lingue dei tuoi clienti e provala con accenti veri prima di attivarla."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "assistente-vocale-ai-servizio-clienti"
+}
