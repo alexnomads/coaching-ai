@@ -1,0 +1,35 @@
+{
+ "slug": "ai-voice-assistant-customer-support",
+ "title": "Asistente de voz con IA para atención al cliente",
+ "og_title": "Asistente de voz con IA para atención al cliente",
+ "description": "Asistente de voz con IA para atención al cliente: qué llamadas automatizar, cuándo pasar a una persona, qué esperan tus clientes, costes y pasos.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "Qué llamadas de soporte dar a un asistente de voz con IA, cuáles guardar para personas, qué dicen dos encuestas de 2026 y los pasos para montarlo en una pyme.",
+ "keywords": "asistente de voz IA atención al cliente, agente de voz IA servicio al cliente, atención telefónica con IA pymes, soporte telefónico automatizado, voice AI atención al cliente",
+ "image": "/assets/blog/voice-12-ai-voice-assistant/asistente-de-voz-ia-atencion-al-cliente-guia.png",
+ "faq": [
+  [
+   "¿Qué es un asistente de voz con IA para atención al cliente?",
+   "Un programa que contesta tu teléfono, entiende preguntas habladas, responde con la información que le das y puede reservar citas, tomar recados o pasar la llamada a una persona."
+  ],
+  [
+   "¿Puede la IA sustituir a mi equipo de atención al cliente?",
+   "En una pyme yo no lo plantearía así. Se queda con las preguntas repetidas y las llamadas que nadie llega a coger. Las quejas, reembolsos y casos raros siguen necesitando una persona."
+  ],
+  [
+   "¿Cómo funciona el paso a una persona?",
+   "Tú pones las reglas: ciertos temas, o que la persona lo pida, activan la transferencia. Si nadie contesta, el asistente toma los datos y te llega un resumen para devolver la llamada."
+  ],
+  [
+   "¿Colgarán los clientes al oír una IA?",
+   "Algunos sí. Reduces el riesgo diciendo que es una IA, respondiendo rápido, con frases cortas y ofreciendo una persona sin que tengan que repetirlo todo."
+  ],
+  [
+   "¿Qué idiomas habla?",
+   "Depende de la plataforma y del modelo de voz. Comprueba la tuya en los idiomas de tus clientes y prueba con acentos reales antes de activarla."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "asistente-de-voz-ia-atencion-al-cliente"
+}

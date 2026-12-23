@@ -1,0 +1,152 @@
+{
+ "out": "assets/blog/voice-12-ai-voice-assistant",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "AI voice assistant for customer support:",
+   "em": "what to hand over.",
+   "chips": [
+    [
+     "87%",
+     "want a way to a human"
+    ],
+    [
+     "27%",
+     "retry a bad chatbot"
+    ],
+    [
+     "$0.07",
+     "per minute, from"
+    ],
+    [
+     "1st",
+     "list your top calls"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Four rules for",
+   "list_em": "AI phone support.",
+   "items": [
+    [
+     "Start with repeat calls",
+     "Hours, bookings, status, messages"
+    ],
+    [
+     "Say it's an AI",
+     "In the first sentence of the call"
+    ],
+    [
+     "Easy way to a person",
+     "Transfer or call-back, no loops"
+    ],
+    [
+     "Read the summaries",
+     "Fix the answers every week"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Asistente de voz con IA para atención al cliente:",
+   "em": "qué dejarle.",
+   "chips": [
+    [
+     "87%",
+     "quiere poder hablar con alguien"
+    ],
+    [
+     "27%",
+     "repite tras un mal chatbot"
+    ],
+    [
+     "0,07 $",
+     "por minuto, desde"
+    ],
+    [
+     "1º",
+     "lista tus llamadas"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cuatro reglas para",
+   "list_em": "soporte con IA.",
+   "items": [
+    [
+     "Empieza por lo repetido",
+     "Horarios, citas, estado, recados"
+    ],
+    [
+     "Di que es una IA",
+     "En la primera frase de la llamada"
+    ],
+    [
+     "Paso fácil a una persona",
+     "Transferencia o devolver la llamada"
+    ],
+    [
+     "Lee los resúmenes",
+     "Corrige respuestas cada semana"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Assistente vocale AI per il servizio clienti:",
+   "em": "cosa affidargli.",
+   "chips": [
+    [
+     "87%",
+     "vuole poter parlare con qualcuno"
+    ],
+    [
+     "27%",
+     "riprova dopo un brutto chatbot"
+    ],
+    [
+     "0,07 $",
+     "al minuto, da"
+    ],
+    [
+     "1°",
+     "elenca le chiamate"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Quattro regole per",
+   "list_em": "l'assistenza con AI.",
+   "items": [
+    [
+     "Parti da ciò che si ripete",
+     "Orari, appuntamenti, stato, messaggi"
+    ],
+    [
+     "Di' che è un'AI",
+     "Nella prima frase della chiamata"
+    ],
+    [
+     "Passaggio facile",
+     "Trasferimento o richiamata"
+    ],
+    [
+     "Leggi i riepiloghi",
+     "Correggi le risposte ogni settimana"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "ai-voice-assistant-customer-support",
+  "es": "asistente-de-voz-ia-atencion-al-cliente",
+  "it": "assistente-vocale-ai-servizio-clienti"
+ },
+ "visual_html": {
+  "en": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-phone-agent-features-calls-leads-booking-support.jpg}}\">",
+  "es": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-phone-agent-features-calls-leads-booking-support.jpg}}\">",
+  "it": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-phone-agent-features-calls-leads-booking-support.jpg}}\">"
+ }
+}

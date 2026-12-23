@@ -1,0 +1,34 @@
+{
+ "slug": "ai-voice-assistant-customer-support",
+ "title": "AI voice assistant for customer support: a guide",
+ "og_title": "AI voice assistant for customer support: a guide",
+ "description": "AI voice assistant for customer support: which calls to automate, when to pass to a person, what customers expect, costs and a setup checklist.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "Which support calls to give an AI voice assistant, which to keep for people, what two 2026 surveys say customers want, and a setup checklist for a small business.",
+ "keywords": "AI voice assistant for customer support, AI customer service voice agent, voice AI customer support small business, AI phone support, automated customer support calls",
+ "image": "/assets/blog/voice-12-ai-voice-assistant/ai-voice-assistant-customer-support-guide.png",
+ "faq": [
+  [
+   "What is an AI voice assistant for customer support?",
+   "Software that answers your phone, understands spoken questions, replies from information you provide, and can book appointments, take messages or transfer the call to a person."
+  ],
+  [
+   "Can AI replace my customer support staff?",
+   "For a small business, I wouldn't plan it that way. It takes the repeat questions and the calls nobody can answer in time. Complaints, refunds and unusual cases still need a person."
+  ],
+  [
+   "How does the handover to a person work?",
+   "You set rules: certain words or topics, or a caller asking for a person, trigger a transfer. If nobody picks up, the assistant takes the details and you get a summary to call back."
+  ],
+  [
+   "Will customers hang up on an AI?",
+   "Some will. You lower the risk by saying it's an AI, answering quickly, keeping replies short and offering a person without making them repeat themselves."
+  ],
+  [
+   "Which languages can it speak?",
+   "It depends on the platform and voice model. Check yours in the languages your customers use, and test with real accents before going live."
+  ]
+ ],
+ "resource_title": "AI voice assistant for customer support: what to hand over"
+}
