@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "g3dDs9b5_f8",
+      "title": "GitHub for Marketers: Stop Pitching. Start Building🚀 #githubtrending #aigithub",
+      "date": "2026-12-23"
+    },
+    {
       "id": "RnINSDKsNXc",
       "title": "My AI Students Are Making Me Proud #aicoach #preply",
       "date": "2026-12-22"
@@ -144,10 +149,6 @@
     {
       "id": "sN9unVSyrD8",
       "title": "\"Upload your ID to continue\": why it keeps happening"
-    },
-    {
-      "id": "ELBDGdqLuPY",
-      "title": "When Fable & Mythos went dark: the case for decentralised AI"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
