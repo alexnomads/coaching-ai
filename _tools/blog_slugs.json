@@ -358,5 +358,9 @@
  "replace-ivr-with-conversational-ai": {
   "es": "centralita-automatizada-ia-sustituir-ivr",
   "it": "centralino-automatizzato-ai-sostituire-ivr"
+ },
+ "fake-ai-agent-skills-malware-how-to-check": {
+  "es": "skills-falsas-agentes-ia-malware-como-revisarlas",
+  "it": "skill-false-agenti-ia-malware-come-controllare"
  }
 }
