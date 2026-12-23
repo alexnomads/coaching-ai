@@ -33,7 +33,7 @@ C = {
  terms=[("Repository", "A project folder, or \"repo\""), ("README", "The instructions on its front page"), ("Star", "A bookmark and popularity signal"), ("Fork", "Your own copy on GitHub"), ("Clone", "A copy on your computer"), ("Commit", "A saved change"), ("Pull request", "A change waiting for approval")],
  who_h="Where do you want to <em>start?</em>",
  who=[("Marketers", "Lead magnets, dashboards, landing pages and ready-made marketing skills for your AI.", "marketers", "Read GitHub for marketers"),
-      ("Small businesses", "Quote calculators, booking forms and weekly reports that fit how you already work. Start with one task you repeat every week.", "#how", "See how a lesson works"),
+      ("Small businesses", "Quote calculators, booking forms and weekly reports that fit how you already work. Start with one task you repeat every week.", "small", "Read GitHub for small business"),
       ("Agencies and freelancers", "Arrive at the sales meeting with a working prototype, and know which licences let you use a tool for clients.", "marketers", "See 10 client ideas"),
       ("Video creators", "Films written as code, rendered on your own computer, and edited without paying again for every attempt.", "video", "See 8 repos for video")],
  use_h="GitHub tools explained on this <em>site.</em>",
@@ -72,7 +72,7 @@ C = {
  terms=[("Repositorio", "La carpeta de un proyecto, o «repo»"), ("README", "Las instrucciones de su portada"), ("Estrella", "Un marcador y señal de popularidad"), ("Fork", "Tu propia copia en GitHub"), ("Clone", "Una copia en tu ordenador"), ("Commit", "Un cambio guardado"), ("Pull request", "Un cambio que espera aprobación")],
  who_h="¿Por dónde quieres <em>empezar?</em>",
  who=[("Marketing", "Recursos para captar contactos, paneles, landing pages y skills de marketing listas para tu IA.", "marketers", "Lee GitHub para marketing"),
-      ("Pymes", "Calculadoras de presupuesto, formularios de reserva e informes semanales que encajan con tu forma de trabajar. Empieza por una tarea que repites cada semana.", "#how", "Mira cómo es una clase"),
+      ("Pymes", "Calculadoras de presupuesto, formularios de reserva e informes semanales que encajan con tu forma de trabajar. Empieza por una tarea que repites cada semana.", "small", "Lee GitHub para pymes"),
       ("Agencias y freelances", "Llega a la reunión de venta con un prototipo que funciona, y sabiendo qué licencias te dejan usar una herramienta para clientes.", "marketers", "Mira 10 ideas por cliente"),
       ("Creadores de vídeo", "Películas escritas en código, renderizadas en tu ordenador y editadas sin pagar otra vez por cada intento.", "video", "Mira 8 repos para vídeo")],
  use_h="Herramientas de GitHub explicadas en esta <em>web.</em>",
@@ -111,7 +111,7 @@ C = {
  terms=[("Repository", "La cartella di un progetto, o «repo»"), ("README", "Le istruzioni nella pagina principale"), ("Stella", "Un segnalibro e un segno di popolarità"), ("Fork", "La tua copia su GitHub"), ("Clone", "Una copia sul tuo computer"), ("Commit", "Una modifica salvata"), ("Pull request", "Una modifica in attesa di approvazione")],
  who_h="Da dove vuoi <em>partire?</em>",
  who=[("Marketing", "Risorse per raccogliere contatti, dashboard, landing page e skill di marketing pronte per la tua IA.", "marketers", "Leggi GitHub per il marketing"),
-      ("Piccole imprese", "Calcolatori di preventivi, moduli di prenotazione e report settimanali adatti a come lavori già. Parti da un lavoro che ripeti ogni settimana.", "#how", "Guarda com'è una lezione"),
+      ("Piccole imprese", "Calcolatori di preventivi, moduli di prenotazione e report settimanali adatti a come lavori già. Parti da un lavoro che ripeti ogni settimana.", "small", "Leggi GitHub per piccole imprese"),
       ("Agenzie e freelance", "Arriva all'incontro di vendita con un prototipo che funziona, sapendo quali licenze ti lasciano usare uno strumento per i clienti.", "marketers", "Guarda 10 idee per cliente"),
       ("Video creator", "Film scritti in codice, renderizzati sul tuo computer e modificati senza pagare di nuovo a ogni tentativo.", "video", "Guarda 8 repo per i video")],
  use_h="Strumenti GitHub spiegati su questo <em>sito.</em>",
@@ -140,11 +140,39 @@ C = {
  service="Lezioni di GitHub per aziende"),
 }
 LINK = {
+ "small": {"en": "/blog/github-for-small-business.html", "es": "/blog/github-para-pymes-guia-sin-programar.es.html", "it": "/blog/github-per-piccole-imprese-guida-semplice.it.html"},
  "marketers": {"en": "/blog/github-for-marketers.html", "es": "/blog/github-para-marketing-guia-principiantes.es.html", "it": "/blog/github-per-il-marketing-guida-principianti.it.html"},
  "video": {"en": "/blog/cinematic-ai-video-github-repos-code.html", "es": "/blog/video-cinematografico-ia-repos-github-codigo.es.html", "it": "/blog/video-cinematografici-ia-repo-github-codice.it.html"},
  "skills": {l: f"/blog/agent-skills-open-standard-linux-foundation{s}.html" for l, s in (("en", ""), ("es", ".es"), ("it", ".it"))}}
 href = lambda k, lang: LINK[k][lang] if k in LINK else k
 name = lambda lang: PAGE[lang].split(".")[0]
+
+
+FREE = {"en": ("Five free tools to <em>try.</em>", "I built these to show what a small tool can do. No sign-up, and what you enter stays in your browser.", "Open the tool", "All free AI tools", "/free-ai-tools/", "Code on GitHub"),
+        "es": ("Cinco herramientas gratis para <em>probar.</em>", "Las he creado para enseñar lo que puede hacer una herramienta pequeña. Sin registro, y lo que escribes se queda en tu navegador.", "Abrir la herramienta", "Todas las herramientas gratuitas", "/es/herramientas-ia-gratis/", "Código en GitHub"),
+        "it": ("Cinque strumenti gratis da <em>provare.</em>", "Li ho creati per mostrare cosa può fare un piccolo strumento. Senza registrazione, e quello che scrivi resta nel tuo browser.", "Apri lo strumento", "Tutti gli strumenti gratuiti", "/it/strumenti-ia-gratis/", "Codice su GitHub")}
+
+
+def free_tools(lang):
+    import sys
+    sys.path.insert(0, str(ROOT / "_content/free-tools"))
+    from tools_content import TOOLS
+    live = json.loads((ROOT / "_content/free-tools/config.json").read_text())["github_live"]
+    h, p, go, all_, url, code = FREE[lang]
+    q = "" if lang == "en" else "?lang=" + lang
+    cards = "".join(f'<div class="report-card"><div class="rc-name">{esc(t["langs"][lang]["name"])}</div><div class="rc-body">{esc(t["langs"][lang]["sub"])}<br><a class="gh-go" href="/free-ai-tools/{t["id"]}/{q}">{go} →</a>'
+                    + (f'<br><a href="https://github.com/AICoachAlex/{t["id"]}" target="_blank" rel="noopener">{code}</a>' if live else "") + "</div></div>\n" for t in TOOLS)
+    return f'''<section id="free-tools">
+  <div class="wrap">
+    <h2>{h}</h2>
+    <p class="lead">{p}</p>
+    <div class="report-grid two">
+{cards}</div>
+    <p style="margin:22px 0 0"><a class="btn btn-out" href="{url}">{all_}</a></p>
+  </div>
+</section>
+
+'''
 
 
 def body(lang, resources):
@@ -184,7 +212,7 @@ def body(lang, resources):
   </div>
 </section>
 
-<section id="words">
+{free_tools(lang)}<section id="words">
   <div class="wrap">
     <h2>{c['terms_h']}</h2>
     <p class="lead">{c['terms_p']}</p>
@@ -237,7 +265,7 @@ def jsonld(lang, person):
         {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": c["title"], "description": c["desc"], "inLanguage": lang,
          "dateModified": "2026-12-23", "isPartOf": {"@id": "https://aicoachalex.com/#website"}, "about": {"@id": url + "#service"},
          "image": f"{BASE}assets/github/{name(lang)}.webp", "author": {"@id": "https://aicoachalex.com/#alessandro"},
-         "hasPart": [{"@type": "BlogPosting", "url": BASE.rstrip("/") + LINK[k][lang]} for k in ("marketers", "video", "skills")]},
+         "hasPart": [{"@type": "BlogPosting", "url": BASE.rstrip("/") + LINK[k][lang]} for k in ("marketers", "small", "video", "skills")]},
         person,
         {"@type": "Service", "@id": url + "#service", "name": c["service"], "description": c["desc"], "serviceType": "1:1 GitHub and AI lessons for non-developers",
          "provider": {"@id": "https://aicoachalex.com/#alessandro"}, "areaServed": "Worldwide (online)", "availableLanguage": ["English", "Spanish", "Italian"],

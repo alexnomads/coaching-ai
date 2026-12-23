@@ -1,0 +1,35 @@
+{
+ "slug": "github-for-small-business",
+ "title": "GitHub para pymes: guía clara sin programar",
+ "og_title": "GitHub para pymes: guía clara sin programar",
+ "description": "GitHub para pymes explicado sin tecnicismos: para qué sirve, cinco herramientas gratis, cómo empezar en 30 minutos y qué revisar antes. Sin programar.",
+ "tag": "GitHub",
+ "read_min": 7,
+ "excerpt": "Para qué puede usar GitHub una pyme sin programar: cinco herramientas gratis, una forma de empezar en 30 minutos y qué revisar antes de instalar nada.",
+ "keywords": "GitHub para pymes, GitHub para empresas, herramientas de IA gratis para pymes, test de preparación IA, calculadora ROI IA, GitHub sin programar, para qué sirve GitHub",
+ "image": "/assets/blog/github-02-github-for-small-business/github-para-pymes-guia-sin-programar-guia.png",
+ "faq": [
+  [
+   "¿Para qué sirve GitHub en una pyme?",
+   "Para encontrar herramientas y plantillas gratis, guardar el historial de cambios de una web o de documentos, ordenar las instrucciones que das a la IA y publicar pequeñas herramientas gratuitas que atraigan clientes."
+  ],
+  [
+   "¿GitHub es gratis para pymes?",
+   "Hay un plan gratuito con repositorios públicos y privados ilimitados. Algunas herramientas que encuentres necesitan IA, alojamiento o datos de pago."
+  ],
+  [
+   "¿Puedo usar GitHub si no sé programar?",
+   "Sí. Puedes leer la descripción de los proyectos y pedir a un asistente de IA que los explique, revise y adapte. Pide una revisión técnica antes de que lo usen clientes reales."
+  ],
+  [
+   "¿Es seguro guardar documentos del negocio en GitHub?",
+   "Usa repositorios privados y deja fuera datos de clientes, contraseñas y contratos. Para los archivos de oficina de cada día suele ser más sencilla la carpeta compartida que ya usas."
+  ],
+  [
+   "¿Por dónde empieza una pyme con la IA?",
+   "Por una tarea que repite cada semana y que puede describir paso a paso. El test gratuito de preparación para la IA de esta web muestra qué ordenar primero."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "github-para-pymes-guia-sin-programar"
+}

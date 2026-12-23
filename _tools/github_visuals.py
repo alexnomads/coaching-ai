@@ -136,6 +136,23 @@ def marketers(lang):
     return '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 72%)"></div>' + grid + win + man
 
 
+RT = {"en": ("AI readiness test", ["The task", "Your data", "Your tools", "Your people", "Safety"], "Start with one task"),
+      "es": ("Test de preparación IA", ["La tarea", "Tus datos", "Herramientas", "Tu equipo", "Seguridad"], "Empieza por una tarea"),
+      "it": ("Sei pronto per l'IA?", ["Il lavoro", "I tuoi dati", "Strumenti", "Le persone", "Sicurezza"], "Parti da un solo lavoro")}
+
+
+def small_business(lang):
+    """Hero of GitHub for small business: Alex next to the AI readiness test result."""
+    h, areas, cta = RT[lang]
+    rows = "".join(f'<div style="display:grid;grid-template-columns:170px 1fr;gap:14px;align-items:center;font-size:25px;padding:9px 0"><span style="white-space:nowrap">{e(a)}</span><i style="display:block;height:16px;border-radius:8px;background:#dcd6ca"><b style="display:block;height:16px;border-radius:8px;width:{v}%;background:#4b8a28"></b></i></div>' for a, v in zip(areas, (75, 50, 75, 25, 50)))
+    win = ('<div style="position:absolute;left:56%;top:44%;transform:translate(-50%,-50%);width:462px;border-radius:22px;background:#f8f6f1;color:#0d0c0a;border:4px solid #9fe870;box-shadow:0 0 90px rgba(159,232,112,.25);padding:26px 28px">'
+           f'<div class="f" style="font-size:33px;font-weight:800;line-height:1.1;text-shadow:none">{e(h)}</div><div class="f" style="font-size:78px;font-weight:800;color:#163300;line-height:1.15;text-shadow:none">55<span style="font-size:32px">/100</span></div>{rows}'
+           f'<div style="display:inline-block;margin-top:16px;background:#9fe870;color:#0d0c0a;font-weight:700;font-size:26px;border-radius:12px;padding:12px 20px">{e(cta)}</div></div>')
+    grid = '<div style="position:absolute;left:0;bottom:0;width:1100px;height:900px;overflow:hidden">' + skyline(1100, 900, seed=21, lo=6, hi=15, mute=.75) + '</div>'
+    return ('<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 72%)"></div>' + grid + win
+            + f'<div style="position:absolute;right:.5%;top:40%">{alex(13)}</div>')
+
+
 def render_hub():
     from playwright.sync_api import sync_playwright
     from PIL import Image

@@ -1,0 +1,34 @@
+{
+ "slug": "github-for-small-business",
+ "title": "GitHub for Small Business: A Plain-English Guide",
+ "og_title": "GitHub for Small Business: A Plain-English Guide",
+ "description": "GitHub for small business owners in plain English: what it's for, five free tools to try today, a 30-minute start and the checks to make first. No coding.",
+ "tag": "GitHub",
+ "read_min": 7,
+ "excerpt": "What a small business can use GitHub for without coding: five free tools, a 30-minute way to start, and the checks to make before you install anything.",
+ "keywords": "GitHub for small business, GitHub for business owners, free AI tools for small business, AI readiness test small business, AI ROI calculator, GitHub without coding",
+ "image": "/assets/blog/github-02-github-for-small-business/github-for-small-business-guide.png",
+ "faq": [
+  [
+   "What is GitHub used for in a small business?",
+   "Finding free tools and templates, keeping a history of changes to a website or documents, storing the instructions you give to AI assistants, and publishing small free tools that attract customers."
+  ],
+  [
+   "Is GitHub free for small businesses?",
+   "There is a free plan with unlimited public and private repositories. Some tools you find there still need paid AI, hosting or data."
+  ],
+  [
+   "Can I use GitHub if I can't code?",
+   "Yes. You can read project descriptions and ask an AI assistant to explain, check and adapt them. Get a technical review before real customers use the result."
+  ],
+  [
+   "Is it safe to keep business documents on GitHub?",
+   "Use private repositories, and keep customer data, passwords and contracts out of them. For everyday office files, the shared drive you already use is usually simpler."
+  ],
+  [
+   "Where should a small business start with AI?",
+   "With one task you repeat every week and can describe step by step. The free AI readiness test on this site shows what to prepare first."
+  ]
+ ],
+ "resource_title": "GitHub for small business: what it's for, and five free tools to start with"
+}
