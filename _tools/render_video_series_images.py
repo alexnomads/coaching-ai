@@ -83,10 +83,11 @@ def hero_visual(L, logos, w, h, vertical, visual):
     else:
         pic = f'<div style="position:absolute;inset:0">{visual}</div>'
     tsize = 66 if not vertical else 76
+    big, small = (27, 16) if not vertical else (42, 30)  # phone image: bigger text (rule, 22 Dec 2026)
     chips = "".join(
         f'<div style="border:1.5px solid rgba(248,246,241,.22);border-radius:10px;padding:14px 16px;background:rgba(13,12,10,.55)">'
-        f'<div class="f" style="font-size:27px;font-weight:700;letter-spacing:-.02em">{e(a)}</div>'
-        f'<div style="font-size:16px;color:#9fe870;margin-top:4px">{e(b)}</div></div>' for a, b in L["chips"][:4])
+        f'<div class="f" style="font-size:{big}px;font-weight:700;letter-spacing:-.02em">{e(a)}</div>'
+        f'<div style="font-size:{small}px;color:#9fe870;margin-top:4px">{e(b)}</div></div>' for a, b in L["chips"][:4])
     label = (f'<div style="display:flex;gap:16px;align-items:center"><span class="lbl" style="font-size:18px;background:#9fe870;color:#0d0c0a;padding:6px 12px">{e(L["label"])}</span>'
              f'<span class="lbl" style="font-size:18px;color:#a9a59e">AI Coach Alex</span></div>')
     title = (f'<h1 class="f" style="font-size:{tsize}px;font-weight:900;line-height:1.02;letter-spacing:-.035em">{e(L["title"])}<br>'
@@ -105,17 +106,18 @@ def hero_visual(L, logos, w, h, vertical, visual):
 
 def ways(L, w, h, vertical=False):
     s = 1.0
+    num, head, txt, lab, big = (50, 34, 22, 22, 62) if not vertical else (56, 50, 37, 34, 84)  # phone image: bigger text (rule, 22 Dec 2026)
     items = "".join(
         f'<div style="background:#0d0c0a;color:#f8f6f1;border-radius:{12*s}px;padding:{26*s}px {28*s}px;display:flex;flex-direction:column;gap:{10*s}px">'
-        f'<div class="f" style="font-size:{50*s}px;font-weight:900;color:#9fe870;line-height:1">{i+1:02d}</div>'
-        f'<div class="f" style="font-size:{34*s}px;font-weight:700;letter-spacing:-.02em;line-height:1.1">{e(a)}</div>'
-        f'<div style="font-size:{22*s}px;color:rgba(248,246,241,.75);line-height:1.35">{e(b)}</div></div>'
+        f'<div class="f" style="font-size:{num}px;font-weight:900;color:#9fe870;line-height:1">{i+1:02d}</div>'
+        f'<div class="f" style="font-size:{head}px;font-weight:700;letter-spacing:-.02em;line-height:1.1">{e(a)}</div>'
+        f'<div style="font-size:{txt}px;color:rgba(248,246,241,.75);line-height:1.35">{e(b)}</div></div>'
         for i, (a, b) in enumerate(L["items"]))
     cols = "1fr 1fr" if not vertical else "1fr"
     gap = 18 if not vertical else 14
     return f"""<div style="width:{w}px;height:{h}px;background:#f8f6f1;color:#0d0c0a;padding:{64*s}px {76*s}px;display:flex;flex-direction:column;gap:{26*s}px">
-<div class="lbl" style="font-size:22px;color:#163300">{e(L['label'])} · AI Coach Alex</div>
-<h2 class="f" style="font-size:{62 if not vertical else 58}px;font-weight:900;letter-spacing:-.03em;line-height:1.02">{e(L['list_title'])} <em style="color:#163300;font-weight:700">{e(L['list_em'])}</em></h2>
+<div class="lbl" style="font-size:{lab}px;color:#163300">{e(L['label'])} · AI Coach Alex</div>
+<h2 class="f" style="font-size:{big}px;font-weight:900;letter-spacing:-.03em;line-height:1.02">{e(L['list_title'])} <em style="color:#163300;font-weight:700">{e(L['list_em'])}</em></h2>
 <div style="display:grid;grid-template-columns:{cols};gap:{gap}px;flex:1">{items}</div>
 </div>"""
 

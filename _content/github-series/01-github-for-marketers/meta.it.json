@@ -1,0 +1,35 @@
+{
+ "slug": "github-for-marketers",
+ "title": "GitHub per il marketing: guida per principianti 2027",
+ "og_title": "GitHub per il marketing: guida per principianti 2027",
+ "description": "GitHub per il marketing senza tecnicismi: 7 termini, 8 repository, prompt da copiare e 10 idee di prototipi per trovare clienti nel 2027. Senza programmare.",
+ "tag": "GitHub",
+ "read_min": 9,
+ "excerpt": "GitHub spiegato a chi non programma: sette termini, otto repository, due prompt da copiare e dieci prototipi da portare a un incontro con un cliente.",
+ "keywords": "GitHub per il marketing, GitHub per non programmatori, GitHub per agenzie di marketing, strumenti di marketing con IA, repository GitHub marketing, trovare clienti con l'IA, cos'è GitHub",
+ "image": "/assets/blog/github-01-github-for-marketers/github-per-il-marketing-guida-principianti-guida.png",
+ "faq": [
+  [
+   "Bisogna saper programmare per usare GitHub?",
+   "No. Puoi guardare i progetti, leggere le istruzioni e chiedere a un assistente IA di spiegarli o adattarli. Se devono gestire dati di clienti, pagamenti o accessi, fai controllare il risultato a una persona tecnica."
+  ],
+  [
+   "GitHub è gratis?",
+   "Sì, il piano gratuito include repository pubblici e privati illimitati. Gli strumenti che trovi possono comunque richiedere IA, dati o hosting a pagamento."
+  ],
+  [
+   "Quale repository GitHub provare per primo nel marketing?",
+   "Marketing Skills di Corey Haines. È una biblioteca di istruzioni scritte per assistenti IA, con licenza MIT, su copywriting, SEO, annunci e ricerca."
+  ],
+  [
+   "Posso usare i progetti GitHub nei lavori per i clienti?",
+   "Dipende dalla licenza. MIT e Apache 2.0 permettono l'uso commerciale. Altre pongono limiti: quella di n8n copre l'uso interno della tua azienda e Dify richiede un permesso per funzionare come servizio condiviso per più clienti."
+  ],
+  [
+   "Un progetto con molte stelle è sicuro?",
+   "Non per forza. Le stelle indicano popolarità. Controlla licenza, aggiornamenti, problemi aperti e permessi richiesti, e provalo lontano dai file dei clienti."
+  ]
+ ],
+ "lang": "it",
+ "local_slug": "github-per-il-marketing-guida-principianti"
+}
