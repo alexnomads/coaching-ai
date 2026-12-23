@@ -1,0 +1,34 @@
+{
+ "slug": "github-for-marketers",
+ "title": "GitHub for Marketers: A Beginner's Guide for 2027",
+ "og_title": "GitHub for Marketers: A Beginner's Guide for 2027",
+ "description": "GitHub for marketers in plain English: 7 terms, 8 useful repositories, copy-paste AI prompts and 10 prototype ideas to win clients in 2027. No coding needed.",
+ "tag": "GitHub",
+ "read_min": 9,
+ "excerpt": "GitHub in plain English for non-developers: seven terms, eight repositories, two prompts to copy, and ten prototypes you can take to a client meeting.",
+ "keywords": "GitHub for marketers, GitHub for non developers, GitHub for marketing agencies, AI marketing tools, GitHub repositories for marketing, win clients with AI prototypes, marketing skills Claude Code",
+ "image": "/assets/blog/github-01-github-for-marketers/github-for-marketers-guide.png",
+ "faq": [
+  [
+   "Do I need to know how to code to use GitHub?",
+   "No. You can browse projects, read the instructions and ask an AI assistant to explain or adapt them. For anything that handles customer data, payments or logins, have a technical person review the result."
+  ],
+  [
+   "Is GitHub free for marketers?",
+   "Yes, the free plan includes unlimited public and private repositories. The tools you find there may still need paid AI usage, data or hosting."
+  ],
+  [
+   "Which GitHub repository should a marketer try first?",
+   "Marketing Skills by Corey Haines. It's a library of written instructions for AI assistants, under the MIT licence, covering copywriting, SEO, ads and research."
+  ],
+  [
+   "Can I use GitHub projects for client work?",
+   "It depends on each licence. MIT and Apache 2.0 allow commercial use. Others set limits: n8n's licence covers your own internal business use, and Dify needs permission to run as a shared service for several clients."
+  ],
+  [
+   "Is a project with many stars safe?",
+   "Not necessarily. Stars show popularity. Check the licence, recent updates, open issues and the permissions it asks for, and test it away from client files."
+  ]
+ ],
+ "resource_title": "GitHub for marketers: how to use AI to impress clients and win more business"
+}

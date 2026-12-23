@@ -35,7 +35,7 @@ DESKS = [
     ("video", ["AI Video", "AI Avatar", "Vídeo con IA", "Video IA"]),
     ("coaching", ["From the Coaching Room", "Desde las clases", "Dalle lezioni"]),
     ("guides", ["Compare", "Comparativa", "Confronto", "AI Workflows", "Flujos de trabajo con IA",
-                "Flussi di lavoro IA", "AI Agents", "Agentes de IA", "Agenti IA", "AI Tools",
+                "Flussi di lavoro IA", "AI Agents", "Agentes de IA", "Agenti IA", "GitHub", "AI Tools",
                 "Herramientas de IA", "Herramientas IA", "Strumenti IA"]),
     ("careers", ["Career Strategy", "Estrategia de Carrera", "Strategia di Carriera", "AI & Jobs",
                  "IA y Trabajos", "IA e Lavoro", "One-Person Company", "Empresa de una persona",

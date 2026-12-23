@@ -1,0 +1,23 @@
+{
+ "_doc": "GitHub for Business series. Read by build_series_draft.py and publish_video_series.py --series github-series. Hub: _tools/build_github_hub.py. Art: _tools/github_visuals.py.",
+ "cta_prefix": "github",
+ "data_series": "github-business",
+ "second_url": {"en": "/github-for-business.html", "es": "/github-para-empresas.es.html", "it": "/github-per-aziende.it.html"},
+ "hubs": {"en": "github-for-business.html", "es": "github-para-empresas.es.html", "it": "github-per-aziende.it.html"},
+ "guide": {
+  "en": ["/blog/cinematic-ai-video-github-repos-code.html", "GitHub for video: 8 repos that build cinematic AI films in code"],
+  "es": ["/blog/video-cinematografico-ia-repos-github-codigo.es.html", "GitHub para vídeo: 8 repos que crean películas con IA en código"],
+  "it": ["/blog/video-cinematografici-ia-repo-github-codice.it.html", "GitHub per i video: 8 repo che creano film con l'IA in codice"]
+ },
+ "course": {
+  "en": ["/github-for-business.html", "GitHub for your business: guides and 1:1 lessons"],
+  "es": ["/github-para-empresas.es.html", "GitHub para tu empresa: guías y clases individuales"],
+  "it": ["/github-per-aziende.it.html", "GitHub per la tua azienda: guide e lezioni individuali"]
+ },
+ "start_here": {"en": "AI Video", "es": "Vídeo con IA", "it": "Video IA"},
+ "strings": {
+  "en": {"cta_h": "Bring one business problem. We'll build on it together.", "cta_p": "In a 50-minute 1:1 lesson we pick the right repository, check its licence and costs, and start your first prototype with AI. No coding background needed.", "cta_b": "Book a 49€ lesson →", "end_b": "Book a 49€ lesson →", "end_2": "GitHub for Business hub"},
+  "es": {"cta_h": "Trae un problema de tu negocio y lo trabajamos juntos.", "cta_p": "En una clase individual de 50 minutos elegimos el repositorio adecuado, revisamos licencia y costes y empezamos tu primer prototipo con IA. No hace falta saber programar.", "cta_b": "Reservar clase de 49 € →", "end_b": "Reservar clase de 49 € →", "end_2": "GitHub para empresas"},
+  "it": {"cta_h": "Porta un problema della tua attività. Ci lavoriamo insieme.", "cta_p": "In una lezione individuale di 50 minuti scegliamo il repository giusto, controlliamo licenza e costi e iniziamo il tuo primo prototipo con l'IA. Non serve saper programmare.", "cta_b": "Prenota una lezione da 49 € →", "end_b": "Prenota una lezione da 49 € →", "end_2": "GitHub per aziende"}
+ }
+}

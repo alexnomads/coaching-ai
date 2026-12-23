@@ -1,0 +1,35 @@
+{
+ "slug": "github-for-marketers",
+ "title": "GitHub para marketing: guía para principiantes 2027",
+ "og_title": "GitHub para marketing: guía para principiantes 2027",
+ "description": "GitHub para marketing sin tecnicismos: 7 términos, 8 repositorios, prompts para copiar y 10 ideas de prototipos para ganar clientes en 2027. Sin programar.",
+ "tag": "GitHub",
+ "read_min": 9,
+ "excerpt": "GitHub explicado para quien no programa: siete términos, ocho repositorios, dos prompts para copiar y diez prototipos que puedes llevar a una reunión con un cliente.",
+ "keywords": "GitHub para marketing, GitHub para no programadores, GitHub para agencias de marketing, herramientas de marketing con IA, repositorios GitHub marketing, conseguir clientes con IA, qué es GitHub",
+ "image": "/assets/blog/github-01-github-for-marketers/github-para-marketing-guia-principiantes-guia.png",
+ "faq": [
+  [
+   "¿Hay que saber programar para usar GitHub?",
+   "No. Puedes ver proyectos, leer las instrucciones y pedir a un asistente de IA que te los explique o los adapte. Si va a manejar datos de clientes, pagos o accesos, pide a una persona técnica que revise el resultado."
+  ],
+  [
+   "¿GitHub es gratis?",
+   "Sí, el plan gratuito incluye repositorios públicos y privados ilimitados. Las herramientas que encuentres pueden necesitar IA, datos o alojamiento de pago."
+  ],
+  [
+   "¿Qué repositorio de GitHub probar primero en marketing?",
+   "Marketing Skills, de Corey Haines. Es una biblioteca de instrucciones escritas para asistentes de IA, con licencia MIT, sobre copywriting, SEO, anuncios e investigación."
+  ],
+  [
+   "¿Puedo usar proyectos de GitHub en trabajos para clientes?",
+   "Depende de cada licencia. MIT y Apache 2.0 permiten el uso comercial. Otras ponen límites: la de n8n cubre el uso interno de tu propia empresa y Dify exige permiso para funcionar como servicio compartido para varios clientes."
+  ],
+  [
+   "¿Un proyecto con muchas estrellas es seguro?",
+   "No necesariamente. Las estrellas indican popularidad. Revisa la licencia, las actualizaciones, los problemas abiertos y los permisos que pide, y pruébalo lejos de los archivos de clientes."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "github-para-marketing-guia-principiantes"
+}
