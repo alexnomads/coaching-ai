@@ -1,0 +1,109 @@
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Volver al blog</a>
+    <div class="article-meta">
+      <span class="article-tag">Voice AI</span>
+      <span>7 min de lectura</span>
+      <span>{{DATE}}</span>
+      <span>Por <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">Cómo crear una recepcionista con IA <em>sin código</em></h1>
+    <p class="article-dek">Un camino de fin de semana para un dueño sin conocimientos técnicos: escribe las instrucciones, prueba la voz en el navegador, conecta reservas y teléfono, y ponla a prueba antes de que llame un cliente.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/voice-13-build-ai-receptionist-no-code/como-crear-recepcionista-ia-sin-codigo-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/voice-13-build-ai-receptionist-no-code/como-crear-recepcionista-ia-sin-codigo.webp" width="1600" height="900" alt="Cómo crear una recepcionista con IA sin código: AI Coach Alex trabaja con el portátil en una cafetería" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Respuesta corta</span>
+      <p><strong>Puedes crear una primera recepcionista con IA sin código: escribe qué debe hacer, habla con ella en Google AI Studio y pasa la instrucción a una plataforma de voz gestionada que se ocupa del número y la agenda.</strong> Montarla es lo fácil. El trabajo está en decidir lo que nunca debe decir, probar llamadas difíciles y leer los resúmenes.</p>
+    </div>
+
+    <p>No necesitas ser programador para que una IA conteste un teléfono. Necesitas conocer bien tus llamadas. Este es el orden que yo seguiría si eres fontanero, tienes una clínica o una peluquería y quieres probarlo tú. Si el concepto es nuevo, empieza por <a href="/blog/que-es-una-recepcionista-con-ia.es.html">qué es una recepcionista con IA</a>.</p>
+    <h2>¿Qué necesitas antes de empezar?</h2>
+    <ul>
+      <li>Tus diez llamadas más habituales, con la respuesta que darías.</li>
+      <li>Los datos que hay que recoger: nombre, teléfono, dirección, problema, hora preferida.</li>
+      <li>Tu horario, la zona que cubres y la agenda que usas.</li>
+      <li>Un número al que transferir cuando haga falta una persona.</li>
+    </ul>
+    <h2>¿Cómo se escriben las instrucciones de una recepcionista con IA?</h2>
+    <p>La instrucción del sistema es el texto que la IA lee antes de cada llamada. La clase magistral de Greg Isenberg sobre voz con IA, patrocinada por Google, la divide en tres partes. Aquí van con mi ejemplo de fontanería.</p>
+    <table class="risk-table">
+      <thead><tr><th>Parte</th><th>Qué incluye</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Para quién es</td><td>Papel y tono</td><td>"Eres el asistente de IA de una empresa de fontanería. Amable y breve."</td></tr>
+        <tr><td>Cómo actuar</td><td>Turnos cortos, una pregunta cada vez, qué recoger</td><td>"Haz una sola pregunta cada vez. Pide nombre, dirección y problema."</td></tr>
+        <tr><td>Qué no hacer nunca</td><td>Límites y normas de seguridad</td><td>"No des precios. Si huele a gas: salir de casa y llamar a la compañía del gas."</td></tr>
+      </tbody>
+    </table>
+    <p>Añade una línea arriba: di que eres una IA en la primera frase y ofrece una persona siempre que te la pidan.</p>
+    <h2>¿Cómo probarla antes de montar el teléfono?</h2>
+    <p>Abre Google AI Studio y su sección Live (voz en tiempo real), pega tu texto en las instrucciones del sistema y háblale con el micrófono. Google presenta la Live API como versión preliminar, así que puede cambiar. Es un ensayo, no una línea de teléfono: las páginas de Google que he leído no te dan un número. Interrúmpela, habla entre dientes, cambia de idea a mitad. Luego reescribe lo que haya fallado.</p>
+    <figure class="post-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/voice-13-build-ai-receptionist-no-code/como-crear-recepcionista-ia-sin-codigo-pasos-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/voice-13-build-ai-receptionist-no-code/como-crear-recepcionista-ia-sin-codigo-pasos.webp" width="1600" height="900" alt="Cuatro pasos para crear una recepcionista con IA sin código: escribir la instrucción, probarla en el navegador, añadir teléfono y reservas, probar llamadas difíciles" loading="lazy">
+      </picture>
+    </figure>
+    <h2>¿Cómo conectar un número y la agenda sin programar?</h2>
+    <p>Usa una plataforma gestionada. Pongo Retell AI de ejemplo porque he podido revisar su documentación, no porque sea la única; compárala en <a href="/blog/mejor-agente-de-voz-ia-para-pymes.es.html">los mejores agentes de voz con IA para pymes</a>.</p>
+    <ol>
+      <li><strong>Crea un agente de una sola instrucción</strong> y pega tu texto. Retell dice que se puede crear desde el panel sin código.</li>
+      <li><strong>Añade tus datos</strong> como base de conocimiento: una web, un PDF o texto.</li>
+      <li><strong>Conecta la agenda.</strong> Las <a href="https://docs.retellai.com/integrations/cal-com-functions" target="_blank" rel="noopener">herramientas de Cal.com</a> de Retell miran huecos, reservan, cambian y anulan citas. Necesitas una cuenta de Cal.com conectada a tu calendario de Google u Outlook.</li>
+      <li><strong>Configura la transferencia.</strong> Decide cuándo pasa a una persona y a qué número.</li>
+      <li><strong>Pruébala en el panel</strong> con llamadas web y llamantes simulados.</li>
+      <li><strong>Conecta un número.</strong> Retell vende números de EE. UU. y Canadá. En España usarías tu propio número a través de tu operador (SIP), y puede que necesites ayuda.</li>
+    </ol>
+    <p>Para ver las reservas en detalle, lee <a href="/blog/agente-de-voz-para-agendar-citas.es.html">agente de voz para agendar citas</a>.</p>
+    <div class="article-cta inline">
+      <h3>¿Quieres una recepcionista con IA atendiendo tus llamadas?</h3>
+      <p>Te la configuro yo: guion, número, calendario y llamadas de prueba, en una plataforma a nombre de tu empresa. Empieza con una primera llamada de 49 €, después desde 250 € al mes.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="voice-13-es-early-book">Reservar primera llamada de 49 € →</a>
+    </div>
+    <h2>¿Cuánto cuesta mantener una recepcionista con IA sin código?</h2>
+    <p>Retell indica desde 0,07 $ por minuto, 10 $ de crédito gratis y unos 2 $ al mes por número. En su guía de mayo de 2026, el ejemplo salía a unos 0,11 $ por minuto. Es la cifra de un proveedor y el modelo elegido la cambia, así que revisa la página de precios. En <a href="/blog/cuanto-cuesta-una-recepcionista-con-ia.es.html">el desglose de costes</a> tienes un mes de ejemplo.</p>
+    <h2>¿Cómo probarla antes de que llamen los clientes?</h2>
+    <p>La guía de Retell recomienda al menos veinte conversaciones simuladas antes de conectar un número. Yo incluiría estas:</p>
+    <ul>
+      <li>Alguien enfadado que quiere una persona ya.</li>
+      <li>Alguien que pregunta el precio tres veces.</li>
+      <li>Una urgencia, con tu frase de seguridad.</li>
+      <li>Ruido de fondo, acento fuerte, dos preguntas a la vez.</li>
+      <li>"¿Estoy hablando con una persona?"</li>
+    </ul>
+    <p>Después empieza solo con <a href="/blog/contestador-automatico-ia-24-7.es.html">llamadas perdidas y fuera de horario</a> y lee todos los resúmenes las dos primeras semanas.</p>
+    <h2>¿Tienes que avisar de que es una IA?</h2>
+    <p>En la UE, el artículo 50 del Reglamento de IA se aplica desde el 2 de agosto de 2026: quien interactúa directamente con un sistema de IA debe ser informado, como muy tarde en la primera interacción, con pocas excepciones. Grabar llamadas y tratar datos personales añade otras obligaciones. No soy abogado ni puedo certificar tu cumplimiento, así que consulta tu caso. Decirlo al principio es la costumbre segura.</p>
+    <h2>¿Cuándo no deberías montarla tú?</h2>
+    <p>Si una respuesta equivocada puede hacer daño a alguien, si las llamadas tocan datos de salud o legales, si hay que mover tu número o si nadie va a leer los resúmenes. En esos casos, pide ayuda. Yo monto <a href="/recepcionista-ia-para-pymes.es.html">recepcionistas con IA llave en mano</a>: empieza con una primera llamada de 49 €, después el servicio cuesta desde 250 € al mes y los minutos de la plataforma los pagas tú, directamente.</p>
+
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿Puedo crear una recepcionista con IA sin programar?</summary><p>Sí, una primera versión. Plataformas como Retell permiten escribir instrucciones, añadir reservas y probar desde un panel. Sistemas poco comunes o ciertos números pueden requerir ayuda técnica.</p></details>
+      <details><summary>¿Basta Google AI Studio para contestar mi teléfono?</summary><p>No. Sirve para probar la voz y las instrucciones. Para atender llamadas reales necesitas un número y una plataforma o framework que gestione la línea.</p></details>
+      <details><summary>¿Cuánto se tarda?</summary><p>Un primer agente con el que hablar puede salir en una tarde. Probar, corregir respuestas y conectar tu número suele llevar más que montarlo.</p></details>
+      <details><summary>¿Puedo mantener mi número de empresa?</summary><p>A menudo puedes desviar al número nuevo las llamadas perdidas o fuera de horario. Pregunta a tu operador por las opciones de desvío y su coste.</p></details>
+      <details><summary>¿Qué idiomas habla?</summary><p>Depende del modelo de voz y de la plataforma. Prueba en los idiomas de tus clientes, con acentos reales, antes de activarla.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>Móntala con alguien al lado.</h3>
+      <p>En una primera llamada de 50 minutos escribimos tu instrucción en tres partes y decidimos si la montas tú o yo.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="voice-13-es-end-book">Reservar primera llamada de 49 € →</a>
+      <a href="/recepcionista-ia-para-pymes.es.html" class="cta-secondary" data-cta="voice-13-es-end-course">Recepcionista con IA, llave en mano</a>
+    </div>
+
+    <p class="sources"><strong>Fuentes:</strong> Greg Isenberg, The Startup Ideas Podcast, <a href="https://www.audioscrape.com/podcast/the-startup-ideas-podcast/episode/voice-ai-is-getting-too-good-13600" target="_blank" rel="noopener">"Voice AI is getting too good"</a> (December 2026, sponsored by Google): la instrucción en tres partes y el camino de AI Studio a un número de teléfono. Google, <a href="https://ai.google.dev/gemini-api/docs/live-guide" target="_blank" rel="noopener">Live API capabilities guide</a>: cómo probar el modelo de voz en AI Studio, versión preliminar. Retell AI documentation, <a href="https://docs.retellai.com/general/introduction" target="_blank" rel="noopener">introduction</a> and <a href="https://docs.retellai.com/integrations/cal-com-functions" target="_blank" rel="noopener">Cal.com tools</a>: creación desde el panel, pruebas, números y reservas en el calendario. Retell AI, <a href="https://www.retellai.com/blog/how-to-build-ai-voice-agent-less-than-30-minutes" target="_blank" rel="noopener">"How to build an AI voice agent"</a> (May 2026) and <a href="https://www.retellai.com/blog/best-ai-voice-platforms-virtual-receptionists" target="_blank" rel="noopener">platform comparison</a> (December 2026): pasos, pruebas y precios (un proveedor que habla de su propio producto). Future of Life Institute, <a href="https://artificialintelligenceact.eu/transparency-rules-article-50/" target="_blank" rel="noopener">guide to Article 50 of the EU AI Act</a>: avisar de que se habla con una IA; no es el texto legal.</p>
+
+    <div class="related" data-series="voice-ai"></div>
+
+  </div>
+</article>

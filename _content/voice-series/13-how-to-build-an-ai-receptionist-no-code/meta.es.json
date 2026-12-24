@@ -1,0 +1,35 @@
+{
+ "slug": "how-to-build-an-ai-receptionist-no-code",
+ "title": "Cómo crear una recepcionista con IA sin código",
+ "og_title": "Cómo crear una recepcionista con IA sin código",
+ "description": "Crea una recepcionista con IA sin código: escribe las instrucciones, pruébala en Google AI Studio, añade reservas y teléfono, y actívala.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "El camino sin código que yo seguiría: una instrucción en tres partes, una prueba en el navegador y una plataforma gestionada para el teléfono y la agenda.",
+ "keywords": "crear recepcionista IA sin código, recepcionista virtual sin programar, cómo hacer un agente de voz con IA, Google AI Studio agente de voz, Retell AI sin código",
+ "image": "/assets/blog/voice-13-build-ai-receptionist-no-code/como-crear-recepcionista-ia-sin-codigo-guia.png",
+ "faq": [
+  [
+   "¿Puedo crear una recepcionista con IA sin programar?",
+   "Sí, una primera versión. Plataformas como Retell permiten escribir instrucciones, añadir reservas y probar desde un panel. Sistemas poco comunes o ciertos números pueden requerir ayuda técnica."
+  ],
+  [
+   "¿Basta Google AI Studio para contestar mi teléfono?",
+   "No. Sirve para probar la voz y las instrucciones. Para atender llamadas reales necesitas un número y una plataforma o framework que gestione la línea."
+  ],
+  [
+   "¿Cuánto se tarda?",
+   "Un primer agente con el que hablar puede salir en una tarde. Probar, corregir respuestas y conectar tu número suele llevar más que montarlo."
+  ],
+  [
+   "¿Puedo mantener mi número de empresa?",
+   "A menudo puedes desviar al número nuevo las llamadas perdidas o fuera de horario. Pregunta a tu operador por las opciones de desvío y su coste."
+  ],
+  [
+   "¿Qué idiomas habla?",
+   "Depende del modelo de voz y de la plataforma. Prueba en los idiomas de tus clientes, con acentos reales, antes de activarla."
+  ]
+ ],
+ "lang": "es",
+ "local_slug": "como-crear-recepcionista-ia-sin-codigo"
+}

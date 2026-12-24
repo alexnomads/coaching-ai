@@ -63,5 +63,10 @@
   "dir": "12-ai-voice-assistant-customer-support",
   "approved": true,
   "published": null
+ },
+ {
+  "dir": "13-how-to-build-an-ai-receptionist-no-code",
+  "approved": false,
+  "published": null
  }
 ]
