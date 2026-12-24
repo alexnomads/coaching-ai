@@ -37,14 +37,34 @@ Use `_tools/anime_visuals.py`. It draws the text in brand fonts over the artwork
 | restaurant-client | hospitality, menus, reservations |
 | builders-win | result, celebration, final call to action |
 
+| File (`scenes-2x3/`, second set, 24 Dec 2026) | Use it for |
+|---|---|
+| missed-call-tradesman | missed calls, plumbers and electricians, 24/7 answering |
+| clinic-reception-chaos | dental clinics, bookings, AI versus human receptionist, customer support |
+| lawyer-paper-mountain | law, documents, contracts, admin |
+| real-estate-open-door | real estate, leads, client follow-up |
+| shop-in-the-spotlight | getting found on Google and in AI answers, local SEO, marketing |
+| ai-colleague-first-day | AI agents, automation, onboarding AI |
+| money-on-the-table | prices, return on investment, saving costs, finances |
+| choose-your-tool | comparisons, which model or tool, best-of lists |
+| video-set-action | AI video, video production, VideoGen course |
+| alex-video-host | Alex alone: video and avatar topics, presenting, news |
+| alex-cafe-laptop | Alex alone: lessons, careers, planning, booking calls to action |
+| alex-green-folder | Alex alone: the answer, templates, checklists, downloads |
+
+**Prefer the second set** in new work: bigger pictures, and Corny has his corn cob. Don't mix the two sets in the same
+article or video, because Alex and Corny are drawn differently in each. For 9:16 video use the full 2:3 files.
+
 `poses/`: alex-running (urgency), alex-pointing (talking to the reader), alex-celebrating (win), alex-phone-demo (demo).
+Corny, cut out from `reference/corny-reference-sheet.png`: corny-front, corny-three-quarter, corny-side, corny-running,
+corny-laughing, corny-surprised. Use one at most per image, only when he adds to the joke.
 `hero-16x9/`: the scenes with empty space on the left for a web headline. `scenes-original/`: untouched source panels.
 
 ## New artwork
 Generate one scene at a time, at least 1600px high, with `reference/` as image references (portrait for the face, the
 sheets for the style). Look at it before using it: same face, correct hands, no text, corn cob on Corny. If the tool can't
-take reference images, or nobody can check the result, use the library instead. Add approved new scenes to `scenes-4x5/`
-and to SCENES and FOCUS in the tool. The full image and video prompts are in the AI COACH project doc
+take reference images, or nobody can check the result, use the library instead. Attach `reference/corny-reference-sheet.png` for
+Corny. Add approved new scenes to `scenes-2x3/` and to SCENES_2 in the tool, then check both crops. The full image and video prompts are in the AI COACH project doc
 `claude/creative-system-playbook.md`.
 
 ## Videos
