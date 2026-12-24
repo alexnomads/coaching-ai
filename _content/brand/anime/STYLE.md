@@ -50,5 +50,5 @@ and to SCENES and FOCUS in the tool. The full image and video prompts are in the
 ## Videos
 35-45 s, 9:16, 1080x1920, 24 fps. Hook, reveal, proof, method, call to action, then the real logo for at least 1 s.
 Voice starts on frame one, captions follow the recorded voice, cut silences. Text and real screenshots are separate
-layers. About -14 LUFS, peak -1 dBTP or lower. **No whoosh or noise-type transition sounds**, even though the original kit
+layers. Start from `video-source/`. About -14 LUFS, peak -1 dBTP or lower. **No whoosh or noise-type transition sounds**, even though the original kit
 mentions them: use paper, steps, taps and clicks. Don't publish without Alessandro's approval.
