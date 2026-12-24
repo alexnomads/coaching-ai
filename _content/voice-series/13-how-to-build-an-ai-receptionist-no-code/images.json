@@ -1,0 +1,148 @@
+{
+ "out": "assets/blog/voice-13-build-ai-receptionist-no-code",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "Voice AI",
+   "title": "How to build an AI receptionist",
+   "em": "without code.",
+   "chips": [
+    [
+     "3",
+     "parts in the instruction"
+    ],
+    [
+     "0",
+     "lines of code"
+    ],
+    [
+     "$0.07",
+     "per minute, from"
+    ],
+    [
+     "20",
+     "test calls first"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Four steps,",
+   "list_em": "no code.",
+   "items": [
+    [
+     "Write the instruction",
+     "Role, behaviour, limits"
+    ],
+    [
+     "Try it in your browser",
+     "Talk to it and fix it"
+    ],
+    [
+     "Add phone and booking",
+     "A managed platform does it"
+    ],
+    [
+     "Test hard calls",
+     "Then start after hours"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Voice AI",
+   "title": "Cómo crear una recepcionista con IA",
+   "em": "sin código.",
+   "chips": [
+    [
+     "3",
+     "partes en la instrucción"
+    ],
+    [
+     "0",
+     "líneas de código"
+    ],
+    [
+     "0,07 $",
+     "por minuto, desde"
+    ],
+    [
+     "20",
+     "llamadas de prueba"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Cuatro pasos,",
+   "list_em": "sin código.",
+   "items": [
+    [
+     "Escribe la instrucción",
+     "Papel, forma de actuar, límites"
+    ],
+    [
+     "Pruébala en el navegador",
+     "Háblale y corrígela"
+    ],
+    [
+     "Añade teléfono y reservas",
+     "Lo hace una plataforma"
+    ],
+    [
+     "Prueba llamadas difíciles",
+     "Y empieza fuera de horario"
+    ]
+   ]
+  },
+  "it": {
+   "label": "Voice AI",
+   "title": "Come creare una receptionist AI",
+   "em": "senza codice.",
+   "chips": [
+    [
+     "3",
+     "parti nell'istruzione"
+    ],
+    [
+     "0",
+     "righe di codice"
+    ],
+    [
+     "0,07 $",
+     "al minuto, da"
+    ],
+    [
+     "20",
+     "chiamate di prova"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "list_title": "Quattro passi,",
+   "list_em": "senza codice.",
+   "items": [
+    [
+     "Scrivi l'istruzione",
+     "Ruolo, comportamento, limiti"
+    ],
+    [
+     "Provala nel browser",
+     "Parlaci e correggila"
+    ],
+    [
+     "Aggiungi numero e agenda",
+     "Ci pensa una piattaforma"
+    ],
+    [
+     "Testa i casi difficili",
+     "Poi parti fuori orario"
+    ]
+   ]
+  }
+ },
+ "slugs": {
+  "en": "how-to-build-an-ai-receptionist-no-code",
+  "es": "como-crear-recepcionista-ia-sin-codigo",
+  "it": "come-creare-receptionist-ai-senza-codice"
+ },
+ "visual_html": "<style>.anim-art{position:absolute;inset:0;background:url({{IMG:_content/brand/anime/scenes-2x3/alex-cafe-laptop.jpg}}) 50% 40%/cover no-repeat}@media (orientation:portrait){.anim-art{background-position:50% 33%}}</style><div class=\"anim-art anim-split\"></div>"
+}

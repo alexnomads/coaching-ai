@@ -1,0 +1,34 @@
+{
+ "slug": "how-to-build-an-ai-receptionist-no-code",
+ "title": "How to build an AI receptionist without code",
+ "og_title": "How to build an AI receptionist without code",
+ "description": "Build an AI receptionist without code: write the instructions, try it in Google AI Studio, add booking and a phone number, test, then go live.",
+ "tag": "Voice AI",
+ "read_min": 7,
+ "excerpt": "The no-code path I'd follow: a three-part instruction, a free-form test in the browser, then a managed platform for the phone number and the calendar.",
+ "keywords": "build an AI receptionist without code, no-code AI receptionist, how to make an AI phone agent, Google AI Studio voice agent, Retell AI no code",
+ "image": "/assets/blog/voice-13-build-ai-receptionist-no-code/how-to-build-an-ai-receptionist-no-code-guide.png",
+ "faq": [
+  [
+   "Can I build an AI receptionist without coding?",
+   "Yes, a first version. Platforms like Retell let you write instructions, add booking and test from a dashboard. Unusual systems or number setups may still need technical help."
+  ],
+  [
+   "Is Google AI Studio enough to answer my phone?",
+   "No. It's good for trying the voice and the instructions. To answer real calls you need a phone number and a platform or framework that handles the line."
+  ],
+  [
+   "How long does it take?",
+   "A first agent you can talk to can take an afternoon. Testing, fixing answers and connecting your number usually take longer than the build."
+  ],
+  [
+   "Can I keep my current business number?",
+   "Often you can forward missed or after-hours calls to the new number. Ask your phone provider about forwarding options and costs."
+  ],
+  [
+   "Which languages can it speak?",
+   "It depends on the voice model and platform. Test in the languages your customers use, with real accents, before going live."
+  ]
+ ],
+ "resource_title": "How to build an AI receptionist without code"
+}

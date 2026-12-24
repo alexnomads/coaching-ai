@@ -1,0 +1,109 @@
+<article>
+  <header class="article-header">
+    <a href="./" class="article-back">← Back to Blog</a>
+    <div class="article-meta">
+      <span class="article-tag">Voice AI</span>
+      <span>7 min read</span>
+      <span>{{DATE}}</span>
+      <span>By <a class="byline" href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener author">Alessandro Capezza</a></span>
+    </div>
+    <h1 class="article-title">How to build an AI receptionist <em>without code</em></h1>
+    <p class="article-dek">A weekend path for a non-technical owner: write the instructions, try the voice in your browser, then connect booking and a phone number, and test it before a real customer calls.</p>
+  </header>
+
+  <div class="article-body">
+
+    <figure class="post-figure hero-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/voice-13-build-ai-receptionist-no-code/how-to-build-an-ai-receptionist-no-code-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/voice-13-build-ai-receptionist-no-code/how-to-build-an-ai-receptionist-no-code.webp" width="1600" height="900" alt="How to build an AI receptionist without code: AI Coach Alex working on a laptop in a cafe" fetchpriority="high">
+      </picture>
+    </figure>
+
+    <div class="tldr">
+      <span class="tldr-label">Short answer</span>
+      <p><strong>You can build a first AI receptionist without code: write what it should do, talk to it in Google AI Studio, then move the instruction to a managed voice platform that handles the phone number and calendar.</strong> The building is the easy part. Deciding what it must never say, testing difficult calls and reading the summaries is the work.</p>
+    </div>
+
+    <p>You don't need to be a developer to get an AI to answer a phone. You need to know your own calls well. This is the order I'd follow if you're a plumber, a clinic or a salon owner and want to try it yourself. If the term is new, start with <a href="/blog/what-is-an-ai-receptionist.html">what an AI receptionist is</a>.</p>
+    <h2>What do you need before you start?</h2>
+    <ul>
+      <li>Your ten most common calls, with the answer you'd give.</li>
+      <li>The details to collect: name, phone, address, problem, preferred time.</li>
+      <li>Your opening hours, service area and the calendar you use.</li>
+      <li>A number to transfer to when a person is needed.</li>
+    </ul>
+    <h2>How do you write the instructions for an AI receptionist?</h2>
+    <p>The system instruction is the text the AI reads before every call. Greg Isenberg's voice AI masterclass, sponsored by Google, splits it into three parts. Here they are with my own plumbing example.</p>
+    <table class="risk-table">
+      <thead><tr><th>Part</th><th>What goes in it</th><th>Example</th></tr></thead>
+      <tbody>
+        <tr><td>Who it is for</td><td>Role and tone</td><td>"You are the AI assistant of a plumbing company. Friendly and brief."</td></tr>
+        <tr><td>How to behave</td><td>Short turns, one question at a time, what to collect</td><td>"Ask one question at a time. Get name, address and problem."</td></tr>
+        <tr><td>What it must never do</td><td>Hard limits and safety rules</td><td>"Never quote a price. Gas smell: leave the house and call the gas company."</td></tr>
+      </tbody>
+    </table>
+    <p>Add one line at the top: say you're an AI in the first sentence, and offer a person whenever the caller asks.</p>
+    <h2>How can you try it before any phone setup?</h2>
+    <p>Open Google AI Studio and its Live (real-time voice) section, paste your instruction into the system instructions and talk to it with your microphone. Google describes the Live API as a preview, so expect things to change. This is a rehearsal, not a phone line: the Google pages I read don't give you a number. Interrupt it, mumble, change your mind halfway. Then rewrite the lines where it went wrong.</p>
+    <figure class="post-figure">
+      <picture>
+        <source media="(max-width: 640px)" srcset="/assets/blog/voice-13-build-ai-receptionist-no-code/how-to-build-an-ai-receptionist-no-code-steps-vertical.webp" width="1080" height="1350">
+        <img src="/assets/blog/voice-13-build-ai-receptionist-no-code/how-to-build-an-ai-receptionist-no-code-steps.webp" width="1600" height="900" alt="Four steps to build an AI receptionist without code: write the instruction, try it in the browser, add phone and booking, test hard calls" loading="lazy">
+      </picture>
+    </figure>
+    <h2>How do you connect a real phone number and calendar without code?</h2>
+    <p>Use a managed platform. I'll use Retell AI as the example because I could check its documentation, not because it's the only choice; compare it in <a href="/blog/best-ai-voice-agent-small-business.html">the best AI voice agents for small business</a>.</p>
+    <ol>
+      <li><strong>Create a single-prompt agent</strong> and paste your instruction. Retell says you can build from the dashboard with no code.</li>
+      <li><strong>Add your facts</strong> as a knowledge base: a web page, a PDF or plain text.</li>
+      <li><strong>Connect the calendar.</strong> Retell's <a href="https://docs.retellai.com/integrations/cal-com-functions" target="_blank" rel="noopener">Cal.com tools</a> check free slots, book, reschedule and cancel. You need a Cal.com account connected to your Google or Outlook calendar.</li>
+      <li><strong>Set the transfer.</strong> Choose when the call goes to a person, and to which number.</li>
+      <li><strong>Test in the playground</strong> with web calls and simulated callers.</li>
+      <li><strong>Connect a phone number.</strong> Retell sells US and Canada numbers. Elsewhere, you bring your own number through your phone provider (SIP), which may need help.</li>
+    </ol>
+    <p>For how bookings work in detail, see <a href="/blog/ai-appointment-booking-phone-agent.html">AI appointment booking by phone</a>.</p>
+    <div class="article-cta inline">
+      <h3>Want an AI receptionist answering your calls?</h3>
+      <p>I set it up for you: script, phone number, calendar and test calls, on a platform in your own account. It starts with a 49€ entry call, then from 250€ a month.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="voice-13-en-early-book">Book the 49€ entry call →</a>
+    </div>
+    <h2>How much does a no-code AI receptionist cost to run?</h2>
+    <p>Retell lists from $0.07 a minute, a $10 free credit and about $2 a month per number. In its own May 2026 build guide, the example setup came to about $0.11 a minute. That is a vendor's figure and model choice changes it, so check the live price page. The <a href="/blog/how-much-does-an-ai-receptionist-cost.html">cost breakdown</a> has a worked month.</p>
+    <h2>How do you test it before customers call?</h2>
+    <p>Retell's guide suggests at least twenty simulated conversations before you connect a number. I'd include these:</p>
+    <ul>
+      <li>An angry caller who wants a person now.</li>
+      <li>Someone who asks the price three times.</li>
+      <li>An emergency, with your safety line.</li>
+      <li>Background noise, a strong accent, two questions at once.</li>
+      <li>"Am I talking to a real person?"</li>
+    </ul>
+    <p>Then start with <a href="/blog/ai-answering-service-24-7.html">missed and after-hours calls only</a>, and read every summary for the first two weeks.</p>
+    <h2>Do you have to say it's an AI?</h2>
+    <p>In the EU, Article 50 of the AI Act has applied since 2 August 2026: people interacting directly with an AI system must be informed, at the latest at the first interaction, with limited exceptions. Recording calls and handling personal data bring other duties. I'm not a lawyer and can't certify compliance, so check your case. Saying it up front is the safe habit.</p>
+    <h2>When should you not build it yourself?</h2>
+    <p>If a wrong answer could hurt someone, if calls involve health or legal data, if your number has to be moved, or if nobody will read the summaries. In those cases get help. I set up <a href="/ai-receptionist-for-small-business.html">done-for-you AI receptionists</a>: it starts with a 49€ entry call, then the service runs from 250€ a month, and you pay platform minutes directly to the platform.</p>
+
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details><summary>Can I build an AI receptionist without coding?</summary><p>Yes, a first version. Platforms like Retell let you write instructions, add booking and test from a dashboard. Unusual systems or number setups may still need technical help.</p></details>
+      <details><summary>Is Google AI Studio enough to answer my phone?</summary><p>No. It's good for trying the voice and the instructions. To answer real calls you need a phone number and a platform or framework that handles the line.</p></details>
+      <details><summary>How long does it take?</summary><p>A first agent you can talk to can take an afternoon. Testing, fixing answers and connecting your number usually take longer than the build.</p></details>
+      <details><summary>Can I keep my current business number?</summary><p>Often you can forward missed or after-hours calls to the new number. Ask your phone provider about forwarding options and costs.</p></details>
+      <details><summary>Which languages can it speak?</summary><p>It depends on the voice model and platform. Test in the languages your customers use, with real accents, before going live.</p></details>
+    </div>
+
+    <div class="article-cta">
+      <h3>Build it with someone next to you.</h3>
+      <p>In a 50-minute entry call we write your three-part instruction and decide whether you build it or I do.</p>
+      <a href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="voice-13-en-end-book">Book the 49€ entry call →</a>
+      <a href="/ai-receptionist-for-small-business.html" class="cta-secondary" data-cta="voice-13-en-end-course">AI receptionist, done for you</a>
+    </div>
+
+    <p class="sources"><strong>Sources:</strong> Greg Isenberg, The Startup Ideas Podcast, <a href="https://www.audioscrape.com/podcast/the-startup-ideas-podcast/episode/voice-ai-is-getting-too-good-13600" target="_blank" rel="noopener">"Voice AI is getting too good"</a> (December 2026, sponsored by Google): the three-part instruction and the build path from AI Studio to a phone number. Google, <a href="https://ai.google.dev/gemini-api/docs/live-guide" target="_blank" rel="noopener">Live API capabilities guide</a>: trying the voice model in AI Studio, preview status. Retell AI documentation, <a href="https://docs.retellai.com/general/introduction" target="_blank" rel="noopener">introduction</a> and <a href="https://docs.retellai.com/integrations/cal-com-functions" target="_blank" rel="noopener">Cal.com tools</a>: dashboard building, testing, phone numbers, calendar booking. Retell AI, <a href="https://www.retellai.com/blog/how-to-build-ai-voice-agent-less-than-30-minutes" target="_blank" rel="noopener">"How to build an AI voice agent"</a> (May 2026) and <a href="https://www.retellai.com/blog/best-ai-voice-platforms-virtual-receptionists" target="_blank" rel="noopener">platform comparison</a> (December 2026): steps, testing and prices (a vendor writing about its own product). Future of Life Institute, <a href="https://artificialintelligenceact.eu/transparency-rules-article-50/" target="_blank" rel="noopener">guide to Article 50 of the EU AI Act</a>: telling callers they are talking to AI; not the legal text.</p>
+
+    <div class="related" data-series="voice-ai"></div>
+
+  </div>
+</article>
