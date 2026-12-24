@@ -84,3 +84,15 @@ its `not_before` date (or the next free day).
    `08-higgsfield-vs-runway-vs-kling/spec.py` plus `NOT_BEFORE = "YYYY-MM-DD"` and `VISUAL_HTML` from model_visuals.
 2. Run `python3 _tools/check_seo.py` and `python3 _tools/check_translations.py` on a throwaway copy with a real
    publish dry run (copy the repo to /tmp, run `publish_video_series.py <not_before date>` there) before opening the PR.
+
+## Lessons from 22-24 Dec 2026 (read before researching)
+- Page reader refuses a URL that didn't come from a search: run WebSearch with `allowed_domains` for the official site first,
+  then open the URL it returned. Higgsfield plans: https://higgsfield.ai/pricing.md (the normal pricing page renders empty).
+  Google Flow credits: support.google.com/flow/answer/16526234. Google AI plans: gemini.google/subscriptions.
+- YouTube blocks the page reader. Check title, channel, date and paid-promotion flag with the Apify actor
+  `streamers/youtube-scraper` (startUrls, maxResults 1). Say in the caption when the video is a paid promotion.
+- Images: anime house style (`_content/brand/anime/STYLE.md`, `anime_visuals.art`), not Unsplash. Keep each share-image item to
+  one line (about 40 characters) or the vertical image is cut off at the bottom.
+- ES/IT `local_slug` must be translated; the publisher stops on an English slug. Before the PR, dry-run every waiting draft.
+- Re-read the drafts still waiting in the queue: models change in weeks. The monthly edition is about what changed and what it
+  costs to try; the yearly page is about which model for which job. Don't publish the same table twice.
