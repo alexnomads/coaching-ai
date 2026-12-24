@@ -21,6 +21,8 @@ heroes, voice-series library illustrations), this file wins for new work.
 ## Images for articles
 Use `_tools/anime_visuals.py`. It draws the text in brand fonts over the artwork, in EN/ES/IT, 1600x900 and 1080x1350.
 - Hero in a series `spec.py`: `from anime_visuals import art, pose` then `VISUAL_HTML = art("treasure-chest")`.
+- Second-set scenes show the whole picture on the right, with no fade over the faces. For tool or model comparisons add the
+  logos over the lower part: `art("choose-your-tool", tiles)` with `model_visuals.logo_tile`. Example: video-series/08.
 - Cards inside an article: `SCENES = {...}` plus `("scene", "<key>")` blocks. Working example:
   `_content/github-series/01-github-for-marketers/spec.py`.
 - Diagrams, tables and comparison cards are still fine: brand colours and fonts, dotted background, cream cards with the

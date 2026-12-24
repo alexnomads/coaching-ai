@@ -156,10 +156,10 @@
    ]
   }
  },
- "photo": "_content/video-series/07-video-gemini-google-flow/photo.jpg",
  "slugs": {
   "en": "how-to-create-video-using-gemini-google-flow",
   "es": "como-crear-video-con-gemini-google-flow",
   "it": "come-creare-video-con-gemini-google-flow"
- }
+ },
+ "visual_html": "<style>.anim-art{position:absolute;inset:0;background:url({{IMG:_content/brand/anime/scenes-2x3/video-set-action.jpg}}) 50% 31%/cover no-repeat}@media (orientation:portrait){.anim-art{background-position:50% 23%}}</style><div class=\"anim-art anim-split\"></div>"
 }

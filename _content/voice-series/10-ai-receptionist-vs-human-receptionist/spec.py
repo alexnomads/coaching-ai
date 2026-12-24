@@ -4,7 +4,8 @@ from voice_visuals import art
 
 NUM = "10"; DIR = "10-ai-receptionist-vs-human-receptionist"; TAG = "Voice AI"; IMG = "voice-10-ai-receptionist-vs-human"
 LOGOS = []; BADGES = []
-VISUAL_HTML = art("ai-receptionist-and-human-agent")
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("clinic-reception-chaos")
 
 INV = "https://www.invoca.com/blog/5-insights-60-million-phone-conversations"
 SURV = "https://www.marketingdive.com/press-release/20260608-new-invoca-study-finds-consumers-wont-wait-ai-gives-brands-the-speed-to-w/"
@@ -40,7 +41,7 @@ L = {
  excerpt="Cost, hours, languages and the calls each one handles best, with real 2026 numbers, and why most small businesses end up using both.",
  keywords="AI receptionist vs human receptionist, virtual receptionist vs human, AI answering service vs human, is an AI receptionist worth it, AI receptionist pros and cons",
  read_min=7,
- hero_alt="AI receptionist vs human receptionist: a voice agent and a person answering business calls side by side",
+ hero_alt="AI receptionist vs human receptionist: AI Coach Alex takes a call beside a clinic receptionist holding two phones",
  list_alt="AI receptionist vs human receptionist: hours covered, cost, languages and the calls each handles best",
  tldr="<strong>An AI receptionist answers every call, day and night, for cents a minute. A person handles the hard calls better, and many customers still prefer one.</strong> A full-time human receptionist covers about 40 of the 168 hours in a week; in the US the median wage is $18.27 an hour. In Invoca's 2026 survey, 79% of consumers said they'd switch to a competitor that responds faster, but 59% prefer a person when both are equally available. For most small businesses the answer is both: AI for after-hours, overflow and bookings, a person for complaints, complex sales and anything delicate.",
  chips=[["168 h", "a week the AI covers"], ["≈ 40 h", "one full-time person"], ["79%", "switch to a faster reply"], ["59%", "prefer a person, all else equal"]],
@@ -107,7 +108,7 @@ L = {
  excerpt="Coste, horarios, idiomas y las llamadas que cada una atiende mejor, con números reales de 2026, y por qué la mayoría de las pymes acaba usando las dos.",
  keywords="recepcionista con IA o humana, recepcionista virtual vs recepcionista, contestador con IA o persona, merece la pena una recepcionista con IA, ventajas e inconvenientes recepcionista IA",
  read_min=7,
- hero_alt="Recepcionista con IA o recepcionista humana: un agente de voz y una persona atendiendo llamadas de un negocio",
+ hero_alt="Recepcionista con IA o recepcionista humana: AI Coach Alex atiende una llamada junto a una recepcionista de clínica con dos teléfonos",
  list_alt="Recepcionista con IA o humana: horas cubiertas, coste, idiomas y las llamadas que cada una atiende mejor",
  tldr="<strong>Una recepcionista con IA atiende todas las llamadas, de día y de noche, por céntimos el minuto. Una persona gestiona mejor las llamadas difíciles, y muchos clientes todavía la prefieren.</strong> Una recepcionista a jornada completa cubre unas 40 de las 168 horas de la semana; en España el salario base medio según las ofertas de empleo es de 19.403 € al año. En la encuesta de Invoca de 2026, el 79% de los consumidores dijo que se iría a un competidor que responda más rápido, pero el 59% prefiere a una persona cuando ambas opciones están igual de disponibles. Para la mayoría de pymes la respuesta es las dos: IA para fuera de horario, picos de llamadas y reservas; una persona para quejas, ventas complejas y todo lo delicado.",
  chips=[["168 h", "a la semana cubre la IA"], ["≈ 40 h", "una persona a jornada completa"], ["79%", "cambia por una respuesta más rápida"], ["59%", "prefiere a una persona, en igualdad"]],
@@ -174,7 +175,7 @@ L = {
  excerpt="Costi, orari, lingue e le chiamate che ognuna gestisce meglio, con numeri reali del 2026, e perché la maggior parte delle piccole imprese finisce per usarle entrambe.",
  keywords="receptionist AI o umana, receptionist virtuale vs receptionist, segreteria AI o persona, conviene una receptionist AI, pro e contro receptionist AI",
  read_min=7,
- hero_alt="Receptionist AI o receptionist umana: un agente vocale e una persona che rispondono alle chiamate di un'attività",
+ hero_alt="Receptionist AI o receptionist umana: AI Coach Alex risponde a una chiamata accanto alla receptionist di una clinica con due telefoni",
  list_alt="Receptionist AI o umana: ore coperte, costi, lingue e le chiamate che ognuna gestisce meglio",
  tldr="<strong>Una receptionist AI risponde a ogni chiamata, giorno e notte, per pochi centesimi al minuto. Una persona gestisce meglio le chiamate difficili, e molti clienti la preferiscono ancora.</strong> Una receptionist a tempo pieno copre circa 40 delle 168 ore della settimana. Nel sondaggio Invoca del 2026, il 79% dei consumatori ha detto che passerebbe a un concorrente che risponde più in fretta, ma il 59% preferisce una persona quando entrambe le opzioni sono ugualmente disponibili. Per la maggior parte delle piccole imprese la risposta è entrambe: AI per fuori orario, picchi di chiamate e prenotazioni; una persona per reclami, vendite complesse e tutto ciò che è delicato.",
  chips=[["168 h", "a settimana copre l'AI"], ["≈ 40 h", "una persona a tempo pieno"], ["79%", "cambia per una risposta più rapida"], ["59%", "preferisce una persona, a parità"]],

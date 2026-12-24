@@ -82,6 +82,7 @@ def hero_visual(L, logos, w, h, vertical, visual):
                '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 30%,rgba(159,232,112,.18),rgba(159,232,112,0) 60%)"></div>')
     else:
         pic = f'<div style="position:absolute;inset:0">{visual}</div>'
+    split = "anim-split" in visual  # house-style scenes: whole picture on the right, no fade over the faces
     tsize = 66 if not vertical else 76
     big, small = (27, 16) if not vertical else (42, 30)  # phone image: bigger text (rule, 22 Dec 2026)
     chips = "".join(
@@ -89,9 +90,18 @@ def hero_visual(L, logos, w, h, vertical, visual):
         f'<div class="f" style="font-size:{big}px;font-weight:700;letter-spacing:-.02em">{e(a)}</div>'
         f'<div style="font-size:{small}px;color:#9fe870;margin-top:4px">{e(b)}</div></div>' for a, b in L["chips"][:4])
     label = (f'<div style="display:flex;gap:16px;align-items:center"><span class="lbl" style="font-size:18px;background:#9fe870;color:#0d0c0a;padding:6px 12px">{e(L["label"])}</span>'
-             f'<span class="lbl" style="font-size:18px;color:#a9a59e">AI Coach Alex</span></div>')
+             f'<span class="lbl" style="font-size:18px;color:{"#f8f6f1;background:#0d0c0a;padding:6px 12px" if split else "#a9a59e"}">AI Coach Alex</span></div>')
+    logos_html = logo_row(L, logos, 0.85 if not vertical else 0.8)
+    if split and (L["logos"] or L["badges"]):
+        logos_html = f'<div style="background:rgba(13,12,10,.88);border-radius:14px;padding:10px 14px">{logos_html}</div>'
     title = (f'<h1 class="f" style="font-size:{tsize}px;font-weight:900;line-height:1.02;letter-spacing:-.035em">{e(L["title"])}<br>'
              f'<em style="color:#9fe870;font-weight:700">{e(L["em"])}</em></h1>')
+    if split and not vertical:
+        return f"""<div style="width:{w}px;height:{h}px;background-color:#0d0c0a;background-image:radial-gradient(rgba(159,232,112,.17) 2px,transparent 2.6px);background-size:44px 44px;color:#f8f6f1;position:relative;overflow:hidden">
+<div style="position:absolute;top:0;right:0;width:{int(w*0.47)}px;height:{h}px;border-left:6px solid #9fe870;overflow:hidden">{pic}</div>
+<div style="position:absolute;top:36px;right:36px">{logos_html}</div>
+<div style="position:absolute;left:64px;top:60px;bottom:60px;width:{int(w*0.53)-100}px;display:flex;flex-direction:column;justify-content:space-between">
+{label}{title}<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:620px">{chips}</div></div></div>"""
     if not vertical:
         return f"""<div style="width:{w}px;height:{h}px;background:#0d0c0a;color:#f8f6f1;position:relative;overflow:hidden">
 <div style="position:absolute;top:0;right:0;width:{int(w*0.58)}px;height:{h}px">{pic}<div style="position:absolute;inset:0;background:linear-gradient(90deg,#0d0c0a 0%,rgba(13,12,10,.75) 18%,rgba(13,12,10,0) 48%)"></div></div>
@@ -100,7 +110,7 @@ def hero_visual(L, logos, w, h, vertical, visual):
 {label}{title}<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:620px">{chips}</div></div></div>"""
     return f"""<div style="width:{w}px;height:{h}px;background:#0d0c0a;color:#f8f6f1;position:relative;overflow:hidden">
 <div style="position:absolute;top:0;left:0;right:0;height:{int(h*0.6)}px">{pic}<div style="position:absolute;inset:0;background:linear-gradient(0deg,#0d0c0a 0%,rgba(13,12,10,.35) 24%,rgba(13,12,10,0) 45%,rgba(13,12,10,0) 78%,rgba(13,12,10,.85) 100%)"></div></div>
-<div style="position:absolute;top:44px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center">{label}{logo_row(L, logos, 0.8)}</div>
+<div style="position:absolute;top:44px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center">{label}{logos_html}</div>
 <div style="position:absolute;left:64px;right:64px;bottom:60px;display:flex;flex-direction:column;gap:30px">{title}<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px">{chips}</div></div></div>"""
 
 

@@ -6,14 +6,9 @@ _s.path.insert(0, str(_p.Path(__file__).resolve().parents[3] / "_tools"))
 from model_visuals import logo_tile
 # No YouTube embed yet: YouTube blocked automated reading on 23 Dec 2026, so no video's channel could be checked.
 # Candidate for Alessandro to confirm: https://www.youtube.com/watch?v=RdNlYGEMr6Q ; add with model_visuals.youtube_embed.
-_tiles = "".join(logo_tile(k, n, glow=(n == "HappyWan"), w=150, h=126) for k, n in [("alibabacloud", "HappyWan"), ("seedance", "Seedance"), ("kling", "Kling 4.5"), ("googlegemini", "Omni 1.2"), ("muse", "Muse 2")])
-_clip = lambda w, c: f'<div style="width:{w}px;height:20px;border-radius:5px;background:{c}"></div>'
-VISUAL_HTML = f"""<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 62% 45%,#1f3a10 0%,#0d0c0a 72%)"></div>
-<div style="position:absolute;left:60%;top:45%;transform:translate(-50%,-50%);width:490px;display:flex;flex-direction:column;align-items:center;gap:18px">
-<div style="width:460px;border:2px solid rgba(248,246,241,.28);border-radius:18px;background:#141311;padding:12px">
-<svg viewBox="0 0 432 190" width="432" height="190" style="display:block;border-radius:10px"><rect width="432" height="190" fill="#163300"/><circle cx="318" cy="62" r="30" fill="#9fe870"/><path d="M0 150 L95 82 L170 138 L250 70 L345 146 L432 104 V190 H0Z" fill="#2d5518"/><path d="M0 172 Q110 132 216 164 T432 152 V190 H0Z" fill="#0d0c0a"/><circle cx="216" cy="95" r="34" fill="#f8f6f1"/><path d="M206 78 L236 95 L206 112Z" fill="#163300"/></svg>
-<div style="display:flex;gap:6px;margin-top:12px">{_clip(120, "#9fe870")}{_clip(76, "#4f8a30")}{_clip(150, "#f8f6f1")}{_clip(68, "#4f8a30")}</div></div>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">{_tiles}</div></div>"""
+_tiles = "".join(logo_tile(k, n, glow=(n == "HappyWan"), w=138, h=136) for k, n in [("alibabacloud", "HappyWan"), ("seedance", "Seedance"), ("kling", "Kling 4.5"), ("googlegemini", "Omni 1.2"), ("muse", "Muse 2")])
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("alex-green-folder", _tiles)
 
 _A = lambda u, t: f'<a href="{u}" target="_blank" rel="noopener">{t}</a>'
 _S = ("Kling AI, " + _A("https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access", "Kling 4.5 Preview") + " (14 Dec 2026). "
@@ -48,7 +43,7 @@ L = {
  excerpt="Which AI video model should you start 2027 with? HappyWan, Seedance 2.6, Kling 4.5, Muse Video 2 and Gemini Omni 1.2 Flash compared, with one pick per job.",
  keywords="best AI video model 2027, best AI video generator 2027, Seedance 2.6 vs Kling 4.5, HappyWan, Muse Video 2, Gemini Omni 1.2 Flash, AI video model comparison",
  read_min=8,
- hero_alt="Best AI video model of 2027: HappyWan, Seedance 2.6, Kling 4.5, Gemini Omni 1.2 and Muse Video 2 compared",
+ hero_alt="Best AI video model of 2027: AI Coach Alex holds up the results for HappyWan, Seedance 2.6, Kling 4.5, Gemini Omni 1.2 and Muse Video 2",
  list_alt="Which AI video model for which job in 2027: HappyWan, Seedance 2.6, Kling 4.5 and Gemini Omni 1.2 Flash",
  tldr="<strong>Try HappyWan first: clips up to 45 seconds, up to 70 references and a low price per second. Use Seedance 2.6 when you need tight control or a 4K final, Kling 4.5 Preview for long dialogue scenes, and Gemini Omni 1.2 Flash or Muse Video 2 for cheap 720p drafts.</strong> Four of these five came out in December 2026, so treat this as a starting point and test one of your own shots before you pay for a year.",
  chips=[["5 models", "compared"], ["45 s", "HappyWan, Kling 4.5"], ["$0.07/s", "Omni 1.2 Flash, 720p"], ["23 Dec", "prices checked"]],
@@ -119,7 +114,7 @@ L = {
  excerpt="¿Con qué modelo de vídeo con IA empezar 2027? HappyWan, Seedance 2.6, Kling 4.5, Muse Video 2 y Gemini Omni 1.2 Flash comparados, con una opción para cada trabajo.",
  keywords="mejor modelo de vídeo IA 2027, mejor generador de vídeo con IA 2027, Seedance 2.6 vs Kling 4.5, HappyWan, Muse Video 2, Gemini Omni 1.2 Flash, comparativa modelos vídeo IA",
  read_min=8,
- hero_alt="Mejor modelo de vídeo con IA de 2027: comparativa de HappyWan, Seedance 2.6, Kling 4.5, Gemini Omni 1.2 y Muse Video 2",
+ hero_alt="Mejor modelo de vídeo con IA de 2027: AI Coach Alex muestra los resultados de HappyWan, Seedance 2.6, Kling 4.5, Gemini Omni 1.2 y Muse Video 2",
  list_alt="Qué modelo de vídeo con IA para cada trabajo en 2027: HappyWan, Seedance 2.6, Kling 4.5 y Gemini Omni 1.2 Flash",
  tldr="<strong>Prueba primero HappyWan: clips de hasta 45 segundos, hasta 70 referencias y un precio por segundo bajo. Usa Seedance 2.6 cuando necesites mucho control o un final en 4K, Kling 4.5 Preview para escenas largas con diálogo, y Gemini Omni 1.2 Flash o Muse Video 2 para borradores baratos a 720p.</strong> Cuatro de estos cinco modelos salieron en diciembre de 2026, así que tómalo como punto de partida y prueba un plano tuyo antes de pagar un año entero.",
  chips=[["5 modelos", "comparados"], ["45 s", "HappyWan, Kling 4.5"], ["0,07 $/s", "Omni 1.2 Flash, 720p"], ["23 dic", "precios revisados"]],
@@ -190,7 +185,7 @@ L = {
  excerpt="Con quale modello video IA iniziare il 2027? HappyWan, Seedance 2.6, Kling 4.5, Muse Video 2 e Gemini Omni 1.2 Flash a confronto, con una scelta per ogni lavoro.",
  keywords="miglior modello video IA 2027, miglior generatore video IA 2027, Seedance 2.6 vs Kling 4.5, HappyWan, Muse Video 2, Gemini Omni 1.2 Flash, confronto modelli video IA",
  read_min=8,
- hero_alt="Miglior modello video IA del 2027: confronto tra HappyWan, Seedance 2.6, Kling 4.5, Gemini Omni 1.2 e Muse Video 2",
+ hero_alt="Miglior modello video IA del 2027: AI Coach Alex mostra i risultati di HappyWan, Seedance 2.6, Kling 4.5, Gemini Omni 1.2 e Muse Video 2",
  list_alt="Quale modello video IA per quale lavoro nel 2027: HappyWan, Seedance 2.6, Kling 4.5 e Gemini Omni 1.2 Flash",
  tldr="<strong>Prova prima HappyWan: clip fino a 45 secondi, fino a 70 riferimenti e un prezzo al secondo basso. Usa Seedance 2.6 quando ti serve molto controllo o un finale in 4K, Kling 4.5 Preview per scene lunghe con dialoghi, e Gemini Omni 1.2 Flash o Muse Video 2 per bozze economiche a 720p.</strong> Quattro di questi cinque modelli sono usciti a dicembre 2026, quindi prendilo come punto di partenza e prova una tua inquadratura prima di pagare un anno intero.",
  chips=[["5 modelli", "a confronto"], ["45 s", "HappyWan, Kling 4.5"], ["0,07 $/s", "Omni 1.2 Flash, 720p"], ["23 dic", "prezzi controllati"]],

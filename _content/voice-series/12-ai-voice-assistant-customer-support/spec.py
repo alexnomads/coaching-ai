@@ -4,7 +4,8 @@ from voice_visuals import art
 
 NUM = "12"; DIR = "12-ai-voice-assistant-customer-support"; TAG = "Voice AI"; IMG = "voice-12-ai-voice-assistant"
 LOGOS = []; BADGES = []
-VISUAL_HTML = {l: art("ai-phone-agent-features-calls-leads-booking-support") for l in ("en", "es", "it")}
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("ai-colleague-first-day")
 
 G87 = "https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0"
 G27 = "https://www.gartner.com/en/newsroom/press-releases/2026-09-02-gartner-finds-only-27-percent-of-customers-would-try-a-chatbot-again-after-a-negative-experience"
@@ -43,7 +44,7 @@ L = {
  excerpt="Which support calls to give an AI voice assistant, which to keep for people, what two 2026 surveys say customers want, and a setup checklist for a small business.",
  keywords="AI voice assistant for customer support, AI customer service voice agent, voice AI customer support small business, AI phone support, automated customer support calls",
  read_min=7,
- hero_alt="AI voice assistant for customer support handling calls, bookings and questions for a small business",
+ hero_alt="AI voice assistant for customer support: AI Coach Alex introduces a small robot colleague to the team",
  list_alt="Four rules for AI phone support: repeat questions first, say it is AI, an easy way to a person, read the summaries",
  tldr="<strong>An AI voice assistant is good at the support calls you answer the same way every time: opening hours, booking changes, order or job status, taking a message.</strong> Complaints, refunds and anything urgent or emotional should reach a person. In a 2026 Gartner survey, 87% of customers said companies using generative AI in service must offer a way to a human. Say it's an AI, make the handover easy and read the call summaries.",
  chips=[["87%", "want a way to a human"], ["27%", "retry a bad chatbot"], ["$0.07", "per minute, from"], ["1st", "list your top calls"]],
@@ -101,7 +102,7 @@ L = {
  excerpt="Qué llamadas de soporte dar a un asistente de voz con IA, cuáles guardar para personas, qué dicen dos encuestas de 2026 y los pasos para montarlo en una pyme.",
  keywords="asistente de voz IA atención al cliente, agente de voz IA servicio al cliente, atención telefónica con IA pymes, soporte telefónico automatizado, voice AI atención al cliente",
  read_min=7,
- hero_alt="Asistente de voz con IA para atención al cliente que gestiona llamadas, citas y preguntas de una pyme",
+ hero_alt="Asistente de voz con IA para atención al cliente: AI Coach Alex presenta un pequeño robot al equipo",
  list_alt="Cuatro reglas para el soporte telefónico con IA: llamadas repetidas primero, decir que es una IA, paso fácil a una persona y leer los resúmenes",
  tldr="<strong>Un asistente de voz con IA funciona bien en las llamadas que siempre respondes igual: horarios, cambios de cita, estado de un pedido o trabajo, tomar un recado.</strong> Las quejas, los reembolsos y todo lo urgente o delicado deben llegar a una persona. En una encuesta de Gartner de 2026, el 87% de los clientes dijo que las empresas que usan IA generativa en atención al cliente deben ofrecer acceso a una persona. Di que es una IA, facilita el traspaso y lee los resúmenes.",
  chips=[["87%", "quiere poder hablar con alguien"], ["27%", "repite tras un mal chatbot"], ["0,07 $", "por minuto, desde"], ["1º", "lista tus llamadas"]],
@@ -159,7 +160,7 @@ L = {
  excerpt="Quali chiamate di assistenza dare a un assistente vocale AI, quali tenere per le persone, cosa dicono due sondaggi del 2026 e i passi per configurarlo.",
  keywords="assistente vocale AI servizio clienti, agente vocale AI assistenza clienti, assistenza telefonica con AI PMI, risponditore automatico intelligente, voice AI customer service",
  read_min=7,
- hero_alt="Assistente vocale AI per il servizio clienti che gestisce chiamate, appuntamenti e domande di una piccola impresa",
+ hero_alt="Assistente vocale AI per il servizio clienti: AI Coach Alex presenta un piccolo robot al team",
  list_alt="Quattro regole per l'assistenza telefonica con AI: prima le chiamate ripetitive, dire che è un'AI, passaggio facile a una persona, leggere i riepiloghi",
  tldr="<strong>Un assistente vocale AI va bene per le chiamate a cui rispondi sempre allo stesso modo: orari, spostamento di appuntamenti, stato di un ordine o di un lavoro, messaggi.</strong> Reclami, rimborsi e tutto ciò che è urgente o delicato deve arrivare a una persona. In un sondaggio Gartner del 2026, l'87% dei clienti ha detto che le aziende che usano l'AI generativa nell'assistenza devono offrire accesso a una persona. Di' che è un'AI, rendi facile il passaggio e leggi i riepiloghi.",
  chips=[["87%", "vuole poter parlare con qualcuno"], ["27%", "riprova dopo un brutto chatbot"], ["0,07 $", "al minuto, da"], ["1°", "elenca le chiamate"]],

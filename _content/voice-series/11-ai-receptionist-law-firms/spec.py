@@ -4,7 +4,8 @@ from voice_visuals import law
 
 NUM = "11"; DIR = "11-ai-receptionist-law-firms"; TAG = "Voice AI"; IMG = "voice-11-ai-receptionist-law-firms"
 LOGOS = []; BADGES = []
-VISUAL_HTML = {l: law(l) for l in ("en", "es", "it")}
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("lawyer-paper-mountain")
 
 CLIO = "https://www.clio.com/about/press/clios-legal-trends-report-reveals-law-firms-struggle-to-respond-to-client-inquiries/"
 DR = "https://thedailyrecord.com/2026/09/07/ai-aided-law-firm-intake-tools-are-leveling-the-playing-field/"
@@ -50,7 +51,7 @@ L = {
  excerpt="How an AI receptionist answers and screens new-client calls for law firms and professional offices, what it must never say, what bar ethics opinions say about AI intake, and what it costs to run.",
  keywords="AI receptionist for law firms, AI legal intake, law firm answering service AI, virtual receptionist for lawyers, AI receptionist for professional offices, AI client intake ethics",
  read_min=8,
- hero_alt="AI receptionist for a law firm: the AI assistant says it is not a lawyer, gives no legal advice and books a consultation call-back",
+ hero_alt="AI receptionist for law firms: AI Coach Alex helps a lawyer buried under a mountain of paperwork",
  list_alt="What an AI receptionist does for a law firm: answer every call, take the intake details, collect names for the conflict check, book the consultation",
  tldr="<strong>An AI receptionist answers every call while you're in court or with a client, takes the intake details, collects the names you need for a conflict check and books a consultation, without ever giving legal advice.</strong> In Clio's secret-shopper study of 1,000 US law firms, only 56% of calls were answered by a person, and according to Clio's 2025 report 78% of clients hired the first lawyer who responded. Bar opinions already allow it with care: Oregon's Formal Opinion 2026-208 accepts AI agents for intake if the firm supervises them and they never seem to promise representation or results.",
  chips=[["56%", "law firm calls answered by a person"], ["78%", "hired the first lawyer to respond"], ["0", "legal advice by phone"], ["1st sentence", "say it's an AI"]],
@@ -107,11 +108,11 @@ L = {
  title="Recepcionista con IA para despachos de abogados",
  h1="Recepcionista con IA para despachos de abogados", h1_em="Atiende a cada cliente nuevo, sin asesorar",
  dek="Cómo una recepcionista con IA atiende y filtra las llamadas de despachos de abogados y oficinas profesionales, la línea que nunca debe cruzar (el asesoramiento legal), qué dicen las opiniones deontológicas sobre la captación con IA y cuánto cuesta.",
- description="Recepcionista con IA para despachos de abogados: qué recoge en la primera llamada, por qué nunca debe asesorar, qué dicen la ABA y Oregón, normas UE y precios 2026.",
+ description="Recepcionista con IA para abogados: qué recoge en la primera llamada, por qué nunca debe asesorar, qué dicen la ABA y Oregón, normas UE y precios 2026.",
  excerpt="Cómo una recepcionista con IA atiende y filtra las llamadas de clientes nuevos en despachos de abogados y oficinas profesionales, qué no debe decir nunca, qué dicen las opiniones deontológicas y cuánto cuesta.",
  keywords="recepcionista con IA para despachos de abogados, recepcionista virtual abogados, atención telefónica IA despacho, captación de clientes con IA abogados, recepcionista IA asesorías y gestorías",
  read_min=8,
- hero_alt="Recepcionista con IA para un despacho de abogados: el asistente de IA dice que no es abogado, no da asesoramiento legal y reserva una llamada de consulta",
+ hero_alt="Recepcionista con IA para despachos de abogados: AI Coach Alex ayuda a una persona del despacho entre montañas de papeles",
  list_alt="Qué hace una recepcionista con IA en un despacho: atender cada llamada, tomar los datos, recoger nombres para el control de conflictos, reservar la consulta",
  tldr="<strong>Una recepcionista con IA atiende cada llamada mientras estás en un juicio o con un cliente, toma los datos, recoge los nombres que necesitas para comprobar conflictos de interés y reserva una consulta, sin dar nunca asesoramiento legal.</strong> En el estudio de cliente misterioso de Clio con 1.000 despachos de EE. UU., solo el 56% de las llamadas las atendió una persona, y según el informe de Clio de 2025 el 78% de los clientes contrató al primer abogado que respondió. Las opiniones deontológicas ya lo permiten con cuidado: la Opinión formal 2026-208 de Oregón acepta agentes de IA para la captación si el despacho los supervisa y nunca parecen prometer representación ni resultados.",
  chips=[["56%", "llamadas atendidas por una persona"], ["78%", "contrató al primero que respondió"], ["0", "asesoramiento por teléfono"], ["1.ª frase", "decir que es una IA"]],
@@ -172,7 +173,7 @@ L = {
  excerpt="Come una segreteria AI risponde e filtra le chiamate dei nuovi clienti in studi legali e studi professionali, cosa non deve mai dire, cosa dicono i pareri deontologici e quanto costa.",
  keywords="segreteria AI per studi legali, receptionist AI avvocati, risposta telefonica AI studio legale, acquisizione clienti con AI avvocati, segreteria AI studi professionali commercialisti",
  read_min=8,
- hero_alt="Segreteria AI per uno studio legale: l'assistente AI dice di non essere un avvocato, non dà pareri legali e prenota una richiamata per una consulenza",
+ hero_alt="Segreteria AI per studi legali: AI Coach Alex aiuta lo studio in mezzo a una montagna di documenti",
  list_alt="Cosa fa una segreteria AI per uno studio legale: rispondere a ogni chiamata, raccogliere i dati, prendere i nomi per il controllo dei conflitti, prenotare la consulenza",
  tldr="<strong>Una segreteria AI risponde a ogni chiamata mentre sei in udienza o con un cliente, raccoglie i dati, prende i nomi che ti servono per verificare i conflitti di interesse e prenota una consulenza, senza mai dare un parere legale.</strong> Nello studio con clienti in incognito di Clio su 1.000 studi legali statunitensi, solo il 56% delle chiamate ha avuto risposta da una persona, e secondo il report Clio del 2025 il 78% dei clienti ha incaricato il primo avvocato che ha risposto. I pareri deontologici lo permettono già, con attenzione: il Parere formale 2026-208 dell'Oregon accetta agenti AI per l'acquisizione dei clienti se lo studio li supervisiona e non sembrano mai promettere assistenza o risultati.",
  chips=[["56%", "chiamate con risposta da una persona"], ["78%", "ha scelto il primo che ha risposto"], ["0", "pareri al telefono"], ["1ª frase", "dire che è un'AI"]],

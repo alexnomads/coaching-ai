@@ -4,9 +4,9 @@ LOGOS = []; BADGES = []
 import sys as _s, pathlib as _p
 _s.path.insert(0, str(_p.Path(__file__).resolve().parents[3] / "_tools"))
 from model_visuals import logo_tile, youtube_embed
-_tiles = "".join(logo_tile(k, n, glow=(k == "seedance"), w=114, h=130) for k, n in [("kling", "Kling 4.0"), ("seedance", "Seedance 2.5"), ("veo", "Veo 3.1"), ("googlegemini", "Omni 1.2"), ("runway", "Gen-4.5")])
-VISUAL_HTML = f"""<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 62% 50%,#1f3a10 0%,#0d0c0a 70%)"></div>
-<div style="position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:92%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px">{_tiles}</div>"""
+_tiles = "".join(logo_tile(k, n, glow=(k == "seedance"), w=128, h=136) for k, n in [("kling", "Kling 4.0"), ("seedance", "Seedance 2.5"), ("veo", "Veo 3.1"), ("googlegemini", "Omni 1.2"), ("runway", "Gen-4.5")])
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("alex-video-host", _tiles)
 
 YT_ID = "1qmbgwVOJZQ"
 _A = lambda u, t: f'<a href="{u}" target="_blank" rel="noopener">{t}</a>'
@@ -33,7 +33,7 @@ L = {
  excerpt="Which AI video model to use in January 2027? Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni 1.2 Flash and Runway Gen-4.5 compared on clip length, audio, references and price.",
  keywords="best AI video model, best AI video generator, Kling 4.0 vs Seedance 2.5, Veo 3.1 vs Kling, Gemini Omni video, Runway Gen-4.5, AI video model comparison January 2027",
  read_min=9,
- hero_alt="Best AI video model in January 2027: Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni and Runway compared",
+ hero_alt="Best AI video model in January 2027: AI Coach Alex presents Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni and Runway",
  list_alt="Which AI video model for which job in January 2027: Seedance 2.5, Kling 4.0, Gemini Omni 1.2 Flash, Veo 3.1 and Runway",
  tldr="<strong>There is no single best model; there is one per job. Seedance 2.5 for scenes where you control a lot with references (up to 30 images, 10 videos and 10 audio clips), Kling 4.0 for dialogue and multi-language lip-sync, Gemini Omni 1.2 Flash for cheap drafts ($0.07 a second at 720p), Veo 3.1 when you want Google's premium tier, and Runway when you want one editor that also hosts Kling 4.0 and Seedance 2.5.</strong> Everything below is what the makers and platforms state as of 9 December 2026; confirm on the live pricing pages.",
  chips=[["5 models", "compared"], ["30 s", "Kling 4.0, Seedance 2.5"], ["$0.07/s", "Omni 1.2 Flash, 720p"], ["9 Dec", "prices checked"]],
@@ -107,7 +107,7 @@ L = {
  excerpt="¿Qué modelo de vídeo con IA usar en enero de 2027? Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni 1.2 Flash y Runway Gen-4.5 comparados en duración, audio, referencias y precio.",
  keywords="mejor modelo de vídeo IA, mejor generador de vídeo con IA, Kling 4.0 vs Seedance 2.5, Veo 3.1 vs Kling, Gemini Omni vídeo, Runway Gen-4.5, comparativa modelos vídeo IA enero 2027",
  read_min=9,
- hero_alt="Mejor modelo de vídeo con IA en enero de 2027: comparativa de Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni y Runway",
+ hero_alt="Mejor modelo de vídeo con IA en enero de 2027: AI Coach Alex presenta Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni y Runway",
  list_alt="Qué modelo de vídeo con IA para cada trabajo en enero de 2027: Seedance 2.5, Kling 4.0, Gemini Omni 1.2 Flash, Veo 3.1 y Runway",
  tldr="<strong>No hay un único mejor modelo; hay uno por tarea. Seedance 2.5 para escenas donde controlas mucho con referencias (hasta 30 imágenes, 10 vídeos y 10 audios), Kling 4.0 para diálogos y sincronía labial en varios idiomas, Gemini Omni 1.2 Flash para borradores baratos (0,07 $ por segundo a 720p), Veo 3.1 si quieres el nivel premium de Google y Runway si quieres un editor que también aloja Kling 4.0 y Seedance 2.5.</strong> Todo lo que sigue es lo que declaran fabricantes y plataformas a 9 de diciembre de 2026; confírmalo en las páginas de precios.",
  chips=[["5 modelos", "comparados"], ["30 s", "Kling 4.0, Seedance 2.5"], ["0,07 $/s", "Omni 1.2 Flash, 720p"], ["9 dic", "precios revisados"]],
@@ -181,7 +181,7 @@ L = {
  excerpt="Quale modello video IA usare a gennaio 2027? Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni 1.2 Flash e Runway Gen-4.5 a confronto su durata, audio, riferimenti e prezzo.",
  keywords="miglior modello video IA, miglior generatore video IA, Kling 4.0 vs Seedance 2.5, Veo 3.1 vs Kling, Gemini Omni video, Runway Gen-4.5, confronto modelli video IA gennaio 2027",
  read_min=9,
- hero_alt="Miglior modello video IA a gennaio 2027: confronto tra Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni e Runway",
+ hero_alt="Miglior modello video IA a gennaio 2027: AI Coach Alex presenta Kling 4.0, Seedance 2.5, Veo 3.1, Gemini Omni e Runway",
  list_alt="Quale modello video IA per quale lavoro a gennaio 2027: Seedance 2.5, Kling 4.0, Gemini Omni 1.2 Flash, Veo 3.1 e Runway",
  tldr="<strong>Non esiste un unico modello migliore; ce n'è uno per lavoro. Seedance 2.5 per scene in cui controlli molto con i riferimenti (fino a 30 immagini, 10 video e 10 audio), Kling 4.0 per dialoghi e lip-sync in più lingue, Gemini Omni 1.2 Flash per bozze economiche (0,07 $ al secondo a 720p), Veo 3.1 se vuoi la fascia premium di Google e Runway se vuoi un editor che ospita anche Kling 4.0 e Seedance 2.5.</strong> Tutto ciò che segue è quanto dichiarano produttori e piattaforme al 9 dicembre 2026; verificalo sulle pagine prezzi.",
  chips=[["5 modelli", "a confronto"], ["30 s", "Kling 4.0, Seedance 2.5"], ["0,07 $/s", "Omni 1.2 Flash, 720p"], ["9 dic", "prezzi controllati"]],
