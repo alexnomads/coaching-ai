@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /assets/downloads/
 
 # Shared AI-training preference (IETF draft-kelley-aipref-training-preference-signal).
 # Search, crawling and AI answers are unaffected. Everything public stays open
