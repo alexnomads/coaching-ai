@@ -33,8 +33,8 @@ C = {'en': {'title': 'Free AI Marketing Workbook for Small Business (PDF)',
         'ph': 'you@email.com',
         'btn': 'Subscribe and get the PDF',
         'bad': "That email doesn't look right.",
-        'note': "You're subscribing to AI Superpowers, my free weekly email about AI for work and business. The PDF link appears straight away. Unsubscribe any time. <a "
-                'href="/privacy.html">Privacy</a>',
+        'note': "You're subscribing to AI Superpowers, my free weekly email about AI for work and business. The first issue hasn't gone out yet. The PDF link appears "
+                'straight away. Unsubscribe any time. <a href="/privacy.html">Privacy</a>',
         'ready': "<strong>It's ready.</strong> Start with page 4. It shows you where to look first.",
         'get': 'Download the workbook',
         'inside': "What's <em>inside</em>",
@@ -56,7 +56,8 @@ C = {'en': {'title': 'Free AI Marketing Workbook for Small Business (PDF)',
                   ('Set the limits', 'What AI may do alone, what it drafts, and what stays with people.'),
                   ('Read one page a week', 'Five numbers every Monday, and one decision.')],
         'faq': [('Is the workbook really free?',
-                 'Yes. You subscribe to AI Superpowers, my free weekly email, and the PDF link appears straight away. You can unsubscribe at any time.'),
+                 "Yes. You subscribe to AI Superpowers, my free weekly email (the first issue hasn't gone out yet), and the PDF link appears straight away. You can "
+                 'unsubscribe at any time.'),
                 ('Do I need to know how to code?',
                  'No. The prompts ask an AI assistant to do the technical part. If you build something that handles payments, bookings or personal data, have a '
                  'technical person check it first.'),
@@ -81,8 +82,8 @@ C = {'en': {'title': 'Free AI Marketing Workbook for Small Business (PDF)',
         'ph': 'tu@email.com',
         'btn': 'Suscribirme y ver el PDF',
         'bad': 'Ese correo no parece correcto.',
-        'note': 'Te suscribes a AI Superpowers, mi correo semanal gratuito sobre IA para el trabajo y los negocios. El enlace al PDF aparece al momento. Puedes darte de '
-                'baja cuando quieras. <a href="/politica-de-privacidad.es.html">Privacidad</a>',
+        'note': 'Te suscribes a AI Superpowers, mi correo semanal gratuito sobre IA para el trabajo y los negocios. Será en inglés y aún no ha salido el primero. El '
+                'enlace al PDF aparece al momento. Puedes darte de baja cuando quieras. <a href="/politica-de-privacidad.es.html">Privacidad</a>',
         'ready': '<strong>Ya lo tienes.</strong> Empieza por la página 4. Te enseña dónde mirar primero.',
         'get': 'Descargar el cuaderno',
         'inside': 'Qué hay <em>dentro</em>',
@@ -104,7 +105,8 @@ C = {'en': {'title': 'Free AI Marketing Workbook for Small Business (PDF)',
                   ('Pon los límites', 'Qué puede hacer la IA sola, qué prepara y qué se queda en manos de personas.'),
                   ('Lee una página por semana', 'Cinco números cada lunes y una decisión.')],
         'faq': [('¿El cuaderno es gratis de verdad?',
-                 'Sí. Te suscribes a AI Superpowers, mi correo semanal gratuito, y el enlace al PDF aparece al momento. Puedes darte de baja cuando quieras.'),
+                 'Sí. Te suscribes a AI Superpowers, mi correo semanal gratuito en inglés (aún no ha salido el primero), y el enlace al PDF aparece al momento. Puedes '
+                 'darte de baja cuando quieras.'),
                 ('¿Tengo que saber programar?',
                  'No. Los prompts le piden a un asistente de IA que haga la parte técnica. Si creas algo que gestione pagos, reservas o datos personales, que lo revise '
                  'antes un técnico.'),
@@ -130,8 +132,8 @@ C = {'en': {'title': 'Free AI Marketing Workbook for Small Business (PDF)',
         'ph': 'tu@email.com',
         'btn': 'Iscriviti e apri il PDF',
         'bad': 'Questa email non sembra corretta.',
-        'note': "Ti iscrivi ad AI Superpowers, la mia email settimanale gratuita sull'AI per il lavoro e le imprese. Il link al PDF appare subito. Puoi annullare "
-                'l\'iscrizione quando vuoi. <a href="/informativa-privacy.it.html">Privacy</a>',
+        'note': "Ti iscrivi ad AI Superpowers, la mia email settimanale gratuita sull'AI per il lavoro e le imprese. Sarà in inglese e il primo numero non è ancora "
+                'uscito. Il link al PDF appare subito. Puoi annullare l\'iscrizione quando vuoi. <a href="/informativa-privacy.it.html">Privacy</a>',
         'ready': '<strong>È pronto.</strong> Inizia da pagina 4. Ti mostra dove guardare per prima cosa.',
         'get': 'Scarica il workbook',
         'inside': "Cosa c'è <em>dentro</em>",
@@ -153,7 +155,8 @@ C = {'en': {'title': 'Free AI Marketing Workbook for Small Business (PDF)',
                   ('Metti i limiti', "Cosa può fare l'AI da sola, cosa prepara e cosa resta alle persone."),
                   ('Leggi una pagina a settimana', 'Cinque numeri ogni lunedì e una decisione.')],
         'faq': [('Il workbook è davvero gratuito?',
-                 "Sì. Ti iscrivi ad AI Superpowers, la mia email settimanale gratuita, e il link al PDF appare subito. Puoi annullare l'iscrizione quando vuoi."),
+                 'Sì. Ti iscrivi ad AI Superpowers, la mia email settimanale gratuita in inglese (il primo numero non è ancora uscito), e il link al PDF appare subito. '
+                 "Puoi annullare l'iscrizione quando vuoi."),
                 ('Devo saper programmare?',
                  'No. I prompt chiedono a un assistente AI di fare la parte tecnica. Se crei qualcosa che gestisce pagamenti, prenotazioni o dati personali, fallo prima '
                  'controllare da un tecnico.'),

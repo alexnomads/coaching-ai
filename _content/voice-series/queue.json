@@ -56,12 +56,12 @@
  },
  {
   "dir": "11-ai-receptionist-law-firms",
-  "approved": false,
+  "approved": true,
   "published": null
  },
  {
   "dir": "12-ai-voice-assistant-customer-support",
-  "approved": false,
+  "approved": true,
   "published": null
  }
 ]
