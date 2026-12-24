@@ -27,14 +27,40 @@ from seo_image_names import seo_image_name
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIB = "_content/brand/anime"
-SCENES = ("pitch-deck-chaos", "treasure-chest", "construction-client", "gym-client", "restaurant-client", "builders-win")
-POSES = ("alex-running", "alex-pointing", "alex-celebrating", "alex-phone-demo")
+SCENES_1 = ("pitch-deck-chaos", "treasure-chest", "construction-client", "gym-client", "restaurant-client", "builders-win")
+# second set (24 Dec 2026), full 1024x1536 pictures: (focus in wide cards, focus in phone cards), 0 = top
+SCENES_2 = {
+    "missed-call-tradesman": (55, 53),
+    "clinic-reception-chaos": (29, 29),
+    "lawyer-paper-mountain": (42, 42),
+    "real-estate-open-door": (35, 35),
+    "shop-in-the-spotlight": (37, 24),
+    "ai-colleague-first-day": (38, 32),
+    "money-on-the-table": (51, 43),
+    "choose-your-tool": (33, 33),
+    "video-set-action": (31, 23),
+    "alex-video-host": (24, 20),
+    "alex-cafe-laptop": (40, 33),
+    "alex-green-folder": (7, 6),
+}
+SCENES = SCENES_1 + tuple(SCENES_2)
+POSES = ("alex-running", "alex-pointing", "alex-celebrating", "alex-phone-demo",
+         "corny-front", "corny-three-quarter", "corny-side", "corny-running", "corny-laughing", "corny-surprised")
 # vertical focus of each picture when it is cropped (0% = top)
 FOCUS = {"pitch-deck-chaos": 12, "treasure-chest": 18, "construction-client": 22, "gym-client": 12,
          "restaurant-client": 22, "builders-win": 30}
 FOCUS_X = {"restaurant-client": 62}  # horizontal focus, 50 unless listed
 DOTS = "background-color:#0d0c0a;background-image:radial-gradient(rgba(159,232,112,.17) 2px,transparent 2.6px);background-size:44px 44px"
 e = lambda s: html.escape(s, quote=False)
+
+
+def _file(scene):
+    return f"{LIB}/scenes-2x3/{scene}.jpg" if scene in SCENES_2 else f"{LIB}/scenes-4x5/{scene}.jpg"
+
+
+def _pos(scene, tall):
+    y = SCENES_2[scene][1 if tall else 0] if scene in SCENES_2 else FOCUS[scene]
+    return f"{FOCUS_X.get(scene, 50)}% {y}%"
 
 
 def _check(name, known):
@@ -44,8 +70,8 @@ def _check(name, known):
 
 def art(scene):
     _check(scene, SCENES)
-    return (f'<div style="position:absolute;inset:0;background:url({{{{IMG:{LIB}/scenes-4x5/{scene}.jpg}}}}) '
-            f'{FOCUS_X.get(scene, 50)}% {FOCUS[scene]}%/cover no-repeat"></div>')
+    return (f'<style>.anim-art{{position:absolute;inset:0;background:url({{{{IMG:{_file(scene)}}}}}) {_pos(scene, False)}/cover no-repeat}}'
+            f'@media (orientation:portrait){{.anim-art{{background-position:{_pos(scene, True)}}}}}</style><div class="anim-art"></div>')
 
 
 def pose(name):
@@ -71,12 +97,12 @@ def _uri(rel):
     return f"data:image/{mime};base64," + base64.b64encode(p.read_bytes()).decode()
 
 
-def _pic(scene, style, tag="", big=40):
+def _pic(scene, style, tag="", big=40, tall=False):
     _check(scene, SCENES)
     t = (f'<div style="position:absolute;left:28px;right:28px;bottom:28px;text-align:center;background:#f8f6f1;color:#0d0c0a;border:3px solid #0d0c0a;'
          f'border-radius:12px;box-shadow:8px 8px 0 #9fe870;padding:16px 14px;font-size:{big}px;line-height:1.1;font-weight:900" class="f">{e(tag)}</div>') if tag else ""
     return (f'<div style="position:relative;overflow:hidden;{style}"><div style="position:absolute;inset:0;'
-            f'background:url({_uri(f"{LIB}/scenes-4x5/{scene}.jpg")}) {FOCUS_X.get(scene, 50)}% {FOCUS[scene]}%/cover no-repeat"></div>{t}</div>')
+            f'background:url({_uri(_file(scene))}) {_pos(scene, tall)}/cover no-repeat"></div>{t}</div>')
 
 
 def _ui(u, v):
@@ -105,7 +131,7 @@ def card_html(card, lang, v):
                 f'<div style="flex:1;padding:60px 44px 52px 68px;display:flex;flex-direction:column;justify-content:space-between">{label}'
                 f'<div style="display:flex;flex-direction:column;gap:32px">{title}{extra}</div>{brand}</div>'
                 f'<div style="width:{w}px;display:flex">{row}</div></div>')
-    row = "".join(_pic(s, "flex:1;" + ("border-left:6px solid #9fe870" if i else ""), t, 44) for i, (s, t) in enumerate(zip(pics, tags)))
+    row = "".join(_pic(s, "flex:1;" + ("border-left:6px solid #9fe870" if i else ""), t, 44, True) for i, (s, t) in enumerate(zip(pics, tags)))
     return (f'<div style="width:1080px;height:1350px;display:flex;flex-direction:column;color:#f8f6f1;{DOTS}">'
             f'<div style="flex:1;min-height:0;display:flex;border-bottom:6px solid #9fe870">{row}</div>'
             f'<div style="padding:36px 60px 40px;display:flex;flex-direction:column;gap:24px">{label}{title}{extra}{brand}</div></div>')
