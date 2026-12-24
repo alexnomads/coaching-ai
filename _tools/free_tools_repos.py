@@ -122,6 +122,15 @@ REPORT = """# Competitor report, [date]
 """
 
 
+DESC = {
+ "ai-marketing-audit": "Free 12-question marketing audit for small businesses: score, three fixes and an AI prompt. EN/ES/IT.",
+ "small-business-ai-readiness-test": "Free 10-question test: is your small business ready for AI? Score, first steps and a 30-day pilot prompt. EN/ES/IT.",
+ "ai-automation-roi-calculator": "Free calculator: what an AI automation is worth in its first year, after tools and setup. EN/ES/IT.",
+ "competitor-analysis-agent": "Agent skill and prompt builder for weekly competitor analysis, with sources, dates and three actions. EN/ES/IT.",
+ "marketing-proposal-generator": "Free one-page marketing proposal generator for freelancers and agencies. Copy as text or save as PDF. EN/ES/IT."
+}
+
+
 def footer(rid):
     u = f"?utm_source=github&utm_medium=readme&utm_campaign={rid}"
     return f"""## Who made this
@@ -202,11 +211,10 @@ def write_repos(out):
         if t["id"] == "competitor-analysis-agent":
             k = d / "competitor-analysis"; k.mkdir(exist_ok=True)
             (k / "SKILL.md").write_text(SKILL); (k / "my-market.md").write_text(MARKET); (k / "report-template.md").write_text(REPORT)
-    p = out / ".github/profile"; (p / "assets").mkdir(parents=True, exist_ok=True)
-    small_logo(p / "assets/ai-coach-alex-logo.png"); shutil.copy(art / "free-ai-tools.jpg", p / "assets/cover.jpg")
+    p = out / ".github/profile"; p.mkdir(parents=True, exist_ok=True)
     u = "?utm_source=github&utm_medium=profile&utm_campaign=org"
     rows = "\n".join(f"| [{t['langs']['en']['name']}]({ORG}/{t['id']}) | {t['langs']['en']['h1']} | [Demo]({SITE}/free-ai-tools/{t['id']}/{u}) | [Guide]({SITE}{t['article']['en']}{u}) |" for t in TOOLS)
-    (p / "README.md").write_text(f"""<p align="center"><a href="{SITE}/{u}"><img src="assets/ai-coach-alex-logo.png" alt="AI Coach Alex" width="120"></a></p>
+    (p / "README.md").write_text(f"""<p align="center"><a href="{SITE}/{u}"><img src="{SITE}/assets/aicoachalex-mark.png" alt="AI Coach Alex" width="120"></a></p>
 
 # Free AI tools for small business
 
@@ -218,7 +226,7 @@ Small tools for owners, marketers and agencies. Each one answers one question, r
 
 New to GitHub? Start with [GitHub for your business]({SITE}/github-for-business.html{u}), written for people who don't code.
 
-{footer('org').replace('utm_medium=readme', 'utm_medium=profile')}
+{footer('org').replace('utm_medium=readme', 'utm_medium=profile').replace('assets/ai-coach-alex-logo.png', SITE + '/assets/aicoachalex-mark.png')}
 **Want a tool like these for your own customers?** [Book the 49€ diagnostic]({BOOK}{u}): 50 minutes, 1:1, online.
 """)
-    (out / "repos.json").write_text(json.dumps([{"name": t["id"], "description": t["langs"]["en"]["sub"].split(". ")[0].rstrip(".")[:200] + ". By AI Coach Alex.", "homepage": f"{SITE}/free-ai-tools/{t['id']}/", "topics": INFO[t["id"]]["topics"]} for t in TOOLS], indent=1))
+    (out / "repos.json").write_text(json.dumps([{"name": t["id"], "description": DESC[t["id"]], "homepage": f"{SITE}/free-ai-tools/{t['id']}/", "topics": INFO[t["id"]]["topics"]} for t in TOOLS], indent=1))
