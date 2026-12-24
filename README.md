@@ -100,6 +100,11 @@ a missing or wrong canonical (must point to itself on https://aicoachalex.com), 
 - Retiring a page? Turn it into a redirect stub (meta refresh + noindex + canonical to the new URL) — the checker removes it from the sitemap on `--fix`.
 - Never copy a `<head>` from another page without changing the canonical and `og:url`.
 
+## Image and video style
+
+Every new image and video uses the cinematic anime house style: `_content/brand/anime/STYLE.md`, built with
+`_tools/anime_visuals.py`. Published images stay as they are.
+
 ## Blog image names (SEO / AEO / GEO)
 
 Every image a blog post uses is named after the search query the post targets, so Google Images,

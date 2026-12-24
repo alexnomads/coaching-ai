@@ -4,6 +4,9 @@ Read this before writing any LinkedIn post, Instagram post or weekly "From the C
 This repo is PUBLIC. Everything here is already anonymised. Keep it that way: never name a client, their company,
 colleagues, prices they pay, or any detail that would identify them. Sector + country only (continent "Africa" for African clients).
 
+**Look (Alessandro, 24 Dec 2026): all new images and videos use the cinematic anime house style. Read
+`_content/brand/anime/STYLE.md` first; it overrides any older image rule here. Don't re-render finished drafts or live posts.**
+
 ## 1. Who is speaking
 
 Alessandro Capezza, AI Coach Alex (aicoachalex.com). Writes in first person.
@@ -133,8 +136,8 @@ Short paragraphs (1–3 lines). Story → lesson → one practical takeaway → 
 Deliver: post text + first-comment text (link with ?utm_source=linkedin&utm_medium=social&utm_campaign=daily) + suggested image idea.
 
 **Instagram (Mon, Wed, Fri):** a 6–8 slide carousel, 1080×1350, brand book (cream #f8f6f1, near-black #0d0c0a, lime #9fe870,
-deep green #163300; Fraunces display with one italic lime/green phrase, Instrument Sans body; typography-led, no stock photos,
-no other companies' logos, no people). Slide 1 hook, last slide CTA ("Link in bio" / "Comment SETUP"). Caption: same story,
+deep green #163300; Fraunces display with one italic lime/green phrase, Instrument Sans body; anime scenes with Alex, see `_content/brand/anime/STYLE.md`; no stock photos,
+no other companies' logos). Slide 1 hook, last slide CTA ("Link in bio" / "Comment SETUP"). Caption: same story,
 shorter, ends with a question; 8–12 hashtags.
 
 **Weekly blog, "From the Coaching Room" (Tuesdays):** 1,400–2,000 words. One angle from section 5, built on one story from section 4,

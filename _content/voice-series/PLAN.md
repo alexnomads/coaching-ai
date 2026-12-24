@@ -1,5 +1,8 @@
 # Voice AI / AI receptionist series: plan and rules
 
+**Look (Alessandro, 24 Dec 2026): all new images and videos use the cinematic anime house style. Read
+`_content/brand/anime/STYLE.md` first; it overrides any older image rule here. Don't re-render finished drafts or live posts.**
+
 Owner: Alessandro Capezza (AI Coach Alex). Started 5 Dec 2026.
 Goal: rank in Google and AI answers (SEO/AEO/GEO) for small-business owners looking for a 24/7 AI receptionist,
 and send them to the hub, where they book the 49€ entry call (the service then runs from 250€ a month).
