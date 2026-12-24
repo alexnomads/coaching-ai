@@ -5,19 +5,9 @@ SRC = {"en": _S.format(a="Runway plans, the end of Runway Unlimited for new subs
        "es": _S.format(a="planes de Runway y fin de Runway Unlimited para nuevos suscriptores", b="precios de Higgsfield en dos fechas", c="qué plataformas ofrecen Kling 4.0", d="plan gratuito y planes de pago de Kling", e="Nota: dos de estas fuentes las publica Higgsfield, competidor de Runway y Kling, y yo soy afiliado de Higgsfield. Las conclusiones y los casos de uso son míos."),
        "it": _S.format(a="piani di Runway e fine di Runway Unlimited per i nuovi abbonati", b="prezzi di Higgsfield in due date", c="quali piattaforme offrono Kling 4.0", d="piano gratuito e piani a pagamento di Kling", e="Nota: due di queste fonti sono pubblicate da Higgsfield, concorrente di Runway e Kling, e io sono affiliato Higgsfield. Le conclusioni e i casi d'uso sono miei.")}
 
-import base64 as _b, io as _io, pathlib as _pl
-from PIL import Image as _I
-_R = _pl.Path(__file__).resolve().parents[3]
-def _l(n):
-    b = _io.BytesIO(); _I.open(_R / f"assets/blog/logos/{n}.webp").convert("RGBA").save(b, "PNG")
-    return "data:image/png;base64," + _b.b64encode(b.getvalue()).decode()
-def _screen(n, name, glow):
-    return (f'<div style="width:160px;height:220px;border-radius:16px;background:linear-gradient(160deg,#1b1a17,#0d0c0a);border:2px solid {"#9fe870" if glow else "rgba(248,246,241,.25)"};'
-            f'box-shadow:{"0 0 70px rgba(159,232,112,.4)" if glow else "none"};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px">'
-            f'<img src="{_l(n)}" style="width:84px;height:84px;border-radius:18px"><div class="f" style="font-size:24px;font-weight:700;color:#f8f6f1">{name}</div></div>')
-_vs = '<div class="f" style="font-size:30px;font-style:italic;font-weight:700;color:#9fe870">vs</div>'
-VISUAL_HTML = f"""<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 60% 50%,#1f3a10 0%,#0d0c0a 70%)"></div>
-<div style="position:absolute;left:63%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:14px">{_screen("higgsfield","Higgsfield",True)}{_vs}{_screen("runway","Runway",False)}{_vs}{_screen("kling","Kling",False)}</div>"""
+from model_visuals import logo_tile
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("choose-your-tool", "".join(logo_tile(k, n, w=180, h=150) for k, n in [("higgsfield", "Higgsfield"), ("runway", "Runway"), ("kling", "Kling")]))
 
 L = {
 "en": dict(
@@ -31,7 +21,7 @@ L = {
  excerpt="Higgsfield, Runway and Kling compared: what each is best at, plans and prices, free tiers, and which to pick for ads, short films, avatars or learning on a budget.",
  keywords="Higgsfield vs Runway, Higgsfield vs Kling, Runway vs Kling, best AI video generator, AI video tools comparison, Higgsfield pricing, Runway pricing, Kling pricing",
  read_min=8,
- hero_alt="Higgsfield vs Runway vs Kling: AI video tools compared",
+ hero_alt="Higgsfield vs Runway vs Kling: AI Coach Alex compares AI video tools for a customer at a market stall",
  list_alt="Which AI video tool to pick: Higgsfield for ads and avatars, Runway for editing control, Kling for cheap realistic motion",
  tldr="<strong>Pick Higgsfield if you produce marketing content: it bundles many models, including Kling and Veo, with studios for ads, avatars and short dramas. Pick Runway if you want a professional editing environment with fine camera and frame control. Pick Kling if you mainly need realistic motion at a low entry price.</strong> All three change prices often; the paid tiers start around $10 to $19 a month depending on the tool and the date you check.",
  chips=[["3 tools", "compared"], ["$15", "Runway Standard"], ["$15–19", "Higgsfield entry"], ["1 tip", "pick by job, not hype"]],
@@ -88,7 +78,7 @@ L = {
  excerpt="Higgsfield, Runway y Kling comparados: en qué destaca cada una, planes y precios, planes gratuitos y cuál elegir para anuncios, cortos, avatares o aprender con poco presupuesto.",
  keywords="Higgsfield vs Runway, Higgsfield vs Kling, Runway vs Kling, mejor generador de vídeo IA, comparativa herramientas vídeo IA, precios Higgsfield, precios Runway, precios Kling",
  read_min=8,
- hero_alt="Higgsfield vs Runway vs Kling: comparativa de herramientas de vídeo con IA",
+ hero_alt="Higgsfield vs Runway vs Kling: AI Coach Alex compara herramientas de vídeo con IA para una clienta en un puesto de mercado",
  list_alt="Qué herramienta de vídeo IA elegir: Higgsfield para anuncios y avatares, Runway para control de edición, Kling para movimiento realista barato",
  tldr="<strong>Elige Higgsfield si produces contenido de marketing: reúne muchos modelos, incluidos Kling y Veo, con estudios para anuncios, avatares y microdramas. Elige Runway si quieres un entorno de edición profesional con control fino de cámara y fotogramas. Elige Kling si sobre todo necesitas movimiento realista a un precio de entrada bajo.</strong> Las tres cambian de precio a menudo; los planes de pago empiezan entre unos 10 y 19 $ al mes según la herramienta y la fecha.",
  chips=[["3 herramientas", "comparadas"], ["15 $", "Runway Standard"], ["15–19 $", "entrada Higgsfield"], ["1 consejo", "elige por tarea, no por moda"]],
@@ -145,7 +135,7 @@ L = {
  excerpt="Higgsfield, Runway e Kling a confronto: in cosa eccelle ciascuno, piani e prezzi, piani gratuiti e quale scegliere per pubblicità, corti, avatar o per imparare spendendo poco.",
  keywords="Higgsfield vs Runway, Higgsfield vs Kling, Runway vs Kling, miglior generatore video IA, confronto strumenti video IA, prezzi Higgsfield, prezzi Runway, prezzi Kling",
  read_min=8,
- hero_alt="Higgsfield vs Runway vs Kling: confronto tra strumenti video IA",
+ hero_alt="Higgsfield vs Runway vs Kling: AI Coach Alex confronta strumenti video IA per una cliente al banco del mercato",
  list_alt="Quale strumento video IA scegliere: Higgsfield per pubblicità e avatar, Runway per il controllo del montaggio, Kling per movimento realistico economico",
  tldr="<strong>Scegli Higgsfield se produci contenuti di marketing: riunisce molti modelli, inclusi Kling e Veo, con studi per pubblicità, avatar e micro-drama. Scegli Runway se vuoi un ambiente di montaggio professionale con controllo fine di camera e fotogrammi. Scegli Kling se ti serve soprattutto movimento realistico a un prezzo d'ingresso basso.</strong> Tutti e tre cambiano spesso prezzo; i piani a pagamento partono da circa 10-19 $ al mese a seconda dello strumento e della data.",
  chips=[["3 strumenti", "a confronto"], ["15 $", "Runway Standard"], ["15–19 $", "ingresso Higgsfield"], ["1 consiglio", "scegli per lavoro, non per moda"]],

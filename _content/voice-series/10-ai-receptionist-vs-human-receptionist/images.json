@@ -144,5 +144,5 @@
   "es": "recepcionista-ia-vs-recepcionista-humana",
   "it": "receptionist-ai-o-segretaria-umana"
  },
- "visual_html": "<div style=\"position:absolute;inset:0;background:radial-gradient(ellipse at 62% 48%,#1f3a10 0%,#0d0c0a 68%)\"></div><div style=\"position:absolute;left:62%;top:48%;width:760px;height:760px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.14)\"></div><div style=\"position:absolute;left:62%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;border:2px solid rgba(159,232,112,.2)\"></div><style>.vart{position:absolute;z-index:2;transform:translate(-50%,-50%);border-radius:22px;border:3px solid rgba(159,232,112,.55);box-shadow:0 0 90px rgba(159,232,112,.32);left:62%;top:50%;max-width:66%;max-height:76%}@media (orientation:portrait){.vart{left:50%;top:53%;max-width:86%;max-height:80%}}</style><img class=\"vart\" src=\"{{IMG:_content/voice-series/library/ai-receptionist-and-human-agent.jpg}}\">"
+ "visual_html": "<style>.anim-art{position:absolute;inset:0;background:url({{IMG:_content/brand/anime/scenes-2x3/clinic-reception-chaos.jpg}}) 50% 29%/cover no-repeat}@media (orientation:portrait){.anim-art{background-position:50% 29%}}</style><div class=\"anim-art anim-split\"></div>"
 }

@@ -1,19 +1,31 @@
 #!/usr/bin/env python3
 """Lead magnet: "Build your AI marketing system", a 30-day fillable PDF workbook in the house style.
 
-  python3 _tools/build_workbook.py          -> assets/downloads/ai-marketing-system-workbook.pdf
+  python3 _tools/build_workbook.py [en es it]   -> assets/downloads/ (all three languages if none is given)
+Spanish and Italian text: workbook_i18n.json, keyed by the English text. Change a sentence here and the build stops
+until its translation is updated too.
 Pages are 1080x1440 (easy to read on a phone, prints on A4). Text lives in PAGES below. Elements with data-f="name"
 become fillable fields. Look and artwork rules: _content/brand/anime/STYLE.md (second scene set only).
 Fonts: npm install @fontsource-variable/fraunces @fontsource/instrument-sans in /tmp/fontpkg.
 """
-import base64, io, pathlib, sys
+import base64, io, json, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from PIL import Image
 from render_video_series_images import fonts_css
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIB = ROOT / "_content/brand/anime"
-OUT = ROOT / "assets/downloads/ai-marketing-system-workbook.pdf"
+PDF = {"en": "ai-marketing-system-workbook.pdf", "es": "plan-marketing-ia-pymes-cuaderno.pdf", "it": "piano-marketing-ai-pmi-workbook.pdf"}
+I18N = json.loads((pathlib.Path(__file__).parent / "workbook_i18n.json").read_text())
+PATHS = {  # English link -> (es, it)
+    "/blog/github-for-marketers.html": ("/blog/github-para-marketing-guia-principiantes.es.html", "/blog/github-per-il-marketing-guida-principianti.it.html"),
+    "/blog/get-your-business-found-in-chatgpt-claude-gemini-perplexity.html": ("/blog/como-aparecer-negocio-chatgpt-claude-gemini-perplexity.es.html", "/blog/come-far-trovare-attivita-chatgpt-claude-gemini-perplexity.it.html"),
+    "/ai-business-roadmap/": ("/es/hoja-de-ruta-ia-para-negocios/", "/it/roadmap-ai-per-il-business/"),
+    "/free-ai-tools/?": ("/es/herramientas-ia-gratis/?", "/it/strumenti-ia-gratis/?"),
+    "aicoachalex.com/?utm": ("aicoachalex.com/index.es.html?utm", "aicoachalex.com/index.it.html?utm")}
+META = {"en": ("a 30-day workbook", "Free AI marketing workbook for small business owners and marketers", "AI marketing system, AI marketing plan, small business marketing, marketing workbook"),
+        "es": ("cuaderno de 30 días", "Cuaderno gratuito de marketing con IA para pymes", "plan de marketing con IA, marketing con IA para pymes, cuaderno de marketing"),
+        "it": ("workbook di 30 giorni", "Workbook gratuito di marketing con l'AI per piccole imprese", "piano marketing AI, marketing con l'AI per PMI, workbook marketing")}
 TITLE = "Build your AI marketing system"
 SITE = "https://aicoachalex.com"
 UTM = "utm_source=workbook&utm_medium=pdf&utm_campaign=ai-marketing-system"
@@ -239,12 +251,43 @@ def pages():
     return P
 
 
-def main():
+TAGS = re.compile(r"(</?(?:p|h1|h2|h3|li|ul|ol|td|th|tr|table|div|section|span|img)\b[^>]*>)")
+
+
+def translate(html, lang):
+    if lang == "en": return html
+    out = []
+    for seg in TAGS.split(html):
+        links = re.findall(r"<a [^>]*>", seg)
+        key = re.sub(r"<a [^>]*>", "<a>", seg).strip()
+        if not TAGS.fullmatch(seg) and re.search("[A-Za-z]{2}", re.sub("<[^>]*>", "", key)):
+            if key not in I18N: raise SystemExit(f"no {lang} translation for: {key}")
+            seg = I18N[key][lang]
+            for l in links: seg = seg.replace("<a>", l, 1)
+        out.append(seg)
+    html = "".join(out)
+    for en, loc in PATHS.items(): html = html.replace(en, loc[lang == "it"])
+    return html.replace("utm_medium=pdf", f"utm_medium=pdf&amp;utm_content={lang}")
+
+
+# Translations run longer: shrink the picture, then the gaps, then the text a little, only on pages that need it.
+FIT = """()=>{for(const e of document.querySelectorAll('.p .in')){const over=()=>{const b=e.getBoundingClientRect().bottom;return [...e.children].some(c=>c.getBoundingClientRect().bottom>b+.5)};
+const a=e.querySelector(':scope>.art');if(a){let h=a.offsetHeight,m=h*.72;while(over()&&h>m){h-=6;a.style.height=h+'px'}}
+let g=26;while(over()&&g>16){g-=1;e.style.gap=g+'px'}
+const t=[...e.querySelectorAll('p,li,td')].map(x=>[x,parseFloat(getComputedStyle(x).fontSize)]);let k=1;while(over()&&k>.88){k-=.01;for(const [x,f] of t)x.style.fontSize=f*k+'px'}}
+for(const h of document.querySelectorAll('h1')){let f=94;while(h.scrollWidth>h.clientWidth&&f>70){f-=2;h.style.fontSize=f+'px'}}}"""
+
+
+def main(lang="en"):
     import pymupdf
     from playwright.sync_api import sync_playwright
-    html = f"<html lang='en'><head><meta charset='utf-8'><title>{TITLE}</title><style>{fonts_css('/tmp/fontpkg/node_modules')}{CSS}</style></head><body>{''.join(pages())}</body></html>"
+    OUT = ROOT / "assets/downloads" / PDF[lang]
+    title = TITLE if lang == "en" else I18N[TITLE][lang]
+    kind, subject, keywords = META[lang]
+    html = f"<html lang='{lang}'><head><meta charset='utf-8'><title>{title}</title><style>{fonts_css('/tmp/fontpkg/node_modules')}{CSS}</style></head><body>{translate(''.join(pages()), lang)}</body></html>"
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1440}); pg.set_content(html); pg.wait_for_timeout(800)
+        if lang != "en": pg.evaluate(FIT)
         for w in pg.evaluate("""()=>[...document.querySelectorAll('.p .in')].map((e,i)=>{const r=e.getBoundingClientRect();let m=0;for(const c of e.children)m=Math.max(m,c.getBoundingClientRect().bottom);return [i+2,Math.round(r.bottom-m)]})"""):
             print("page", w[0], "OVERFLOW" if w[1] < 0 else "free", w[1])
         F = pg.evaluate("""()=>[...document.querySelectorAll('[data-f]')].map(e=>{const r=e.getBoundingClientRect(),y=r.top+scrollY,n=Math.floor(y/1440);return [n,e.dataset.f,e.dataset.k,r.left,y-n*1440,r.width,r.height]})""")
@@ -259,10 +302,10 @@ def main():
             if kind == "multi": f.field_flags = pymupdf.PDF_TX_FIELD_IS_MULTILINE
         f.text_color = (0.05, 0.05, 0.04)
         d[n].add_widget(f)
-    d.set_metadata({"title": f"{TITLE}: a 30-day workbook", "author": "Alessandro Capezza, AI Coach Alex", "subject": "Free AI marketing workbook for small business owners and marketers", "keywords": "AI marketing system, AI marketing plan, small business marketing, marketing workbook"})
+    d.set_metadata({"title": f"{title}: {kind}", "author": "Alessandro Capezza, AI Coach Alex", "subject": subject, "keywords": keywords})
     OUT.parent.mkdir(parents=True, exist_ok=True)
     d.save(OUT, garbage=4, deflate=True); print(OUT, len(d), "pages", OUT.stat().st_size // 1024, "KB,", len(F), "fields")
 
 
 if __name__ == "__main__":
-    main()
+    for l in sys.argv[1:] or PDF: main(l)

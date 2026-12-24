@@ -68,10 +68,14 @@ def _check(name, known):
         raise SystemExit(f"unknown artwork '{name}'; choose from: {', '.join(known)}")
 
 
-def art(scene):
+def art(scene, tiles=""):
+    """tiles: optional HTML (e.g. model_visuals.logo_tile) in a row over the lower part of the picture."""
     _check(scene, SCENES)
+    row = (f'<style>.anim-tiles{{position:absolute;left:0;right:0;bottom:32px;display:flex;justify-content:center;gap:9px;z-index:2}}'
+           f'@media (orientation:portrait){{.anim-tiles{{bottom:80px}}}}</style><div class="anim-tiles">{tiles}</div>') if tiles else ""
+    split = " anim-split" if scene in SCENES_2 else ""
     return (f'<style>.anim-art{{position:absolute;inset:0;background:url({{{{IMG:{_file(scene)}}}}}) {_pos(scene, False)}/cover no-repeat}}'
-            f'@media (orientation:portrait){{.anim-art{{background-position:{_pos(scene, True)}}}}}</style><div class="anim-art"></div>')
+            f'@media (orientation:portrait){{.anim-art{{background-position:{_pos(scene, True)}}}}}</style><div class="anim-art{split}"></div>{row}')
 
 
 def pose(name):

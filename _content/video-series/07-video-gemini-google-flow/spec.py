@@ -5,8 +5,8 @@ SRC = {"en": _S.format(a="free daily credits, eligible Veo 3.1 models and refres
        "es": _S.format(a="créditos diarios gratis, modelos Veo 3.1 incluidos y regla de renovación", b="funciones y precios de los planes", c="pasos, norma sobre fotos y duración de los clips", e="edad mínima para Flow", d="El flujo de trabajo, los prompts y los consejos salen de mi trabajo como coach. Google cambia planes y límites a menudo; revisa las páginas citadas."),
        "it": _S.format(a="crediti giornalieri gratuiti, modelli Veo 3.1 inclusi e regola di rinnovo", b="funzioni e prezzi dei piani", c="passi, regola sulle foto e durata delle clip", e="età minima per Flow", d="Il flusso, i prompt e i consigli vengono dal mio lavoro di coaching. Google cambia spesso piani e limiti; controlla le pagine citate.")}
 
-PHOTO = "_content/video-series/07-video-gemini-google-flow/photo.jpg"
-PHOTO_CREDIT = ("Vitaly Gariev", "https://unsplash.com/photos/dSEe7SlPgHw")
+from anime_visuals import art as scene_art  # house style, 24 Dec 2026
+VISUAL_HTML = scene_art("video-set-action")
 
 L = {
 "en": dict(
@@ -19,7 +19,7 @@ L = {
  excerpt="The Gemini app for quick clips, Google Flow for real projects. How to create video with Veo 3.1, what the 50 free daily credits cover, and a workflow for consistent shots.",
  keywords="how to create video using Gemini, how to create video using Google Flow, Gemini AI video, Google Flow tutorial, Veo 3.1, Google Flow free credits, Gemini video generation, ingredients to video",
  read_min=7,
- hero_alt="How to create video using Gemini and Google Flow with Veo 3.1",
+ hero_alt="How to create video using Gemini and Google Flow with Veo 3.1: AI Coach Alex directs a scene on a video set",
  list_alt="Google Flow workflow: ingredients, frames to video, extend, scenebuilder",
  tldr="<strong>For a quick 8-second clip, use the Video option in the Gemini app if your plan includes it. For anything longer or consistent, use Google Flow.</strong> Flow gives people without a Google AI subscription 50 free credits a day for Veo 3.1 generations, and it has the tools that matter: Ingredients to Video for consistent characters, Frames to Video, Extend and Scenebuilder to join shots. Paid plans start at $19.99 a month with 1,000 credits.",
  chips=[["50/day", "free Flow credits"], ["8 sec", "per Gemini clip"], ["Veo 3.1", "Google's video model"], ["$19.99", "AI Pro per month"]],
@@ -81,7 +81,7 @@ L = {
  excerpt="La app de Gemini para clips rápidos, Google Flow para proyectos. Cómo crear vídeo con Veo 3.1, qué cubren los 50 créditos gratis al día y un flujo para planos coherentes.",
  keywords="cómo crear vídeo con Gemini, cómo crear vídeo con Google Flow, vídeo IA Gemini, tutorial Google Flow, Veo 3.1, créditos gratis Google Flow, generar vídeo Gemini, ingredients to video",
  read_min=7,
- hero_alt="Cómo crear vídeo con Gemini y Google Flow con Veo 3.1",
+ hero_alt="Cómo crear vídeo con Gemini y Google Flow con Veo 3.1: AI Coach Alex dirige una escena en un plató",
  list_alt="Flujo en Google Flow: ingredientes, de fotogramas a vídeo, extender, scenebuilder",
  tldr="<strong>Para un clip rápido de 8 segundos, usa la opción Vídeo de la app de Gemini si tu plan la incluye. Para algo más largo o coherente, usa Google Flow.</strong> Flow da 50 créditos gratis al día a quien no tiene suscripción a Google AI para generar con Veo 3.1, y tiene las herramientas que importan: Ingredients to Video para personajes coherentes, Frames to Video, Extend y Scenebuilder para unir planos. Los planes de pago empiezan en 19,99 $ al mes con 1.000 créditos.",
  chips=[["50/día", "créditos gratis en Flow"], ["8 s", "por clip de Gemini"], ["Veo 3.1", "el modelo de Google"], ["19,99 $", "AI Pro al mes"]],
@@ -143,7 +143,7 @@ L = {
  excerpt="L'app Gemini per clip veloci, Google Flow per i progetti. Come creare video con Veo 3.1, cosa coprono i 50 crediti gratuiti al giorno e un flusso per inquadrature coerenti.",
  keywords="come creare video con Gemini, come creare video con Google Flow, video IA Gemini, tutorial Google Flow, Veo 3.1, crediti gratis Google Flow, generare video Gemini, ingredients to video",
  read_min=7,
- hero_alt="Come creare video con Gemini e Google Flow con Veo 3.1",
+ hero_alt="Come creare video con Gemini e Google Flow con Veo 3.1: AI Coach Alex dirige una scena sul set",
  list_alt="Flusso in Google Flow: ingredienti, da fotogrammi a video, estendi, scenebuilder",
  tldr="<strong>Per una clip veloce di 8 secondi, usa l'opzione Video nell'app Gemini se il tuo piano la include. Per qualcosa di più lungo o coerente, usa Google Flow.</strong> Flow dà 50 crediti gratuiti al giorno a chi non ha un abbonamento Google AI per generare con Veo 3.1, e ha gli strumenti che contano: Ingredients to Video per personaggi coerenti, Frames to Video, Extend e Scenebuilder per unire le inquadrature. I piani a pagamento partono da 19,99 $ al mese con 1.000 crediti.",
  chips=[["50/giorno", "crediti gratis su Flow"], ["8 sec", "per clip Gemini"], ["Veo 3.1", "il modello di Google"], ["19,99 $", "AI Pro al mese"]],
