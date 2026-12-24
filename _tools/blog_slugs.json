@@ -366,5 +366,9 @@
  "github-for-small-business": {
   "es": "github-para-pymes-guia-sin-programar",
   "it": "github-per-piccole-imprese-guida-semplice"
+ },
+ "ai-receptionist-vs-human-receptionist": {
+  "es": "recepcionista-ia-vs-recepcionista-humana",
+  "it": "receptionist-ai-o-segretaria-umana"
  }
 }
