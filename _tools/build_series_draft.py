@@ -17,12 +17,14 @@ spec.py defines:
   body blocks: ("p", html) ("h2", text) ("h3", text) ("ul", [html]) ("ol", [html])
                ("table", [th...], [[td...]...]) ("deal", "higgsfield"|"venice", optional html)
                ("cta",) early booking box   ("figure",) the list image   ("html", raw)
+               ("scene", key) an anime scene card from the spec's SCENES (see _tools/anime_visuals.py)
 Writes article(.es|.it).html, meta(.es|.it).json, images.json in the draft dir, renders the images,
 and appends the draft to queue.json (approved: false) if it isn't there yet.
 """
 import sys, json, html, pathlib, runpy, subprocess
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import anime_visuals
 from seo_image_names import seo_image_name  # SEO image naming rule, see that file
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -80,6 +82,8 @@ def block(b, lang, ctx):
         return (f'    <div class="deal">\n      <div class="deal-text">\n        <span class="deal-label">{lab}</span>\n'
                 f'        <p>{txt}</p>\n      </div>\n      <a class="deal-btn" href="{url}" target="_blank" rel="noopener sponsored" '
                 f'data-cta="{ctx["prefix"]}-{ctx["num"]}-{lang}-{which}-ref">{btn}</a>\n    </div>\n    <p class="disclosure">{t["disc"]}</p>\n')
+    if k == "scene":
+        return anime_visuals.figure(ctx["slugs"][lang], lang, ctx["img"], ctx["scenes"][b[1]])
     if k == "cta":
         return (f'    <div class="article-cta inline">\n      <h3>{t["cta_h"]}</h3>\n      <p>{t["cta_p"]}</p>\n'
                 f'      <a href="{BOOK}" target="_blank" rel="noopener" data-cta="{ctx["prefix"]}-{ctx["num"]}-{lang}-early-book">{t["cta_b"]}</a>\n    </div>\n')
@@ -165,7 +169,7 @@ def main(spec_path):
     out = series / S["DIR"]
     out.mkdir(parents=True, exist_ok=True)
     ctx = {"num": S["NUM"], "tag": S["TAG"], "img": S["IMG"],
-           "prefix": cfg.get("cta_prefix", "video"), "data_series": cfg.get("data_series", "ai-video"),
+           "prefix": cfg.get("cta_prefix", "video"), "scenes": S.get("SCENES", {}), "data_series": cfg.get("data_series", "ai-video"),
            "second_url": cfg.get("second_url", {l: "/ai-video-course-booking.html" for l in ("en", "es", "it")}),
            "strings": cfg.get("strings", {}),
            "slugs": {l: (L["slug"] if l == "en" else L["local_slug"]) for l, L in S["L"].items()}}
@@ -195,6 +199,8 @@ def main(spec_path):
     if S.get("VISUAL_HTML"): imgs["visual_html"] = S["VISUAL_HTML"]
     (out / "images.json").write_text(json.dumps(imgs, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, str(ROOT / "_tools/render_video_series_images.py"), str(out / "images.json")], check=True)
+    if S.get("SCENES"):
+        anime_visuals.render(spec_path)
     q = json.loads((series / "queue.json").read_text())
     if not any(i["dir"] == S["DIR"] for i in q):
         item = {"dir": S["DIR"], "approved": False, "published": None}

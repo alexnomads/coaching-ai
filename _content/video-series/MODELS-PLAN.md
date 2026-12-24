@@ -52,6 +52,8 @@ its `not_before` date (or the next free day).
   another tool is better for a job, say so.
 
 ## Images
+**Look (Alessandro, 24 Dec 2026): all new images and videos use the cinematic anime house style. Read
+`_content/brand/anime/STYLE.md` first; it overrides any older image rule here. Don't re-render finished drafts or live posts.**
 - Hero = the audience: a free Unsplash photo (Unsplash License, never Unsplash+; credit the photographer in Sources)
   of the people this edition is for (agency team at a desk for Meta Ads, a student at a laptop for design students...),
   re-skinned with the brand treatment, plus a row of the compared models' logos. For general editions use a creator or
