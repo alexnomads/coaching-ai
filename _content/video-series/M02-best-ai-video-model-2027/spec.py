@@ -3,9 +3,12 @@ NOT_BEFORE = "2026-12-28"
 LOGOS = []; BADGES = []
 import sys as _s, pathlib as _p
 _s.path.insert(0, str(_p.Path(__file__).resolve().parents[3] / "_tools"))
-from model_visuals import logo_tile
-# No YouTube embed yet: YouTube blocked automated reading on 23 Dec 2026, so no video's channel could be checked.
-# Candidate for Alessandro to confirm: https://www.youtube.com/watch?v=RdNlYGEMr6Q ; add with model_visuals.youtube_embed.
+from model_visuals import logo_tile, youtube_embed
+YT_ID, YT_T = "6OxuoeFbHOo", "Seedance 2.6 vs Kling 4.5 vs HappyWan vs Muse 2 (Clear Winner!)"  # title and channel checked 24 Dec 2026
+_CAP = {"en": "JSFILMZ, 19 December 2026. One fight scene in four models: he ranks Kling 4.5 first. Paid promotion: he is a Higgsfield partner.",
+        "es": "JSFILMZ, 19 de diciembre de 2026, en inglés. Una escena de pelea en cuatro modelos: pone primero a Kling 4.5. Promoción pagada: es partner de Higgsfield.",
+        "it": "JSFILMZ, 19 dicembre 2026, in inglese. Una scena di lotta in quattro modelli: mette al primo posto Kling 4.5. Promozione a pagamento: è partner di Higgsfield."}
+_VID = lambda l: ("html", youtube_embed(YT_ID, YT_T, _CAP[l]))
 _tiles = "".join(logo_tile(k, n, glow=(n == "HappyWan"), w=138, h=136) for k, n in [("alibabacloud", "HappyWan"), ("seedance", "Seedance"), ("kling", "Kling 4.5"), ("googlegemini", "Omni 1.2"), ("muse", "Muse 2")])
 from anime_visuals import art as scene_art  # house style, 24 Dec 2026
 VISUAL_HTML = scene_art("alex-green-folder", _tiles)
@@ -22,7 +25,7 @@ _S = ("Kling AI, " + _A("https://kling.ai/blog/kling45preview-is-now-live-subscr
  + _A("https://runway.com/pricing", "Runway pricing") + ". "
  "OpenAI, " + _A("https://developers.openai.com/api/docs/deprecations", "API deprecations") + ". "
  "{ts}: " + _A("https://www.chatgoat.ai/blog/seedance-2-6-vs-kling-4-5-preview-vs-happywan", "ChatGOAT") + " (17 Dec 2026), " + _A("https://pollo.ai/hub/seedance-2-6-vs-kling-4-5", "Pollo AI") + " (16 Dec 2026). "
- "each::labs, " + _A("https://www.eachlabs.ai/blog/seedance-2-6-vs-seedance-2-5", "Seedance 2.6 vs 2.5") + " (21 Dec 2026). " + _A("https://higgsfield.ai/arena", "Higgsfield Arena") + " {ar}. {nt}")
+ "New AI Models, " + _A("https://newaimodels.org/releases/2026-12", "PixVerse V7") + ". YouTube, " + _A("https://www.youtube.com/watch?v=" + YT_ID, "JSFILMZ") + " (19 Dec 2026). each::labs, " + _A("https://www.eachlabs.ai/blog/seedance-2-6-vs-seedance-2-5", "Seedance 2.6 vs 2.5") + " (21 Dec 2026). " + _A("https://higgsfield.ai/arena", "Higgsfield Arena") + " {ar}. {nt}")
 SRC = {
  "en": _S.format(hf="(a platform that sells these models)", th="(HappyWan and FLUX prices)", go="(Veo 3.1 Preview shutdown)", ts="Tests by resellers", ar="(checked 6 Dec 2026)",
    nt="All pages checked 23 December 2026. I could not open an official ByteDance page for Seedance 2.6 or an official Alibaba page for HappyWan, so their limits come from Higgsfield and the press. I did not test these models myself."),
@@ -79,6 +82,8 @@ L = {
     "<strong>Reels and Stories:</strong> Muse Video 2, if 720p is enough. I wrote a separate guide on <a href=\"/blog/meta-muse-video-2-30-second-reels-small-business.html\">making a 30-second Reel with Muse Video 2</a>.",
     "<strong>High-resolution short shots through an API:</strong> FLUX 3.1 Video is worth a look: 5 to 20 seconds, up to 4K, eight references, from about $0.13 a second according to ThursdAI."]),
   ("p", "The testers disagree in places. ChatGOAT put Seedance first for dialogue, while each::labs, going by the specifications, gives that job to Kling. That is why your own shot matters more than anybody's ranking, including mine."),
+  ("h2", "Watch four of them make the same scene"),
+  _VID("en"),
   ("h2", "One subscription or several?"),
   ("p", "With models changing every few weeks, I'd avoid paying a year in advance for a single one. A platform that hosts several lets you switch. Runway's Standard plan is $15 a month with 625 credits, and its pricing page lists Seedance 2.6 and Kling 4.5 Preview next to its own Gen-4.5. If you only need drafts, Google Vids includes 15-second Omni clips with a Google account."),
   ("p", "I'm a Higgsfield affiliate, so here is what its own pages state. Starter costs $19 a month with 270 credits, and Plus is $59 with 1,200 credits ($47 the first month). HappyWan, Seedance 2.6 and Kling 4.5 are all offered there, and new accounts get some free HappyWan generations. Its blog calls Kling 4.5 \"exclusive\", but you can also use it in Kling's own app and in Runway."),
@@ -88,7 +93,7 @@ L = {
     "<strong>Seedance 3.0</strong> is expected in early 2027, according to press reports from ByteDance's event. I found no official date.",
     "<strong>Kling 4.5</strong> should move from preview to full release. Kling gives no date.",
     "<strong>Prices</strong> move both ways: Google cut Omni by 30% in November."]),
-  ("p", "I'll refresh this page in June 2027 and write a shorter monthly edition in between."),
+  ("p", "I'll refresh this page in June 2027 and write a monthly edition in between. The first one compares <a href=\"/blog/best-ai-video-model-january-2027.html\">what ten seconds of video cost on each model in January 2027</a>."),
   ("deal", "venice"),
   ("h2", "What stays the same whichever model wins"),
   ("p", "A character changes face between shots, a room moves its windows, a product label turns to nonsense. No version number has removed that risk. What helps is preparation: a character sheet, a location sheet, several variants of each shot and a tight edit. A marketing lead I coached used that method to deliver a sponsor video his CEO approved. It's the core of my <a href=\"/ai-video-course-booking.html\">AI VideoGen course</a>: six one-to-one sessions where we work on your project and choose the tool as part of it."),
@@ -98,7 +103,7 @@ L = {
   ["What is the best AI video model of 2027?", "There is one per job. As of 23 December 2026 I'd start with HappyWan for its 45-second clips, 70 references and low price, use Seedance 2.6 for control and 4K, Kling 4.5 Preview for long dialogue scenes, and Gemini Omni 1.2 Flash for cheap drafts."],
   ["Is Seedance 2.6 better than Kling 4.5?", "For following a detailed brief, using many references and finishing in 4K, Seedance 2.6 is the stronger option. Kling 4.5 Preview makes longer clips, up to 45 seconds against 30, and costs far fewer credits on Higgsfield. Published tests come from platforms that sell both, so try your own shot."],
   ["Which AI video generator is the cheapest?", "On published prices, HappyWan starts at $0.05 a second at 480p on fal, Gemini Omni 1.2 Flash costs $0.07 a second at 720p and Muse Video 2 costs $0.08 a second. Check the live page before you budget."],
-  ["Which AI video model makes the longest clips?", "HappyWan and Kling 4.5 Preview both go up to 45 seconds in one generation. Seedance 2.6 and Muse Video 2 reach 30 seconds, and Gemini Omni 1.2 Flash reaches 15."],
+  ["Which AI video model makes the longest clips?", "Of the five compared here, HappyWan and Kling 4.5 Preview both go up to 45 seconds in one generation. Seedance 2.6 and Muse Video 2 reach 30 seconds, and Gemini Omni 1.2 Flash reaches 15. PixVerse V7 offers up to 60 seconds in a beta mode."],
   ["Can I still use Sora or Veo?", "OpenAI's page lists the Sora video API as shut down on 24 September 2026. Google shut down the Veo 3.1 Preview models in the Gemini API on 22 October 2026 and points developers to Gemini Omni Flash. Some other platforms still list Veo 3.1."]],
  end_h="Not sure which model fits your project?",
  end_p="In a first lesson we look at what you want to produce, test a shot in the right model together and avoid paying for the wrong subscription.",
@@ -150,6 +155,8 @@ L = {
     "<strong>Reels y Stories:</strong> Muse Video 2, si te basta con 720p. Tengo una guía aparte sobre <a href=\"/blog/muse-video-2-meta-videos-30-segundos-reels.es.html\">cómo hacer un Reel de 30 segundos con Muse Video 2</a>.",
     "<strong>Planos cortos en alta resolución por API:</strong> FLUX 3.1 Video merece una prueba: de 5 a 20 segundos, hasta 4K, ocho referencias, desde unos 0,13 $ el segundo según ThursdAI."]),
   ("p", "Quienes los han comparado no siempre coinciden. ChatGOAT puso a Seedance primero en diálogo, mientras que each::labs, a partir de las especificaciones, da ese trabajo a Kling. Por eso tu propio plano cuenta más que cualquier ranking, incluido el mío."),
+  ("h2", "Mira a cuatro de ellos con la misma escena"),
+  _VID("es"),
   ("h2", "¿Una suscripción o varias?"),
   ("p", "Con modelos que cambian cada pocas semanas, yo evitaría pagar un año por adelantado por uno solo. Una plataforma que aloja varios te deja cambiar. El plan Standard de Runway cuesta 15 $ al mes con 625 créditos, y su página de precios incluye Seedance 2.6 y Kling 4.5 Preview junto a su propio Gen-4.5. Si solo necesitas borradores, Google Vids incluye clips de Omni de 15 segundos con una cuenta de Google."),
   ("p", "Soy afiliado de Higgsfield, así que te cuento lo que dicen sus propias páginas. Starter cuesta 19 $ al mes con 270 créditos, y Plus 59 $ con 1.200 créditos (47 $ el primer mes). Ofrece HappyWan, Seedance 2.6 y Kling 4.5, y las cuentas nuevas reciben algunas generaciones gratis de HappyWan. Su blog llama \"exclusivo\" a Kling 4.5, pero también puedes usarlo en la app de Kling y en Runway."),
@@ -159,7 +166,7 @@ L = {
     "<strong>Seedance 3.0</strong> se espera para principios de 2027, según la prensa que cubrió el evento de ByteDance. No encontré una fecha oficial.",
     "<strong>Kling 4.5</strong> debería pasar de versión previa a versión completa. Kling no da fecha.",
     "<strong>Los precios</strong> se mueven: Google bajó Omni un 30 % en noviembre."]),
-  ("p", "Actualizaré esta página en junio de 2027 y, entre medias, publicaré una edición mensual más corta."),
+  ("p", "Actualizaré esta página en junio de 2027 y, entre medias, publicaré una edición mensual. La primera compara <a href=\"/blog/mejor-modelo-video-ia-enero-2027.es.html\">cuánto cuestan diez segundos de vídeo en cada modelo en enero de 2027</a>."),
   ("deal", "venice"),
   ("h2", "Lo que no cambia, gane el modelo que gane"),
   ("p", "Un personaje cambia de cara entre planos, una habitación mueve sus ventanas, la etiqueta de un producto se vuelve ilegible. Ningún número de versión ha eliminado ese riesgo. Lo que ayuda es prepararse: ficha de personaje, ficha de escenario, varias variantes de cada plano y un montaje ajustado. Un responsable de marketing al que acompañé usó ese método para entregar un vídeo de patrocinio que su CEO aprobó. Es la base de mi <a href=\"/ai-video-course-booking.html\">curso AI VideoGen</a>: seis sesiones individuales en las que trabajamos en tu proyecto y elegimos la herramienta por el camino."),
@@ -169,7 +176,7 @@ L = {
   ["¿Cuál es el mejor modelo de vídeo con IA de 2027?", "Hay uno para cada trabajo. A 23 de diciembre de 2026 yo empezaría con HappyWan por sus clips de 45 segundos, sus 70 referencias y su precio bajo; usaría Seedance 2.6 para tener control y 4K, Kling 4.5 Preview para escenas largas con diálogo y Gemini Omni 1.2 Flash para borradores baratos."],
   ["¿Es mejor Seedance 2.6 que Kling 4.5?", "Para seguir un brief detallado, usar muchas referencias y terminar en 4K, Seedance 2.6 es la opción más fuerte. Kling 4.5 Preview hace clips más largos, hasta 45 segundos frente a 30, y gasta muchos menos créditos en Higgsfield. Las pruebas publicadas son de plataformas que venden los dos, así que prueba tu propio plano."],
   ["¿Qué generador de vídeo con IA es el más barato?", "Con precios publicados, HappyWan empieza en 0,05 $ el segundo a 480p en fal, Gemini Omni 1.2 Flash cuesta 0,07 $ el segundo a 720p y Muse Video 2 cuesta 0,08 $ el segundo. Mira la página oficial antes de hacer un presupuesto."],
-  ["¿Qué modelo de vídeo con IA hace los clips más largos?", "HappyWan y Kling 4.5 Preview llegan a 45 segundos por generación. Seedance 2.6 y Muse Video 2 llegan a 30 segundos y Gemini Omni 1.2 Flash a 15."],
+  ["¿Qué modelo de vídeo con IA hace los clips más largos?", "De los cinco comparados aquí, HappyWan y Kling 4.5 Preview llegan a 45 segundos por generación. Seedance 2.6 y Muse Video 2 llegan a 30 segundos y Gemini Omni 1.2 Flash a 15. PixVerse V7 ofrece hasta 60 segundos en un modo beta."],
   ["¿Todavía puedo usar Sora o Veo?", "La página de OpenAI indica que la API de vídeo de Sora se cerró el 24 de septiembre de 2026. Google cerró los modelos Veo 3.1 Preview en la API de Gemini el 22 de octubre de 2026 y dirige a los desarrolladores a Gemini Omni Flash. Algunas otras plataformas aún ofrecen Veo 3.1."]],
  end_h="¿No sabes qué modelo encaja con tu proyecto?",
  end_p="En una primera clase vemos qué quieres producir, probamos juntos un plano en el modelo adecuado y evitas pagar la suscripción equivocada.",
@@ -221,6 +228,8 @@ L = {
     "<strong>Reel e Storie:</strong> Muse Video 2, se ti basta il 720p. Ho scritto una guida a parte su <a href=\"/blog/muse-video-2-meta-video-30-secondi-reel.it.html\">come fare un Reel di 30 secondi con Muse Video 2</a>.",
     "<strong>Inquadrature brevi in alta risoluzione via API:</strong> FLUX 3.1 Video merita una prova: da 5 a 20 secondi, fino a 4K, otto riferimenti, da circa 0,13 $ al secondo secondo ThursdAI."]),
   ("p", "Chi li ha confrontati non è sempre d'accordo. ChatGOAT ha messo Seedance al primo posto per i dialoghi, mentre each::labs, basandosi sulle specifiche, assegna quel lavoro a Kling. Per questo la tua inquadratura conta più di qualsiasi classifica, compresa la mia."),
+  ("h2", "Guarda quattro di loro con la stessa scena"),
+  _VID("it"),
   ("h2", "Un abbonamento o più di uno?"),
   ("p", "Con modelli che cambiano ogni poche settimane, eviterei di pagare un anno in anticipo per uno solo. Una piattaforma che ne ospita diversi ti permette di cambiare. Il piano Standard di Runway costa 15 $ al mese con 625 crediti, e la sua pagina prezzi elenca Seedance 2.6 e Kling 4.5 Preview accanto al suo Gen-4.5. Se ti servono solo bozze, Google Vids include clip Omni da 15 secondi con un account Google."),
   ("p", "Sono affiliato Higgsfield, quindi riporto ciò che dicono le sue pagine. Starter costa 19 $ al mese con 270 crediti, e Plus 59 $ con 1.200 crediti (47 $ il primo mese). Offre HappyWan, Seedance 2.6 e Kling 4.5, e i nuovi account ricevono alcune generazioni gratuite di HappyWan. Il suo blog definisce Kling 4.5 \"esclusivo\", ma puoi usarlo anche nell'app di Kling e su Runway."),
@@ -230,7 +239,7 @@ L = {
     "<strong>Seedance 3.0</strong> è atteso per l'inizio del 2027, secondo la stampa che ha seguito l'evento di ByteDance. Non ho trovato una data ufficiale.",
     "<strong>Kling 4.5</strong> dovrebbe passare dall'anteprima alla versione completa. Kling non dà una data.",
     "<strong>I prezzi</strong> si muovono: a novembre Google ha tagliato Omni del 30%."]),
-  ("p", "Aggiornerò questa pagina a giugno 2027 e nel frattempo pubblicherò un'edizione mensile più breve."),
+  ("p", "Aggiornerò questa pagina a giugno 2027 e nel frattempo pubblicherò un'edizione mensile. La prima confronta <a href=\"/blog/miglior-modello-video-ia-gennaio-2027.it.html\">quanto costano dieci secondi di video su ogni modello a gennaio 2027</a>."),
   ("deal", "venice"),
   ("h2", "Cosa resta uguale, qualunque modello vinca"),
   ("p", "Un personaggio cambia volto tra le inquadrature, una stanza sposta le finestre, l'etichetta di un prodotto diventa illeggibile. Nessun numero di versione ha eliminato questo rischio. Quello che aiuta è prepararsi: scheda personaggio, scheda luogo, più varianti di ogni inquadratura e un montaggio serrato. Un responsabile marketing che ho seguito ha usato questo metodo per consegnare un video di sponsorizzazione approvato dal suo amministratore delegato. È la base del mio <a href=\"/ai-video-course-booking.html\">corso AI VideoGen</a>: sei sessioni individuali in cui lavoriamo sul tuo progetto e scegliamo lo strumento strada facendo."),
@@ -240,7 +249,7 @@ L = {
   ["Qual è il miglior modello video IA del 2027?", "Ce n'è uno per ogni lavoro. Al 23 dicembre 2026 inizierei con HappyWan per le clip da 45 secondi, i 70 riferimenti e il prezzo basso; userei Seedance 2.6 per controllo e 4K, Kling 4.5 Preview per scene lunghe con dialoghi e Gemini Omni 1.2 Flash per bozze economiche."],
   ["Seedance 2.6 è meglio di Kling 4.5?", "Per seguire un brief dettagliato, usare molti riferimenti e finire in 4K, Seedance 2.6 è l'opzione più forte. Kling 4.5 Preview fa clip più lunghe, fino a 45 secondi contro 30, e consuma molti meno crediti su Higgsfield. Le prove pubblicate vengono da piattaforme che vendono entrambi, quindi prova la tua inquadratura."],
   ["Quale generatore video IA è il più economico?", "Sui prezzi pubblicati, HappyWan parte da 0,05 $ al secondo a 480p su fal, Gemini Omni 1.2 Flash costa 0,07 $ al secondo a 720p e Muse Video 2 costa 0,08 $ al secondo. Controlla la pagina ufficiale prima di fare un preventivo."],
-  ["Quale modello video IA fa le clip più lunghe?", "HappyWan e Kling 4.5 Preview arrivano a 45 secondi per generazione. Seedance 2.6 e Muse Video 2 arrivano a 30 secondi e Gemini Omni 1.2 Flash a 15."],
+  ["Quale modello video IA fa le clip più lunghe?", "Tra i cinque a confronto, HappyWan e Kling 4.5 Preview arrivano a 45 secondi per generazione. Seedance 2.6 e Muse Video 2 arrivano a 30 secondi e Gemini Omni 1.2 Flash a 15. PixVerse V7 offre fino a 60 secondi in una modalità beta."],
   ["Posso ancora usare Sora o Veo?", "La pagina di OpenAI indica che l'API video di Sora è stata chiusa il 24 settembre 2026. Google ha chiuso i modelli Veo 3.1 Preview nell'API Gemini il 22 ottobre 2026 e indirizza gli sviluppatori a Gemini Omni Flash. Alcune altre piattaforme offrono ancora Veo 3.1."]],
  end_h="Non sai quale modello fa per il tuo progetto?",
  end_p="In una prima lezione vediamo cosa vuoi produrre, proviamo insieme un'inquadratura nel modello giusto ed eviti di pagare l'abbonamento sbagliato.",
