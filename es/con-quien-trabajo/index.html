@@ -603,33 +603,32 @@ gtag('js',new Date());gtag('config','AW-18591414066');
 </style>
 
 <div id="aicoach-interstitial-overlay">
-  <div id="aicoach-interstitial-card">
+  <div id="aicoach-interstitial-card" role="dialog" aria-modal="true" aria-label="¿Has reservado tu llamada?">
     <button id="aicoach-interstitial-close" aria-label="Cerrar">&times;</button>
 
     <div id="aicoach-question-panel">
-      <h3>¿Reservaste tu llamada?</h3>
-      <p>Solo quería confirmar — para asegurarme de que quedó todo listo.</p>
+      <h3>¿Has reservado tu llamada?</h3>
       <div class="aicoach-btn-row">
-        <button class="aicoach-btn aicoach-btn-yes" id="aicoach-btn-yes">Sí, ya reservado</button>
+        <button class="aicoach-btn aicoach-btn-yes" id="aicoach-btn-yes">Sí, ya está reservada</button>
         <button class="aicoach-btn aicoach-btn-no" id="aicoach-btn-no">Todavía no</button>
       </div>
     </div>
 
     <div id="aicoach-email-panel">
-      <h3>¿Aún lo estás pensando?</h3>
-      <p>Tómate tu tiempo. Mientras tanto, recibe AI Superpowers semanal — tips prácticos de IA para tu carrera, una vez por semana, sin relleno.</p>
-      <input type="email" id="aicoach-email-input" placeholder="tu@email.com" />
-      <input type="text" id="aicoach-name-input" placeholder="Tu nombre (opcional)" />
-      <div class="aicoach-optional-label">Tu situación actual (opcional)</div>
-      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="Trabajo en una empresa"> Trabajo en una empresa</label>
-      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="Soy emprendedor/a"> Soy emprendedor/a</label>
-      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="Estoy estudiando / buscando empleo"> Estoy estudiando / buscando empleo</label>
+      <h3>¿Aún no quieres reservar?</h3>
+      <p>Déjame tu email. Te enviaré consejos prácticos de IA para tu negocio cuando empiece mi newsletter, en inglés.</p>
+      <input type="email" id="aicoach-email-input" aria-label="Tu email" autocomplete="email" placeholder="tu@email.com" />
+      <input type="text" id="aicoach-name-input" aria-label="Tu nombre (opcional)" autocomplete="name" placeholder="Tu nombre (opcional)" />
+      <div class="aicoach-optional-label">Tu situación (opcional)</div>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am an entrepreneur"> Tengo un negocio</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am working for a company"> Trabajo en una empresa</label>
+      <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="I am studying / I am looking for employment"> Estudio o busco empleo</label>
       <label class="aicoach-radio-row"><input type="radio" name="aicoach-situation" value="__other_option__" id="aicoach-situation-other-radio"> Otro:</label>
       <input type="text" id="aicoach-situation-other-input" placeholder="Especifica" />
-      <button id="aicoach-email-submit">Quiero los tips</button>
+      <button id="aicoach-email-submit">Apúntame a la lista</button>
     </div>
 
-    <div id="aicoach-thankyou-msg">¡Listo! 🎯</div>
+    <div id="aicoach-thankyou-msg" role="status">Ya estás en la lista.</div>
   </div>
 </div>
 
