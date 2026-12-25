@@ -42,6 +42,37 @@
       if (e && e[0] === 'config' && typeof e[1] === 'string' && e[1].indexOf(prefix) === 0) dl.splice(i, 1);
     }
   }
+  /* Make sure every page reports its visit to GA4, also pages whose head only
+     configures Google Ads. */
+  function ensureGa4() {
+    var dl = window.dataLayer;
+    for (var i = 0; i < dl.length; i++) {
+      if (dl[i] && dl[i][0] === 'config' && dl[i][1] === GA4) return;
+    }
+    gtag('config', GA4);
+  }
+  /* The pages announce clicks and sign-ups with dataLayer.push({event: ...}).
+     GA4 does not read those by itself, so pass each one on. Email never goes. */
+  function toGa4(e) {
+    if (!e || typeof e.event !== 'string' || e.event.indexOf('gtm.') === 0) return;
+    var out = { send_to: GA4 }, copy = function (o) {
+      for (var k in o) {
+        if (k !== 'event' && k.indexOf('email') < 0 && /^(string|number|boolean)$/.test(typeof o[k])) out[k] = o[k];
+      }
+    };
+    copy(e);
+    if (e.ecommerce) { copy(e.ecommerce); if (e.ecommerce.items) out.items = e.ecommerce.items; }
+    gtag('event', e.event, out);
+  }
+  function forwardEvents() {
+    var dl = window.dataLayer, push = dl.push;
+    dl.slice().forEach(toGa4);
+    dl.push = function () {
+      var r = push.apply(dl, arguments);
+      for (var i = 0; i < arguments.length; i++) toGa4(arguments[i]);
+      return r;
+    };
+  }
   function load(c) {
     if (loaded || !(c.a || c.m)) return;
     loaded = c;
@@ -54,6 +85,7 @@
         analytics_storage: c.a ? 'granted' : 'denied',
         ad_storage: g, ad_user_data: g, ad_personalization: g
       });
+      if (c.a) { ensureGa4(); forwardEvents(); }
     }
     window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     add('https://www.googletagmanager.com/gtm.js?id=' + GTM);
