@@ -1,0 +1,70 @@
+{
+ "out": "assets/blog/how-to-make-ai-videos-beginners",
+ "fonts": "/tmp/fontpkg/node_modules",
+ "logos": {},
+ "langs": {
+  "en": {
+   "label": "AI Video",
+   "title": "How to make AI videos",
+   "em": "and save your credits.",
+   "chips": [
+    [
+     "7 steps",
+     "for beginners"
+    ],
+    [
+     "5–10 s",
+     "per clip"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "title_size": 88,
+   "title_size_phone": 92
+  },
+  "es": {
+   "label": "Vídeo con IA",
+   "title": "Cómo hacer vídeos con IA",
+   "em": "y ahorrar créditos.",
+   "chips": [
+    [
+     "7 pasos",
+     "para principiantes"
+    ],
+    [
+     "5–10 s",
+     "por clip"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "title_size": 88,
+   "title_size_phone": 92
+  },
+  "it": {
+   "label": "Video IA",
+   "title": "Come creare video con l'IA",
+   "em": "e risparmiare crediti.",
+   "chips": [
+    [
+     "7 passi",
+     "per principianti"
+    ],
+    [
+     "5–10 s",
+     "per clip"
+    ]
+   ],
+   "logos": [],
+   "badges": [],
+   "title_size": 88,
+   "title_size_phone": 92
+  }
+ },
+ "slugs": {
+  "en": "how-to-make-ai-videos-beginners",
+  "es": "how-to-make-ai-videos-beginners-como-hacer-videos-con-ia",
+  "it": "how-to-make-ai-videos-beginners-come-creare-video-con-ia"
+ },
+ "visual_html": "<style>.anim-art{position:absolute;inset:0;background:url({{IMG:_content/brand/anime/scenes-2x3/video-set-action.jpg}}) 50% 31%/cover no-repeat}@media (orientation:portrait){.anim-art{background-position:50% 23%}}</style><div class=\"anim-art anim-split\"></div>"
+}

@@ -83,7 +83,7 @@ def hero_visual(L, logos, w, h, vertical, visual):
     else:
         pic = f'<div style="position:absolute;inset:0">{visual}</div>'
     split = "anim-split" in visual  # house-style scenes: whole picture on the right, no fade over the faces
-    tsize = 66 if not vertical else 76
+    tsize = L.get("title_size", 66) if not vertical else L.get("title_size_phone", 76)
     big, small = (27, 16) if not vertical else (42, 30)  # phone image: bigger text (rule, 22 Dec 2026)
     chips = "".join(
         f'<div style="border:1.5px solid rgba(248,246,241,.22);border-radius:10px;padding:14px 16px;background:rgba(13,12,10,.55)">'
