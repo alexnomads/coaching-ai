@@ -122,105 +122,7 @@ gtag('js',new Date());gtag('config','AW-18591414066');
 
 <!-- Google tag (gtag.js) - Google Ads AW-18591414066 -->
 
-<style>
-/* ===== AI career coach page (2D style) ===== */
-.cc{--sh:4px 4px 0 var(--ink)}
-.cc section{padding:56px 0;border-top:2px solid var(--ink)}
-.cc section:first-child{border-top:0;padding-top:28px}
-.cc h2{font-family:var(--f-display);font-weight:900;letter-spacing:-.02em;line-height:1.02;font-size:clamp(30px,3.8vw,48px);margin:10px 0 26px;text-wrap:balance}
-.cc h2 em,.cc h1 em{font-style:italic;color:var(--moss)}
-.cc-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center}
-.cc-hero h1{font-size:clamp(44px,6vw,84px);margin:12px 0 0}
-.cc-hero .lead{font-size:clamp(17px,1.5vw,20px);line-height:1.5;color:#3a372f;margin:18px 0 0;max-width:600px}
-.cc-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.cc-ctas .btn{margin:0;border:2px solid var(--ink);box-shadow:var(--sh);font-size:16px;padding:14px 22px}
-.cc-ctas .btn:hover{transform:translate(-2px,-2px)}
-.cc-hi{display:flex;gap:14px;align-items:center;margin-top:28px;max-width:520px}
-.cc-face{flex:0 0 auto;width:64px;height:64px;border-radius:14px;background:var(--lime);display:grid;place-items:center;border:2px solid var(--ink)}
-.cc-face canvas{width:48px;height:48px;image-rendering:pixelated}
-.cc-hi b{font-family:var(--f-display);font-size:19px;display:block}
-.cc-hi span{font-size:15px;color:var(--muted);line-height:1.4}
-.cc-score{background:var(--deep);color:var(--cream);border:2px solid var(--ink);border-radius:22px;padding:26px;box-shadow:8px 8px 0 var(--ink)}
-.cc-score .t{font-family:var(--f-mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
-.cc-score ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
-.cc-score li{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;color:var(--ink);border-radius:12px;padding:13px 16px}
-.cc-score li b{font-family:var(--f-mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
-.cc-score li b::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--lime);border:1.5px solid var(--moss)}
-.cc-score li span{font-size:14.5px;color:#3a372f;text-align:right}
-.cc-score .m{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.8;margin-top:16px}
-.cc-score .tag{font-family:var(--f-display);font-style:italic;font-weight:900;font-size:22px;line-height:1.2;margin-top:14px;padding-top:14px;border-top:3px solid var(--lime);display:inline-block}
-.cc-phone{justify-self:center;position:relative;width:min(300px,78vw);border:3px solid var(--ink);border-radius:38px;padding:10px;background:var(--ink);box-shadow:10px 10px 0 var(--lime)}
-.cc-phone video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;background:#222}
-.cc-phone::before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:84px;height:8px;border-radius:4px;background:rgba(0,0,0,.7);z-index:2}
-.cc-snd{position:absolute;bottom:22px;right:22px;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:var(--lime);color:var(--ink);font-size:20px;cursor:pointer;display:grid;place-items:center;z-index:3}
-.cc-band{padding-top:0!important;border-top:0!important}
-.cc-band .cc-score ul{grid-template-columns:repeat(4,minmax(0,1fr))}
-.cc-band .cc-score{display:grid;gap:4px}
-.cc-band .cc-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
-@media (max-width:860px){.cc-band .cc-score ul{grid-template-columns:1fr}}
-.cc-road iframe{display:block;width:100%;border:0;height:1150px;background:transparent}
-.qk-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.qk-chip{font:600 14px/1 var(--f-body,inherit);padding:10px 14px;border-radius:999px;border:2px solid var(--lime);background:transparent;color:var(--cream);cursor:pointer;transition:transform .12s,background .12s}
-.qk-chip:hover{transform:translateY(-2px)}
-.qk-chip.on{background:var(--lime);color:var(--ink)}
-.qk-out{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,2fr);gap:14px;margin-top:18px}
-.qk-score{background:#fff;color:var(--ink);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.qk-lab{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.qk-num{font-family:var(--f-display);font-weight:900;font-size:54px;line-height:1}
-.qk-lv{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;align-self:flex-start;background:var(--ink);color:var(--lime);border-radius:999px;padding:4px 10px}
-.qk-bar{height:12px;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:#f3efe6;margin-top:4px}
-.qk-bar i{display:block;height:100%;background:var(--lime);transition:width .6s cubic-bezier(.2,.8,.2,1)}
-.qk-rows{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.qk-rows li{background:#fff;color:var(--ink);border-radius:12px;padding:12px 16px;display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center}
-.qk-rows b{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.qk-rows li:nth-child(1) b{color:#b3261e}.qk-rows li:nth-child(2) b{color:#2a5bd7}.qk-rows li:nth-child(3) b{color:var(--moss)}
-.qk-rows span{font-size:15px;line-height:1.4}
-.cc-quick .cc-foot{margin-top:16px;align-items:center}
-.cc-quick .qk-go{margin:0;border:2px solid var(--ink)}
-.cc-quick .tag{margin-top:16px}
-.cc-band .cc-quick ul.qk-rows{grid-template-columns:1fr!important;margin:0}
-.cc-quick .qk-rows li{display:grid!important;justify-content:initial!important}
-.cc-quick .qk-rows li b::before{display:none!important}
-.cc-quick .qk-rows li span{text-align:left!important}
-.qk-flash{animation:qkf .35s ease}
-@keyframes qkf{from{opacity:.2;transform:translateY(4px)}to{opacity:1;transform:none}}
-@media (max-width:860px){.qk-out{grid-template-columns:1fr}.qk-rows li{grid-template-columns:1fr;gap:4px}}
-.cc-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.cc-card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:22px;box-shadow:var(--sh)}
-.cc-card .n{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--muted)}
-.cc-card h3{font-family:var(--f-display);font-weight:900;font-size:23px;line-height:1.1;margin:8px 0 10px}
-.cc-card p{color:#3a372f;font-size:15.5px;line-height:1.5;margin:0}
-.cc-card ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
-.cc-card li{font-size:15px;line-height:1.4;padding-left:20px;position:relative}
-.cc-card li::before{content:"";position:absolute;left:0;top:5px;width:10px;height:10px;background:var(--lime);border:1.5px solid var(--moss)}
-.cc-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
-.cc-plan{display:flex;flex-direction:column}
-.cc-plan.hot{background:var(--lime)}
-.cc-plan .p{font-family:var(--f-display);font-weight:900;font-size:40px;line-height:1;margin:10px 0 4px}
-.cc-plan .s{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.cc-plan.hot .s{color:var(--ink)}
-.cc-plan ul{flex:1}
-.cc-plan .btn{margin-top:20px;align-self:flex-start;border:2px solid var(--ink)}
-.cc-why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
-.cc-why p{font-size:17px;line-height:1.55;color:#3a372f;margin:0}
-.cc-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
-.cc-stats div{border:2px solid var(--ink);border-radius:14px;padding:14px;background:#fff}
-.cc-stats b{font-family:var(--f-display);font-weight:900;font-size:30px;display:block;line-height:1}
-.cc-stats span{font-size:13.5px;color:var(--muted)}
-.cc-quote{margin:0;background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:24px;font-family:var(--f-display);font-style:italic;font-size:21px;line-height:1.35}
-.cc-quote cite{display:block;margin-top:14px;font-family:var(--f-mono);font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.cc-faq details{border:2px solid var(--ink);border-radius:14px;background:#fff;padding:16px 20px;margin-bottom:12px}
-.cc-faq summary{font-weight:700;font-size:17px;cursor:pointer}
-.cc-faq p{margin:10px 0 0;color:#3a372f;line-height:1.5}
-.cc-final{background:var(--ink);color:var(--cream);border-radius:24px;padding:44px;margin:8px 0 56px;text-align:center;border:2px solid var(--ink)}
-.cc-final h2{color:var(--cream);margin:0 0 10px}
-.cc-final h2 em{color:var(--lime)}
-.cc-final p{opacity:.8;margin:0}
-.cc-final .cc-ctas{justify-content:center}
-.cc-final .cc-ctas .btn{box-shadow:4px 4px 0 var(--lime)}
-.cc-final .biz{display:inline-block;margin-top:22px;color:var(--lime);text-decoration:underline;text-underline-offset:4px}
-@media (max-width:860px){.cc-hero,.cc-why{grid-template-columns:1fr}.cc-steps,.cc-plans{grid-template-columns:1fr}.cc-final{padding:30px 20px}}
-</style>
+<link rel="stylesheet" href="/assets/career.css?v=1">
 </head>
 <body>
 
@@ -267,91 +169,114 @@ gtag('js',new Date());gtag('config','AW-18591414066');
 <div class="wrap">
   <section class="cc-hero">
     <div>
-      <div class="eyebrow">AI career coach · for professionals</div>
       <h1 class="display">Is your job <em>safe</em> from AI?</h1>
-      <p class="lead">The skills that got you here won't get you there. Find out where you stand in 2 minutes, then get a plan for your next move.</p>
-      <div class="cc-ctas"><a class="btn btn-lime" href="/career-risk-assessment.html">Take the 2-min test →</a><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book the Diagnostic Call — 49€</a></div>
-      <div class="cc-hi"><div class="cc-face"><canvas id="ccFace" width="16" height="16" aria-hidden="true"></canvas></div><div><b>Hi, I'm Alex.</b><span>I help professionals use AI as leverage instead of fearing it.</span></div></div>
+      <p class="cc-lead">Find out where you stand in 2 minutes, then get a plan for your next move.</p>
+      <div class="cc-ctas"><a class="btn btn-lime" href="/career-risk-assessment.html">Take the 2-min test</a><a class="btn btn-line" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book the Diagnostic Call, €49</a></div>
     </div>
     <div class="cc-phone">
       <video id="ccVideo" autoplay muted loop playsinline preload="metadata" poster="/assets/ai-career-coach-alessandro-capezza-poster.jpg"><source src="/assets/first_content_Ua09.5.mp4" type="video/mp4"></video>
-      <button type="button" class="cc-snd" id="ccSnd" aria-label="Sound on">&#128263;</button>
+      <button type="button" class="cc-snd" id="ccSnd" aria-label="Sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5zM23 9l-6 6M17 9l6 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5zM19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></button>
     </div>
   </section>
 
-  <section class="cc-band" id="quick">
-    <div class="cc-score cc-quick" data-lv="[&quot;High&quot;, &quot;Medium-high&quot;, &quot;Medium&quot;, &quot;Lower&quot;]">
-      <div class="t">Quick check · pick your role</div>
-      <div class="qk-chips" role="tablist"><button type="button" class="qk-chip on" data-i="0" data-r="93" data-a="Scheduling, data entry, meeting notes" data-b="Email drafts, document prep" data-c="Knowing who to call, setting priorities">Admin Assistant</button><button type="button" class="qk-chip" data-i="1" data-r="85" data-a="Reconciliations, data entry, standard reports" data-b="Tax research, variance notes" data-c="Advising clients, judgment calls">Accountant</button><button type="button" class="qk-chip" data-i="2" data-r="91" data-a="FAQ answers, ticket routing" data-b="Reply drafts, call summaries" data-c="Calming upset customers, tricky exceptions">Customer Service</button><button type="button" class="qk-chip" data-i="3" data-r="86" data-a="First drafts, product descriptions" data-b="Research, headline variants" data-c="Brand voice, ideas that need taste">Copywriter</button><button type="button" class="qk-chip" data-i="4" data-r="75" data-a="Data cleaning, routine dashboards" data-b="SQL drafts, chart ideas" data-c="Asking the right question, explaining findings">Data Analyst</button><button type="button" class="qk-chip" data-i="5" data-r="72" data-a="Boilerplate code, simple tests" data-b="Debugging, documentation" data-c="System design, product judgment">Software Developer</button><button type="button" class="qk-chip" data-i="6" data-r="68" data-a="Status reports, meeting notes" data-b="Plans, risk logs" data-c="Aligning people, making trade-offs">Project Manager</button><button type="button" class="qk-chip" data-i="7" data-r="65" data-a="CV screening, policy FAQs" data-b="Job posts, onboarding docs" data-c="Hard conversations, culture">HR Manager</button></div>
-      <div class="qk-out" aria-live="polite">
-        <div class="qk-score"><span class="qk-lab">AI risk</span><b class="qk-num">93%</b><span class="qk-lv">High</span><div class="qk-bar"><i style="width:93%"></i></div></div>
-        <ul class="qk-rows">
-          <li><b>Takes over</b><span class="qk-a">Scheduling, data entry, meeting notes</span></li>
-          <li><b>Helps with</b><span class="qk-b">Email drafts, document prep</span></li>
-          <li><b>Your edge</b><span class="qk-c">Knowing who to call, setting priorities</span></li>
-        </ul>
-      </div>
-      <div class="cc-foot"><div class="m">Scores come from the full test. Your real result also depends on your experience and how much you use AI.</div><a class="btn btn-lime qk-go" href="/career-risk-assessment.html">Get your full score in 2 min →</a></div>
-      <div class="tag">Orchestrate AI.<br>Don't compete with it.</div>
+  <section class="cc-quick" id="quick" data-lv="[&quot;High&quot;, &quot;Medium-high&quot;, &quot;Medium&quot;, &quot;Lower&quot;]">
+    <h2>Check your <em>role</em></h2>
+    <div class="qk-chips"><button type="button" class="qk-chip" aria-pressed="true" data-r="93" data-a="Scheduling, data entry, meeting notes" data-b="Email drafts, document prep" data-c="Knowing who to call, setting priorities">Admin Assistant</button><button type="button" class="qk-chip" aria-pressed="false" data-r="85" data-a="Reconciliations, data entry, standard reports" data-b="Tax research, variance notes" data-c="Advising clients, judgment calls">Accountant</button><button type="button" class="qk-chip" aria-pressed="false" data-r="91" data-a="FAQ answers, ticket routing" data-b="Reply drafts, call summaries" data-c="Calming upset customers, tricky exceptions">Customer Service</button><button type="button" class="qk-chip" aria-pressed="false" data-r="86" data-a="First drafts, product descriptions" data-b="Research, headline variants" data-c="Brand voice, ideas that need taste">Copywriter</button><button type="button" class="qk-chip" aria-pressed="false" data-r="75" data-a="Data cleaning, routine dashboards" data-b="SQL drafts, chart ideas" data-c="Asking the right question, explaining findings">Data Analyst</button><button type="button" class="qk-chip" aria-pressed="false" data-r="72" data-a="Boilerplate code, simple tests" data-b="Debugging, documentation" data-c="System design, product judgment">Software Developer</button><button type="button" class="qk-chip" aria-pressed="false" data-r="68" data-a="Status reports, meeting notes" data-b="Plans, risk logs" data-c="Aligning people, making trade-offs">Project Manager</button><button type="button" class="qk-chip" aria-pressed="false" data-r="65" data-a="CV screening, policy FAQs" data-b="Job posts, onboarding docs" data-c="Hard conversations, culture">HR Manager</button></div>
+    <div class="qk-out" aria-live="polite">
+      <div class="qk-score"><span>AI risk</span><b class="qk-num">93%</b><span class="qk-lv">High</span></div>
+      <dl class="qk-rows">
+        <div><dt>Takes over</dt><dd class="qk-a">Scheduling, data entry, meeting notes</dd></div>
+        <div><dt>Helps with</dt><dd class="qk-b">Email drafts, document prep</dd></div>
+        <div><dt>Your edge</dt><dd class="qk-c">Knowing who to call, setting priorities</dd></div>
+      </dl>
+    </div>
+    <div class="cc-foot"><p>The full test also counts your experience and how much you use AI.</p><a class="btn btn-lime" href="/career-risk-assessment.html">Get your full score</a></div>
+  </section>
+
+  <section id="how">
+    <h2>How it <em>works</em></h2>
+    <ol class="cc-grid cc-steps">
+      <li><h3>Take the test</h3><p>Free, 2 minutes. You get a risk score across 289 roles in 26 industries.</p></li>
+      <li><h3>Diagnostic Call</h3><p>50 minutes by video. We look at your role, your skills and what is changing in your field, and agree what to do first.</p></li>
+      <li><h3>Your plan</h3><p>Weekly coaching on your real work: which skill to build, which story to tell, and how to show it.</p></li>
+    </ol>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <p class="cc-lead">Everyone starts with the Diagnostic Call. Continue only if it helps.</p>
+    <div class="cc-grid">
+      <article class="cc-plan main">
+        <h3>Diagnostic Call</h3>
+        <p class="p">€49</p>
+        <p class="s">50 minutes, one-time</p>
+        <ul><li>Where you stand with AI</li><li>Your role's risks and openings</li><li>A clear next step, whether you continue or not</li><li>Written recap after the call</li></ul>
+        <a class="btn btn-lime" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book the Diagnostic Call</a>
+      </article>
+      <article class="cc-plan">
+        <h3>Monthly Career Coaching</h3>
+        <p class="p">From €300</p>
+        <p class="s">Per month</p>
+        <ul><li>Weekly 1:1 sessions on your real work</li><li>AI tools set up for your role</li><li>LinkedIn positioning</li><li>Written recap after every session</li></ul>
+        <a class="btn btn-line" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Start with the Diagnostic Call</a>
+      </article>
+      <article class="cc-plan">
+        <h3>Full Transformation</h3>
+        <p class="p">Custom</p>
+        <p class="s">Price agreed on your Diagnostic Call</p>
+        <ul><li>Everything in Monthly Career Coaching</li><li>Your career story and positioning</li><li>LinkedIn content plan</li></ul>
+        <a class="btn btn-line" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Start with the Diagnostic Call</a>
+      </article>
     </div>
   </section>
+
+<!-- reviews:career -->
+<link rel="stylesheet" href="/assets/reviews/reviews.css?v=7">
+  <section class="rv" id="reviews">
+    <h2>What clients <em>say</em></h2>
+    <p class="cc-lead">Preply, 5.0 from 9 reviews</p>
+    <div class="hc-grid">
+<figure class="hc-card l"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“I started this course without having a precise plan, but I felt that AI was the right direction and that it could help me develop new skills. Alessandro is truly amazing: talking to him is a breath of fresh air! In addition to explaining the topics clearly and concretely, he is a true guide in the world of AI. He really tries to understand where you are starting from and where you want to go, building a tailored path. For me, this approach is essential. I highly recommend him to anyone who wants to approach AI with method, curiosity, and a clear direction. Thank you, Alessandro!”</p></blockquote><button type="button" class="rv-more" data-close="Close">Read full review</button><figcaption class="rv-who"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#f3f1f6"/><circle cx="24" cy="18" r="6.5" fill="#121117"/><path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg><span><b>Bertoncello</b><small>Translated from Italian</small></span></figcaption></figure>
+<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Great experience! The classes have been very practical and help me ground AI ideas directly into my projects and real needs.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-harold.webp" alt="Harold" width="112" height="112" loading="lazy"><span><b>Harold</b><small>Translated from Spanish</small></span></figcaption></figure>
+<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro comes prepared with lesson plans and objectives for each session. Super detailed and thorough.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-grace.webp" alt="Grace" width="112" height="112" loading="lazy"><span><b>Grace</b><small>Student review</small></span></figcaption></figure>
+<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro was very helpful planning out my AI learning road-map which was very hard to do on my own.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-yousif.webp" alt="yousif" width="112" height="112" loading="lazy"><span><b>yousif</b><small>Student review</small></span></figcaption></figure>
+<figure class="hc-card m"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro is an absolute gentleman! He’s extremely polite, knowledgeable, and professional in everything he does. He takes the time to explain things clearly and makes every lesson enjoyable and informative. I really appreciate his patience and dedication. I would highly recommend Alessandro to anyone looking for a great tutor!”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-matthew.webp" alt="Matthew" width="112" height="112" loading="lazy"><span><b>Matthew</b><small>Student review</small></span></figcaption></figure>
+<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro is a very sociable and well-prepared person, capable of listening to expressed needs and guiding you throughout the journey.”</p></blockquote><figcaption class="rv-who"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#f3f1f6"/><circle cx="24" cy="18" r="6.5" fill="#121117"/><path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg><span><b>Enrico</b><small>Translated from Italian</small></span></figcaption></figure>
+<figure class="hc-card l"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“I’m taking a few minutes to write a review, something I rarely do, but I’m more than happy to do it for Alessandro. In my line of work, marketing, I’m contacted daily by professionals offering various services; often, upon evaluation, these turn out to be superficial: lots of talk but few tangible tools to take away. I met Alessandro through the Preply platform because I needed to learn how to use AI tools to create high-quality videos. I started from scratch. I took weekly lessons with Alessandro. He was incredibly skilled; after a series of sessions, he had me working independently. Alessandro is all about results rather than empty talk; while we established a great rapport right away, the lessons were focused and efficient, zero philosophizing and plenty of practical, hands-on application. He assessed both my starting level (which was virtually nil) and my specific needs, then designed a program that enabled me to achieve the goals I’d set. He taught me how to save money on AI by avoiding unnecessary subscriptions, and we worked through every detail, no matter how small. He was patient with me and structured a program that culminated in a professional video; I presented it at a major international conference in Milan, and it was a huge success. I’m now continuing my journey of mastering AI with him, tackling new goals.”</p></blockquote><button type="button" class="rv-more" data-close="Close">Read full review</button><figcaption class="rv-who"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#f3f1f6"/><circle cx="24" cy="18" r="6.5" fill="#121117"/><path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg><span><b>Francesco</b><small>Student review</small></span></figcaption></figure>
+<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro is very attentive to listening to the needs of his students, he is available and very knowledgeable. I absolutely recommend!”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-leonardo.webp" alt="Leonardo" width="112" height="112" loading="lazy"><span><b>Leonardo</b><small>Translated from Italian</small></span></figcaption></figure>
+<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Great work and great lesson.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-sam.webp" alt="Sam" width="112" height="112" loading="lazy"><span><b>Sam</b><small>Student review</small></span></figcaption></figure>
+    </div>
+    <div class="hc-foot"><button type="button" class="btn btn-line" id="hcMore" hidden>Show all 9 reviews</button><p class="rv-all"><a href="https://preply.com/en/tutor/7763657" target="_blank" rel="noopener" data-cta="career-reviews-preply">See them on Preply ↗</a></p></div>
+  </section>
+  <script src="/assets/reviews/reviews.js?v=7" defer></script>
+<!-- /reviews:career -->
 
   <section class="cc-road" id="roadmap">
     <iframe src="/career-roadmap-embed.html" title="Is your job safe from AI?" loading="lazy" scrolling="no"></iframe>
   </section>
 
-  <section id="how">
-    <div class="eyebrow">How it works</div>
-    <h2>Three steps. <em>No fluff.</em></h2>
-    <div class="cc-steps"><article class="cc-card"><span class="n">01</span><h3>Take the test</h3><p>Free, 2 minutes. Your risk score across 289 roles in 26 industries.</p></article><article class="cc-card"><span class="n">02</span><h3>Diagnostic Call · 49€</h3><p>50 minutes on video. We look at your role, your skills and what is changing in your field.</p><ul><li>Role vulnerability analysis</li><li>Skill-to-market matching</li><li>Immediate action items</li></ul></article><article class="cc-card"><span class="n">03</span><h3>Your plan, built with you</h3><p>Weekly coaching on your real work: which capability to build, which story to tell, and how to show it.</p></article></div>
-  </section>
-<!-- reviews:career -->
-<link rel="stylesheet" href="/assets/reviews/reviews.css?v=7">
-  <section class="rv" id="reviews">
-    <div class="eyebrow">Reviews · 5.0 on Preply from 9 students</div>
-    <h2>Happy <em>clients.</em></h2>
-    <div class="hc-grid">
-<figure class="hc-card l"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“I started this course without having a precise plan, but I felt that AI was the right direction and that it could help me develop new skills. Alessandro is truly amazing: talking to him is a breath of fresh air! In addition to explaining the topics clearly and concretely, he is a true guide in the world of AI. He really tries to understand where you are starting from and where you want to go, building a tailored path. For me, this approach is essential. I highly recommend him to anyone who wants to approach AI with method, curiosity, and a clear direction. Thank you, Alessandro!”</p></blockquote><button type="button" class="rv-more" data-close="Close">Read full review</button><figcaption class="rv-who"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#f3f1f6"/><circle cx="24" cy="18" r="6.5" fill="#121117"/><path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg><span><b>Bertoncello</b><small>Translated from Italian</small></span></figcaption></figure>
-<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro was very helpful planning out my AI learning road-map which was very hard to do on my own.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-yousif.webp" alt="yousif" width="112" height="112" loading="lazy"><span><b>yousif</b><small>Student review</small></span></figcaption></figure>
-<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Great work and great lesson.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-sam.webp" alt="Sam" width="112" height="112" loading="lazy"><span><b>Sam</b><small>Student review</small></span></figcaption></figure>
-<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro comes prepared with lesson plans and objectives for each session. Super detailed and thorough.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-grace.webp" alt="Grace" width="112" height="112" loading="lazy"><span><b>Grace</b><small>Student review</small></span></figcaption></figure>
-<figure class="hc-card m"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro is an absolute gentleman! He’s extremely polite, knowledgeable, and professional in everything he does. He takes the time to explain things clearly and makes every lesson enjoyable and informative. I really appreciate his patience and dedication. I would highly recommend Alessandro to anyone looking for a great tutor!”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-matthew.webp" alt="Matthew" width="112" height="112" loading="lazy"><span><b>Matthew</b><small>Student review</small></span></figcaption></figure>
-<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro is a very sociable and well-prepared person, capable of listening to expressed needs and guiding you throughout the journey.”</p></blockquote><figcaption class="rv-who"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#f3f1f6"/><circle cx="24" cy="18" r="6.5" fill="#121117"/><path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg><span><b>Enrico</b><small>Translated from Italian</small></span></figcaption></figure>
-<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Great experience! The classes have been very practical and help me ground AI ideas directly into my projects and real needs.”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-harold.webp" alt="Harold" width="112" height="112" loading="lazy"><span><b>Harold</b><small>Translated from Spanish</small></span></figcaption></figure>
-<figure class="hc-card l"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“I’m taking a few minutes to write a review, something I rarely do, but I’m more than happy to do it for Alessandro. In my line of work, marketing, I’m contacted daily by professionals offering various services; often, upon evaluation, these turn out to be superficial: lots of talk but few tangible tools to take away. I met Alessandro through the Preply platform because I needed to learn how to use AI tools to create high-quality videos. I started from scratch. I took weekly lessons with Alessandro. He was incredibly skilled; after a series of sessions, he had me working independently. Alessandro is all about results rather than empty talk; while we established a great rapport right away, the lessons were focused and efficient, zero philosophizing and plenty of practical, hands-on application. He assessed both my starting level (which was virtually nil) and my specific needs, then designed a program that enabled me to achieve the goals I’d set. He taught me how to save money on AI by avoiding unnecessary subscriptions, and we worked through every detail, no matter how small. He was patient with me and structured a program that culminated in a professional video; I presented it at a major international conference in Milan, and it was a huge success. I’m now continuing my journey of mastering AI with him, tackling new goals.”</p></blockquote><button type="button" class="rv-more" data-close="Close">Read full review</button><figcaption class="rv-who"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#f3f1f6"/><circle cx="24" cy="18" r="6.5" fill="#121117"/><path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg><span><b>Francesco</b><small>Student review</small></span></figcaption></figure>
-<figure class="hc-card s"><svg class="rv-stars" viewBox="0 0 116 20" role="img" aria-label="5 out of 5 stars"><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(0 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(24 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(48 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(72 0)"/><path d="M10 .8l2.5 6.2 6.7.4-5.1 4.3 1.6 6.5L10 14.6l-5.7 3.6 1.6-6.5L.8 7.4l6.7-.4z" transform="translate(96 0)"/></svg><blockquote cite="https://preply.com/en/tutor/7763657"><p>“Alessandro is very attentive to listening to the needs of his students, he is available and very knowledgeable. I absolutely recommend!”</p></blockquote><figcaption class="rv-who"><img src="/assets/reviews/preply-student-leonardo.webp" alt="Leonardo" width="112" height="112" loading="lazy"><span><b>Leonardo</b><small>Translated from Italian</small></span></figcaption></figure>
-    </div>
-    <p class="rv-all"><a href="https://preply.com/en/tutor/7763657" target="_blank" rel="noopener" data-cta="career-reviews-preply">See them on Preply ↗</a></p>
-  </section>
-  <script src="/assets/reviews/reviews.js?v=7" defer></script>
-<!-- /reviews:career -->
-
-  <section id="pricing">
-    <div class="eyebrow">Pricing</div>
-    <h2>Start with one call. <em>Continue only if it helps.</em></h2>
-    <div class="cc-plans"><article class="cc-card cc-plan hot"><span class="n">Diagnostic Call</span><div class="p">€49</div><span class="s">one-time · 50 min</span><ul><li>Where you stand with AI</li><li>Your role's risks and openings</li><li>A clear next step, whether you continue or not</li><li>Written recap after the call</li></ul><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book the Diagnostic Call →</a></article><article class="cc-card cc-plan"><span class="n">Monthly Career Coaching</span><div class="p">From €300</div><span class="s">per month</span><ul><li>Weekly 1:1 sessions on your real work</li><li>AI tools set up for your role</li><li>LinkedIn positioning</li><li>Written recap after every session</li></ul><a class="btn btn-lime" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Start with the Diagnostic →</a></article><article class="cc-card cc-plan"><span class="n">Full Transformation</span><div class="p">Custom</div><span class="s">defined in your diagnostic</span><ul><li>Everything in Monthly Career Coaching</li><li>Your career story and positioning</li><li>AI tool stack for your role</li><li>LinkedIn content plan</li></ul><a class="btn btn-lime" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Start with the Diagnostic →</a></article></div>
-  </section>
-
   <section class="cc-why">
     <div>
-      <div class="eyebrow">Why me</div>
-      <h2>I coach it because I <em>ship it.</em></h2>
-      <p>7 years building products and go-to-market systems where tech was heading next, from web3 launches to AI agents. I coach the way I work: small tests on real work, kept only if they help.</p>
-      <div class="cc-stats"><div><b>7+</b><span>years in AI, web3 and GTM</span></div><div><b>$25M</b><span>Series B GTM · LandVault</span></div><div><b>550k</b><span>organic video views</span></div><div><b>Top 10%</b><span>Replit and Lovable users</span></div></div>
+      <h2>I coach the way I <em>work</em></h2>
+      <p class="cc-lead">I've spent 7 years launching products built on new technology, from web3 to AI agents, and I'm in the top 10% of Replit and Lovable users. We run small tests on your real work and keep only what helps.</p>
+      <p class="cc-lead"><a href="/about.html">More about me</a></p>
     </div>
-    <blockquote class="cc-quote">"He has a proven ability to build relationships internally and externally and evangelise complex products to non-native stakeholders."<cite>— Sam Huber, CEO, LandVault</cite></blockquote>
+    <blockquote class="cc-quote">“He has a proven ability to build relationships internally and externally and evangelise complex products to non-native stakeholders.”<cite>Sam Huber, CEO, LandVault</cite></blockquote>
   </section>
 
   <section class="cc-faq">
-    <div class="eyebrow" style="margin-bottom:16px">Questions</div>
-    <details open><summary>Do I need to be technical?</summary><p>No. We work in plain language on your real job. If you can write an email, you can do this.</p></details><details><summary>What happens on the Diagnostic Call?</summary><p>A 50-minute video call. We go through your role, your skills and what is changing in your field. You leave with a written next step, whether we continue or not.</p></details><details><summary>Which languages?</summary><p>English, Spanish or Italian. I'm based in Barcelona and coach online worldwide.</p></details>
+    <h2>Before you <em>book</em></h2>
+    <div>
+    <details open><summary>Do I need to be technical?</summary><p>No. We work in plain language on your real job. If you can write an email, you can do this.</p></details>
+    <details><summary>What happens on the Diagnostic Call?</summary><p>A 50-minute video call. We go through your role, your skills and what is changing in your field. You leave with a written next step, whether we continue or not.</p></details>
+    <details><summary>Which languages?</summary><p>English, Spanish or Italian. I'm based in Barcelona and coach online worldwide.</p></details>
+    </div>
   </section>
 
   <div class="cc-final">
-    <h2>Know where you stand. <em>Today.</em></h2>
-    <p>2 minutes for the test. 50 minutes for a plan.</p>
-    <div class="cc-ctas"><a class="btn btn-lime" href="/career-risk-assessment.html">Take the 2-min test →</a><a class="btn btn-line" style="border-color:var(--cream);color:var(--cream)" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book the Diagnostic Call — 49€</a></div>
-    <a class="biz" href="/">Run a business? See how I help owners →</a>
+    <h2>Find out where you <em>stand</em></h2>
+    <div class="cc-ctas"><a class="btn btn-lime" href="/career-risk-assessment.html">Take the 2-min test</a><a class="btn btn-line" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener">Book the Diagnostic Call, €49</a></div>
+    <p><a href="/">Run a business? See how I help owners</a></p>
   </div>
 </div>
 </main>
@@ -359,7 +284,7 @@ gtag('js',new Date());gtag('config','AW-18591414066');
   <div class="foot-brand"><img src="/assets/aicoachalex-mark-96.webp" alt="" width="48" height="48" loading="lazy"><div><b>Alessandro Capezza</b><span>AI Coach · Barcelona</span></div></div>
   <nav aria-label="Footer"><a href="/ai-business-roadmap/">Business Roadmap</a><a href="/who-i-work-with/">Who I work with</a><a href="/ai-lessons-for-kids/">AI for Kids</a><a href="/ai-for-business-owners.html">AI for Business Owners</a><a href="/personal-ai-agent.html">Your Own AI</a><a href="/ai-video-course-booking.html">AI VideoGen</a><a href="/gpt-6-3-astra-course.html">GPT-6.3 Astra</a><a href="/ai-video-production.html">AI Video Production</a><a href="/voice-ai-agents.html">Voice AI Agents</a><a href="/personal-ai-setup.html">Personal AI Setup</a><a href="/120-prompts.html">120 Prompts</a><a href="/openclaw-ai-agent-setup.html">OpenClaw Agent Setup</a><a href="/blog/">Blog</a><a href="https://www.linkedin.com/in/alessandrocapezza/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/alexislimitless/" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/alexNomads" target="_blank" rel="noopener">X</a></nav>
   <p class="copy">Contact: aicoachalex@gmail.com</p>
-</div><p style="margin:10px 0 0;font-size:12.5px;opacity:.8"><a href="/privacy.html" data-privacy-link style="color:inherit">Privacy</a> · <a href="/privacy.html" style="color:inherit" onclick="if(window.acaConsentReset){acaConsentReset();return false}">Cookie settings</a></p>
+</div><p class="wrap foot-legal"><a href="/privacy.html" data-privacy-link style="color:inherit">Privacy</a> &nbsp; <a href="/privacy.html" style="color:inherit" onclick="if(window.acaConsentReset){acaConsentReset();return false}">Cookie settings</a></p>
 </footer>
 <!-- ============================================================
   BOOKING INTERSTITIAL — paste this whole block right before </body>
@@ -672,19 +597,6 @@ var ml=n.querySelectorAll('.sn-mob a');for(var i=0;i<ml.length;i++)ml[i].addEven
 })();
 </script>
 <script id="cta-track-js">(function(){if(window.__ctaTrack)return;window.__ctaTrack=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"",ev=null;if(h.indexOf("youcanbook.me")>-1)ev="click_booking";else if(h.indexOf("wa.me/")>-1)ev="click_whatsapp";else if(h.indexOf("t.me/")>-1)ev="click_telegram";if(!ev)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:ev,cta_page:location.pathname,cta_text:(a.textContent||"").trim().slice(0,80)});},true);})();</script>
-<script>
-(function(){var PAL={H:'#2b1d14',h:'#4a3426',S:'#d9a27c',s:'#b98060',e:'#1a1a1a',m:'#7a2e22',w:'#ffffff',T:'#141414'};
-var F=['...hHhHHhHHh....','..hHHHHHHHHHHh..','.hHHhHHHHHHhHHh.','.HHHHHHHHHHHHHH.','.HHHSSSSSSSSHHH.','.HHSSSSSSSSSSHH.','.HSShhSSSShhSSH.','sSSSeSSSSSSeSSSs','.SSSSSSssSSSSSS.','.SSSSSSssSSSSSS.','.SSSmwwwwwwmSSS.','..SSSmmmmmmSSS..','..sSSSSSSSSSSs..','...sSSSSSSSSs...','.....SSSSSS.....','..TTTTTTTTTTTT..'];
-var v=document.getElementById('ccVideo'),b=document.getElementById('ccSnd');if(v&&b)b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.play();}b.innerHTML=v.muted?'&#128263;':'&#128266;';b.setAttribute('aria-label',v.muted?'Sound on':'Sound off');});
-window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.data||!e.data.rmEmbedHeight)return;var f=document.querySelector('.cc-road iframe');if(f)f.style.height=(e.data.rmEmbedHeight+4)+'px';});
-(function(){var w=document.querySelector('.cc-quick');if(!w)return;var lv=JSON.parse(w.getAttribute('data-lv'));
-function lvl(r){return r>=85?lv[0]:r>=70?lv[1]:r>=55?lv[2]:lv[3]}
-w.querySelectorAll('.qk-chip').forEach(function(b){b.addEventListener('click',function(){w.querySelectorAll('.qk-chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var r=+b.dataset.r,o=w.querySelector('.qk-out');
-w.querySelector('.qk-num').textContent=r+'%';w.querySelector('.qk-lv').textContent=lvl(r);w.querySelector('.qk-bar i').style.width=r+'%';
-w.querySelector('.qk-a').textContent=b.dataset.a;w.querySelector('.qk-b').textContent=b.dataset.b;w.querySelector('.qk-c').textContent=b.dataset.c;
-o.classList.remove('qk-flash');void o.offsetWidth;o.classList.add('qk-flash');});});})();
-var c=document.getElementById('ccFace');if(!c)return;var x=c.getContext('2d');
-F.forEach(function(r,y){for(var i=0;i<r.length;i++){var k=PAL[r[i]];if(k){x.fillStyle=k;x.fillRect(i,y,1,1)}}});})();
-</script>
+<script src="/assets/career.js?v=1" defer></script>
 </body>
 </html>
