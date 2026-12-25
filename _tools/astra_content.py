@@ -297,7 +297,7 @@ X["it"] = dict(
     final_chk="Ho salvato l'anteprima finale e annotato come ricostruirla.",
     book_k="UNO A UNO　50 MINUTI · 49€", book_h="Portami la parte che <em>non ti convince.</em>",
     book_p="Un'auto che attraversa il muro. Una strada che sembra un giocattolo. Uno stacco che arriva mezzo secondo in ritardo. Porta il brief e una clip. Troveremo la prima cosa da sistemare e scriveremo un test che potrai ripetere. Ti mando il piano dopo la chiamata.",
-    book_cta="Prenota una chiamata di diagnosi · 49€ ↗",
+    book_cta="Prenota un\'analisi iniziale · 49€ ↗",
     src="Basato su <a href=\"https://x.com/woodxbt/status/2132507125611893195\">la guida di Wood per costruire mondi con Astra</a>. Night Road è un esercizio originale del corso. Vedi <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">la presentazione di OpenAI</a> e gli <a href=\"https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex\">obiettivi di Codex</a> (in inglese).",
     persist="/blog/gpt-6-3-astra-modalita-persistente-lavoro-lungo.it.html",
     img_alts=["Strada di montagna isometrica con un'auto da rally verde lime", "Illustrazione dei primi dieci minuti di setup", "Illustrazione dei livelli di sforzo", "Casa del pedaggio isometrica", "Illustrazione di un'inquadratura della strada di notte", "Illustrazione del controllo qualità"],

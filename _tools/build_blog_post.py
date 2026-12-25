@@ -79,11 +79,11 @@ CTA_TEXT = {
            "end_p": "Coaching individual: ponemos por escrito cómo funciona de verdad tu negocio, montamos tu espacio de IA con tus archivos y reglas reales y construimos la primera tarea que te devuelve horas.",
            "end_b": "Reservar diagnóstico de 49 € →", "end_2": "IA para dueños de negocio", "owners": "/ai-for-business-owners.es.html"},
     "it": {"early_h": "Vuoi che la tua attività compaia quando le persone lo chiedono a ChatGPT?",
-           "early_p": "In una chiamata di diagnosi da 49 € controlliamo cosa dicono oggi ChatGPT e gli altri assistenti IA sulla tua attività, e cosa correggere per primo.",
-           "early_b": "Prenota la chiamata di diagnosi da 49 € →",
+           "early_p": "In un\'analisi iniziale da 49 € controlliamo cosa dicono oggi ChatGPT e gli altri assistenti IA sulla tua attività, e cosa correggere per primo.",
+           "early_b": "Prenota l\'analisi iniziale da 49 € →",
            "end_h": "Fai in modo che l'IA descriva la tua attività come faresti tu.",
            "end_p": "Coaching individuale: mettiamo per iscritto come funziona davvero la tua attività, configuriamo il tuo spazio IA con i tuoi file e le tue regole reali e costruiamo il primo compito che ti restituisce ore.",
-           "end_b": "Prenota la diagnosi da 49 € →", "end_2": "IA per titolari d'azienda", "owners": "/ai-for-business-owners.it.html"},
+           "end_b": "Prenota l\'analisi iniziale da 49 € →", "end_2": "IA per titolari d'azienda", "owners": "/ai-for-business-owners.it.html"},
 }
 
 

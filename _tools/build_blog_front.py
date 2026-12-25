@@ -131,7 +131,7 @@ T = {
         "sub_text": "Le notizie IA della settimana che contano, e cosa farne. Una email a settimana, niente spam.",
         "sub_ph": "tu@email.com", "sub_btn": "Iscriviti", "sub_ok": "Fatto! La prima email arriva la settimana prossima.",
         "sub_bad": "Questa email non sembra corretta.",
-        "book": "Vuoi aiuto per metterlo in pratica? Prenota una call di diagnosi",
+        "book": "Vuoi aiuto per metterlo in pratica? Prenota un\'analisi iniziale",
         "blog_name": "Ask the Machine",
     },
 }
