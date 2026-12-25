@@ -382,5 +382,9 @@
  "ai-receptionist-law-firms": {
   "es": "recepcionista-ia-despachos-abogados",
   "it": "segreteria-ai-studi-legali"
+ },
+ "ai-agents-go-off-task-set-limits": {
+  "es": "agentes-ia-se-desvian-de-la-tarea-como-poner-limites",
+  "it": "agenti-ia-fuori-compito-come-mettere-limiti"
  }
 }
