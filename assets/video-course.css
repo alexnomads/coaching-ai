@@ -1,0 +1,17 @@
+/* AI video course page: layout added on top of the page's own styles. */
+h2{max-width:26ch}
+.hero-bg .guide-strip{display:inline-block;margin-top:18px;padding:0;border:0;background:none;backdrop-filter:none;text-decoration:underline;text-underline-offset:3px}
+.sec-sub{margin-bottom:28px}
+.case-row{display:grid;grid-template-columns:3fr 2fr;gap:24px;align-items:center;margin-top:24px}
+.case-video{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;display:block}
+.case-title{margin:0 0 12px;line-height:1.2}
+.case-body{margin:0 0 12px}
+.case-body:last-child{margin-bottom:0}
+.vr-tools b,.vr-plat .tool-name{color:var(--ink)}
+.vc-body .vc-tag:not(.start){border:0;padding:0;border-radius:0}
+.vc-more{margin-top:24px;background:none;cursor:pointer}
+.vc-more[hidden]{display:none}
+.vc-grid.short .vc-card:nth-child(n+7){display:none}
+@media(max-width:860px){.case-row{grid-template-columns:1fr}}
+@media(max-width:560px){.vc-grid.short .vc-card:nth-child(n+5){display:none}}
+.footer-tagline{color:rgba(248,246,241,.72)}
