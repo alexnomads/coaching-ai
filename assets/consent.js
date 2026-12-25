@@ -96,6 +96,14 @@
     }
   }
 
+  /* Free next step inside a blog post. */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-free]');
+    if (a) (window.dataLayer = window.dataLayer || []).push({
+      event: 'click_free_step', cta_page: location.pathname, cta_target: a.getAttribute('href'), cta_id: a.dataset.free
+    });
+  }, true);
+
   var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
   var T = {
     en: { t: 'Analytics and ad cookies (Google, Meta), only if you agree.',
