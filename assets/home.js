@@ -53,6 +53,112 @@
     });
   }
 
+  // Owner case film: muted motion when it is on screen, sound only after a tap.
+  // The sound tap restarts from the beginning so no narration is missed.
+  var caseWrap = document.getElementById('inside-video');
+  var caseSound = document.getElementById('ownerCaseSound');
+  if (caseWrap && caseSound) {
+    var casePlayer = null, caseReady = false, caseVisible = false;
+    var caseSoundOn = false, caseUserPaused = false, caseExpectPause = false;
+    var caseApiLoading = false, caseSoundQueued = false;
+    var caseReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var casePlayMuted = function () {
+      if (!caseReady || !caseVisible || caseSoundOn || caseUserPaused || caseReduced) return;
+      casePlayer.mute();
+      casePlayer.playVideo();
+    };
+    var casePause = function () {
+      if (!caseReady) return;
+      caseExpectPause = true;
+      casePlayer.pauseVideo();
+    };
+    var caseStartWithSound = function () {
+      if (!caseReady) { caseSoundQueued = true; caseLoadApi(); return; }
+      caseSoundOn = true;
+      caseUserPaused = false;
+      casePlayer.unMute();
+      casePlayer.seekTo(0, true);
+      casePlayer.playVideo();
+      caseSound.textContent = 'Sound on';
+      caseSound.setAttribute('aria-pressed', 'true');
+    };
+    var caseLoadApi = function () {
+      if (caseApiLoading || casePlayer) return;
+      caseApiLoading = true;
+      var previous = window.onYouTubeIframeAPIReady;
+      window.onYouTubeIframeAPIReady = function () {
+        if (previous) previous();
+        casePlayer = new window.YT.Player('ownerCasePlayer', {
+          host: 'https://www.youtube-nocookie.com',
+          videoId: '_Bpn34IIRq4',
+          playerVars: { autoplay: 0, controls: 1, playsinline: 1, rel: 0 },
+          events: {
+            onReady: function () {
+              caseReady = true;
+              casePlayer.getIframe().title = 'Italy events company: quotes and briefs 85 to 90 percent automated';
+              casePlayer.mute();
+              if (caseSoundQueued) { caseSoundQueued = false; caseStartWithSound(); }
+              else casePlayMuted();
+            },
+            onStateChange: function (e) {
+              if (e.data === window.YT.PlayerState.ENDED && !caseSoundOn && caseVisible && !caseReduced) {
+                casePlayer.seekTo(0, true);
+                casePlayer.playVideo();
+              } else if (e.data === window.YT.PlayerState.ENDED && caseSoundOn) {
+                caseSound.textContent = 'Watch again with sound';
+              } else if (e.data === window.YT.PlayerState.PAUSED) {
+                if (caseExpectPause) caseExpectPause = false;
+                else if (caseVisible) caseUserPaused = true;
+              } else if (e.data === window.YT.PlayerState.PLAYING) {
+                caseExpectPause = false;
+              }
+            }
+          }
+        });
+      };
+      var tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(tag);
+    };
+
+    if ('IntersectionObserver' in window) {
+      var caseObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) caseLoadApi();
+          if (entry.intersectionRatio >= 0.55) {
+            caseVisible = true;
+            casePlayMuted();
+          } else {
+            caseVisible = false;
+            casePause();
+          }
+        });
+      }, { threshold: [0, 0.55], rootMargin: '200px 0px' });
+      caseObserver.observe(caseWrap);
+    } else {
+      caseVisible = true;
+      caseLoadApi();
+    }
+
+    caseSound.addEventListener('click', function () {
+      if (caseSoundOn && caseReady && !casePlayer.isMuted()) {
+        caseSoundOn = false;
+        casePlayer.mute();
+        caseSound.textContent = 'Watch with sound';
+        caseSound.setAttribute('aria-pressed', 'false');
+        casePlayMuted();
+      } else {
+        caseStartWithSound();
+      }
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) casePause();
+      else if (caseSoundOn && caseReady && caseVisible && !caseUserPaused) casePlayer.playVideo();
+      else casePlayMuted();
+    });
+  }
+
   // The roadmap frame reports its own height.
   window.addEventListener('message', function (e) {
     if (e.origin !== location.origin || !e.data || !e.data.rmEmbedHeight) return;
