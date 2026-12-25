@@ -119,6 +119,6 @@ FAQ = {
  "it": [("Servono competenze tecniche?", "No. La maggior parte dei miei clienti non ne ha. Lavoriamo in parole semplici sui tuoi file, senza codice."),
   ("I dati della mia azienda sono al sicuro?", "Tutto viene costruito nei tuoi account, quindi i tuoi file restano in strumenti che controlli tu. Prima di collegare qualsiasi cosa concordiamo cosa può leggere l'IA, controlliamo le impostazioni di privacy dello strumento e lasciamo fuori ciò che non vuoi condividere."),
   ("Quali strumenti usi?", "Partiamo da quello che paghi già: Google Workspace o Microsoft 365, ChatGPT, Claude, il tuo software di contabilità o di gestione lavori e i fogli di calcolo. Aggiungo uno strumento solo quando serve davvero."),
-  ("Cosa succede dopo la call diagnostica?", "Ricevi un riepilogo scritto con il primo processo da sistemare e un prossimo passo chiaro. Se prosegui con uno sprint o la partnership mensile entro 7 giorni, i 49€ vengono scalati per intero. Se no, il riepilogo resta tuo."),
+  ("Cosa succede dopo l\'analisi iniziale?", "Ricevi un riepilogo scritto con il primo processo da sistemare e un prossimo passo chiaro. Se prosegui con uno sprint o la partnership mensile entro 7 giorni, i 49€ vengono scalati per intero. Se no, il riepilogo resta tuo."),
   ("E se l'IA non fosse la risposta?", "Te lo dirò. A volte la soluzione è un processo più semplice, un'agenzia o un'assunzione, e la call serve proprio a capirlo.")],
 }

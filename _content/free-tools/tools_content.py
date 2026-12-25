@@ -5,7 +5,7 @@ UI = {
  "es": dict(priv="Gratis y sin registro. Lo que escribes se queda en tu navegador.", missing="Preguntas por responder: {n}.", copied="Copiado", prompt="Lleva este resultado a tu asistente de IA", none="Ninguna respuesta débil",
             more="Lee, construye, reserva", article="Lee la guía", code="Mira el código en GitHub", all="Todas las herramientas gratuitas de IA", book="Reserva el diagnóstico de 49€", about="Por Alessandro Capezza, AI Coach Alex"),
  "it": dict(priv="Gratis e senza registrazione. Quello che scrivi resta nel tuo browser.", missing="Domande ancora senza risposta: {n}.", copied="Copiato", prompt="Porta questo risultato al tuo assistente IA", none="Nessuna risposta debole",
-            more="Leggi, costruisci, prenota", article="Leggi la guida", code="Guarda il codice su GitHub", all="Tutti gli strumenti IA gratuiti", book="Prenota la diagnosi da 49€", about="Di Alessandro Capezza, AI Coach Alex"),
+            more="Leggi, costruisci, prenota", article="Leggi la guida", code="Guarda il codice su GitHub", all="Tutti gli strumenti IA gratuiti", book="Prenota l\'analisi iniziale da 49€", about="Di Alessandro Capezza, AI Coach Alex"),
 }
 P_END = {
  "en": "Ask me up to five questions before you answer. Say what you don't know. Don't invent numbers or facts about my business.",

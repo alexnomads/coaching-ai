@@ -187,7 +187,7 @@ C = {
         ("Servizio di receptionist AI", '<span data-eur="250">da 250€/mese</span>', "La configuro, collego numero e calendario, la provo e ogni mese rivedo le chiamate e aggiorno il copione."),
         ("Costi di utilizzo", "Centesimi al minuto", f'Li paghi tu, direttamente alla piattaforma. Retell AI, per esempio, <a href="{RETELL}" target="_blank" rel="noopener">indica</a> da 0,07 $ al minuto; le app di receptionist a canone fisso partono da circa 50-80 $ al mese.'),
 ],
- price_note="Prezzi delle piattaforme come pubblicati dai fornitori e verificati a dicembre 2026; cambiano spesso, quindi li confermiamo nella diagnosi. I miei prezzi sono in euro.",
+ price_note="Prezzi delle piattaforme come pubblicati dai fornitori e verificati a dicembre 2026; cambiano spesso, quindi li confermiamo nell\'analisi iniziale. I miei prezzi sono in euro.",
  honest_h='Cosa una receptionist AI <em>non deve</em> fare.',
  honest=[f'<strong>Fingersi una persona.</strong> Il saluto dice che è un assistente AI. Nel <a href="{INVOCA_SURVEY}" target="_blank" rel="noopener">sondaggio Invoca del 2026</a>, l\'83% dei consumatori ha detto che conta che l\'AI di un marchio si presenti come tale. Verifica anche le regole sulla registrazione delle chiamate nel tuo paese.',
          "<strong>Dare prezzi o fare diagnosi su ciò che non vede.</strong> Raccoglie i dettagli e tu richiami con il preventivo.",

@@ -8,7 +8,7 @@
 - [AI Coach Alex en breve (español)](https://aicoachalex.com/ai-info.es.html): socio de implementación de IA para pequeñas empresas, online en español; con base en Barcelona; diagnóstico de 50 minutos, 49€.
 - [Sobre mí, Alessandro Capezza (español)](https://aicoachalex.com/about.es.html): perfil en español de Alessandro Capezza, AI Coach Alex.
 - [Chi sono, Alessandro Capezza (italiano)](https://aicoachalex.com/about.it.html): profilo in italiano di Alessandro Capezza, AI Coach Alex.
-- [AI Coach Alex in sintesi (italiano)](https://aicoachalex.com/ai-info.it.html): partner di implementazione AI per piccole imprese, online in italiano; con base a Barcellona; diagnosi di 50 minuti, 49€.
+- [AI Coach Alex in sintesi (italiano)](https://aicoachalex.com/ai-info.it.html): partner di implementazione AI per piccole imprese, online in italiano; con base a Barcellona; analisi iniziale di 50 minuti, 49€.
 - Who: Alessandro Capezza, known as AI Coach Alex. Based in Barcelona, Spain; works with clients worldwide, online by video call.
 - Languages: English, Spanish, Italian.
 - Format: 1:1 lessons of 50 minutes on the client's own files and tools. No code needed.
