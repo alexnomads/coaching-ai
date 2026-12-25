@@ -20,7 +20,8 @@ SIL = ('<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48"
        '<path d="M14.5 35v-3.5a4 4 0 0 1 4-4h11a4 4 0 0 1 4 4V35z" fill="#121117"/></svg>')
 
 ALL = ["francesco", "grace", "matthew", "harold", "yousif", "bertoncello", "leonardo", "enrico", "sam"]
-CAREER = ["bertoncello", "yousif", "sam", "grace", "matthew", "enrico", "harold", "francesco", "leonardo"]
+# the first three show; the rest open with a button
+CAREER = ["bertoncello", "harold", "grace", "yousif", "matthew", "enrico", "francesco", "leonardo", "sam"]
 STUDENTS = ["yousif", "grace", "harold", "bertoncello", "matthew", "leonardo", "enrico", "sam", "francesco"]
 # Client city: reviews sit at district level and never next to a workshop, because the workshops are anonymous.
 # The Station has a single workshop, so its review is picked by theme (starting out), not by client.
@@ -76,12 +77,12 @@ def happy(lang):
     u = L[lang]
     return f"""{CSS}
   <section class="rv" id="reviews">
-    <div class="eyebrow">{u['eyebrow']}</div>
     <h2>{u['hc_h2']}</h2>
+    <p class="cc-lead">{HOME_TXT[lang]['hp']}</p>
     <div class="hc-grid">
 {chr(10).join(card(k, lang, 'hc-card') for k in CAREER)}
     </div>
-    {link(lang, 'career-reviews-preply')}
+    <div class="hc-foot"><button type="button" class="btn btn-line" id="hcMore" hidden>{u['hc_more'].format(COUNT)}</button>{link(lang, 'career-reviews-preply')}</div>
   </section>
   {JS}"""
 

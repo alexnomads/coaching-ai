@@ -55,17 +55,17 @@ L = {
    more="Read full review", close="Close", prev="Previous review", next="Next review", carousel="Student reviews",
    eyebrow=f"Reviews · 5.0 on Preply from {COUNT} students", h2="What my students <em>say.</em>",
    lead="Every review from my Preply profile, in full.", all="See them on Preply",
-   hc_h2="Happy <em>clients.</em>"),
+   hc_h2="What clients <em>say</em>", hc_more="Show all {} reviews"),
  "es": dict(label="Reseña de estudiante", tr="traducida del {}", stars="5 de 5 estrellas", bubble=("Doy clases de", "IA"),
    more="Leer la reseña completa", close="Cerrar", prev="Reseña anterior", next="Reseña siguiente", carousel="Reseñas de estudiantes",
    eyebrow=f"Reseñas · 5,0 en Preply de {COUNT} estudiantes", h2="Qué dicen mis <em>estudiantes.</em>",
    lead="Todas las reseñas de mi perfil de Preply, completas.", all="Verlas en Preply",
-   hc_h2="Clientes <em>satisfechos.</em>"),
+   hc_h2="Qué dicen los <em>clientes</em>", hc_more="Ver las {} reseñas"),
  "it": dict(label="Recensione studente", tr="tradotta dall’{}", stars="5 stelle su 5", bubble=("Do lezioni di", "AI"),
    more="Leggi la recensione completa", close="Chiudi", prev="Recensione precedente", next="Recensione successiva", carousel="Recensioni degli studenti",
    eyebrow=f"Recensioni · 5,0 su Preply da {COUNT} studenti", h2="Cosa dicono i miei <em>studenti.</em>",
    lead="Tutte le recensioni del mio profilo Preply, complete.", all="Vedile su Preply",
-   hc_h2="Clienti <em>soddisfatti.</em>"),
+   hc_h2="Cosa dicono i <em>clienti</em>", hc_more="Mostra tutte le {} recensioni"),
 }
 def label(key, lang):
     r = REVIEWS[key]; u = L[lang]
