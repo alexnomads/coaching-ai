@@ -108,8 +108,8 @@ def google_card(r, lang):
 def home(lang):
     u, t = L[lang], HOME_TXT[lang]
     return f"""{CSS}
-<section class="flow rv rv-home" id="reviews" data-video-label="{t['vid']}" data-wall="cream" data-nav="light" aria-label="{u['carousel']}">
-  <div class="rv-head"><p class="rv-eye">{t['eye'].replace(' — ', '<br>')}</p><h2>{t['h2']}</h2></div>
+<section class="rv rv-home" id="reviews" data-video-label="{t['vid']}" data-nav="light" aria-label="{u['carousel']}">
+  <div class="rv-head"><h2>{t['h2']}</h2></div>
   <h3 class="rv-src">{t['hp']}</h3>
   <div class="rv-trio">
 {chr(10).join(card(k, lang, 'rv-card') for k in HOME)}
@@ -135,7 +135,7 @@ def faq(lang):
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ[lang]]}
     items = "\n".join(f'    <details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(FAQ[lang]))
-    return f"""<section class="flow rv rv-faq" id="faq" data-wall="cream" data-nav="light">
+    return f"""<section class="rv rv-faq" id="faq" data-nav="light">
   <div class="rv-faq-in">
     <h2>{FAQ_H[lang]}</h2>
     <div>
@@ -208,9 +208,9 @@ def main():
             return s
         edit(f, hub)
     for lang, f in (("en", "index.html"), ("es", "index.es.html"), ("it", "index.it.html")):
-        edit(f, lambda s: put(put(put(s, "home", home(lang), r'<section class="plans flow".*?</section>'),
-                                  "proof", proof(lang), r'<a [^>]*class="btn-hero">.*?</a>'),
-                              "faq", faq(lang), r'<section class="scene s-quiz".*?</section>'))
+        edit(f, lambda s: put(put(put(s, "home", home(lang), r'<section class="sec pricing".*?</section>'),
+                                  "proof", proof(lang), r'<p class="hero-text">.*?</div>'),
+                              "faq", faq(lang), r'<section class="sec about.*?</section>'))
     edit("ai-video-course-booking.html", lambda s: put(
         s, "video", CSS + '\n<div class="rv rv-one">' + card("francesco", "en", "rv-card") + "</div>\n" + JS,
         r'<div class="wrap final-cta" id="book">.*?<div class="cta-row">.*?</div>'))
