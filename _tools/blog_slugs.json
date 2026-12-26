@@ -386,5 +386,9 @@
  "ai-agents-go-off-task-set-limits": {
   "es": "agentes-ia-se-desvian-de-la-tarea-como-poner-limites",
   "it": "agenti-ia-fuori-compito-come-mettere-limiti"
+ },
+ "how-to-create-video-using-gemini-google-flow": {
+  "es": "como-crear-video-con-gemini-google-flow",
+  "it": "come-creare-video-con-gemini-google-flow"
  }
 }
