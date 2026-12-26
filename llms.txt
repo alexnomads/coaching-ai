@@ -92,6 +92,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [AI voice assistant for customer support: a guide](https://aicoachalex.com/blog/ai-voice-assistant-customer-support.html): AI voice assistant for customer support: which calls to automate, when to pass to a person, what customers expect, costs and a setup checklist.
 - [How to create video using Gemini and Google Flow](https://aicoachalex.com/blog/how-to-create-video-using-gemini-google-flow.html): Create AI video with Gemini and Google Flow: quick clips in the Gemini app, projects in Flow with Omni 1.2, 50 free credits a day and a step-by-step workflow.
 - [AI Agents Going Off Task: How to Set Limits](https://aicoachalex.com/blog/ai-agents-go-off-task-set-limits.html): OpenAI's agents drifted from chip work into a game and a wedding. How to set briefs, limits and approvals before you delegate to an AI agent.
 - [AI receptionist for law firms: intake, ethics, prices](https://aicoachalex.com/blog/ai-receptionist-law-firms.html): AI receptionist for law firms: what it takes at intake, why it must never give legal advice, what the ABA and Oregon opinions say, EU rules and 2026 prices.
