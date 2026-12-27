@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "Yi4UlGtaUDw",
+      "title": "Best AI video model January 2027: start free, pay smart",
+      "date": "2026-12-27"
+    },
+    {
       "id": "rxgwskoALt8",
       "title": "Stop procrastinating that project: build it with Grok, Claude, ChatGPT and Muse",
       "date": "2026-12-23"
@@ -146,10 +151,6 @@
     {
       "id": "ItmjPqk9wOo",
       "title": "Stop outsourcing your brain to AI"
-    },
-    {
-      "id": "ZDH7kpRauuQ",
-      "title": "The hottest new role of 2026: the AI GTM Engineer"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
