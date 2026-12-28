@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "V2SOJ3EtA0M",
+      "title": "LAW STUDENTS, January exam, 300 pages, zero memory?",
+      "date": "2026-12-28"
+    },
+    {
       "id": "Yi4UlGtaUDw",
       "title": "Best AI video model January 2027: start free, pay smart",
       "date": "2026-12-27"
@@ -147,10 +152,6 @@
     {
       "id": "jiGIKTKnf-I",
       "title": "Your competitor market research, always on, one prompt away"
-    },
-    {
-      "id": "ItmjPqk9wOo",
-      "title": "Stop outsourcing your brain to AI"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
