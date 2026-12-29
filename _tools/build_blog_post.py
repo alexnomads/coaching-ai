@@ -42,11 +42,13 @@ NO_UTM = ("aicoachalex.com", "youcanbook.me", "linkedin.com/in/alessandrocapezza
 
 
 def add_utm(article, slug):
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from check_amazon_links import is_amazon
     from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
     def tag(match):
         url = html.unescape(match.group(2))
-        if any(d in url.lower() for d in NO_UTM):
+        if any(d in url.lower() for d in NO_UTM) or is_amazon(url):  # Amazon links carry only ?tag=
             return match.group(0)
         p = urlsplit(url)
         q = [kv for kv in parse_qsl(p.query, keep_blank_values=True) if not kv[0].startswith("utm_")]

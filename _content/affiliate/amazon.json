@@ -1,0 +1,13 @@
+{
+  "_readme": "Source of truth for Amazon affiliate links. Rules: _content/affiliate/AMAZON.md. Checked by _tools/check_amazon_links.py on every push.",
+  "stores": {
+    "www.amazon.it": ["aicoachalex-21"]
+  },
+  "link_for_language": {
+    "en": {"store": "www.amazon.it", "tag": "aicoachalex-21"},
+    "es": {"store": "www.amazon.it", "tag": "aicoachalex-21"},
+    "it": {"store": "www.amazon.it", "tag": "aicoachalex-21"}
+  },
+  "planned_tags_not_active": ["aicoachalex-en-21", "aicoachalex-es-21", "aicoachalex-it-21"],
+  "products": []
+}

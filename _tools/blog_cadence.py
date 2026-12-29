@@ -28,6 +28,8 @@ def main(argv):
     wd = DAYS[d.weekday()]
     ok = wd in days
     print(f"{'POST' if ok else 'SKIP'} {n}/week {wd}")
+    if ok:
+        print("Amazon links (optional): if today's story involves a product readers may buy, follow _content/affiliate/AMAZON.md")
     return 0 if ok else 1
 
 if __name__ == "__main__":

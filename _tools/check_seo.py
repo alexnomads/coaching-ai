@@ -22,6 +22,7 @@ Rules it enforces (each one maps to a Google Search Console "not indexed" reason
      (see _tools/seo_image_names.py for the rule and the helper), and every <img> has alt text.
      Applies to every blog post except the ones listed in _tools/legacy_image_names.txt (older posts still to be
      renamed; remove a line once its post is fixed, never add new posts to it).
+  8. Amazon affiliate links: format, tag, confirmed product, disclosure (_tools/check_amazon_links.py).
 """
 import urllib.parse
 import collections
@@ -35,6 +36,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "_tools"))
 from seo_image_names import name_problem  # noqa: E402
+from check_amazon_links import load as amazon_config, page_problems as amazon_problems  # noqa: E402
 
 LEGACY_IMAGE_PAGES = {l.strip() for l in (ROOT / "_tools/legacy_image_names.txt").read_text().splitlines()
                       if l.strip() and not l.startswith("#")} if (ROOT / "_tools/legacy_image_names.txt").exists() else set()
@@ -190,6 +192,7 @@ def main():
                 inbound[t] += 1
 
     problems = []
+    amazon_cfg = amazon_config()
     indexable = {}
     for url, (rel, p, html) in sorted(pages.items()):
         head = head_of(html)
@@ -222,6 +225,7 @@ def main():
         if re.search(r"\.(es|it)\.html$|^(es|it)/", rel) and "hreflang=" not in head:
             problems.append(f"{rel}: ES/IT page without hreflang alternates")
         problems.extend(image_problems(rel, html))
+        problems.extend(amazon_problems(rel, html, amazon_cfg))
         sp = share_image_problem(rel, html)
         if sp:
             problems.append(sp)

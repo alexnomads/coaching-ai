@@ -41,6 +41,8 @@ Alessandro Capezza, AI Coach Alex (aicoachalex.com). Writes in first person.
 - AI VideoGen: /ai-video-course-booking.html · 120 Prompts: /120-prompts.html · AI for Your Finances: /ai-for-your-finances.html
 - AI for Business Owners: /ai-for-business-owners.html · AI for Kids: /ai-lessons-for-kids/ · Who I Work With: /who-i-work-with/
 - Career Risk Quiz (free): /career-risk-assessment.html · Blog: /blog/
+- Amazon affiliate products (optional, blog only): ask whether the reader would want to buy something this article mentions.
+  If so, follow _content/affiliate/AMAZON.md. It also lists product guide ideas for a week when no strategy idea is strong.
 All site links are on https://aicoachalex.com. On LinkedIn put links in the first comment, not the post body.
 
 ## 4. Story bank (real, anonymised; reuse, recombine, never embellish numbers)
