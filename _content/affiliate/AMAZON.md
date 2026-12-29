@@ -39,7 +39,7 @@ microphones...). Most news and strategy posts need none. Never bend an article a
 - Never claim Alessandro tested or owns a product unless he said so. Say what a pick is based on. Include who should not buy it.
 
 ## Product guide ideas (buying intent, AI-related)
-1. Best mini PC to run local LLMs in 2027 (scheduled 30 Dec 2026)
+1. Best mini PC to run local LLMs in 2027 (first weekly guide, 30 Dec 2026)
 2. Best graphics card for local AI by memory size (16, 24, 32 GB)
 3. Mac mini or Windows mini PC for local AI
 4. Microphones for dictation, voice AI and AI meeting notes
@@ -47,3 +47,9 @@ microphones...). Most news and strategy posts need none. Never bend an article a
 6. External SSDs for storing local models
 7. Creator kit for AI avatars and videos: camera, light, microphone
 8. Home server kit for a 24/7 AI agent
+
+## Automation log (checked by the weekly task)
+Goal: direct product links with no work for Alessandro. Only official routes: Amazon's own API or tools, or a connector Amazon allows.
+No proxies, scrapers, caches or other ways around a block.
+- 29 Dec 2026: Amazon pages are blocked for Claude's browser; another agent got an Amazon.it error page. Search links are the default.
+- 29 Dec 2026: Creators API needs an accepted Associates account and 10 qualifying sales in the past 30 days. To review in 2027.
