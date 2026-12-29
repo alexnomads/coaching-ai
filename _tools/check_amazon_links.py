@@ -41,15 +41,16 @@ def page_problems(rel, page, cfg):
         p, why = urlsplit(url), []
         asin = re.fullmatch(r"/dp/([A-Z0-9]{10})", p.path)
         q = parse_qsl(p.query, keep_blank_values=True)
-        tag = q[0][1] if len(q) == 1 and q[0][0] == "tag" else None
-        if p.scheme != "https" or p.fragment or not asin or not tag or url.count("?") != 1:
-            why.append("must be https://<store>/dp/<ASIN>?tag=<TAG> and nothing else")
+        search = p.path == "/s" and [k for k, _ in q] == ["k", "tag"] and len(q[0][1].split()) >= 2
+        tag = q[-1][1] if search or [k for k, _ in q] == ["tag"] else None
+        if p.scheme != "https" or p.fragment or not (asin or search) or not tag or url.count("?") != 1:
+            why.append("must be https://<store>/dp/<ASIN>?tag=<TAG> or https://<store>/s?k=<exact+model>&tag=<TAG>")
         else:
             if tag not in cfg["stores"].get(p.hostname, []):
                 why.append(f"tag {tag} is not active on {p.hostname}")
             elif not want or (p.hostname, tag) != (want["store"], want["tag"]):
                 why.append(f"wrong store or tag for a page in '{lang}'")
-            if p.hostname not in products.get(asin.group(1), {}).get("confirmed", {}):
+            if asin and p.hostname not in products.get(asin.group(1), {}).get("confirmed", {}):
                 why.append(f"ASIN {asin.group(1)} is not confirmed on {p.hostname}")
         rel_attr = re.search(r'\brel=["\']([^"\']*)', a.group(0))
         if "sponsored" not in (rel_attr.group(1).split() if rel_attr else []):
