@@ -20,6 +20,8 @@ def share_image(article_html, fallback):
     p = ROOT / src.lstrip("/")
     if p.suffix.lower() in (".jpg", ".jpeg", ".png"):
         return src
+    if p.suffix.lower() == ".svg" and p.with_suffix(".jpg").exists():  # pre-rendered raster copy
+        return src[: -len(p.suffix)] + ".jpg"
     from PIL import Image  # pip install pillow
     out = p.with_suffix(".jpg")
     Image.open(p).convert("RGB").save(out, "JPEG", quality=86, optimize=True, progressive=True)
