@@ -4,9 +4,13 @@ Optional, not a must. Add Amazon links only where a reader would really want to 
 microphones...). Most news and strategy posts need none. Never bend an article around a product.
 
 ## Link format
-`https://www.amazon.it/dp/ASIN?tag=TAG`
+1. Default, fully automatic: a tagged search for the exact model, `https://www.amazon.it/s?k=GMKtec+EVO-X2+128GB&tag=TAG`
+   (`&amp;` in HTML). Needs no ASIN and nothing from Alessandro. Exactly two parameters, `k` then `tag`.
+   `k` = brand + model + memory or size, for a product whose name and specs you read on the maker's own page.
+   Link text says it is a search: "Search for the GMKtec EVO-X2 on Amazon". Never say it is in stock there.
+2. `https://www.amazon.it/dp/ASIN?tag=TAG`, only for a product already confirmed in amazon.json.
 - Take store, tag and ASIN from `_content/affiliate/amazon.json`. Never type them from memory.
-- Exactly one parameter, `tag`. No ref, qid, sr, keywords, utm_*. The build script leaves Amazon links without UTMs.
+- No other parameters: no ref, qid, sr, keywords, utm_*. The build script leaves Amazon links without UTMs.
 - `amzn.to` links and other shorteners are not used in articles: the tag can't be checked.
 - HTML: `<a href="..." target="_blank" rel="sponsored nofollow noopener">Product name on Amazon</a>`. The text must make it
   clear that the link goes to Amazon.
@@ -18,12 +22,12 @@ microphones...). Most news and strategy posts need none. Never bend an article a
   says he has created them. Until then a link with one of them fails the check.
 
 ## Products
-- A product can be linked only when it is listed in `products`:
+- A `/dp/` link is allowed only when it is listed in `products`:
   `{"name": "...", "asin": "B0XXXXXXXX", "confirmed": {"www.amazon.it": "YYYY-MM-DD"}, "used_in": ["slug"]}`
 - `confirmed` is the day Alessandro opened that page on that store and sent the link. Amazon product pages are blocked for
   Claude's tools: don't open them another way, and don't take an ASIN from another site as confirmed.
-- No confirmed ASIN: name the product without a link and report `[VERIFY LINK: reason]` to Alessandro. Never put that
-  marker in a published page.
+- No confirmed ASIN: use the search link. Don't ask Alessandro to look products up.
+- When the account has access to Amazon's Creators API (10 qualifying sales in 30 days), product links can be checked automatically.
 
 ## In the article
 - Before the first Amazon link, a visible line, exactly:
