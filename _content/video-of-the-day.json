@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "egTxic23iIE",
+      "title": "Eleven hours lost on one form? Now 10 to 12 workers report by phone",
+      "date": "2026-12-29"
+    },
+    {
       "id": "V2SOJ3EtA0M",
       "title": "LAW STUDENTS, January exam, 300 pages, zero memory?",
       "date": "2026-12-28"
@@ -148,10 +153,6 @@
       "id": "QtFsz9xwusQ",
       "title": "Clone Yourself in Higgsfield AI. 30 seconds explainer!",
       "date": "2026-12-08"
-    },
-    {
-      "id": "jiGIKTKnf-I",
-      "title": "Your competitor market research, always on, one prompt away"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
@@ -163,6 +164,11 @@
   "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
   "latest_videos": [
     {
+      "id": "8Z4EKkJtHgw",
+      "title": "How a UK construction director got 10 to 12 site workers reporting near misses by phone",
+      "date": "2026-12-29"
+    },
+    {
       "id": "_5SgQH3am4o",
       "title": "A streamer built his game live. Then my student Mark built his own game with Claude",
       "date": "2026-12-22"
@@ -171,11 +177,6 @@
       "id": "_Bpn34IIRq4",
       "title": "How I helped an Italy events company automate 85 to 90 percent of its quotes and briefs",
       "date": "2026-12-15"
-    },
-    {
-      "id": "wwUDfp6CAv4",
-      "title": "The horse is missing: GPT 6.3 Astra pulls for hours with 3x usage",
-      "date": "2026-12-14"
     }
   ]
 }
