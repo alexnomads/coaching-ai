@@ -92,6 +92,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Best Open-Source LLM in 2027: How to Choose](https://aicoachalex.com/blog/how-to-choose-best-open-source-llm-2027.html): Choose the best open-source LLM for 2027 by RAM, task, licence and your own test. Local models to try on 8 to 96 GB, hardware prices and API options.
 - [How to Set Up Your First AI Agent: A Three-Week Plan](https://aicoachalex.com/blog/how-to-set-up-first-ai-agent-three-week-plan.html): Set up your first AI agent like a new hire: brief, memory, skills, checks and limits. A three-week plan and 2 prompts, adapted from Greg Isenberg.
 - [AI hackers target company payments: add a second approval](https://aicoachalex.com/blog/ai-hackers-company-payments-second-approval.html): Hackers using AI targeted 50+ Chinese payment firms. How small businesses can protect payments with a second approval, payee lists and limits.
 - [Best AI video model of 2027](https://aicoachalex.com/blog/best-ai-video-model-2027.html): Best AI video model of 2027: HappyWan, Seedance 2.6, Kling 4.5, Muse Video 2 and Gemini Omni compared on clip length, references, resolution and price.
