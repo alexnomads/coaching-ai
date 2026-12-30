@@ -8,7 +8,7 @@ WINS = {
     "05": ("goal", {"en": "Call prep: 45 → 5 min", "es": "Preparar llamadas: de 45 a 5 min", "it": "Preparare le call: da 45 a 5 min"}),
     "06": ("first", {"en": "3 target roles, priced", "es": "3 roles objetivo con salario real", "it": "3 ruoli target con stipendi reali"}),
     "07": ("first", {"en": "Hidden overdue payment found", "es": "Pago vencido oculto encontrado", "it": "Pagamento scaduto nascosto trovato"}),
-    "08": ("first", {"en": "Near-miss reporting off paper", "es": "Espacio de IA de empresa activo", "it": "Workspace AI aziendale attivo"}),
+    "08": ("first", {"en": "Near-miss form built and tested", "es": "Formulario de incidentes probado", "it": "Modulo mancati infortuni testato"}),
     "09": ("first", {"en": "2 AI assistants in lesson 1", "es": "2 asistentes de IA en la 1.ª clase", "it": "2 assistenti AI alla 1ª lezione"}),
     "10": ("first", {"en": "Lead & listing sync fixed", "es": "Leads e inmuebles sincronizados", "it": "Lead e immobili sincronizzati"}),
     "11": ("first", {"en": "Patient-safe AI plan", "es": "Plan de IA seguro para pacientes", "it": "Piano AI sicuro per i pazienti"}),
