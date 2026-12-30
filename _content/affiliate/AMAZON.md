@@ -39,7 +39,7 @@ microphones...). Most news and strategy posts need none. Never bend an article a
 - Never claim Alessandro tested or owns a product unless he said so. Say what a pick is based on. Include who should not buy it.
 
 ## Product guide ideas (buying intent, AI-related)
-1. Best mini PC to run local LLMs in 2027 (first weekly guide, 30 Dec 2026)
+1. PUBLISHED 30 Dec 2026: Best mini PC to run local LLMs in 2027 (blog/best-mini-pc-local-llm-2027.html, EN/ES/IT)
 2. Best graphics card for local AI by memory size (16, 24, 32 GB)
 3. Mac mini or Windows mini PC for local AI
 4. Microphones for dictation, voice AI and AI meeting notes
