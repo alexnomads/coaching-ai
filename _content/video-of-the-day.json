@@ -5,6 +5,11 @@
   "instagram": "https://www.instagram.com/alexislimitless/",
   "videos": [
     {
+      "id": "1F0R5qcbS2s",
+      "title": "You are working. Your phone is ringing. Who picks up?",
+      "date": "2026-12-30"
+    },
+    {
       "id": "egTxic23iIE",
       "title": "Eleven hours lost on one form? Now 10 to 12 workers report by phone",
       "date": "2026-12-29"
@@ -148,11 +153,6 @@
       "id": "mWJGd4BTB1o",
       "title": "Should AI answer your business phone? 4 question #VoiceAI #SmallBusiness #AIForBusiness #AICoachAlex",
       "date": "2026-12-10"
-    },
-    {
-      "id": "QtFsz9xwusQ",
-      "title": "Clone Yourself in Higgsfield AI. 30 seconds explainer!",
-      "date": "2026-12-08"
     }
   ],
   "_how_videos": "featured_video stays pinned until you change it. latest_videos is refreshed automatically every 6 hours by .github/workflows/youtube-videos.yml (_tools/update_youtube_videos.py) from the channel's long-form uploads feed (Shorts excluded).",
@@ -164,6 +164,11 @@
   "subscribe_url": "https://www.youtube.com/@alexislimitless?sub_confirmation=1",
   "latest_videos": [
     {
+      "id": "ctK9_yyfA70",
+      "title": "You are working and your phone is ringing: who picks up for your small business?",
+      "date": "2026-12-30"
+    },
+    {
       "id": "8Z4EKkJtHgw",
       "title": "How a UK construction director got 10 to 12 site workers reporting near misses by phone",
       "date": "2026-12-29"
@@ -172,11 +177,6 @@
       "id": "_5SgQH3am4o",
       "title": "A streamer built his game live. Then my student Mark built his own game with Claude",
       "date": "2026-12-22"
-    },
-    {
-      "id": "_Bpn34IIRq4",
-      "title": "How I helped an Italy events company automate 85 to 90 percent of its quotes and briefs",
-      "date": "2026-12-15"
     }
   ]
 }
