@@ -293,15 +293,15 @@ T["08"] = dict(
     sector="Facciate e rivestimenti", country="Regno Unito",
     h1="AI per l'operatività edile e i report su salute e sicurezza",
     title="AI per Imprese Edili: Report al CdA, Mancati Infortuni e Sopralluoghi",
-    desc="Come il direttore operativo di un'impresa di facciate usa Claude Code per report al consiglio, mancati infortuni, sicurezza e verbali di sopralluogo.",
+    desc="Un'impresa di facciate porta i mancati infortuni dalla carta a un modulo sul telefono, con avvisi e registri ordinati per un audit ISO 9001.",
     roles=["Direttore operativo", "Responsabile sicurezza", "Capocantiere"],
     answer="Le imprese edili possono usare l'AI per trasformare vocali di cantiere e registri di sicurezza in report scritti, liste di azioni e sintesi per il consiglio. Funziona quando l'AI ha le regole e i modelli dell'azienda, impostati una volta in uno spazio condiviso.",
     story=[
         "Un gruppo più grande è entrato nel capitale della tua azienda e con lui è arrivata la reportistica aziendale: il pacchetto mensile per il consiglio, i registri dei mancati infortuni, i toolbox talk, i report di cantiere. Hai provato a sistemare un solo modulo di mancato infortunio con l'AI e hai perso undici ore e duecento prompt.",
         "<strong>Il problema non era l'impegno. Era ripartire da zero in ogni chat.</strong> Uno spazio di lavoro che conosce già la tua azienda, i tuoi modelli e le tue regole di sicurezza trasforma ogni report in una revisione veloce invece che in una battaglia.",
-        "<strong>La scrittura è automatizzata con Claude Code.</strong> Insegno all'azienda a usare insieme Claude Code e Claude Cowork per automatizzare i pacchetti per il consiglio, i registri dei mancati infortuni e i report di cantiere, così il team può gestirlo da solo.",
+        "<strong>Poi abbiamo sistemato il punto da cui partono i report.</strong> Un modulo sul telefono segue il tuo modulo cartaceo. Le segnalazioni gravi fanno partire un'email di avviso. Un controllo ogni giovedì elenca i cantieri che non hanno inviato nulla. Ogni report ha uno spazio per l'azione, il responsabile, la data di chiusura e la firma: il tipo di registro che cerca un auditor ISO 9001.",
     ],
-    result="Uno spazio AI aziendale è impostato con istruzioni e materiale dei toolbox talk; report al consiglio e sintesi dei thread email sono già operativi. Prossimo passo: il registro mensile di salute e sicurezza trasformato in una sintesi pronta per il consiglio.",
+    result="Un modulo sul telefono con foto al posto della carta, un avviso urgente per le segnalazioni gravi, un controllo ogni giovedì sui cantieri senza report e uno spazio per annotare chi risolve cosa ed entro quando. Costruito e testato.",
     day=[
         ("07:00", "Tre cantieri, tre liste di problemi, un solo te.", "I vocali del sopralluogo diventano un report scritto e una lista di azioni in Excel."),
         ("10:00", "Un mancato infortunio va registrato come si deve.", "Il modulo si compila dai tuoi appunti, nel formato aziendale."),
@@ -320,11 +320,14 @@ T["08"] = dict(
         "Dal vocale al report di cantiere più sintesi delle azioni in Excel",
         "Registri di mancati infortuni e toolbox talk nel tuo formato",
         "Un report mensile al consiglio da rivedere invece che da scrivere",
+        "Un modulo sul telefono che segue quello cartaceo",
+        "Registri di sicurezza ordinati per un audit ISO 9001",
     ],
     faq=[
         ("L'AI può scrivere report di salute e sicurezza in cantiere?", "Può redigerli dai tuoi appunti, nel formato della tua azienda. Una persona competente continua a rivedere e firmare. Il risparmio è nella scrittura e nell'impaginazione."),
         ("Perché l'AI non ha funzionato quando l'ho provata?", "Di solito perché ogni chat ripartiva da zero. Un progetto con modelli, regole ed esempi salvati dà all'AI il contesto che servirebbe a un nuovo collega."),
         ("Devo essere bravo con il computer?", "No. Questo percorso va clic per clic. L'obiettivo è che tu lo usi da solo, non che qualcuno lo faccia al posto tuo."),
+        ("Basta questo per superare un audit ISO 9001?", "Da solo no. Tiene report, azioni e date in un unico posto, così le prove si trovano prima. L'auditor guarda molto più di questo."),
     ],
 )
 

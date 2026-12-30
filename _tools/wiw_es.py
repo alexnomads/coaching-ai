@@ -293,15 +293,15 @@ T["08"] = dict(
     sector="Fachadas y revestimientos", country="Reino Unido",
     h1="IA para operaciones de construcción e informes de seguridad y salud",
     title="IA para Empresas de Construcción: Informes y Seguridad",
-    desc="Cómo el director de operaciones de una empresa de fachadas usa Claude Code para informes al consejo, incidentes, seguridad y actas de visita de obra.",
+    desc="Una empresa de fachadas pasa los partes de incidentes del papel a un formulario móvil, con alertas y registros ordenados para una auditoría ISO 9001.",
     roles=["Director de operaciones", "Responsable de seguridad", "Jefe de obra"],
     answer="Los equipos de construcción pueden usar la IA para convertir notas de voz de obra y registros de seguridad en informes, listas de acciones y resúmenes para el consejo. Funciona cuando la IA tiene las reglas y plantillas de tu empresa, configuradas una vez en un espacio compartido.",
     story=[
         "Un grupo más grande entró en el capital de tu empresa, y con él llegaron los informes corporativos: el dossier mensual del consejo, el registro de incidentes, las charlas de seguridad, los informes de obra. Intentaste arreglar un solo formulario de incidente con IA y perdiste once horas y doscientos prompts.",
         "<strong>El problema no era el esfuerzo. Era empezar cada chat de cero.</strong> Un espacio de trabajo que ya conoce tu empresa, tus plantillas y tus normas de seguridad convierte cada informe en una revisión corta en lugar de una pelea.",
-        "<strong>La redacción se automatiza con Claude Code.</strong> Enseño a la empresa a usar Claude Code y Claude Cowork juntos para automatizar los informes al consejo, los registros de incidentes y los informes de obra, para que el equipo pueda manejarlo solo.",
+        "<strong>Después arreglamos el origen de los informes.</strong> Un formulario en el móvil sigue tu parte en papel. Los avisos graves envían un correo de alerta. Una revisión cada jueves lista las obras que no han enviado nada. Cada parte tiene un lugar para la acción, el responsable, la fecha de cierre y la firma, el tipo de registro que busca un auditor de ISO 9001.",
     ],
-    result="Hay un espacio de IA de empresa configurado con instrucciones y material de charlas de seguridad; ya funcionan el informe al consejo y los resúmenes de hilos de correo. Siguiente paso: el libro mensual de seguridad y salud convertido en un resumen listo para el consejo.",
+    result="Un formulario móvil con fotos para sustituir el papel, una alerta urgente para los partes graves, una revisión cada jueves de las obras sin partes y un lugar para anotar quién corrige qué y para cuándo. Construido y probado.",
     day=[
         ("07:00", "Tres obras, tres listas de problemas, un solo tú.", "Las notas de voz de la visita se convierten en un informe escrito y una lista de acciones en Excel."),
         ("10:00", "Hay que registrar bien un incidente sin daños.", "El formulario se rellena con tus notas, en el formato de la empresa."),
@@ -320,11 +320,14 @@ T["08"] = dict(
         "De nota de voz a informe de obra más resumen de acciones en Excel",
         "Registros de incidentes y charlas de seguridad en tu formato",
         "Un informe mensual al consejo que editas en lugar de escribir",
+        "Un formulario móvil que sigue tu parte en papel",
+        "Registros de seguridad ordenados para una auditoría ISO 9001",
     ],
     faq=[
         ("¿Puede la IA redactar informes de seguridad y salud en obra?", "Puede redactarlos a partir de tus notas, en el formato de tu empresa. Una persona competente sigue revisando y firmando. El ahorro está en escribir y dar formato."),
         ("¿Por qué falló la IA cuando la probé antes?", "Normalmente porque cada chat empezaba de cero. Un proyecto con tus plantillas, normas y ejemplos guardados le da a la IA el contexto que necesitaría un compañero nuevo."),
         ("¿Tengo que manejarme bien con el ordenador?", "No. Este trabajo va clic a clic. El objetivo es que lo uses tú solo, no que alguien lo haga por ti."),
+        ("¿Con esto pasamos una auditoría ISO 9001?", "Por sí solo, no. Mantiene partes, acciones y fechas en un solo lugar, así que las pruebas se encuentran antes. El auditor mira mucho más que eso."),
     ],
 )
 

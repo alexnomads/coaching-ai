@@ -105,7 +105,7 @@ code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.88em;backgrou
    "name": "AI for Construction Companies: Safety Reports, Admin and Permits",
    "description": "Real engagements with UK contractors, a permit team, a developer and a paving maker: safety reports from the phone, admin off the kitchen table, permit checks.",
    "inLanguage": "en",
-   "dateModified": "2026-11-30",
+   "dateModified": "2026-12-30",
    "primaryImageOfPage": "https://aicoachalex.com/assets/ai-for-construction/og-1200x630.jpg",
    "breadcrumb": {
     "@id": "https://aicoachalex.com/AI-for-construction-companies.html#breadcrumb"
@@ -219,6 +219,30 @@ code{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.88em;backgrou
       "@type": "Answer",
       "text": "No. Several of these clients described themselves as not technical. We go step by step until you can run it alone."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the system tell me when a site stops reporting?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A weekly check can list every active site with no reports in the last seven days and email it to the person responsible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it safe to put accident reports into an AI tool or online database?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Decide that before real reports go in. Check where the data is stored, who can see it, whether it is used for AI training and whether you need names at all. Get written approval from whoever is responsible for data in your company."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will this get us through an ISO 9001 audit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not by itself. It can keep reports, actions and dates in one place, which makes evidence easier to find. The auditor looks at much more than that."
+     }
     }
    ]
   }
@@ -288,7 +312,7 @@ gtag('js',new Date());gtag('config','AW-18591414066');
       <div class="eyebrow">Construction × AI · Real engagements</div>
       <h1 class="display">I help construction companies put AI to work, <em>on site</em> and in the office</h1>
       <div class="ws-meta"><span class="win"><small>Real engagements</small>5 firms, 4 countries</span><span class="chip">Contractors</span><span class="chip">Infrastructure</span><span class="chip">Property</span></div>
-      <p class="answer"><b>In short</b>I've worked with UK facade and building contractors, a permit-to-work team on infrastructure projects, a real estate developer in Africa and an Italian paving manufacturer. Each one now runs AI that its own team uses every week: safety reports filed from the phone, admin off the kitchen table, permits checked against the rules, competitors tracked on autopilot.</p>
+      <p class="answer"><b>In short</b>I've worked with UK facade and building contractors, a permit-to-work team on infrastructure projects, a real estate developer in Africa and an Italian paving manufacturer. The work covers safety reports filed from the phone, admin off the kitchen table, permits checked against the rules and competitors tracked on autopilot. Some of it is running, some is still being built.</p>
       <div class="hub-ctas"><a class="btn btn-dark" href="https://alessandrocapezza.youcanbook.me/" target="_blank" rel="noopener" data-cta="construction-hero-book">Book a diagnostic — 49€</a><a class="btn btn-line" href="#clients">See the five firms ↓</a></div>
     </div>
     <figure class="uc-fig" style="margin:0">
@@ -301,7 +325,7 @@ gtag('js',new Date());gtag('config','AW-18591414066');
 <section class="section wrap" aria-labelledby="h-numbers">
   <h2 class="display" id="h-numbers">Real numbers from real sites</h2>
   <div class="uc-grid4">
-    <div class="uc-box uc-stat"><b>10–12</b><p>site workers filing safety reports from their phones instead of paper</p></div>
+    <div class="uc-box uc-stat"><b>200+</b><p>prompts one H&amp;S lead had spent on a single near-miss form before we started</p></div>
     <div class="uc-box uc-stat dark"><b>≈ 53 h</b><p>a month of contractor admin now moving to an AI office assistant</p></div>
     <div class="uc-box uc-stat"><b>7</b><p>verification categories every permit is checked against, with FAIL or WARNING</p></div>
     <div class="uc-box uc-stat dark"><b>Mon 07:00</b><p>an automated competitor report for a property developer, every week</p></div>
@@ -312,20 +336,41 @@ gtag('js',new Date());gtag('config','AW-18591414066');
   <h2 class="display" id="h-story">It started with one near-miss form</h2>
   <p class="lead">My first construction client came to me after a lost weekend. He runs operations and health &amp; safety for a UK facade contractor. After a larger builder bought half the company, he suddenly owed a new board a monthly report. He had spent 11 hours and more than 200 prompts trying to get AI to fix one near-miss form. It still didn't work.</p>
   <div class="uc-bump"><p><strong>The problem was never the AI. It was paper.</strong> Crews filled in forms by hand, emailed photos of them, and he typed each one into a register at night.</p></div>
-  <p class="lead">So we started on the site, not in the office. A phone form that matches his paper incident report line by line, with photos, sign-off initials and dates. Ten to twelve workers now report from the scaffold. Every Thursday a reminder goes to anyone who hasn't done their safety tasks. Everything lands in one register on the company intranet that feeds the monthly board pack.</p>
+  <p class="lead">So we started on the site, not in the office, with click-by-click lessons on his own documents. He built the first version of the urgent alert himself. This is what came out of it, built and tested:</p>
+  <div class="uc-grid4">
+    <div class="uc-box"><h3>A form that follows the paper</h3><p>Same questions as his incident report, on the phone, plus photos and sign-off.</p></div>
+    <div class="uc-box"><h3>An urgent alert</h3><p>If a report is marked High or Critical, or someone is hurt, he gets an email.</p></div>
+    <div class="uc-box"><h3>A check for silence</h3><p>Every Thursday at noon, he gets a list of sites with no reports in the last seven days. That can mean a safe week, or that nobody is reporting.</p></div>
+    <div class="uc-box"><h3>A site list he controls</h3><p>When a job starts or ends, he updates the list himself. The form and the Thursday check follow it.</p></div>
+  </div>
+  <p class="lead" style="margin-top:1.5rem">We dealt with data early too. We compared Airtable with Microsoft 365, switched off AI training on his account and kept real names out of the tests.</p>
   <p class="lead">Then he referred a builder friend who called himself "a dinosaur with computers". On site from 6am to 5pm, he was spending about 53 hours a month on admin at night: receipts, VAT, subcontractor tax, reports. In our first session we built him an office assistant with four shortcuts: <code>RECEIPT</code>, <code>CIS</code>, <code>REPORT</code>, <code>EMAIL</code>. We are taking his roadmap one block at a time: receipts and VAT, then the CIS tracker, email, wages, site reports and a weekly overview.</p>
+</section>
+
+<section class="section wrap" id="iso-9001" aria-labelledby="h-iso">
+  <h2 class="display" id="h-iso">Safety records organised for an ISO 9001 audit</h2>
+  <p class="lead">ISO 9001 is the international standard for quality management. An auditor wants to see more than a form: what happened, who dealt with it and when it was closed. So each report in the facade contractor's system has a place for:</p>
+  <ul class="gets">
+    <li>What happened, where and when, with photos</li>
+    <li>The immediate action, and any further action needed</li>
+    <li>The person responsible and the target date</li>
+    <li>The status, from open to closed, and the closing date</li>
+    <li>The manager's sign-off and the H&amp;S review</li>
+  </ul>
+  <p class="lead" style="margin-top:1.5rem">Reports go into one register instead of separate PDFs and emails, so a missing owner or closing date is easier to spot before the audit.</p>
+  <div class="uc-bump"><p><strong>It doesn't replace the audit or guarantee a certificate.</strong> ISO 9001 covers the whole quality system. Accidents and near misses fall mainly under ISO 45001, the health and safety standard. What the system does is keep this part of the evidence in order.</p></div>
 </section>
 
 <section class="section wrap" id="clients" aria-labelledby="h-clients">
   <h2 class="display" id="h-clients">Five firms, one pattern</h2>
   <p class="lead">The same thing showed up far from the UK: the work lives on paper, in PDFs or in someone's evenings, and AI only helps once it starts where the work happens.</p>
   <div class="uc-grid3">
-    <div class="uc-box"><span class="eyebrow">Facade contractor · United Kingdom</span><h3>Safety reporting off paper</h3><p>Phone form with photos for 10–12 site workers, Thursday reminders, one register feeding the monthly board pack. <a href="/who-i-work-with/construction-companies/">See the workshop →</a></p></div>
+    <div class="uc-box"><span class="eyebrow">Facade contractor · United Kingdom</span><h3>Safety reporting off paper</h3><p>A phone form with photos to replace paper, an urgent alert for serious reports, a Thursday check for silent sites, and a place to record who fixes what, and by when. Built and tested. <a href="/who-i-work-with/construction-companies/">See the workshop →</a></p></div>
     <div class="uc-box"><span class="eyebrow">Building contractor · United Kingdom</span><h3>Admin off the kitchen table</h3><p>About 53 hours a month of receipts, VAT, CIS and reports moving onto an AI office assistant with four shortcuts and a six-step roadmap. <a href="/who-i-work-with/building-contractors/">See the workshop →</a></p></div>
     <div class="uc-box"><span class="eyebrow">Permits · International projects</span><h3>Permits checked against the rules</h3><p>A compliance checker reviews each permit across 7 categories and returns FAIL or WARNING with what to fix before resubmission. <a href="/who-i-work-with/engineering-infrastructure/">See the workshop →</a></p></div>
     <div class="uc-box"><span class="eyebrow">Real estate developer · Africa</span><h3>Competitors on autopilot</h3><p>Seven regional developers tracked across X, LinkedIn and the press. A sheet fills every Sunday, a report and PDF arrive every Monday at 07:00. <a href="/use-cases/ai-competitor-market-watch.html">See the use case →</a></p></div>
     <div class="uc-box"><span class="eyebrow">Paving manufacturer · Italy</span><h3>One person, all of marketing</h3><p>An AI video for a construction and landscape symposium where the brand was main sponsor, and an export market watch proposed with Spain as the pilot. <a href="/who-i-work-with/in-house-marketing-teams/">See the workshop →</a></p></div>
-    <div class="uc-box uc-stat dark"><span class="eyebrow" style="color:#9fe870">What they share</span><h3 style="color:#f8f6f1">No code, one owner</h3><p>None of these clients write code. Each one runs the system themselves, from a phone or a shared sheet.</p></div>
+    <div class="uc-box uc-stat dark"><span class="eyebrow" style="color:#9fe870">What they share</span><h3 style="color:#f8f6f1">No code, one owner</h3><p>None of these clients write code. Each system has one owner inside the company.</p></div>
   </div>
 </section>
 
@@ -337,6 +382,7 @@ gtag('js',new Date());gtag('config','AW-18591414066');
         <li>Near-miss, incident and toolbox talk records filed from the phone, in your company format</li>
         <li>Site walk voice notes turned into a written report and an action list</li>
         <li>A monthly board or H&amp;S pack you edit instead of write</li>
+        <li>Safety records organised for an ISO 9001 audit: action, owner, dates and sign-off</li>
         <li>Receipts, VAT and CIS admin handled by an AI office assistant</li>
         <li>Permit and document checks with a clear FAIL or WARNING and what to fix</li>
         <li>A weekly watch on competitors, tenders and your market</li>
@@ -353,7 +399,7 @@ gtag('js',new Date());gtag('config','AW-18591414066');
   </div>
 </section>
 
-<section class="faq wrap" id="faq"><h2 class="display">Questions from construction firms</h2><details><summary>Can AI write construction health and safety reports?</summary><p>It can draft them from your notes and forms in your company format. A competent person still reviews and signs. The time saved is in the typing, chasing and formatting.</p></details><details><summary>Can AI handle CIS and VAT admin for a contractor?</summary><p>It can sort receipts, prepare VAT and CIS records and draft the reports from them, inside an assistant that knows your company. Your accountant and your accounting software stay the source of truth.</p></details><details><summary>Is AI safe for permit-to-work checks?</summary><p>Yes, when it is built as a checker with narrow rules and every output is reviewed by the qualified person before it counts. The AI flags what's missing; a person approves.</p></details><details><summary>Do my site teams need to learn new software?</summary><p>No. Site workers fill a short form on their phone. The AI work happens behind it, in the office.</p></details><details><summary>Do I need to be good with computers?</summary><p>No. Several of these clients described themselves as not technical. We go step by step until you can run it alone.</p></details></section>
+<section class="faq wrap" id="faq"><h2 class="display">Questions from construction firms</h2><details><summary>Can AI write construction health and safety reports?</summary><p>It can draft them from your notes and forms in your company format. A competent person still reviews and signs. The time saved is in the typing, chasing and formatting.</p></details><details><summary>Can AI handle CIS and VAT admin for a contractor?</summary><p>It can sort receipts, prepare VAT and CIS records and draft the reports from them, inside an assistant that knows your company. Your accountant and your accounting software stay the source of truth.</p></details><details><summary>Is AI safe for permit-to-work checks?</summary><p>Yes, when it is built as a checker with narrow rules and every output is reviewed by the qualified person before it counts. The AI flags what's missing; a person approves.</p></details><details><summary>Do my site teams need to learn new software?</summary><p>No. Site workers fill a short form on their phone. The AI work happens behind it, in the office.</p></details><details><summary>Do I need to be good with computers?</summary><p>No. Several of these clients described themselves as not technical. We go step by step until you can run it alone.</p></details><details><summary>Can the system tell me when a site stops reporting?</summary><p>Yes. A weekly check can list every active site with no reports in the last seven days and email it to the person responsible.</p></details><details><summary>Is it safe to put accident reports into an AI tool or online database?</summary><p>Decide that before real reports go in. Check where the data is stored, who can see it, whether it is used for AI training and whether you need names at all. Get written approval from whoever is responsible for data in your company.</p></details><details><summary>Will this get us through an ISO 9001 audit?</summary><p>Not by itself. It can keep reports, actions and dates in one place, which makes evidence easier to find. The auditor looks at much more than that.</p></details></section>
 
 <div class="wrap"><section class="book" aria-label="Your next step">
   <div><h2 class="display">Bring AI onto your sites</h2><p style="margin:0">Start with a 50-minute diagnostic on your own firm. We find where reports, admin or permits eat your time and decide what to build first.</p><ul><li>1:1, online</li><li>Your forms, your tools, your sites</li><li>A written plan after the call</li></ul></div>
