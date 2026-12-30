@@ -422,5 +422,9 @@
  "best-mini-pc-local-llm-2027": {
   "es": "mejor-mini-pc-ia-local-2027",
   "it": "miglior-mini-pc-ia-locale-2027"
+ },
+ "claude-desktop-hidden-device-check-audit-ai-apps": {
+  "es": "app-claude-revision-oculta-ordenador-auditar-apps-ia",
+  "it": "app-claude-controllo-nascosto-computer-verificare-app-ia"
  }
 }
