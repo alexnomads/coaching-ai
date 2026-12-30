@@ -31,7 +31,9 @@
       "confirmed": {
         "www.amazon.it": "2026-12-29"
       },
-      "used_in": [],
+      "used_in": [
+        "best-mini-pc-local-llm-2027"
+      ],
       "note": "Alessandro sent this page for this version, but nobody but him has seen it. Don't state memory, storage or stock in the link text; tell readers to check the version selected on Amazon."
     },
     {
@@ -40,7 +42,10 @@
       "confirmed": {
         "www.amazon.it": "2026-12-29"
       },
-      "used_in": [],
+      "used_in": [
+        "best-mini-pc-local-llm-2027",
+        "how-to-choose-best-open-source-llm-2027"
+      ],
       "note": "Alessandro sent this page for this version, but nobody but him has seen it. Don't state memory, storage or stock in the link text; tell readers to check the version selected on Amazon."
     },
     {
@@ -49,7 +54,10 @@
       "confirmed": {
         "www.amazon.it": "2026-12-29"
       },
-      "used_in": [],
+      "used_in": [
+        "best-mini-pc-local-llm-2027",
+        "how-to-choose-best-open-source-llm-2027"
+      ],
       "note": "Alessandro sent this page for this version, but nobody but him has seen it. Don't state memory, storage or stock in the link text; tell readers to check the version selected on Amazon."
     }
   ]
