@@ -92,6 +92,7 @@
 ## Blog: AI news and guides for professionals and small businesses
 
 - [Blog index](https://aicoachalex.com/blog/) · [Español](https://aicoachalex.com/blog/index.es.html) · [Italiano](https://aicoachalex.com/blog/index.it.html)
+- [Claude desktop app's hidden device check: audit your AI apps](https://aicoachalex.com/blog/claude-desktop-hidden-device-check-audit-ai-apps.html): Claude Desktop ran a hidden device check on some accounts. What it collected, how to update, and a 20-minute audit for your AI apps.
 - [Best Mini PC for Local LLMs in 2027: 6 Picks by Need](https://aicoachalex.com/blog/best-mini-pc-local-llm-2027.html): Six mini PCs for local AI in 2027, by memory and need: Mac mini M6 and M5 Pro, GMKtec EVO-X2, Minisforum. Measured speeds, EU prices and who should wait.
 - [Best Open-Source LLM in 2027: How to Choose](https://aicoachalex.com/blog/how-to-choose-best-open-source-llm-2027.html): Choose the best open-source LLM for 2027 by RAM, task, licence and your own test. Local models to try on 8 to 96 GB, hardware prices and API options.
 - [How to Set Up Your First AI Agent: A Three-Week Plan](https://aicoachalex.com/blog/how-to-set-up-first-ai-agent-three-week-plan.html): Set up your first AI agent like a new hire: brief, memory, skills, checks and limits. A three-week plan and 2 prompts, adapted from Greg Isenberg.
