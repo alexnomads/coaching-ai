@@ -426,5 +426,9 @@
  "claude-desktop-hidden-device-check-audit-ai-apps": {
   "es": "app-claude-revision-oculta-ordenador-auditar-apps-ia",
   "it": "app-claude-controllo-nascosto-computer-verificare-app-ia"
+ },
+ "grok-5-beta-should-you-switch": {
+  "es": "grok-5-beta-merece-la-pena-cambiar",
+  "it": "grok-5-beta-conviene-cambiare"
  }
 }
